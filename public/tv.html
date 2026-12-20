@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>partygame TV</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/tv.css">
+</head>
+<body data-phase="lobby" data-video="off">
+  <div id="start">
+    <button class="btn primary" id="start-btn">Open the TV screen</button>
+    <p class="muted">Browsers only play sound after a click, so this needs one click on the laptop.</p>
+  </div>
+  <main id="tv">
+    <div id="video"><div id="yt"></div></div>
+    <section id="stage"></section>
+  </main>
+  <div id="floats" aria-hidden="true"></div>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script type="module" src="/tv.js"></script>
+</body>
+</html>

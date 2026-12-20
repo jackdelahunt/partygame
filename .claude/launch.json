@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "game",
+      "runtimeExecutable": "C:\\Users\\jdeal\\AppData\\Roaming\\fnm\\node-versions\\v26.15.1\\installation\\node.exe",
+      "runtimeArgs": ["server/index.js"],
+      "port": 3000
+    }
+  ]
+}

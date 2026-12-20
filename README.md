@@ -3,6 +3,24 @@
 A party game about music through the years. The host screen plays each year's biggest UK songs on
 the TV. Players join from their phones, react while songs play, and pick a favourite for every year.
 
+## Running a game
+
+1. Install the one npm package with `npm install`, then start the server with `npm start`.
+2. On the laptop, open `http://localhost:3000/tv`, click the button so the browser allows sound,
+   and put that window on the TV.
+3. Phones on the same wifi scan the QR code on the TV. The first player to join is the host and
+   gets the settings and the controls on their phone.
+
+The first time the server starts, Windows asks whether Node.js can use the network. Allow it on
+private networks, or phones won't be able to connect.
+
+The TV also takes keyboard shortcuts, in case the host's phone dies. Space pauses and resumes,
+the right arrow skips 15 seconds, N skips to the next song, and Enter does the obvious next thing
+on each screen.
+
+Run the tests with `npm test`. To test with several players on one computer, open the phone page
+in extra tabs with `?slot=2`, `?slot=3` and so on.
+
 ## Song data
 
 Scripts build all the song data ahead of time and save it as JSON in `data/`. While the game runs,

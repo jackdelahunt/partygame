@@ -1,0 +1,130 @@
+/* TV screen. Sized from the viewport so it reads from across the room. */
+body { overflow: hidden; font-size: clamp(16px, 1.5vw, 28px); }
+
+#start {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  background: var(--bg);
+  text-align: center;
+}
+
+#tv {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 4vh 4vw;
+  gap: 3vw;
+}
+body[data-phase='song'][data-video='on'] #tv { grid-template-columns: 1fr 26vw; }
+
+#video {
+  display: none;
+  align-self: center;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #000;
+}
+body[data-phase='song'][data-video='on'] #video { display: block; }
+#stage { min-width: 0; display: grid; }
+
+.label { font-size: 0.8em; font-weight: 500; color: var(--text-2); letter-spacing: 0.01em; }
+.headline { font-size: 2.4em; font-weight: 500; letter-spacing: -0.01em; }
+.big { font-size: 1.4em; }
+
+/* players */
+.players { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.players.wide { grid-template-columns: repeat(auto-fill, minmax(14em, 1fr)); }
+.player { display: flex; align-items: center; gap: 12px; }
+.player .name { font-size: 1.1em; }
+.player.away { opacity: 0.4; }
+.tag { margin-left: auto; font-size: 0.75em; color: var(--text-3); }
+.tag.done { color: var(--accent); }
+
+/* lobby */
+.lobby { display: grid; grid-template-columns: auto 1fr; gap: 6vw; align-items: center; }
+.join { display: grid; gap: 20px; justify-items: start; }
+.qr { width: min(34vh, 28vw); height: auto; }
+.url { font-size: 1.6em; font-weight: 500; }
+.roster { display: grid; gap: 20px; align-content: center; max-width: 36em; }
+.plan { margin-top: 12px; color: var(--text-2); }
+
+/* year intro */
+.year-intro { display: grid; place-content: center; justify-items: center; gap: 8px; }
+.year-big { font-size: 22vw; font-weight: 500; line-height: 0.9; letter-spacing: -0.03em; animation: rise 600ms var(--ease) both; }
+
+/* now playing */
+.side { display: grid; align-content: center; gap: 16px; }
+.year-small { font-size: 4em; font-weight: 500; line-height: 1; letter-spacing: -0.02em; color: var(--accent); }
+.title-block { min-height: 5.5em; display: grid; align-content: start; gap: 8px; }
+.song-title { font-size: 1.8em; font-weight: 500; line-height: 1.15; }
+.song-artist { font-size: 1.2em; color: var(--text-2); }
+.paused { color: var(--accent); font-weight: 500; }
+.tally { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+.tally li { display: grid; justify-items: center; gap: 4px; }
+.tally .emoji { font-size: 1.6em; }
+.tally .count { font-size: 0.9em; color: var(--text-2); }
+
+.card-song { display: grid; place-content: center; justify-items: center; gap: 16px; text-align: center; }
+.card-song .song-title { font-size: 3.2em; }
+.card-song .song-artist { font-size: 1.8em; }
+
+/* vote */
+.vote { display: grid; align-content: center; gap: 28px; }
+
+/* reveal */
+.reveal { display: grid; grid-template-columns: 1fr 22em; gap: 4vw; align-items: start; align-content: center; }
+.chart { display: grid; gap: 16px; }
+.results { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.result {
+  display: grid;
+  grid-template-columns: 2em 1fr auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 2.6em;
+  padding: 4px 16px;
+  border-radius: var(--radius-sm);
+}
+.result.favourite { background: var(--surface-2); box-shadow: inset 3px 0 0 var(--accent); }
+.result .rank { color: var(--text-3); }
+.result .what { display: flex; gap: 12px; align-items: baseline; min-width: 0; }
+.result .t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.result .a { color: var(--text-2); font-size: 0.85em; white-space: nowrap; }
+.pickers { display: flex; gap: 4px; }
+.round-points { display: grid; gap: 16px; }
+.pts { font-size: 0.8em; color: var(--text-2); }
+.pts:first-of-type { margin-left: auto; }
+
+/* final */
+.final { display: grid; align-content: center; gap: 32px; }
+.awards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.awards p { display: grid; gap: 8px; }
+.winner { font-size: 1.6em; display: flex; align-items: center; gap: 8px; }
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 4vw; }
+.boards > div { display: grid; gap: 12px; align-content: start; }
+.board { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.board .rank { width: 1.5em; color: var(--text-3); }
+.board .score { margin-left: auto; font-size: 1.2em; }
+
+/* floating reactions */
+#floats { position: fixed; inset: auto 0 0 0; height: 60vh; pointer-events: none; overflow: hidden; }
+.float { position: absolute; bottom: 0; font-size: 3em; animation: float-up 2.6s var(--ease) forwards; }
+
+@keyframes float-up {
+  from { transform: translateY(0); opacity: 0; }
+  12% { opacity: 1; }
+  to { transform: translateY(-55vh); opacity: 0; }
+}
+@keyframes rise {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float, .year-big { animation-duration: 1ms; }
+}

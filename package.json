@@ -1,0 +1,11 @@
+{
+  "name": "partygame",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Music-through-the-years party game",
+  "scripts": {
+    "data:charts": "node scripts/fetch-charts.mjs",
+    "data:youtube": "node scripts/match-youtube.mjs"
+  }
+}

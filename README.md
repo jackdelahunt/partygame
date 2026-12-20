@@ -1,26 +1,33 @@
 # partygame
 
-A music-through-the-years party game: the host screen plays each year's biggest songs on the TV,
-players join from their phones, react live, and pick a favourite song for every year.
+A party game about music through the years. The host screen plays each year's biggest UK songs on
+the TV. Players join from their phones, react while songs play, and pick a favourite for every year.
 
 ## Song data
 
-The game never calls external APIs while it runs (apart from the YouTube player itself).
-All song data is built ahead of time by scripts and stored as JSON in `data/`.
+Scripts build all the song data ahead of time and save it as JSON in `data/`. While the game runs,
+the YouTube player is the only thing that goes online.
 
 | Step | Command | Output |
 |---|---|---|
-| UK charts per year | `npm run data:charts` (or e.g. `-- 1980-1989`) | `data/charts/uk/<year>.json` |
+| UK charts per year | `npm run data:charts` | `data/charts/uk/<year>.json` |
 | YouTube videos | `npm run data:youtube` | `data/youtube.json` |
+| Check the chart data | `npm run data:check` | report in the terminal |
 
-- **Charts** come from Wikipedia's *List of UK top-ten singles in YYYY* pages. The game covers
-  **1970 onwards**, the first year with an official UK year-end chart. Each year lists every
-  single that peaked in the top 10 that year: the official year-end top 10 first, then the rest
-  ordered by weeks in the top 10, weeks at #1 and peak position.
-- **YouTube** video IDs come from Wikidata, and every one is checked against YouTube's public
-  oEmbed endpoint to make sure it still exists and allows embedding.
-- **Fixes:** put hand-picked videos in `data/youtube-overrides.json` as
-  `{ "artist - title": "videoId" }` (lower-case key, as in `data/youtube.json`).
-- Downloaded Wikipedia pages are cached in `data/cache/`, so re-runs are fast and polite.
+To build only some years, pass them after `--`, like `npm run data:charts -- 1980-1989 2001`.
 
-Only Node.js (no npm packages) is needed.
+Charts come from Wikipedia's *List of UK top-ten singles in YYYY* pages. The game starts at 1970,
+the first year with an official UK year-end chart. Each year file lists every single that peaked in
+the top 10 that year. The official year-end top 10 comes first, then the rest, ranked by weeks in
+the top 10, weeks at number one and peak position.
+
+YouTube video IDs come from Wikidata. The script asks YouTube's public oEmbed endpoint about each
+one and drops any video that's gone or blocks embedding.
+
+To fix a wrong or missing video, add it to `data/youtube-overrides.json` as
+`{ "artist - title": "videoId" }`. Use the lower-case key from `data/youtube.json`.
+
+The chart script caches downloaded Wikipedia pages in `data/cache/`, so a re-run reads them from
+disk instead of hitting Wikipedia again.
+
+You need Node.js and nothing else. There are no npm packages to install.

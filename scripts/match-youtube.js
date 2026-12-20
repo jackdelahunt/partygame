@@ -1,8 +1,8 @@
 // Finds a YouTube video for every charted song and stores it in data/youtube.json.
 //
 // Usage:
-//   node scripts/match-youtube.mjs            -> all years in data/charts/uk
-//   node scripts/match-youtube.mjs --top 15   -> only each year's top N songs (default 20)
+//   node scripts/match-youtube.js            -> all years in data/charts/uk
+//   node scripts/match-youtube.js --top 15   -> only each year's top N songs (default 20)
 //
 // Sources, in priority order:
 //   1. data/youtube-overrides.json  - hand-picked fixes: { "<song key>": "<videoId>" }
@@ -10,7 +10,7 @@
 // Every candidate is checked with YouTube's public oEmbed endpoint (free, no key) to confirm the
 // video exists and allows embedding. Results are cached, so re-runs only look up new songs.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
-import { politeFetch } from './lib/wiki.mjs';
+import { politeFetch } from './lib/wiki.js';
 
 const ROOT = new URL('../', import.meta.url);
 const OUT = new URL('data/youtube.json', ROOT);

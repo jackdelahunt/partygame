@@ -1,5 +1,5 @@
 // Sanity-checks data/charts/uk/*.json and prints anything suspicious.
-// Usage: node scripts/check-charts.mjs
+// Usage: node scripts/check-charts.js
 import { readdir, readFile } from 'node:fs/promises';
 
 const dir = new URL('../data/charts/uk/', import.meta.url);

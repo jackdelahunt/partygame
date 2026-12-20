@@ -1,15 +1,15 @@
 // Builds per-year UK chart data from Wikipedia's "List of UK top-ten singles in YYYY" pages.
 //
 // Usage:
-//   node scripts/fetch-charts.mjs                 -> every year from 1970 to last year
-//   node scripts/fetch-charts.mjs 1980-1989 2001  -> ranges and/or single years
+//   node scripts/fetch-charts.js                 -> every year from 1970 to last year
+//   node scripts/fetch-charts.js 1980-1989 2001  -> ranges and/or single years
 //
 // The game covers 1970 onwards: that's also the first year with an official UK year-end chart.
 //
 // Output: data/charts/uk/<year>.json (one file per year). Raw wikitext is cached in
 // data/cache/wikipedia/ so re-running only re-parses and never re-downloads.
 import { mkdir, writeFile } from 'node:fs/promises';
-import { getWikitext, splitTopLevel, stripCellAttrs, firstLinkTarget, plain, parseDts } from './lib/wiki.mjs';
+import { getWikitext, splitTopLevel, stripCellAttrs, firstLinkTarget, plain, parseDts } from './lib/wiki.js';
 
 const ROOT = new URL('../', import.meta.url);
 const FIRST_YEAR = 1970;

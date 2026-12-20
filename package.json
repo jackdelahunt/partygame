@@ -5,7 +5,8 @@
   "type": "module",
   "description": "Music-through-the-years party game",
   "scripts": {
-    "data:charts": "node scripts/fetch-charts.mjs",
-    "data:youtube": "node scripts/match-youtube.mjs"
+    "data:charts": "node scripts/fetch-charts.js",
+    "data:youtube": "node scripts/match-youtube.js",
+    "data:check": "node scripts/check-charts.js"
   }
 }

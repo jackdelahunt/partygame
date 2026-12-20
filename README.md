@@ -17,9 +17,10 @@ the YouTube player is the only thing that goes online.
 To build only some years, pass them after `--`, like `npm run data:charts -- 1980-1989 2001`.
 
 Charts come from Wikipedia's *List of UK top-ten singles in YYYY* pages. The game starts at 1970,
-the first year with an official UK year-end chart. Each year file lists every single that peaked in
-the top 10 that year. The official year-end top 10 comes first, then the rest, ranked by weeks in
-the top 10, weeks at number one and peak position.
+the first year with an official UK year-end chart. Each year file holds that year's official top 10,
+which is one round of the game. A few Wikipedia pages are missing a year-end rank. For those years
+the script fills the gap with the next biggest hit, judged by weeks in the top 10, weeks at number
+one and peak position.
 
 YouTube video IDs come from Wikidata. The script asks YouTube's public oEmbed endpoint about each
 one and drops any video that's gone or blocks embedding.

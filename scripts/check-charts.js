@@ -10,7 +10,7 @@ const warn = (msg) => { problems++; console.log(msg); };
 
 for (const f of files) {
   const { year, songs } = JSON.parse(await readFile(new URL(f, dir), 'utf8'));
-  if (songs.length < 15) warn(`${year}: only ${songs.length} songs`);
+  if (songs.length !== 10) warn(`${year}: ${songs.length} songs instead of 10`);
   const ranks = songs.map((s) => s.yearEndRank).filter((r) => r != null).sort((a, b) => a - b);
   if (year >= 1970 && ranks.join() !== '1,2,3,4,5,6,7,8,9,10') warn(`${year}: year-end ranks found = [${ranks}]`);
   for (const s of songs.slice(0, 20)) {

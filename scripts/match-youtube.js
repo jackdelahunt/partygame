@@ -1,8 +1,7 @@
 // Finds a YouTube video for every charted song and stores it in data/youtube.json.
 //
-// Usage:
-//   node scripts/match-youtube.js            -> all years in data/charts/uk
-//   node scripts/match-youtube.js --top 15   -> only each year's top N songs (default 20)
+// Usage: node scripts/match-youtube.js
+// It looks up every song in data/charts/uk.
 //
 // Sources, in priority order:
 //   1. data/youtube-overrides.json  - hand-picked fixes: { "<song key>": "<videoId>" }
@@ -15,9 +14,6 @@ import { politeFetch } from './lib/wiki.js';
 const ROOT = new URL('../', import.meta.url);
 const OUT = new URL('data/youtube.json', ROOT);
 const OVERRIDES = new URL('data/youtube-overrides.json', ROOT);
-
-const args = process.argv.slice(2);
-const topN = args.includes('--top') ? +args[args.indexOf('--top') + 1] : 20;
 
 const readJson = async (url, fallback) => {
   try {
@@ -91,13 +87,13 @@ const files = (await readdir(chartDir)).filter((f) => f.endsWith('.json')).sort(
 const songs = [];
 for (const f of files) {
   const { year, songs: list } = JSON.parse(await readFile(new URL(f, chartDir), 'utf8'));
-  for (const s of list.slice(0, topN)) songs.push({ ...s, year, key: songKey(s) });
+  for (const s of list) songs.push({ ...s, year, key: songKey(s) });
 }
 
 const db = await readJson(OUT, {});
 const overrides = await readJson(OVERRIDES, {});
 const todo = songs.filter((s) => overrides[s.key] || !db[s.key]?.videoId);
-console.log(`${songs.length} songs (top ${topN} of ${files.length} years); ${todo.length} need a lookup`);
+console.log(`${songs.length} songs across ${files.length} years; ${todo.length} need a lookup`);
 
 const titleToItem = await wikidataIdsForTitles(todo.map((s) => s.wikiTitle).filter(Boolean));
 const itemToVideo = await youtubeIdsForItems([...titleToItem.values()]);
@@ -121,7 +117,9 @@ for (const s of todo) {
   db[s.key] = entry;
 }
 
-const sorted = Object.fromEntries(Object.entries(db).sort(([, a], [, b]) => a.year - b.year || a.title.localeCompare(b.title)));
+// Keep only songs that are still in the charts, so the file doesn't fill up with dropped songs.
+const current = new Set(songs.map((s) => s.key));
+const sorted = Object.fromEntries(Object.entries(db).filter(([k]) => current.has(k)).sort(([, a], [, b]) => a.year - b.year || a.title.localeCompare(b.title)));
 await writeFile(OUT, JSON.stringify(sorted, null, 2) + '\n');
 
 // Coverage report per year for the songs considered this run.

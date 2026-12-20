@@ -13,6 +13,9 @@ import { getWikitext, splitTopLevel, stripCellAttrs, firstLinkTarget, plain, par
 
 const ROOT = new URL('../', import.meta.url);
 const FIRST_YEAR = 1970;
+// One round of the game plays one year, and ten songs is about as long as a round should run.
+// Since 1970 the official year-end top 10 fills these slots, so obscure songs never get in.
+const SONGS_PER_YEAR = 10;
 
 function parseYears(args) {
   if (!args.length) {
@@ -117,6 +120,7 @@ async function buildYear(year) {
     if (a.yearEndRank != null || b.yearEndRank != null) return (a.yearEndRank ?? 99) - (b.yearEndRank ?? 99);
     return score(b) - score(a);
   });
+  songs.splice(SONGS_PER_YEAR);
   songs.forEach((s, i) => {
     s.rank = i + 1;
     s.id = `uk-${year}-${String(i + 1).padStart(3, '0')}`;
@@ -127,7 +131,7 @@ async function buildYear(year) {
     chart: 'uk',
     source: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.replaceAll(' ', '_'))}`,
     rankingNote:
-      'Songs with an official year-end rank come first in that order; the rest are ordered by a heuristic (weeks in top 10, weeks at #1, peak).',
+      'The official year-end top 10 in order. If Wikipedia is missing a rank, the gap is filled by weeks in the top 10, weeks at number one and peak position.',
     builtAt: new Date().toISOString(),
     songs: songs.map(({ id, rank, ...rest }) => ({ id, rank, ...rest })),
   };

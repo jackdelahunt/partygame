@@ -10,8 +10,23 @@ import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
 import { Game, GameError } from './game.js';
 import { loadSongs } from './songs.js';
+import { addBots } from './bots.js';
 
 const PORT = Number(process.env.PORT) || 3000;
+
+/** `--bots 4` or `--bots=4` adds that many simulated players. */
+function botCount(argv) {
+  const i = argv.findIndex((a) => a === '--bots' || a.startsWith('--bots='));
+  if (i < 0) return 0;
+  const value = argv[i].includes('=') ? argv[i].split('=')[1] : argv[i + 1];
+  const n = Number(value ?? 3);
+  if (!Number.isInteger(n) || n < 0 || n > 16) {
+    console.error('--bots takes a number from 0 to 16, like --bots 4');
+    process.exit(1);
+  }
+  return n;
+}
+const BOTS = botCount(process.argv.slice(2));
 const PUBLIC = fileURLToPath(new URL('../public/', import.meta.url));
 
 /** The laptop's address on the local network, so phones on the same wifi can reach it. */
@@ -50,10 +65,13 @@ function pushState() {
 const game = new Game({
   years: await loadSongs(),
   onChange: pushState,
+  log: (message) => console.warn(message),
   onReaction: (r) => {
     for (const c of clients) if (c.kind === 'tv') send(c.res, 'reaction', r);
   },
 });
+
+if (BOTS) addBots(game, BOTS);
 
 function openEvents(req, res, url) {
   res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache', Connection: 'keep-alive' });
@@ -109,7 +127,11 @@ async function handleApi(req, res, path) {
   if (tv) {
     const [, action] = tv;
     if (action === 'playing') game.videoPlaying(body.songId);
-    else if (action === 'videoError') game.videoFailed(body.songId);
+    else if (action === 'videoError') {
+      const song = game.currentSong();
+      console.warn(`YouTube error ${body.code} (${body.reason}) on "${song?.title}" by ${song?.artist}, showing a title card`);
+      game.videoFailed(body.songId);
+    }
     else game.hostAction(null, action, body);
     return json(res, 200, { ok: true });
   }
@@ -169,4 +191,5 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, () => {
   console.log(`TV screen:  http://localhost:${PORT}/tv`);
   console.log(`Phones:     ${joinUrl}`);
+  if (BOTS) console.log(`Bots:       ${BOTS} simulated players have joined`);
 });

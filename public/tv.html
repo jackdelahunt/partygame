@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- YouTube refuses to play embeds when the page sends no referrer (error 153). -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>partygame TV</title>
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/tv.css">
@@ -17,7 +19,7 @@
     <section id="stage"></section>
   </main>
   <div id="floats" aria-hidden="true"></div>
-  <script src="https://www.youtube.com/iframe_api"></script>
+  <p id="problem" role="alert" hidden></p>
   <script type="module" src="/tv.js"></script>
 </body>
 </html>

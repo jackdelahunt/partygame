@@ -73,6 +73,14 @@ test('first player to join is the host', () => {
   assert.deepEqual(players.map((p) => p.isHost), [true, false, false]);
 });
 
+test('bots never become the host, the first real player does', () => {
+  const game = new Game({ years: makeYears(), clock: fakeClock() });
+  const bot = game.join({ name: 'Bot' }, { bot: true });
+  const human = game.join({ name: 'Ana' });
+  assert.equal(bot.isHost, false);
+  assert.equal(human.isHost, true);
+});
+
 test('names must be unique and non-empty', () => {
   const { game } = setup(['Ana']);
   assert.throws(() => game.join({ name: '  ' }));

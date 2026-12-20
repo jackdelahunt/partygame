@@ -112,6 +112,21 @@ body[data-phase='song'][data-video='on'] #video { display: block; }
 .board .rank { width: 1.5em; color: var(--text-3); }
 .board .score { margin-left: auto; font-size: 1.2em; }
 
+#problem {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  max-width: 40em;
+  margin: 0;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  box-shadow: inset 3px 0 0 var(--danger);
+  font-size: 0.8em;
+}
+#problem[hidden] { display: none; }
+
 /* floating reactions */
 #floats { position: fixed; inset: auto 0 0 0; height: 60vh; pointer-events: none; overflow: hidden; }
 .float { position: absolute; bottom: 0; font-size: 3em; animation: float-up 2.6s var(--ease) forwards; }

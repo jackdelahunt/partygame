@@ -12,14 +12,25 @@ let loadedSongId = null; // song the player is currently on
 let reportedSongId = null; // song we've told the server is playing
 let lastSeek = 0;
 
-window.onYouTubeIframeAPIReady = () => {
+// YouTube error codes, from the IFrame API docs.
+const YT_ERRORS = {
+  2: 'bad video id',
+  5: 'HTML5 player error',
+  100: 'video removed or private',
+  101: 'owner blocks embedding',
+  150: 'owner blocks embedding',
+  153: 'player configuration error (missing referrer)',
+};
+
+function createPlayer() {
   yt = new YT.Player('yt', {
     width: '100%',
     height: '100%',
-    playerVars: { controls: 0, disablekb: 1, rel: 0, playsinline: 1, iv_load_policy: 3, fs: 0 },
+    playerVars: { controls: 0, disablekb: 1, rel: 0, playsinline: 1, iv_load_policy: 3, fs: 0, origin: location.origin },
     events: {
       onReady: () => {
         ytReady = true;
+        hideProblem();
         if (state) syncVideo(state);
       },
       onStateChange: (e) => {
@@ -30,12 +41,38 @@ window.onYouTubeIframeAPIReady = () => {
         // A song shorter than the clip: move on instead of sitting in silence.
         if (e.data === YT.PlayerState.ENDED && state?.song?.status === 'playing') post('/api/tv/next');
       },
-      onError: () => {
-        if (loadedSongId) post('/api/tv/videoError', { songId: loadedSongId });
+      onError: (e) => {
+        if (loadedSongId) post('/api/tv/videoError', { songId: loadedSongId, code: e.data, reason: YT_ERRORS[e.data] ?? 'unknown' });
       },
     },
   });
-};
+}
+
+// Load YouTube's script from here rather than a <script> tag in the HTML. With a tag, YouTube's
+// script could finish first and call onYouTubeIframeAPIReady before this file had defined it,
+// leaving a black box where the video should be.
+function loadYouTube() {
+  if (window.YT?.Player) return createPlayer();
+  window.onYouTubeIframeAPIReady = createPlayer;
+  const script = document.createElement('script');
+  script.src = 'https://www.youtube.com/iframe_api';
+  script.onerror = () => showProblem("Couldn't load the YouTube player. Check the laptop is online and nothing is blocking youtube.com, like an ad blocker.");
+  document.head.append(script);
+  setTimeout(() => {
+    if (!ytReady) showProblem("The YouTube player still hasn't loaded. Songs will show as title cards until it does.");
+  }, 10000);
+}
+
+const problem = document.getElementById('problem');
+function showProblem(message) {
+  problem.textContent = message;
+  problem.hidden = false;
+}
+function hideProblem() {
+  problem.hidden = true;
+}
+
+loadYouTube();
 
 function syncVideo(s) {
   const song = s.phase === 'song' ? s.song : null;
@@ -83,7 +120,7 @@ const screens = {
         </div>
         <div class="roster">
           <h2 class="label">Players</h2>
-          ${s.players.length ? `<ul class="players">${s.players.map((p) => playerRow(p, p.isHost ? '<span class="tag">Host</span>' : '')).join('')}</ul>` : '<p class="muted big">Nobody yet</p>'}
+          ${s.players.length ? `<ul class="players">${s.players.map((p) => playerRow(p, p.isHost ? '<span class="tag">Host</span>' : p.isBot ? '<span class="tag">Bot</span>' : '')).join('')}</ul>` : '<p class="muted big">Nobody yet</p>'}
           <p class="plan">${years} between ${from} and ${to}, ${clipSeconds} second clips</p>
           <p class="muted">The host starts the game from their phone</p>
         </div>

@@ -35,8 +35,9 @@ export class Game {
    * @param {() => void} opts.onChange          called whenever the views change
    * @param {(r: object) => void} opts.onReaction called for each reaction, for the TV animation
    */
-  constructor({ years, onChange = () => {}, onReaction = () => {}, clock = realClock, random = Math.random }) {
+  constructor({ years, onChange = () => {}, onReaction = () => {}, log = () => {}, clock = realClock, random = Math.random }) {
     this.years = years;
+    this.log = log;
     this.onChange = onChange;
     this.onReaction = onReaction;
     this.clock = clock;
@@ -82,7 +83,8 @@ export class Game {
 
   // ---- players --------------------------------------------------------------------------------
 
-  join({ name, colour, avatar } = {}) {
+  /** `bot` marks a simulated player (see bots.js). Bots never become the host. */
+  join({ name, colour, avatar } = {}, { bot = false } = {}) {
     name = String(name ?? '').trim().slice(0, 16);
     if (!name) throw new GameError('Pick a name');
     const taken = [...this.players.values()];
@@ -96,7 +98,8 @@ export class Game {
       name,
       colour,
       avatar,
-      isHost: !taken.some((p) => p.isHost),
+      isHost: !bot && !taken.some((p) => p.isHost),
+      isBot: bot,
       connections: 0,
       room: 0,
       maverick: 0,
@@ -128,7 +131,7 @@ export class Game {
     if (p.isHost && p.connections === 0) {
       this.clock.setTimeout(() => {
         if (p.connections > 0) return;
-        const next = [...this.players.values()].find((q) => q.connections > 0);
+        const next = [...this.players.values()].find((q) => q.connections > 0 && !q.isBot);
         if (next) {
           p.isHost = false;
           next.isHost = true;
@@ -233,7 +236,12 @@ export class Game {
       startedAt: null,
     };
     this.round.reactions[s.id] ??= Object.fromEntries(REACTIONS.map((r) => [r, 0]));
-    if (s.videoId) this.after(TIMING.videoStartTimeoutMs, () => this.videoFailed(s.id));
+    if (s.videoId) {
+      this.after(TIMING.videoStartTimeoutMs, () => {
+        this.log(`"${s.title}" by ${s.artist} didn't start playing within ${TIMING.videoStartTimeoutMs / 1000}s, showing a title card. Is the TV page open?`);
+        this.videoFailed(s.id);
+      });
+    }
     else this.after(TIMING.noVideoCardMs, () => this.nextSong());
     this.changed();
   }
@@ -375,7 +383,7 @@ export class Game {
 
   publicPlayer(p) {
     const voted = this.phase === 'vote' ? this.round.votes.has(p.id) : undefined;
-    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, isHost: p.isHost, connected: p.connections > 0, voted };
+    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, isHost: p.isHost, isBot: p.isBot, connected: p.connections > 0, voted };
   }
 
   songView(s, { withTitle = true } = {}) {

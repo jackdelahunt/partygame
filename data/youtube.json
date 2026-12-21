@@ -532,10 +532,11 @@
     "year": 1974,
     "title": "Sugar Baby Love",
     "artist": "The Rubettes",
-    "wikidataId": "Q670509",
-    "videoId": null,
-    "source": null,
-    "checkedAt": "2026-12-20T23:02:35.920Z"
+    "videoId": "Y575Tso0vwg",
+    "source": "search",
+    "videoTitle": "Sugar Baby Love (Remastered 2024)",
+    "channel": "The Rubettes - Topic",
+    "searchedAt": "2026-12-21"
   },
   "mud - tiger feet": {
     "year": 1974,
@@ -2841,20 +2842,14 @@
     "channel": "London Records"
   },
   "ace of base - the sign": {
-    "year": 1994,
+    "year": 1993,
     "title": "The Sign",
     "artist": "Ace of Base",
-    "wikidataId": "Q638334",
-    "videoId": null,
-    "source": null,
-    "rejected": [
-      {
-        "videoId": "DNPjeIamsck",
-        "source": "wikidata",
-        "reason": "not embeddable"
-      }
-    ],
-    "checkedAt": "2026-12-20T23:02:39.427Z"
+    "videoId": "iqu132vTl5Y",
+    "source": "search",
+    "videoTitle": "Ace of Base - The Sign (Official Music Video)",
+    "channel": "Ace of Base",
+    "searchedAt": "2026-12-21"
   },
   "mariah carey - without you": {
     "year": 1994,
@@ -2961,10 +2956,11 @@
     "year": 1995,
     "title": "Wonderwall",
     "artist": "Oasis",
-    "wikidataId": "Q1045517",
-    "videoId": null,
-    "source": null,
-    "checkedAt": "2026-12-20T23:02:39.427Z"
+    "videoId": "6hzrDeceEKc",
+    "source": "search",
+    "videoTitle": "Oasis - Wonderwall (Official Video)",
+    "channel": "Oasis",
+    "searchedAt": "2026-12-21"
   },
   "michael jackson - you are not alone": {
     "year": 1995,
@@ -5379,10 +5375,11 @@
     "year": 2017,
     "title": "Something Just Like This",
     "artist": "The Chainsmokers & Coldplay",
-    "wikidataId": "Q28824109",
-    "videoId": null,
-    "source": null,
-    "checkedAt": "2026-12-20T23:02:41.146Z"
+    "videoId": "FM7MFYoylVs",
+    "source": "search",
+    "videoTitle": "The Chainsmokers & Coldplay - Something Just Like This (Official Lyric Video)",
+    "channel": "The Chainsmokers",
+    "searchedAt": "2026-12-21"
   },
   "clean bandit - symphony": {
     "year": 2017,
@@ -6246,5 +6243,3775 @@
     "searchedAt": "2026-12-21T00:43:10.960Z",
     "videoTitle": "That’s So True",
     "channel": "Gracie Abrams"
+  },
+  "the beatles - let it be": {
+    "year": 1970,
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "videoId": "CGj85pVzRJs",
+    "source": "search",
+    "videoTitle": "The Beatles - The Beatles - Let It Be (Official Music Video) [Remastered 2015]",
+    "channel": "The Beatles",
+    "searchedAt": "2026-12-21"
+  },
+  "the carpenters - (they long to be) close to you": {
+    "year": 1970,
+    "title": "(They Long to Be) Close to You",
+    "artist": "The Carpenters",
+    "videoId": "iFx-5PGLgb4",
+    "source": "search",
+    "videoTitle": "Carpenters - Close to you",
+    "channel": "Artpocalyptus",
+    "searchedAt": "2026-12-21"
+  },
+  "the jackson 5 - i'll be there": {
+    "year": 1970,
+    "title": "I'll Be There",
+    "artist": "The Jackson 5",
+    "videoId": "W-apaIOOoAo",
+    "source": "search",
+    "videoTitle": "Jackson 5-I'll Be There",
+    "channel": "M M",
+    "searchedAt": "2026-12-21"
+  },
+  "the jackson 5 - abc": {
+    "year": 1970,
+    "title": "ABC",
+    "artist": "The Jackson 5",
+    "videoId": "ho7796-au8U",
+    "source": "search",
+    "videoTitle": "The Jackson 5 - ABC",
+    "channel": "Czikes",
+    "searchedAt": "2026-12-21"
+  },
+  "edwin starr - war": {
+    "year": 1970,
+    "title": "War",
+    "artist": "Edwin Starr",
+    "videoId": "hZJRJpbGkG4",
+    "source": "search",
+    "videoTitle": "War",
+    "channel": "Edwin Starr - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "bread - make it with you": {
+    "year": 1970,
+    "title": "Make It with You",
+    "artist": "Bread",
+    "videoId": "ndY9yaSwnxM",
+    "source": "search",
+    "videoTitle": "Make It with You",
+    "channel": "Bread - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "don mclean - american pie": {
+    "year": 1971,
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "videoId": "PRpiBpDy7MQ",
+    "source": "search",
+    "videoTitle": "Don McLean - American Pie (Lyric Video)",
+    "channel": "Don McLean",
+    "searchedAt": "2026-12-21"
+  },
+  "john denver - take me home, country roads": {
+    "year": 1971,
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "videoId": "1vrEljMfXYo",
+    "source": "search",
+    "videoTitle": "John Denver - Take Me Home, Country Roads (Official Audio)",
+    "channel": "John Denver",
+    "searchedAt": "2026-12-21"
+  },
+  "carole king - it's too late / i feel the earth move": {
+    "year": 1971,
+    "title": "It's Too Late / I Feel the Earth Move",
+    "artist": "Carole King",
+    "videoId": "VkKxmnrRVHo",
+    "source": "search",
+    "videoTitle": "Carole King - It's Too Late (Official Audio)",
+    "channel": "Carole King",
+    "searchedAt": "2026-12-21"
+  },
+  "bill withers - ain't no sunshine": {
+    "year": 1971,
+    "title": "Ain't No Sunshine",
+    "artist": "Bill Withers",
+    "videoId": "YuKfiH0Scao",
+    "source": "search",
+    "videoTitle": "Bill Withers - Ain't No Sunshine (Official Audio)",
+    "channel": "Bill Withers",
+    "searchedAt": "2026-12-21"
+  },
+  "america - a horse with no name": {
+    "year": 1971,
+    "title": "A Horse with No Name",
+    "artist": "America",
+    "videoId": "oIYgsqhwXzM",
+    "source": "search",
+    "videoTitle": "A Horse with No Name (2001 Remaster)",
+    "channel": "America",
+    "searchedAt": "2026-12-21"
+  },
+  "al green - let's stay together": {
+    "year": 1971,
+    "title": "Let's Stay Together",
+    "artist": "Al Green",
+    "videoId": "XXx6RDzR6eM",
+    "source": "search",
+    "videoTitle": "Al Green - Let's Stay Together (Official Audio)",
+    "channel": "Al Green",
+    "searchedAt": "2026-12-21"
+  },
+  "harry nilsson - without you": {
+    "year": 1971,
+    "title": "Without You",
+    "artist": "Harry Nilsson",
+    "videoId": "8dnUv3DUP4E",
+    "source": "search",
+    "videoTitle": "Harry Nilsson - Without You (Audio)",
+    "channel": "Harry Nilsson",
+    "searchedAt": "2026-12-21"
+  },
+  "the temptations - just my imagination (running away with me)": {
+    "year": 1971,
+    "title": "Just My Imagination (Running Away with Me)",
+    "artist": "The Temptations",
+    "videoId": "RQopr59EAjU",
+    "source": "search",
+    "videoTitle": "Just My Imagination (Running Away With Me)",
+    "channel": "The Temptations",
+    "searchedAt": "2026-12-21"
+  },
+  "gilbert o'sullivan - alone again (naturally)": {
+    "year": 1972,
+    "title": "Alone Again (Naturally)",
+    "artist": "Gilbert O'Sullivan",
+    "videoId": "gU3ubk8u7dA",
+    "source": "search",
+    "videoTitle": "Gilbert O'Sullivan - Alone Again (Naturally) [Official Audio]",
+    "channel": "Gilbert O'Sullivan",
+    "searchedAt": "2026-12-21"
+  },
+  "elton john - crocodile rock": {
+    "year": 1972,
+    "title": "Crocodile Rock",
+    "artist": "Elton John",
+    "videoId": "75r0nQu-hMs",
+    "source": "search",
+    "videoTitle": "Crocodile Rock",
+    "channel": "Elton John",
+    "searchedAt": "2026-12-21"
+  },
+  "carly simon - you're so vain": {
+    "year": 1972,
+    "title": "You're So Vain",
+    "artist": "Carly Simon",
+    "videoId": "mQZmCJUSC6g",
+    "source": "search",
+    "videoTitle": "Carly Simon - You're So Vain",
+    "channel": "Carly Simon",
+    "searchedAt": "2026-12-21"
+  },
+  "bill withers - lean on me": {
+    "year": 1972,
+    "title": "Lean on Me",
+    "artist": "Bill Withers",
+    "videoId": "fOZ-MySzAac",
+    "source": "search",
+    "videoTitle": "Lean on Me",
+    "channel": "Bill Withers",
+    "searchedAt": "2026-12-21"
+  },
+  "elton john - rocket man": {
+    "year": 1972,
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "videoId": "DtVBCG6ThDk",
+    "source": "search",
+    "videoTitle": "Elton John - Rocket Man (Official Music Video)",
+    "channel": "Elton John",
+    "searchedAt": "2026-12-21"
+  },
+  "neil young - heart of gold": {
+    "year": 1972,
+    "title": "Heart of Gold",
+    "artist": "Neil Young",
+    "videoId": "c7eB7Wns1-M",
+    "source": "search",
+    "videoTitle": "Neil Young - Heart of Gold (Official Audio)",
+    "channel": "neilyoungchannel",
+    "searchedAt": "2026-12-21"
+  },
+  "stevie wonder - superstition": {
+    "year": 1972,
+    "title": "Superstition",
+    "artist": "Stevie Wonder",
+    "videoId": "ftdZ363R9kQ",
+    "source": "search",
+    "videoTitle": "Superstition",
+    "channel": "Stevie Wonder",
+    "searchedAt": "2026-12-21"
+  },
+  "alice cooper - school's out": {
+    "year": 1972,
+    "title": "School's Out",
+    "artist": "Alice Cooper",
+    "videoId": "2Oo8QzDHimQ",
+    "source": "search",
+    "videoTitle": "Alice Cooper - School's Out (from Alice Cooper: Trashes The World)",
+    "channel": "Official Alice Cooper",
+    "searchedAt": "2026-12-21"
+  },
+  "looking glass - brandy (you're a fine girl)": {
+    "year": 1972,
+    "title": "Brandy (You're a Fine Girl)",
+    "artist": "Looking Glass",
+    "videoId": "DVx8L7a3MuE",
+    "source": "search",
+    "videoTitle": "Looking Glass - Brandy (You're a Fine Girl) (Official Audio)",
+    "channel": "Looking Glass",
+    "searchedAt": "2026-12-21"
+  },
+  "billy paul - me and mrs. jones": {
+    "year": 1972,
+    "title": "Me and Mrs. Jones",
+    "artist": "Billy Paul",
+    "videoId": "JKEItVNlYXI",
+    "source": "search",
+    "videoTitle": "Billy Paul - Me and Mrs. Jones (Official Soul Train Video)",
+    "channel": "Philadelphia International Records and Billy Paul",
+    "searchedAt": "2026-12-21"
+  },
+  "roberta flack - killing me softly with his song": {
+    "year": 1973,
+    "title": "Killing Me Softly with His Song",
+    "artist": "Roberta Flack",
+    "videoId": "DEbi_YjpA-Y",
+    "source": "search",
+    "videoTitle": "Roberta Flack - Killing Me Softly With His Song (Official Audio)",
+    "channel": "RHINO",
+    "searchedAt": "2026-12-21"
+  },
+  "marvin gaye - let's get it on": {
+    "year": 1973,
+    "title": "Let's Get It On",
+    "artist": "Marvin Gaye",
+    "videoId": "AqPBfbLoF_M",
+    "source": "search",
+    "videoTitle": "Marvin Gaye - Let's Get It On (Official Music Video)",
+    "channel": "Marvin Gaye",
+    "searchedAt": "2026-12-21"
+  },
+  "blue swede - hooked on a feeling": {
+    "year": 1973,
+    "title": "Hooked on a Feeling",
+    "artist": "Blue Swede",
+    "videoId": "l6DepmNwbn8",
+    "source": "search",
+    "videoTitle": "Blue Swede & Björn Skifs - Hooked On A Feeling (Official Video)",
+    "channel": "Warner Music Sweden",
+    "searchedAt": "2026-12-21"
+  },
+  "barbra streisand - the way we were": {
+    "year": 1973,
+    "title": "The Way We Were",
+    "artist": "Barbra Streisand",
+    "videoId": "ifWOSnoCS0M",
+    "source": "search",
+    "videoTitle": "Barbra Streisand - The Way We Were (Official Audio)",
+    "channel": "Barbra Streisand",
+    "searchedAt": "2026-12-21"
+  },
+  "slade - merry xmas everybody": {
+    "year": 1973,
+    "title": "Merry Xmas Everybody",
+    "artist": "Slade",
+    "videoId": "PTslBTBl1X8",
+    "source": "search",
+    "videoTitle": "Slade - Merry Xmas Everybody (Official Music Video)",
+    "channel": "Slade Official",
+    "searchedAt": "2026-12-21"
+  },
+  "love unlimited orchestra - love's theme": {
+    "year": 1973,
+    "title": "Love's Theme",
+    "artist": "Love Unlimited Orchestra",
+    "videoId": "RLTJ95kj9ng",
+    "source": "search",
+    "videoTitle": "Love Unlimited Orchestra ~ Love's Theme 1973 Disco Purrfection Version",
+    "channel": "DJDiscoCat",
+    "searchedAt": "2026-12-21"
+  },
+  "steve miller band - the joker": {
+    "year": 1973,
+    "title": "The Joker",
+    "artist": "Steve Miller Band",
+    "videoId": "dV3AziKTBUo",
+    "source": "search",
+    "videoTitle": "Steve Miller Band - The Joker (Official Music Video)",
+    "channel": "Steve Miller Band",
+    "searchedAt": "2026-12-21"
+  },
+  "jim croce - time in a bottle": {
+    "year": 1973,
+    "title": "Time in a Bottle",
+    "artist": "Jim Croce",
+    "videoId": "Q29sOLG8xGE",
+    "source": "search",
+    "videoTitle": "Jim Croce - Time In A Bottle",
+    "channel": "Jim Croce",
+    "searchedAt": "2026-12-21"
+  },
+  "jim croce - bad, bad leroy brown": {
+    "year": 1973,
+    "title": "Bad, Bad Leroy Brown",
+    "artist": "Jim Croce",
+    "videoId": "JzYf6qskdfA",
+    "source": "search",
+    "videoTitle": "Bad, Bad Leroy Brown",
+    "channel": "Jim Croce",
+    "searchedAt": "2026-12-21"
+  },
+  "redbone - come and get your love": {
+    "year": 1974,
+    "title": "Come and Get Your Love",
+    "artist": "Redbone",
+    "videoId": "BA4rSO-h9Io",
+    "source": "search",
+    "videoTitle": "Redbone - Come and Get Your Love (Official Music Video)",
+    "channel": "Redbone",
+    "searchedAt": "2026-12-21"
+  },
+  "mud - lonely this christmas": {
+    "year": 1974,
+    "title": "Lonely This Christmas",
+    "artist": "Mud",
+    "videoId": "NJ6kJ7GWtv0",
+    "source": "search",
+    "videoTitle": "Mud - Lonely This Christmas (Official Music Video)",
+    "channel": "Mud",
+    "searchedAt": "2026-12-21"
+  },
+  "barry white - you're the first, the last, my everything": {
+    "year": 1974,
+    "title": "You're the First, the Last, My Everything",
+    "artist": "Barry White",
+    "videoId": "f2dwSG1x984",
+    "source": "search",
+    "videoTitle": "You're the First, the Last, my Everything",
+    "channel": "Barry White",
+    "searchedAt": "2026-12-21"
+  },
+  "elton john - bennie and the jets": {
+    "year": 1974,
+    "title": "Bennie and the Jets",
+    "artist": "Elton John",
+    "videoId": "wo1OwRTRKRk",
+    "source": "search",
+    "videoTitle": "Elton John - Bennie And The Jets (Official Music Video)",
+    "channel": "Elton John",
+    "searchedAt": "2026-12-21"
+  },
+  "abba - waterloo": {
+    "year": 1974,
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "videoId": "Sj_9CiNkkn4",
+    "source": "search",
+    "videoTitle": "ABBA - Waterloo (Official Music Video)",
+    "channel": "ABBA",
+    "searchedAt": "2026-12-21"
+  },
+  "the stylistics - you make me feel brand new": {
+    "year": 1974,
+    "title": "You Make Me Feel Brand New",
+    "artist": "The Stylistics",
+    "videoId": "z00Y5gCzhvc",
+    "source": "search",
+    "videoTitle": "The Stylistics - You Make Me Feel Brand New (Official Lyric Video)",
+    "channel": "The Stylistics",
+    "searchedAt": "2026-12-21"
+  },
+  "queen - bohemian rhapsody": {
+    "year": 1975,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "videoId": "fJ9rUzIMcZQ",
+    "source": "search",
+    "videoTitle": "Queen – Bohemian Rhapsody (Official Video Remastered)",
+    "channel": "Queen Official",
+    "searchedAt": "2026-12-21"
+  },
+  "glen campbell - rhinestone cowboy": {
+    "year": 1975,
+    "title": "Rhinestone Cowboy",
+    "artist": "Glen Campbell",
+    "videoId": "8kAU3B9Pi_U",
+    "source": "search",
+    "videoTitle": "Glen Campbell - Rhinestone Cowboy",
+    "channel": "Glen Campbell",
+    "searchedAt": "2026-12-21"
+  },
+  "paul simon - 50 ways to leave your lover": {
+    "year": 1975,
+    "title": "50 Ways to Leave Your Lover",
+    "artist": "Paul Simon",
+    "videoId": "ABXtWqmArUU",
+    "source": "search",
+    "videoTitle": "Paul Simon - 50 Ways to Leave Your Lover (Official Audio)",
+    "channel": "Paul Simon",
+    "searchedAt": "2026-12-21"
+  },
+  "nazareth - love hurts": {
+    "year": 1975,
+    "title": "Love Hurts",
+    "artist": "Nazareth",
+    "videoId": "WUff6gpqd8s",
+    "source": "search",
+    "videoTitle": "Nazareth - Love Hurts (Official Audio)",
+    "channel": "Nazareth",
+    "searchedAt": "2026-12-21"
+  },
+  "10cc - i'm not in love": {
+    "year": 1975,
+    "title": "I'm Not in Love",
+    "artist": "10cc",
+    "videoId": "STugQ0X1NoI",
+    "source": "search",
+    "videoTitle": "10cc - I'm Not In Love",
+    "channel": "10ccVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "earth, wind & fire - shining star": {
+    "year": 1975,
+    "title": "Shining Star",
+    "artist": "Earth, Wind & Fire",
+    "videoId": "Zu9a29UR2dU",
+    "source": "search",
+    "videoTitle": "Earth, Wind & Fire - Shining Star (Official Audio)",
+    "channel": "Earth Wind & Fire",
+    "searchedAt": "2026-12-21"
+  },
+  "captain & tennille - love will keep us together": {
+    "year": 1975,
+    "title": "Love Will Keep Us Together",
+    "artist": "Captain & Tennille",
+    "videoId": "GpBZNh70uhA",
+    "source": "search",
+    "videoTitle": "Love Will Keep Us Together",
+    "channel": "Captain & Tennille - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "hot chocolate - you sexy thing": {
+    "year": 1975,
+    "title": "You Sexy Thing",
+    "artist": "Hot Chocolate",
+    "videoId": "4DwEni2N_-A",
+    "source": "search",
+    "videoTitle": "Hot Chocolate - You Sexy Thing (ZDF Disco, 24.04.1976)",
+    "channel": "Hot Chocolate",
+    "searchedAt": "2026-12-21"
+  },
+  "david bowie - fame": {
+    "year": 1975,
+    "title": "Fame",
+    "artist": "David Bowie",
+    "videoId": "_Up1s8z7jH8",
+    "source": "search",
+    "videoTitle": "David Bowie - Fame 90 (Official Video)",
+    "channel": "David Bowie",
+    "searchedAt": "2026-12-21"
+  },
+  "the manhattans - kiss and say goodbye": {
+    "year": 1976,
+    "title": "Kiss and Say Goodbye",
+    "artist": "The Manhattans",
+    "videoId": "wtjro7_R3-4",
+    "source": "search",
+    "videoTitle": "The Manhattans - Kiss and Say Goodbye (Official Video)",
+    "channel": "TheManhattansVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "wild cherry - play that funky music": {
+    "year": 1976,
+    "title": "Play That Funky Music",
+    "artist": "Wild Cherry",
+    "videoId": "BHcYFxU4fMo",
+    "source": "search",
+    "videoTitle": "Wild Cherry - Play That Funky Music (Official Video)",
+    "channel": "WildCherryVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "rod stewart - tonight's the night (gonna be alright)": {
+    "year": 1976,
+    "title": "Tonight's the Night (Gonna Be Alright)",
+    "artist": "Rod Stewart",
+    "videoId": "IZr6AE-u2UM",
+    "source": "search",
+    "videoTitle": "Rod Stewart – Tonight's The Night (Gonna Be Alright) (Official Video)",
+    "channel": "Rod Stewart",
+    "searchedAt": "2026-12-21"
+  },
+  "barbra streisand - evergreen (love theme from a star is born)": {
+    "year": 1976,
+    "title": "Evergreen (Love Theme from A Star Is Born)",
+    "artist": "Barbra Streisand",
+    "videoId": "lzHJlncKXTM",
+    "source": "search",
+    "videoTitle": "Barbra Streisand - Evergreen (Love Theme from \"A Star Is Born\") (Official Video)",
+    "channel": "Barbra Streisand",
+    "searchedAt": "2026-12-21"
+  },
+  "bee gees - you should be dancing": {
+    "year": 1976,
+    "title": "You Should Be Dancing",
+    "artist": "Bee Gees",
+    "videoId": "_JoZS6LgqYI",
+    "source": "search",
+    "videoTitle": "Bee Gees - You Should Be Dancing",
+    "channel": "Alexandre Ribeiro",
+    "searchedAt": "2026-12-21"
+  },
+  "leo sayer - you make me feel like dancing": {
+    "year": 1976,
+    "title": "You Make Me Feel Like Dancing",
+    "artist": "Leo Sayer",
+    "videoId": "VDlvPD9qCao",
+    "source": "search",
+    "videoTitle": "Leo Sayer - You Make Me Feel Like Dancing (Official HD Music Video)",
+    "channel": "Leo Sayer",
+    "searchedAt": "2026-12-21"
+  },
+  "bee gees - stayin' alive": {
+    "year": 1977,
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "videoId": "I_izvAbhExY",
+    "source": "search",
+    "videoTitle": "Bee Gees - Stayin' Alive (Official Video)",
+    "channel": "beegees",
+    "searchedAt": "2026-12-21"
+  },
+  "bee gees - how deep is your love": {
+    "year": 1977,
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "videoId": "XpqqjU7u5Yc",
+    "source": "search",
+    "videoTitle": "Bee Gees - How Deep Is Your Love (Official Video)",
+    "channel": "beegees",
+    "searchedAt": "2026-12-21"
+  },
+  "player - baby come back": {
+    "year": 1977,
+    "title": "Baby Come Back",
+    "artist": "Player",
+    "videoId": "NmEyGiaqm7k",
+    "source": "search",
+    "videoTitle": "Player - Baby Come Back",
+    "channel": "PlayerVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "eagles - hotel california": {
+    "year": 1977,
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "videoId": "dLl4PZtxia8",
+    "source": "search",
+    "videoTitle": "Eagles - Hotel California (Official Audio)",
+    "channel": "Eagles",
+    "searchedAt": "2026-12-21"
+  },
+  "bonnie tyler - it's a heartache": {
+    "year": 1977,
+    "title": "It's a Heartache",
+    "artist": "Bonnie Tyler",
+    "videoId": "bEOl38y8Nj8",
+    "source": "search",
+    "videoTitle": "Bonnie Tyler - It's A Heartache (Official HD Video)",
+    "channel": "Bonnie Tyler",
+    "searchedAt": "2026-12-21"
+  },
+  "queen - we will rock you / we are the champions": {
+    "year": 1977,
+    "title": "We Will Rock You / We Are the Champions",
+    "artist": "Queen",
+    "videoId": "-tJYN-eG1zk",
+    "source": "search",
+    "videoTitle": "Queen - We Will Rock You (Official Video)",
+    "channel": "Queen Official",
+    "searchedAt": "2026-12-21"
+  },
+  "andy gibb - i just want to be your everything": {
+    "year": 1977,
+    "title": "I Just Want to Be Your Everything",
+    "artist": "Andy Gibb",
+    "videoId": "n-EJQ9kjZ84",
+    "source": "search",
+    "videoTitle": "I Just Want To Be Your Everything",
+    "channel": "Andy Gibb - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "the emotions - best of my love": {
+    "year": 1977,
+    "title": "Best of My Love",
+    "artist": "The Emotions",
+    "videoId": "r3Rd33DvJ7w",
+    "source": "search",
+    "videoTitle": "The Emotions - Best of My Love (Official Audio)",
+    "channel": "EmotionsVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "billy joel - just the way you are": {
+    "year": 1977,
+    "title": "Just the Way You Are",
+    "artist": "Billy Joel",
+    "videoId": "HaA3YZ6QdJU",
+    "source": "search",
+    "videoTitle": "Billy Joel - Just the Way You Are (Official Audio)",
+    "channel": "Billy Joel",
+    "searchedAt": "2026-12-21"
+  },
+  "fleetwood mac - dreams": {
+    "year": 1977,
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "videoId": "Y3ywicffOj4",
+    "source": "search",
+    "videoTitle": "Fleetwood Mac - Dreams (Official Music Video) [4K]",
+    "channel": "Fleetwood Mac",
+    "searchedAt": "2026-12-21"
+  },
+  "rod stewart - da ya think i'm sexy?": {
+    "year": 1978,
+    "title": "Da Ya Think I'm Sexy?",
+    "artist": "Rod Stewart",
+    "videoId": "Hphwfq1wLJs",
+    "source": "search",
+    "videoTitle": "Rod Stewart - Da Ya Think I'm Sexy? (Official HD Remastered Video)",
+    "channel": "Rod Stewart",
+    "searchedAt": "2026-12-21"
+  },
+  "bee gees - too much heaven": {
+    "year": 1978,
+    "title": "Too Much Heaven",
+    "artist": "Bee Gees",
+    "videoId": "nREV8bQJ1MA",
+    "source": "search",
+    "videoTitle": "Bee Gees - Too Much Heaven (Official Video)",
+    "channel": "beegees",
+    "searchedAt": "2026-12-21"
+  },
+  "the rolling stones - miss you": {
+    "year": 1978,
+    "title": "Miss You",
+    "artist": "The Rolling Stones",
+    "videoId": "hic-dnps6MU",
+    "source": "search",
+    "videoTitle": "The Rolling Stones - Miss You - OFFICIAL PROMO",
+    "channel": "The Rolling Stones",
+    "searchedAt": "2026-12-21"
+  },
+  "chic - le freak": {
+    "year": 1978,
+    "title": "Le Freak",
+    "artist": "Chic",
+    "videoId": "aXgSHL7efKg",
+    "source": "search",
+    "videoTitle": "CHIC - Le Freak (Official Music Video)",
+    "channel": "RHINO",
+    "searchedAt": "2026-12-21"
+  },
+  "exile - kiss you all over": {
+    "year": 1978,
+    "title": "Kiss You All Over",
+    "artist": "Exile",
+    "videoId": "RXT5OvdtTT0",
+    "source": "search",
+    "videoTitle": "Kiss You All Over",
+    "channel": "Exile - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "queen - crazy little thing called love": {
+    "year": 1979,
+    "title": "Crazy Little Thing Called Love",
+    "artist": "Queen",
+    "videoId": "zO6D_BAuYCI",
+    "source": "search",
+    "videoTitle": "Queen - Crazy Little Thing Called Love (Official Video Remastered)",
+    "channel": "Queen Official",
+    "searchedAt": "2026-12-21"
+  },
+  "michael jackson - rock with you": {
+    "year": 1979,
+    "title": "Rock with You",
+    "artist": "Michael Jackson",
+    "videoId": "5X-Mrc2l1d0",
+    "source": "search",
+    "videoTitle": "Michael Jackson - Rock With You (Official Video - Upscaled)",
+    "channel": "Michael Jackson",
+    "searchedAt": "2026-12-21"
+  },
+  "pink floyd - another brick in the wall (part 2)": {
+    "year": 1979,
+    "title": "Another Brick in the Wall (Part 2)",
+    "artist": "Pink Floyd",
+    "videoId": "HrxX9TBj2zY",
+    "source": "search",
+    "videoTitle": "Pink Floyd - Another Brick In The Wall, Part Two (Official Music Video)",
+    "channel": "Pink Floyd",
+    "searchedAt": "2026-12-21"
+  },
+  "the knack - my sharona": {
+    "year": 1979,
+    "title": "My Sharona",
+    "artist": "The Knack",
+    "videoId": "bbr60I0u2Ng",
+    "source": "search",
+    "videoTitle": "The Knack - My Sharona",
+    "channel": "TheKnackVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "bee gees - tragedy": {
+    "year": 1979,
+    "title": "Tragedy",
+    "artist": "Bee Gees",
+    "videoId": "I248-SyRDnU",
+    "source": "search",
+    "videoTitle": "Bee Gees - Tragedy (Official Music Video)",
+    "channel": "beegees",
+    "searchedAt": "2026-12-21"
+  },
+  "anita ward - ring my bell": {
+    "year": 1979,
+    "title": "Ring My Bell",
+    "artist": "Anita Ward",
+    "videoId": "r1UkZLT20TI",
+    "source": "search",
+    "videoTitle": "Ring My Bell",
+    "channel": "Anita Ward - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "donna summer - hot stuff": {
+    "year": 1979,
+    "title": "Hot Stuff",
+    "artist": "Donna Summer",
+    "videoId": "tJxOXzE5A8w",
+    "source": "search",
+    "videoTitle": "Hot Stuff (12\" Version)",
+    "channel": "Donna Summer",
+    "searchedAt": "2026-12-21"
+  },
+  "rupert holmes - escape (the piña colada song)": {
+    "year": 1979,
+    "title": "Escape (The Piña Colada Song)",
+    "artist": "Rupert Holmes",
+    "videoId": "tkGSubR4B6Q",
+    "source": "search",
+    "videoTitle": "Escape (The Pina Colada Song)",
+    "channel": "Rupert Holmes - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "gary numan - cars": {
+    "year": 1979,
+    "title": "Cars",
+    "artist": "Gary Numan",
+    "videoId": "LrjM8Fi7J58",
+    "source": "search",
+    "videoTitle": "Cars (Remastered 2009)",
+    "channel": "Official Gary Numan",
+    "searchedAt": "2026-12-21"
+  },
+  "kc and the sunshine band - please don't go": {
+    "year": 1979,
+    "title": "Please Don't Go",
+    "artist": "KC and the Sunshine Band",
+    "videoId": "UEY8G-sDmsg",
+    "source": "search",
+    "videoTitle": "Please Don't Go",
+    "channel": "KC & The Sunshine Band",
+    "searchedAt": "2026-12-21"
+  },
+  "blondie - call me": {
+    "year": 1980,
+    "title": "Call Me",
+    "artist": "Blondie",
+    "videoId": "o3hHsVtqNFQ",
+    "source": "search",
+    "videoTitle": "Call Me (Theme From \"American Gigolo\")",
+    "channel": "BlondieMusicOfficial",
+    "searchedAt": "2026-12-21"
+  },
+  "kool & the gang - celebration": {
+    "year": 1980,
+    "title": "Celebration",
+    "artist": "Kool & the Gang",
+    "videoId": "3GwjfUFyY6M",
+    "source": "search",
+    "videoTitle": "Kool & The Gang - Celebration",
+    "channel": "KoolandthegangShow",
+    "searchedAt": "2026-12-21"
+  },
+  "abba - the winner takes it all": {
+    "year": 1980,
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "videoId": "92cwKCU8Z5c",
+    "source": "search",
+    "videoTitle": "ABBA - The Winner Takes It All",
+    "channel": "ABBA",
+    "searchedAt": "2026-12-21"
+  },
+  "lipps inc. - funkytown": {
+    "year": 1980,
+    "title": "Funkytown",
+    "artist": "Lipps Inc.",
+    "videoId": "Z6dqIYKIBSU",
+    "source": "search",
+    "videoTitle": "Lipps Inc. - Funkytown (Official Audio)",
+    "channel": "Lipps Inc.",
+    "searchedAt": "2026-12-21"
+  },
+  "dolly parton - 9 to 5": {
+    "year": 1980,
+    "title": "9 To 5",
+    "artist": "Dolly Parton",
+    "videoId": "UbxUSsFXYo4",
+    "source": "search",
+    "videoTitle": "Dolly Parton - 9 To 5 (Official Video)",
+    "channel": "Dolly Parton",
+    "searchedAt": "2026-12-21"
+  },
+  "john lennon - (just like) starting over": {
+    "year": 1980,
+    "title": "(Just Like) Starting Over",
+    "artist": "John Lennon",
+    "videoId": "pZCxyOcvp5A",
+    "source": "search",
+    "videoTitle": "(JUST LIKE) STARTING OVER. (Ultimate Mix, 2020) - John Lennon (official music video HD)",
+    "channel": "johnlennon",
+    "searchedAt": "2026-12-21"
+  },
+  "kim carnes - bette davis eyes": {
+    "year": 1981,
+    "title": "Bette Davis Eyes",
+    "artist": "Kim Carnes",
+    "videoId": "EPOIS5taqA8",
+    "source": "search",
+    "videoTitle": "Kim Carnes - Bette Davis Eyes",
+    "channel": "Kim Carnes",
+    "searchedAt": "2026-12-21"
+  },
+  "john lennon - woman": {
+    "year": 1981,
+    "title": "Woman",
+    "artist": "John Lennon",
+    "videoId": "ZhfWiU8wGCc",
+    "source": "search",
+    "videoTitle": "WOMAN. (Ultimate Mix, 2020) - John Lennon (official music video HD)",
+    "channel": "johnlennon",
+    "searchedAt": "2026-12-21"
+  },
+  "earth, wind & fire - let's groove": {
+    "year": 1981,
+    "title": "Let's Groove",
+    "artist": "Earth, Wind & Fire",
+    "videoId": "Lrle0x_DHBM",
+    "source": "search",
+    "videoTitle": "Earth, Wind & Fire - Let's Groove (Official HD Video)",
+    "channel": "Earth Wind & Fire",
+    "searchedAt": "2026-12-21"
+  },
+  "olivia newton-john - physical": {
+    "year": 1981,
+    "title": "Physical",
+    "artist": "Olivia Newton-John",
+    "videoId": "vWz9VN40nCA",
+    "source": "search",
+    "videoTitle": "Olivia Newton-John - Physical (Official Music Video)",
+    "channel": "Olivia Newton-John",
+    "searchedAt": "2026-12-21"
+  },
+  "the j. geils band - centerfold": {
+    "year": 1981,
+    "title": "Centerfold",
+    "artist": "The J. Geils Band",
+    "videoId": "BqDjMZKf-wg",
+    "source": "search",
+    "videoTitle": "The J. Geils Band - Centerfold (Official Music Video)",
+    "channel": "JGeilsBandVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "foreigner - waiting for a girl like you": {
+    "year": 1981,
+    "title": "Waiting for a Girl Like You",
+    "artist": "Foreigner",
+    "videoId": "Lllwj_gkKpY",
+    "source": "search",
+    "videoTitle": "Foreigner - Waiting For A Girl Like You (Official Vinyl Video)",
+    "channel": "RHINO",
+    "searchedAt": "2026-12-21"
+  },
+  "diana ross & lionel richie - endless love": {
+    "year": 1981,
+    "title": "Endless Love",
+    "artist": "Diana Ross & Lionel Richie",
+    "videoId": "SGwzcsEJZv8",
+    "source": "search",
+    "videoTitle": "Lionel Richie e Diana Ross  |  Endless Love",
+    "channel": "80 Coiotes",
+    "searchedAt": "2026-12-21"
+  },
+  "daryl hall & john oates - i can't go for that (no can do)": {
+    "year": 1981,
+    "title": "I Can't Go for That (No Can Do)",
+    "artist": "Daryl Hall & John Oates",
+    "videoId": "ccenFp_3kq8",
+    "source": "search",
+    "videoTitle": "Daryl Hall & John Oates - I Can't Go For That (No Can Do) (Official Video)",
+    "channel": "Daryl Hall & John Oates",
+    "searchedAt": "2026-12-21"
+  },
+  "daryl hall & john oates - maneater": {
+    "year": 1982,
+    "title": "Maneater",
+    "artist": "Daryl Hall & John Oates",
+    "videoId": "yRYFKcMa_Ek",
+    "source": "search",
+    "videoTitle": "Daryl Hall & John Oates - Maneater (Official Video)",
+    "channel": "Daryl Hall & John Oates",
+    "searchedAt": "2026-12-21"
+  },
+  "toto - africa": {
+    "year": 1982,
+    "title": "Africa",
+    "artist": "Toto",
+    "videoId": "FTQbiNvZqaY",
+    "source": "search",
+    "videoTitle": "Toto - Africa (Official HD Video)",
+    "channel": "TOTO",
+    "searchedAt": "2026-12-21"
+  },
+  "joan jett & the blackhearts - i love rock 'n' roll": {
+    "year": 1982,
+    "title": "I Love Rock 'n' Roll",
+    "artist": "Joan Jett & the Blackhearts",
+    "videoId": "wMsazR6Tnf8",
+    "source": "search",
+    "videoTitle": "I Love Rock 'N Roll - Joan Jett & the Blackhearts (Official Music Video) [Remastered HD]",
+    "channel": "Joan Jett and the Blackhearts",
+    "searchedAt": "2026-12-21"
+  },
+  "chicago - hard to say i'm sorry": {
+    "year": 1982,
+    "title": "Hard to Say I'm Sorry",
+    "artist": "Chicago",
+    "videoId": "EORSLz0_BRU",
+    "source": "search",
+    "videoTitle": "Chicago - Hard To Say I'm Sorry/Get Away (Official Audio)",
+    "channel": "Chicago Band",
+    "searchedAt": "2026-12-21"
+  },
+  "steve miller band - abracadabra": {
+    "year": 1982,
+    "title": "Abracadabra",
+    "artist": "Steve Miller Band",
+    "videoId": "tY8B0uQpwZs",
+    "source": "search",
+    "videoTitle": "Steve Miller Band - Abracadabra (Official Music Video)",
+    "channel": "Steve Miller Band",
+    "searchedAt": "2026-12-21"
+  },
+  "toto - rosanna": {
+    "year": 1982,
+    "title": "Rosanna",
+    "artist": "Toto",
+    "videoId": "qmOLtTGvsbM",
+    "source": "search",
+    "videoTitle": "Toto - Rosanna (Official HD Video)",
+    "channel": "TOTO",
+    "searchedAt": "2026-12-21"
+  },
+  "marvin gaye - sexual healing": {
+    "year": 1982,
+    "title": "Sexual Healing",
+    "artist": "Marvin Gaye",
+    "videoId": "rjlSiASsUIs",
+    "source": "search",
+    "videoTitle": "Marvin Gaye - Sexual Healing (Official HD Video)",
+    "channel": "Marvin Gaye",
+    "searchedAt": "2026-12-21"
+  },
+  "the police - every breath you take": {
+    "year": 1983,
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "videoId": "OMOGaugKpzs",
+    "source": "search",
+    "videoTitle": "The Police - Every Breath You Take (Official Music Video)",
+    "channel": "The Police",
+    "searchedAt": "2026-12-21"
+  },
+  "michael jackson - beat it": {
+    "year": 1983,
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "videoId": "oRdxUFDoQe0",
+    "source": "search",
+    "videoTitle": "Michael Jackson - Beat It (Official 4K Video)",
+    "channel": "Michael Jackson",
+    "searchedAt": "2026-12-21"
+  },
+  "eurythmics - sweet dreams (are made of this)": {
+    "year": 1983,
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "videoId": "qeMFqkcPYcg",
+    "source": "search",
+    "videoTitle": "Eurythmics, Annie Lennox, Dave Stewart - Sweet Dreams (Are Made Of This) (Official Video)",
+    "channel": "Eurythmics",
+    "searchedAt": "2026-12-21"
+  },
+  "irene cara - flashdance... what a feeling": {
+    "year": 1983,
+    "title": "Flashdance... What a Feeling",
+    "artist": "Irene Cara",
+    "videoId": "ILWSp0m9G2U",
+    "source": "search",
+    "videoTitle": "Irene Cara  - Flashdance What A Feeling (Official Music Video)",
+    "channel": "UnidiscMusic",
+    "searchedAt": "2026-12-21"
+  },
+  "cyndi lauper - girls just want to have fun": {
+    "year": 1983,
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "videoId": "PIb6AZdTr-A",
+    "source": "search",
+    "videoTitle": "Cyndi Lauper - Girls Just Want To Have Fun (Official Video)",
+    "channel": "Cyndi Lauper",
+    "searchedAt": "2026-12-21"
+  },
+  "van halen - jump": {
+    "year": 1983,
+    "title": "Jump",
+    "artist": "Van Halen",
+    "videoId": "SwYN7mTi6HM",
+    "source": "search",
+    "videoTitle": "Van Halen - Jump (Official Music Video) [HD]",
+    "channel": "Van Halen",
+    "searchedAt": "2026-12-21"
+  },
+  "paul mccartney & michael jackson - say say say": {
+    "year": 1983,
+    "title": "Say Say Say",
+    "artist": "Paul McCartney & Michael Jackson",
+    "videoId": "aLEhh_XpJ-0",
+    "source": "search",
+    "videoTitle": "Say Say Say by Paul McCartney and Michael Jackson",
+    "channel": "Giraldi Media",
+    "searchedAt": "2026-12-21"
+  },
+  "foreigner - i want to know what love is": {
+    "year": 1984,
+    "title": "I Want to Know What Love Is",
+    "artist": "Foreigner",
+    "videoId": "r3Pr1_v7hsw",
+    "source": "search",
+    "videoTitle": "Foreigner - I Want To Know What Love Is (Official Music Video)",
+    "channel": "RHINO",
+    "searchedAt": "2026-12-21"
+  },
+  "wham! - wake me up before you go-go": {
+    "year": 1984,
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "videoId": "pIgZ7gMze7A",
+    "source": "search",
+    "videoTitle": "Wham! - Wake Me Up Before You Go-Go (Official Video)",
+    "channel": "WHAM!",
+    "searchedAt": "2026-12-21"
+  },
+  "cyndi lauper - time after time": {
+    "year": 1984,
+    "title": "Time After Time",
+    "artist": "Cyndi Lauper",
+    "videoId": "VdQY7BusJNU",
+    "source": "search",
+    "videoTitle": "Cyndi Lauper - Time After Time (Official HD Video)",
+    "channel": "Cyndi Lauper",
+    "searchedAt": "2026-12-21"
+  },
+  "tina turner - what's love got to do with it": {
+    "year": 1984,
+    "title": "What's Love Got to Do with It",
+    "artist": "Tina Turner",
+    "videoId": "oGpFcHTxjZs",
+    "source": "search",
+    "videoTitle": "Tina Turner - What's Love Got To Do With It (Official Video) [HD]",
+    "channel": "Tina Turner",
+    "searchedAt": "2026-12-21"
+  },
+  "kenny loggins - footloose": {
+    "year": 1984,
+    "title": "Footloose",
+    "artist": "Kenny Loggins",
+    "videoId": "ltrMfT4Qz5Y",
+    "source": "search",
+    "videoTitle": "Kenny Loggins - Footloose (Official Video)",
+    "channel": "Kenny Loggins",
+    "searchedAt": "2026-12-21"
+  },
+  "bruce springsteen - dancing in the dark": {
+    "year": 1984,
+    "title": "Dancing in the Dark",
+    "artist": "Bruce Springsteen",
+    "videoId": "129kuDCQtHs",
+    "source": "search",
+    "videoTitle": "Bruce Springsteen - Dancing In the Dark (Official Video)",
+    "channel": "Bruce Springsteen",
+    "searchedAt": "2026-12-21"
+  },
+  "tears for fears - everybody wants to rule the world": {
+    "year": 1985,
+    "title": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears",
+    "videoId": "aGCdLKXNF3w",
+    "source": "search",
+    "videoTitle": "Tears For Fears - Everybody Wants To Rule The World (Official Music Video)",
+    "channel": "Tears For Fears",
+    "searchedAt": "2026-12-21"
+  },
+  "dire straits - money for nothing": {
+    "year": 1985,
+    "title": "Money For Nothing",
+    "artist": "Dire Straits",
+    "videoId": "wTP2RUD_cL0",
+    "source": "search",
+    "videoTitle": "Dire Straits - Money For Nothing (Official Music Video)",
+    "channel": "Dire Straits",
+    "searchedAt": "2026-12-21"
+  },
+  "simple minds - don't you (forget about me)": {
+    "year": 1985,
+    "title": "Don't You (Forget About Me)",
+    "artist": "Simple Minds",
+    "videoId": "CdqoNKCCt7A",
+    "source": "search",
+    "videoTitle": "Simple Minds - Don't You (Forget About Me)",
+    "channel": "Simple Minds",
+    "searchedAt": "2026-12-21"
+  },
+  "usa for africa - we are the world": {
+    "year": 1985,
+    "title": "We Are the World",
+    "artist": "USA for Africa",
+    "videoId": "182f6dTagkU",
+    "source": "search",
+    "videoTitle": "We Are The World (Official Music Video) [Enhanced Video Version]",
+    "channel": "USA For Africa",
+    "searchedAt": "2026-12-21"
+  },
+  "mr. mister - broken wings": {
+    "year": 1985,
+    "title": "Broken Wings",
+    "artist": "Mr. Mister",
+    "videoId": "nKhN1t_7PEY",
+    "source": "search",
+    "videoTitle": "Mr. Mister - Broken Wings (Official Video)",
+    "channel": "MrMisterOfficial",
+    "searchedAt": "2026-12-21"
+  },
+  "survivor - burning heart": {
+    "year": 1985,
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "videoId": "Kc71KZG87X4",
+    "source": "search",
+    "videoTitle": "Survivor - Burning Heart",
+    "channel": "Survivor Band",
+    "searchedAt": "2026-12-21"
+  },
+  "simply red - holding back the years": {
+    "year": 1985,
+    "title": "Holding Back the Years",
+    "artist": "Simply Red",
+    "videoId": "yG07WSu7Q9w",
+    "source": "search",
+    "videoTitle": "Simply Red - Holding Back The Years (Official 4K Remaster)",
+    "channel": "Simply Red",
+    "searchedAt": "2026-12-21"
+  },
+  "whitney houston - how will i know": {
+    "year": 1985,
+    "title": "How Will I Know",
+    "artist": "Whitney Houston",
+    "videoId": "m3-hY-hlhBg",
+    "source": "search",
+    "videoTitle": "Whitney Houston - How Will I Know (Official HD Video)",
+    "channel": "Whitney Houston",
+    "searchedAt": "2026-12-21"
+  },
+  "bon jovi - livin' on a prayer": {
+    "year": 1986,
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "videoId": "lDK9QqIzhwk",
+    "source": "search",
+    "videoTitle": "Bon Jovi - Livin' On A Prayer",
+    "channel": "Bon Jovi",
+    "searchedAt": "2026-12-21"
+  },
+  "the bangles - walk like an egyptian": {
+    "year": 1986,
+    "title": "Walk Like an Egyptian",
+    "artist": "The Bangles",
+    "videoId": "Cv6tuzHUuuk",
+    "source": "search",
+    "videoTitle": "The Bangles - Walk Like an Egyptian (Official Video)",
+    "channel": "The Bangles",
+    "searchedAt": "2026-12-21"
+  },
+  "europe - the final countdown": {
+    "year": 1986,
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "videoId": "9jK-NcRmVcw",
+    "source": "search",
+    "videoTitle": "Europe - The Final Countdown (Official Video)",
+    "channel": "Europe",
+    "searchedAt": "2026-12-21"
+  },
+  "cutting crew - (i just) died in your arms": {
+    "year": 1986,
+    "title": "(I Just) Died in Your Arms",
+    "artist": "Cutting Crew",
+    "videoId": "6dOwHzCHfgA",
+    "source": "search",
+    "videoTitle": "Cutting Crew - (I Just) Died In Your Arms (Official Music Video)",
+    "channel": "Cutting Crew",
+    "searchedAt": "2026-12-21"
+  },
+  "gregory abbott - shake you down": {
+    "year": 1986,
+    "title": "Shake You Down",
+    "artist": "Gregory Abbott",
+    "videoId": "Uc8wmLul3uw",
+    "source": "search",
+    "videoTitle": "Gregory Abbott - Shake You Down",
+    "channel": "gregoryabbottmusic",
+    "searchedAt": "2026-12-21"
+  },
+  "patti labelle & michael mcdonald - on my own": {
+    "year": 1986,
+    "title": "On My Own",
+    "artist": "Patti LaBelle & Michael McDonald",
+    "videoId": "KsH63qJlIMM",
+    "source": "search",
+    "videoTitle": "Patti LaBelle - On My Own ft. MICHAEL MCDONALD",
+    "channel": "Patti LaBelle",
+    "searchedAt": "2026-12-21"
+  },
+  "robert palmer - addicted to love": {
+    "year": 1986,
+    "title": "Addicted to Love",
+    "artist": "Robert Palmer",
+    "videoId": "XcATvu5f9vE",
+    "source": "search",
+    "videoTitle": "Robert Palmer - Addicted To Love (Official Music Video)",
+    "channel": "Robert Palmer",
+    "searchedAt": "2026-12-21"
+  },
+  "u2 - with or without you": {
+    "year": 1987,
+    "title": "With or Without You",
+    "artist": "U2",
+    "videoId": "ujNeHIo7oTE",
+    "source": "search",
+    "videoTitle": "U2 - 'With Or Without You' (Official Music Video)",
+    "channel": "U2",
+    "searchedAt": "2026-12-21"
+  },
+  "madonna - la isla bonita": {
+    "year": 1987,
+    "title": "La Isla Bonita",
+    "artist": "Madonna",
+    "videoId": "zpzdgmqIHOQ",
+    "source": "search",
+    "videoTitle": "Madonna - La Isla Bonita (Official Video)",
+    "channel": "Madonna",
+    "searchedAt": "2026-12-21"
+  },
+  "george harrison - got my mind set on you": {
+    "year": 1987,
+    "title": "Got My Mind Set on You",
+    "artist": "George Harrison",
+    "videoId": "_71w4UA2Oxo",
+    "source": "search",
+    "videoTitle": "George Harrison - Got My Mind Set On You (Version II)",
+    "channel": "George Harrison",
+    "searchedAt": "2026-12-21"
+  },
+  "belinda carlisle - heaven is a place on earth": {
+    "year": 1987,
+    "title": "Heaven Is a Place on Earth",
+    "artist": "Belinda Carlisle",
+    "videoId": "j2F4INQFjEI",
+    "source": "search",
+    "videoTitle": "Belinda Carlisle - Heaven Is A Place On Earth (Official Music Video) (4K Remaster)",
+    "channel": "Belinda Carlisle",
+    "searchedAt": "2026-12-21"
+  },
+  "heart - alone": {
+    "year": 1987,
+    "title": "Alone",
+    "artist": "Heart",
+    "videoId": "1Cw1ng75KP0",
+    "source": "search",
+    "videoTitle": "Heart - Alone (Official Music Video)",
+    "channel": "Heart",
+    "searchedAt": "2026-12-21"
+  },
+  "inxs - need you tonight": {
+    "year": 1987,
+    "title": "Need You Tonight",
+    "artist": "INXS",
+    "videoId": "F93ywiGMDnQ",
+    "source": "search",
+    "videoTitle": "INXS - Need You Tonight (Official Music Video)",
+    "channel": "INXS",
+    "searchedAt": "2026-12-21"
+  },
+  "george michael - faith": {
+    "year": 1987,
+    "title": "Faith",
+    "artist": "George Michael",
+    "videoId": "6Cs3Pvmmv0E",
+    "source": "search",
+    "videoTitle": "George Michael - Faith (Official Video)",
+    "channel": "George Michael",
+    "searchedAt": "2026-12-21"
+  },
+  "guns n' roses - sweet child o' mine": {
+    "year": 1988,
+    "title": "Sweet Child o' Mine",
+    "artist": "Guns N' Roses",
+    "videoId": "1w7OgIMMRc4",
+    "source": "search",
+    "videoTitle": "Guns N' Roses - Sweet Child O' Mine (Official Music Video)",
+    "channel": "Guns N' Roses",
+    "searchedAt": "2026-12-21"
+  },
+  "milli vanilli - girl you know it's true": {
+    "year": 1988,
+    "title": "Girl You Know It's True",
+    "artist": "Milli Vanilli",
+    "videoId": "IJk66tLOTL4",
+    "source": "search",
+    "videoTitle": "Milli Vanilli - Girl You Know It's True (Official Video)",
+    "channel": "Milli Vanilli",
+    "searchedAt": "2026-12-21"
+  },
+  "george michael - one more try": {
+    "year": 1988,
+    "title": "One More Try",
+    "artist": "George Michael",
+    "videoId": "bG5N3GC-m20",
+    "source": "search",
+    "videoTitle": "George Michael - One More Try (Official Video)",
+    "channel": "George Michael",
+    "searchedAt": "2026-12-21"
+  },
+  "roxette - listen to your heart": {
+    "year": 1988,
+    "title": "Listen to Your Heart",
+    "artist": "Roxette",
+    "videoId": "yCC_b5WHLX0",
+    "source": "search",
+    "videoTitle": "Roxette - Listen To Your Heart (Official Music Video)",
+    "channel": "Roxette",
+    "searchedAt": "2026-12-21"
+  },
+  "paula abdul - straight up": {
+    "year": 1988,
+    "title": "Straight Up",
+    "artist": "Paula Abdul",
+    "videoId": "El1kgCqD7Xk",
+    "source": "search",
+    "videoTitle": "Paula Abdul - Straight Up",
+    "channel": "Paula Abdul",
+    "searchedAt": "2026-12-21"
+  },
+  "michael jackson - man in the mirror": {
+    "year": 1988,
+    "title": "Man in the Mirror",
+    "artist": "Michael Jackson",
+    "videoId": "PivWY9wn5ps",
+    "source": "search",
+    "videoTitle": "Michael Jackson - Man In The Mirror (Official Video)",
+    "channel": "Michael Jackson",
+    "searchedAt": "2026-12-21"
+  },
+  "fine young cannibals - she drives me crazy": {
+    "year": 1988,
+    "title": "She Drives Me Crazy",
+    "artist": "Fine Young Cannibals",
+    "videoId": "UtvmTu4zAMg",
+    "source": "search",
+    "videoTitle": "Fine Young Cannibals - She Drives Me Crazy (Official Video)",
+    "channel": "London Records",
+    "searchedAt": "2026-12-21"
+  },
+  "bobby mcferrin - don't worry, be happy": {
+    "year": 1988,
+    "title": "Don't Worry, Be Happy",
+    "artist": "Bobby McFerrin",
+    "videoId": "d-diB65scQU",
+    "source": "search",
+    "videoTitle": "Bobby McFerrin - Don't Worry Be Happy (Official Music Video)",
+    "channel": "The Real Bobby McFerrin",
+    "searchedAt": "2026-12-21"
+  },
+  "bobby brown - my prerogative": {
+    "year": 1988,
+    "title": "My Prerogative",
+    "artist": "Bobby Brown",
+    "videoId": "5cDLZqe735k",
+    "source": "search",
+    "videoTitle": "Bobby Brown - My Prerogative",
+    "channel": "Bobby Brown",
+    "searchedAt": "2026-12-21"
+  },
+  "phil collins - another day in paradise": {
+    "year": 1989,
+    "title": "Another Day in Paradise",
+    "artist": "Phil Collins",
+    "videoId": "Qt2mbGP6vFI",
+    "source": "search",
+    "videoTitle": "Phil Collins - Another Day In Paradise (Official HD Music Video)",
+    "channel": "Phil Collins",
+    "searchedAt": "2026-12-21"
+  },
+  "richard marx - right here waiting": {
+    "year": 1989,
+    "title": "Right Here Waiting",
+    "artist": "Richard Marx",
+    "videoId": "S_E2EHVxNAE",
+    "source": "search",
+    "videoTitle": "Richard Marx - Right Here Waiting (Official Music Video)",
+    "channel": "Richard Marx",
+    "searchedAt": "2026-12-21"
+  },
+  "madonna - like a prayer": {
+    "year": 1989,
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "videoId": "79fzeNUqQbQ",
+    "source": "search",
+    "videoTitle": "Madonna - Like A Prayer (Official Video)",
+    "channel": "Madonna",
+    "searchedAt": "2026-12-21"
+  },
+  "michael bolton - how am i supposed to live without you": {
+    "year": 1989,
+    "title": "How Am I Supposed to Live Without You",
+    "artist": "Michael Bolton",
+    "videoId": "YFood_bTOX4",
+    "source": "search",
+    "videoTitle": "Michael Bolton - How Am I Supposed To Live Without You",
+    "channel": "Michael Bolton",
+    "searchedAt": "2026-12-21"
+  },
+  "milli vanilli - girl i'm gonna miss you": {
+    "year": 1989,
+    "title": "Girl I'm Gonna Miss You",
+    "artist": "Milli Vanilli",
+    "videoId": "ZbUENJ5FjBk",
+    "source": "search",
+    "videoTitle": "Milli Vanilli - Girl I'm Gonna Miss You (Videoclip)",
+    "channel": "Milli Vanilli",
+    "searchedAt": "2026-12-21"
+  },
+  "alannah myles - black velvet": {
+    "year": 1989,
+    "title": "Black Velvet",
+    "artist": "Alannah Myles",
+    "videoId": "tT4d1LQy4es",
+    "source": "search",
+    "videoTitle": "Alannah Myles - Black Velvet",
+    "channel": "Alannah Myles",
+    "searchedAt": "2026-12-21"
+  },
+  "c+c music factory featuring freedom williams - gonna make you sweat (everybody dance now)": {
+    "year": 1990,
+    "title": "Gonna Make You Sweat (Everybody Dance Now)",
+    "artist": "C+C Music Factory featuring Freedom Williams",
+    "videoId": "LaTGrV58wec",
+    "source": "search",
+    "videoTitle": "Gonna Make You Sweat (Everybody Dance Now) (Official HD Video)",
+    "channel": "C&C Music Factory",
+    "searchedAt": "2026-12-21"
+  },
+  "jon bon jovi - blaze of glory": {
+    "year": 1990,
+    "title": "Blaze of Glory",
+    "artist": "Jon Bon Jovi",
+    "videoId": "MfmYCM4CS8o",
+    "source": "search",
+    "videoTitle": "Jon Bon Jovi - Blaze Of Glory (Official Music Video)",
+    "channel": "JonBonJoviVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "wilson phillips - hold on": {
+    "year": 1990,
+    "title": "Hold On",
+    "artist": "Wilson Phillips",
+    "videoId": "uIbXvaE39wM",
+    "source": "search",
+    "videoTitle": "Wilson Phillips - Hold On (Official Music Video)",
+    "channel": "Wilson Phillips",
+    "searchedAt": "2026-12-21"
+  },
+  "bell biv devoe - poison": {
+    "year": 1990,
+    "title": "Poison",
+    "artist": "Bell Biv DeVoe",
+    "videoId": "hgnhVcyLy1I",
+    "source": "search",
+    "videoTitle": "Bell Biv DeVoe - Poison (Official Music Video)",
+    "channel": "Bell Biv Devoe",
+    "searchedAt": "2026-12-21"
+  },
+  "emf - unbelievable": {
+    "year": 1990,
+    "title": "Unbelievable",
+    "artist": "EMF",
+    "videoId": "sfCLt0kTd5E",
+    "source": "search",
+    "videoTitle": "EMF - Unbelievable (Official Music Video) HD",
+    "channel": "EMF The Band",
+    "searchedAt": "2026-12-21"
+  },
+  "heart - all i wanna do is make love to you": {
+    "year": 1990,
+    "title": "All I Wanna Do Is Make Love to You",
+    "artist": "Heart",
+    "videoId": "OAfxs0IDeMs",
+    "source": "search",
+    "videoTitle": "Heart - All I Wanna Do Is Make Love To You (Official Music Video)",
+    "channel": "Heart",
+    "searchedAt": "2026-12-21"
+  },
+  "extreme - more than words": {
+    "year": 1991,
+    "title": "More Than Words",
+    "artist": "Extreme",
+    "videoId": "UrIiLvg58SY",
+    "source": "search",
+    "videoTitle": "Extreme - More Than Words (Official Music Video)",
+    "channel": "OfficiallyExtreme",
+    "searchedAt": "2026-12-21"
+  },
+  "nirvana - smells like teen spirit": {
+    "year": 1991,
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "videoId": "hTWKbfoikeg",
+    "source": "search",
+    "videoTitle": "Nirvana - Smells Like Teen Spirit (Official Music Video)",
+    "channel": "Nirvana",
+    "searchedAt": "2026-12-21"
+  },
+  "eric clapton - tears in heaven": {
+    "year": 1991,
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "videoId": "VVqXLXMch9g",
+    "source": "search",
+    "videoTitle": "Tears in Heaven",
+    "channel": "Eric Clapton",
+    "searchedAt": "2026-12-21"
+  },
+  "michael jackson - black or white": {
+    "year": 1991,
+    "title": "Black or White",
+    "artist": "Michael Jackson",
+    "videoId": "F2AitTPI5U0",
+    "source": "search",
+    "videoTitle": "Michael Jackson - Black Or White (Official Video - Shortened Version)",
+    "channel": "Michael Jackson",
+    "searchedAt": "2026-12-21"
+  },
+  "scorpions - wind of change": {
+    "year": 1991,
+    "title": "Wind of Change",
+    "artist": "Scorpions",
+    "videoId": "n4RjJKxsamQ",
+    "source": "search",
+    "videoTitle": "Scorpions - Wind Of Change (Official Music Video)",
+    "channel": "Scorpions",
+    "searchedAt": "2026-12-21"
+  },
+  "mr. big - to be with you": {
+    "year": 1991,
+    "title": "To Be with You",
+    "artist": "Mr. Big",
+    "videoId": "L6-uJLteKek",
+    "source": "search",
+    "videoTitle": "Mr. Big - To Be With You 4K Video",
+    "channel": "Mr. Big",
+    "searchedAt": "2026-12-21"
+  },
+  "paula abdul - rush rush": {
+    "year": 1991,
+    "title": "Rush Rush",
+    "artist": "Paula Abdul",
+    "videoId": "yqyIaNWP0T0",
+    "source": "search",
+    "videoTitle": "Paula Abdul - Rush, Rush",
+    "channel": "Paula Abdul",
+    "searchedAt": "2026-12-21"
+  },
+  "lenny kravitz - it ain't over 'til it's over": {
+    "year": 1991,
+    "title": "It Ain't Over 'til It's Over",
+    "artist": "Lenny Kravitz",
+    "videoId": "TmENMZFUU_0",
+    "source": "search",
+    "videoTitle": "Lenny Kravitz - It Ain't Over 'Til It's Over (Official Music Video)",
+    "channel": "Lenny Kravitz",
+    "searchedAt": "2026-12-21"
+  },
+  "red hot chili peppers - under the bridge": {
+    "year": 1992,
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "videoId": "GLvohMXgcBo",
+    "source": "search",
+    "videoTitle": "Red Hot Chili Peppers - Under The Bridge (Official Music Video)",
+    "channel": "Red Hot Chili Peppers",
+    "searchedAt": "2026-12-21"
+  },
+  "michael jackson - remember the time": {
+    "year": 1992,
+    "title": "Remember the Time",
+    "artist": "Michael Jackson",
+    "videoId": "LeiFF0gvqcc",
+    "source": "search",
+    "videoTitle": "Michael Jackson - Remember the Time (Official Video - Upscaled)",
+    "channel": "Michael Jackson",
+    "searchedAt": "2026-12-21"
+  },
+  "kris kross - jump": {
+    "year": 1992,
+    "title": "Jump",
+    "artist": "Kris Kross",
+    "videoId": "010KyIQjkTk",
+    "source": "search",
+    "videoTitle": "Kris Kross - Jump (Official Video)",
+    "channel": "Kris Kross",
+    "searchedAt": "2026-12-21"
+  },
+  "guns n' roses - november rain": {
+    "year": 1992,
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "videoId": "8SbUC-UaAxE",
+    "source": "search",
+    "videoTitle": "Guns N' Roses - November Rain",
+    "channel": "Guns N' Roses",
+    "searchedAt": "2026-12-21"
+  },
+  "jon secada - just another day": {
+    "year": 1992,
+    "title": "Just Another Day",
+    "artist": "Jon Secada",
+    "videoId": "B6LhWbQthAI",
+    "source": "search",
+    "videoTitle": "Jon Secada - Just Another Day",
+    "channel": "JON SECADA - Latin Crossover King LCK",
+    "searchedAt": "2026-12-21"
+  },
+  "duran duran - ordinary world": {
+    "year": 1992,
+    "title": "Ordinary World",
+    "artist": "Duran Duran",
+    "videoId": "FqIACCH20JU",
+    "source": "search",
+    "videoTitle": "Duran Duran - Ordinary World (Official Music Video)",
+    "channel": "Duran Duran",
+    "searchedAt": "2026-12-21"
+  },
+  "celine dion - the power of love": {
+    "year": 1993,
+    "title": "The Power of Love",
+    "artist": "Celine Dion",
+    "videoId": "Y8HOfcYWZoo",
+    "source": "search",
+    "videoTitle": "Céline Dion - The Power Of Love (Official Remastered HD Video)",
+    "channel": "Céline Dion",
+    "searchedAt": "2026-12-21"
+  },
+  "whitney houston - i have nothing": {
+    "year": 1993,
+    "title": "I Have Nothing",
+    "artist": "Whitney Houston",
+    "videoId": "FxYw0XPEoKE",
+    "source": "search",
+    "videoTitle": "Whitney Houston - I Have Nothing (Official HD Video)",
+    "channel": "Whitney Houston",
+    "searchedAt": "2026-12-21"
+  },
+  "4 non blondes - what's up?": {
+    "year": 1993,
+    "title": "What's Up?",
+    "artist": "4 Non Blondes",
+    "videoId": "6NXnxTNIWkc",
+    "source": "search",
+    "videoTitle": "4 Non Blondes - What's Up (Official Music Video)",
+    "channel": "4 Non Blondes",
+    "searchedAt": "2026-12-21"
+  },
+  "soul asylum - runaway train": {
+    "year": 1993,
+    "title": "Runaway Train",
+    "artist": "Soul Asylum",
+    "videoId": "NRtvqT_wMeY",
+    "source": "search",
+    "videoTitle": "Soul Asylum - Runaway Train (Official HD Video)",
+    "channel": "Soul Asylum",
+    "searchedAt": "2026-12-21"
+  },
+  "real mccoy - another night": {
+    "year": 1993,
+    "title": "Another Night",
+    "artist": "Real McCoy",
+    "videoId": "Pav2f4b-1ZE",
+    "source": "search",
+    "videoTitle": "Real McCoy - Another Night (Videoclip)",
+    "channel": "Real McCoy",
+    "searchedAt": "2026-12-21"
+  },
+  "spin doctors - two princes": {
+    "year": 1993,
+    "title": "Two Princes",
+    "artist": "Spin Doctors",
+    "videoId": "wsdy_rct6uo",
+    "source": "search",
+    "videoTitle": "Spin Doctors - Two Princes",
+    "channel": "Spin Doctors",
+    "searchedAt": "2026-12-21"
+  },
+  "toni braxton - breathe again": {
+    "year": 1993,
+    "title": "Breathe Again",
+    "artist": "Toni Braxton",
+    "videoId": "pRFEz2MjZgg",
+    "source": "search",
+    "videoTitle": "Toni Braxton - Breathe Again (Official Video)",
+    "channel": "Toni Braxton",
+    "searchedAt": "2026-12-21"
+  },
+  "seal - kiss from a rose / i'm alive": {
+    "year": 1994,
+    "title": "Kiss from a Rose / I'm Alive",
+    "artist": "Seal",
+    "videoId": "Kwdweif1YI0",
+    "source": "search",
+    "videoTitle": "Seal - Kiss From A Rose [Seal Version] (Official Video) [HD]",
+    "channel": "Seal",
+    "searchedAt": "2026-12-21"
+  },
+  "boyz ii men - i'll make love to you": {
+    "year": 1994,
+    "title": "I'll Make Love to You",
+    "artist": "Boyz II Men",
+    "videoId": "fV8vB1BB2qc",
+    "source": "search",
+    "videoTitle": "Boyz II Men - I'll Make Love To You (Official Music Video)",
+    "channel": "Boyz II Men",
+    "searchedAt": "2026-12-21"
+  },
+  "mariah carey - all i want for christmas is you": {
+    "year": 1994,
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "videoId": "yXQViqx6GMY",
+    "source": "search",
+    "videoTitle": "Mariah Carey - All I Want For Christmas Is You (Official Video)",
+    "channel": "Mariah Carey",
+    "searchedAt": "2026-12-21"
+  },
+  "boyz ii men - on bended knee": {
+    "year": 1994,
+    "title": "On Bended Knee",
+    "artist": "Boyz II Men",
+    "videoId": "jSUSFow70no",
+    "source": "search",
+    "videoTitle": "Boyz II Men - On Bended Knee",
+    "channel": "Boyz II Men",
+    "searchedAt": "2026-12-21"
+  },
+  "elton john - can you feel the love tonight": {
+    "year": 1994,
+    "title": "Can You Feel the Love Tonight",
+    "artist": "Elton John",
+    "videoId": "KjgWWjkNbhU",
+    "source": "search",
+    "videoTitle": "Elton John - Can You Feel the Love Tonight (From \"The Lion King\"/Official Video)",
+    "channel": "DisneyMusicVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "mariah carey - fantasy": {
+    "year": 1995,
+    "title": "Fantasy",
+    "artist": "Mariah Carey",
+    "videoId": "qq09UkPRdFY",
+    "source": "search",
+    "videoTitle": "Mariah Carey - Fantasy (Official 4K Video)",
+    "channel": "Mariah Carey",
+    "searchedAt": "2026-12-21"
+  },
+  "shaggy - boombastic": {
+    "year": 1995,
+    "title": "Boombastic",
+    "artist": "Shaggy",
+    "videoId": "6W5pq4bIzIw",
+    "source": "search",
+    "videoTitle": "Shaggy - Boombastic",
+    "channel": "shaggymedia",
+    "searchedAt": "2026-12-21"
+  },
+  "tlc - waterfalls": {
+    "year": 1995,
+    "title": "Waterfalls",
+    "artist": "TLC",
+    "videoId": "8WEtxJ4-sh4",
+    "source": "search",
+    "videoTitle": "TLC - Waterfalls (Official HD Video)",
+    "channel": "TLC",
+    "searchedAt": "2026-12-21"
+  },
+  "la bouche - be my lover": {
+    "year": 1995,
+    "title": "Be My Lover",
+    "artist": "La Bouche",
+    "videoId": "ViP87WipSm0",
+    "source": "search",
+    "videoTitle": "La Bouche - Be My Lover (Official Video)",
+    "channel": "La Bouche",
+    "searchedAt": "2026-12-21"
+  },
+  "montell jordan - this is how we do it": {
+    "year": 1995,
+    "title": "This Is How We Do It",
+    "artist": "Montell Jordan",
+    "videoId": "0hiUuL5uTKc",
+    "source": "search",
+    "videoTitle": "Montell Jordan - This Is How We Do It (Official Music Video)",
+    "channel": "Montell Jordan",
+    "searchedAt": "2026-12-21"
+  },
+  "joan osborne - one of us": {
+    "year": 1995,
+    "title": "One of Us",
+    "artist": "Joan Osborne",
+    "videoId": "aDdOnl0bHO4",
+    "source": "search",
+    "videoTitle": "Joan Osborne - One Of Us",
+    "channel": "Joan Osborne",
+    "searchedAt": "2026-12-21"
+  },
+  "toni braxton - un-break my heart": {
+    "year": 1996,
+    "title": "Un-Break My Heart",
+    "artist": "Toni Braxton",
+    "videoId": "p2Rch6WvPJE",
+    "source": "search",
+    "videoTitle": "Toni Braxton - Un-Break My Heart (Official HD Video)",
+    "channel": "Toni Braxton",
+    "searchedAt": "2026-12-21"
+  },
+  "mariah carey - always be my baby": {
+    "year": 1996,
+    "title": "Always Be My Baby",
+    "artist": "Mariah Carey",
+    "videoId": "LfRNRymrv9k",
+    "source": "search",
+    "videoTitle": "Mariah Carey - Always Be My Baby (Official Music Video)",
+    "channel": "Mariah Carey",
+    "searchedAt": "2026-12-21"
+  },
+  "alanis morissette - ironic": {
+    "year": 1996,
+    "title": "Ironic",
+    "artist": "Alanis Morissette",
+    "videoId": "Jne9t8sHpUc",
+    "source": "search",
+    "videoTitle": "Alanis Morissette - Ironic (Official 4K Music Video)",
+    "channel": "Alanis Morissette",
+    "searchedAt": "2026-12-21"
+  },
+  "celine dion - because you loved me": {
+    "year": 1996,
+    "title": "Because You Loved Me",
+    "artist": "Celine Dion",
+    "videoId": "fpl4if07ics",
+    "source": "search",
+    "videoTitle": "Céline Dion - Because You Loved Me (Theme from \"Up Close and Personal\") (Official Audio)",
+    "channel": "Céline Dion",
+    "searchedAt": "2026-12-21"
+  },
+  "en vogue - don't let go (love)": {
+    "year": 1996,
+    "title": "Don't Let Go (Love)",
+    "artist": "En Vogue",
+    "videoId": "mwhwGmoYv1s",
+    "source": "search",
+    "videoTitle": "En Vogue - Don't Let Go (Love) (Official Music Video)",
+    "channel": "En Vogue",
+    "searchedAt": "2026-12-21"
+  },
+  "blackstreet featuring dr. dre - no diggity": {
+    "year": 1996,
+    "title": "No Diggity",
+    "artist": "Blackstreet featuring Dr. Dre",
+    "videoId": "3KL9mRus19o",
+    "source": "search",
+    "videoTitle": "Blackstreet - No Diggity (Official Music Video) ft. Dr. Dre, Queen Pen",
+    "channel": "Blackstreet",
+    "searchedAt": "2026-12-21"
+  },
+  "backstreet boys - quit playing games (with my heart)": {
+    "year": 1996,
+    "title": "Quit Playing Games (with My Heart)",
+    "artist": "Backstreet Boys",
+    "videoId": "Ug88HO2mg44",
+    "source": "search",
+    "videoTitle": "Backstreet Boys - Quit Playing Games (With My Heart) (Official HD Video)",
+    "channel": "Backstreet Boys",
+    "searchedAt": "2026-12-21"
+  },
+  "hanson - mmmbop": {
+    "year": 1997,
+    "title": "MMMBop",
+    "artist": "Hanson",
+    "videoId": "NHozn0YXAeE",
+    "source": "search",
+    "videoTitle": "Hanson - MMMBop (Official Music Video)",
+    "channel": "HANSON",
+    "searchedAt": "2026-12-21"
+  },
+  "backstreet boys - everybody (backstreet's back)": {
+    "year": 1997,
+    "title": "Everybody (Backstreet's Back)",
+    "artist": "Backstreet Boys",
+    "videoId": "6M6samPEMpM",
+    "source": "search",
+    "videoTitle": "Backstreet Boys - Everybody (Backstreet's Back) (Official HD Video)",
+    "channel": "Backstreet Boys",
+    "searchedAt": "2026-12-21"
+  },
+  "all saints - never ever": {
+    "year": 1997,
+    "title": "Never Ever",
+    "artist": "All Saints",
+    "videoId": "nPXqkjpXZ_k",
+    "source": "search",
+    "videoTitle": "All Saints - Never Ever (US Version) (Official Music Video)",
+    "channel": "RHINO",
+    "searchedAt": "2026-12-21"
+  },
+  "eagle-eye cherry - save tonight": {
+    "year": 1997,
+    "title": "Save Tonight",
+    "artist": "Eagle-Eye Cherry",
+    "videoId": "Nntd2fgMUYw",
+    "source": "search",
+    "videoTitle": "Eagle-Eye Cherry - Save Tonight",
+    "channel": "Eagle-Eye Cherry",
+    "searchedAt": "2026-12-21"
+  },
+  "usher - you make me wanna...": {
+    "year": 1997,
+    "title": "You Make Me Wanna...",
+    "artist": "Usher",
+    "videoId": "bQRzrnH6_HY",
+    "source": "search",
+    "videoTitle": "Usher - You Make Me Wanna... (Official HD Video)",
+    "channel": "Usher",
+    "searchedAt": "2026-12-21"
+  },
+  "meredith brooks - bitch": {
+    "year": 1997,
+    "title": "Bitch",
+    "artist": "Meredith Brooks",
+    "videoId": "_ivt_N2Zcts",
+    "source": "search",
+    "videoTitle": "Meredith Brooks - Bitch (Official Music Video)",
+    "channel": "MeredithBrooksMusic",
+    "searchedAt": "2026-12-21"
+  },
+  "aerosmith - i don't want to miss a thing": {
+    "year": 1998,
+    "title": "I Don't Want to Miss a Thing",
+    "artist": "Aerosmith",
+    "videoId": "JkK8g6FMEXE",
+    "source": "search",
+    "videoTitle": "Aerosmith - I Don't Want to Miss a Thing (Official HD Video)",
+    "channel": "Aerosmith",
+    "searchedAt": "2026-12-21"
+  },
+  "brandy & monica - the boy is mine": {
+    "year": 1998,
+    "title": "The Boy Is Mine",
+    "artist": "Brandy & Monica",
+    "videoId": "qSIOp_K5GMw",
+    "source": "search",
+    "videoTitle": "Brandy & Monica - The Boy Is Mine (Official Video)",
+    "channel": "Brandy",
+    "searchedAt": "2026-12-21"
+  },
+  "sixpence none the richer - kiss me": {
+    "year": 1998,
+    "title": "Kiss Me",
+    "artist": "Sixpence None the Richer",
+    "videoId": "v45F0YesdZM",
+    "source": "search",
+    "videoTitle": "\" Kiss Me \" - \" There She Goes \" Version (Official)",
+    "channel": "Sixpence None The Richer",
+    "searchedAt": "2026-12-21"
+  },
+  "shania twain - you're still the one": {
+    "year": 1998,
+    "title": "You're Still the One",
+    "artist": "Shania Twain",
+    "videoId": "KNZH-emehxA",
+    "source": "search",
+    "videoTitle": "Shania Twain - You’re Still The One (Official Music Video)",
+    "channel": "Shania Twain",
+    "searchedAt": "2026-12-21"
+  },
+  "k-ci & jojo - all my life": {
+    "year": 1998,
+    "title": "All My Life",
+    "artist": "K-Ci & JoJo",
+    "videoId": "DXvMT_mVbqw",
+    "source": "search",
+    "videoTitle": "K-Ci & JoJo - All My Life (Official Music Video)",
+    "channel": "K-Ci & JoJo",
+    "searchedAt": "2026-12-21"
+  },
+  "mariah carey - my all": {
+    "year": 1998,
+    "title": "My All",
+    "artist": "Mariah Carey",
+    "videoId": "mIhI23gBBPQ",
+    "source": "search",
+    "videoTitle": "Mariah Carey - My All (Official HD Video)",
+    "channel": "Mariah Carey",
+    "searchedAt": "2026-12-21"
+  },
+  "next - too close": {
+    "year": 1998,
+    "title": "Too Close",
+    "artist": "Next",
+    "videoId": "kwEZRPkAAu8",
+    "source": "search",
+    "videoTitle": "Next - Too Close (Official Music Video)",
+    "channel": "NextVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "backstreet boys - i want it that way": {
+    "year": 1999,
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "videoId": "4fndeDfaWCg",
+    "source": "search",
+    "videoTitle": "Backstreet Boys - I Want It That Way (Official HD Video)",
+    "channel": "Backstreet Boys",
+    "searchedAt": "2026-12-21"
+  },
+  "tlc - no scrubs": {
+    "year": 1999,
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "videoId": "FrLequ6dUdM",
+    "source": "search",
+    "videoTitle": "TLC - No Scrubs (Official HD Video)",
+    "channel": "TLC",
+    "searchedAt": "2026-12-21"
+  },
+  "santana featuring the product g&b - maria maria": {
+    "year": 1999,
+    "title": "Maria Maria",
+    "artist": "Santana featuring The Product G&B",
+    "videoId": "nPLV7lGbmT4",
+    "source": "search",
+    "videoTitle": "Santana - Maria Maria (Official Video) ft. The Product G&B",
+    "channel": "Santana",
+    "searchedAt": "2026-12-21"
+  },
+  "destiny's child - say my name": {
+    "year": 1999,
+    "title": "Say My Name",
+    "artist": "Destiny's Child",
+    "videoId": "sQgd6MccwZc",
+    "source": "search",
+    "videoTitle": "Destiny's Child - Say My Name (Official Video)",
+    "channel": "Destiny's Child",
+    "searchedAt": "2026-12-21"
+  },
+  "christina aguilera - genie in a bottle": {
+    "year": 1999,
+    "title": "Genie in a Bottle",
+    "artist": "Christina Aguilera",
+    "videoId": "kIDWgqDBNXA",
+    "source": "search",
+    "videoTitle": "Christina Aguilera - Genie In A Bottle (Official Video)",
+    "channel": "Christina Aguilera",
+    "searchedAt": "2026-12-21"
+  },
+  "santana featuring rob thomas - smooth": {
+    "year": 1999,
+    "title": "Smooth",
+    "artist": "Santana featuring Rob Thomas",
+    "videoId": "6Whgn_iE5uc",
+    "source": "search",
+    "videoTitle": "Santana - Smooth (Official Video) ft. Rob Thomas",
+    "channel": "Santana",
+    "searchedAt": "2026-12-21"
+  },
+  "smash mouth - all star": {
+    "year": 1999,
+    "title": "All Star",
+    "artist": "Smash Mouth",
+    "videoId": "L_jWHffIx5E",
+    "source": "search",
+    "videoTitle": "Smash Mouth - All Star",
+    "channel": "SMASH MOUTH",
+    "searchedAt": "2026-12-21"
+  },
+  "blink-182 - all the small things": {
+    "year": 1999,
+    "title": "All the Small Things",
+    "artist": "Blink-182",
+    "videoId": "9Ht5RZpzPqw",
+    "source": "search",
+    "videoTitle": "blink-182 - All The Small Things (Official Music Video)",
+    "channel": "blink-182",
+    "searchedAt": "2026-12-21"
+  },
+  "eminem - the real slim shady": {
+    "year": 2000,
+    "title": "The Real Slim Shady",
+    "artist": "Eminem",
+    "videoId": "eJO5HU_7_1w",
+    "source": "search",
+    "videoTitle": "Eminem - The Real Slim Shady (Official Video - Clean Version)",
+    "channel": "EminemMusic",
+    "searchedAt": "2026-12-21"
+  },
+  "dido - thank you": {
+    "year": 2000,
+    "title": "Thank You",
+    "artist": "Dido",
+    "videoId": "1TO48Cnl66w",
+    "source": "search",
+    "videoTitle": "Dido - Thank You (Official Video)",
+    "channel": "Dido",
+    "searchedAt": "2026-12-21"
+  },
+  "nsync - bye bye bye": {
+    "year": 2000,
+    "title": "Bye Bye Bye",
+    "artist": "NSYNC",
+    "videoId": "Eo-KmOd3i7s",
+    "source": "search",
+    "videoTitle": "*NSYNC - Bye Bye Bye (Official Video)",
+    "channel": "*NSYNC",
+    "searchedAt": "2026-12-21"
+  },
+  "outkast - ms. jackson": {
+    "year": 2000,
+    "title": "Ms. Jackson",
+    "artist": "Outkast",
+    "videoId": "MYxAiK6VnXw",
+    "source": "search",
+    "videoTitle": "Outkast - Ms. Jackson (Official HD Video)",
+    "channel": "Outkast",
+    "searchedAt": "2026-12-21"
+  },
+  "sisqó - thong song": {
+    "year": 2000,
+    "title": "Thong Song",
+    "artist": "Sisqó",
+    "videoId": "Oai1V7kaFBk",
+    "source": "search",
+    "videoTitle": "Sisqo - Thong Song (Official Music Video)",
+    "channel": "SisQó",
+    "searchedAt": "2026-12-21"
+  },
+  "3 doors down - kryptonite": {
+    "year": 2000,
+    "title": "Kryptonite",
+    "artist": "3 Doors Down",
+    "videoId": "xPU8OAjjS4k",
+    "source": "search",
+    "videoTitle": "3 Doors Down - Kryptonite (Official Video)",
+    "channel": "3doorsdown",
+    "searchedAt": "2026-12-21"
+  },
+  "britney spears - oops!... i did it again": {
+    "year": 2000,
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "videoId": "CduA0TULnow",
+    "source": "search",
+    "videoTitle": "Britney Spears - Oops!...I Did It Again (Official HD Video)",
+    "channel": "Britney Spears",
+    "searchedAt": "2026-12-21"
+  },
+  "toni braxton - he wasn't man enough": {
+    "year": 2000,
+    "title": "He Wasn't Man Enough",
+    "artist": "Toni Braxton",
+    "videoId": "9_hKXk2qSuw",
+    "source": "search",
+    "videoTitle": "Toni Braxton - He Wasn't Man Enough (Official Video)",
+    "channel": "Toni Braxton",
+    "searchedAt": "2026-12-21"
+  },
+  "modjo - lady (hear me tonight)": {
+    "year": 2000,
+    "title": "Lady (Hear Me Tonight)",
+    "artist": "Modjo",
+    "videoId": "mMfxI3r_LyA",
+    "source": "search",
+    "videoTitle": "Modjo - Lady (Hear Me Tonight) (Official Video)",
+    "channel": "ModjoOfficial",
+    "searchedAt": "2026-12-21"
+  },
+  "nickelback - how you remind me": {
+    "year": 2001,
+    "title": "How You Remind Me",
+    "artist": "Nickelback",
+    "videoId": "1cQh1ccqu8M",
+    "source": "search",
+    "videoTitle": "Nickelback - How You Remind Me",
+    "channel": "Nickelback",
+    "searchedAt": "2026-12-21"
+  },
+  "linkin park - in the end": {
+    "year": 2001,
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "videoId": "eVTXPUF4Oz4",
+    "source": "search",
+    "videoTitle": "In The End [Official HD Music Video] - Linkin Park",
+    "channel": "Linkin Park",
+    "searchedAt": "2026-12-21"
+  },
+  "the calling - wherever you will go": {
+    "year": 2001,
+    "title": "Wherever You Will Go",
+    "artist": "The Calling",
+    "videoId": "iAP9AF6DCu4",
+    "source": "search",
+    "videoTitle": "The Calling - Wherever You Will Go (Official Video)",
+    "channel": "The Calling",
+    "searchedAt": "2026-12-21"
+  },
+  "alicia keys - fallin'": {
+    "year": 2001,
+    "title": "Fallin'",
+    "artist": "Alicia Keys",
+    "videoId": "Urdlvw0SSEc",
+    "source": "search",
+    "videoTitle": "Alicia Keys - Fallin' (Official HD Video)",
+    "channel": "Alicia Keys",
+    "searchedAt": "2026-12-21"
+  },
+  "mary j. blige - family affair": {
+    "year": 2001,
+    "title": "Family Affair",
+    "artist": "Mary J. Blige",
+    "videoId": "znlFu_lemsU",
+    "source": "search",
+    "videoTitle": "Mary J. Blige - Family Affair (Official Music Video)",
+    "channel": "Mary J Blige",
+    "searchedAt": "2026-12-21"
+  },
+  "train - drops of jupiter (tell me)": {
+    "year": 2001,
+    "title": "Drops of Jupiter (Tell Me)",
+    "artist": "Train",
+    "videoId": "7Xf-Lesrkuc",
+    "source": "search",
+    "videoTitle": "Train - Drops Of Jupiter (Tell Me) (Official 4K Video)",
+    "channel": "Train",
+    "searchedAt": "2026-12-21"
+  },
+  "eminem - lose yourself": {
+    "year": 2002,
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "videoId": "7YuAzR2XVAM",
+    "source": "search",
+    "videoTitle": "Eminem - Lose Yourself (Official Video) (Explicit)",
+    "channel": "EminemExplicit",
+    "searchedAt": "2026-12-21"
+  },
+  "avril lavigne - complicated": {
+    "year": 2002,
+    "title": "Complicated",
+    "artist": "Avril Lavigne",
+    "videoId": "5NPBIwQyPWE",
+    "source": "search",
+    "videoTitle": "Avril Lavigne - Complicated (Official Video)",
+    "channel": "Avril Lavigne",
+    "searchedAt": "2026-12-21"
+  },
+  "fat joe featuring ashanti - what's luv?": {
+    "year": 2002,
+    "title": "What's Luv?",
+    "artist": "Fat Joe featuring Ashanti",
+    "videoId": "VpvyG2NrS1Y",
+    "source": "search",
+    "videoTitle": "Fat Joe - What's Luv? ft. Ashanti",
+    "channel": "Fat Joe",
+    "searchedAt": "2026-12-21"
+  },
+  "nelly - hot in herre": {
+    "year": 2002,
+    "title": "Hot in Herre",
+    "artist": "Nelly",
+    "videoId": "GeZZr_p6vB8",
+    "source": "search",
+    "videoTitle": "Nelly - Hot In Herre (Official Music Video)",
+    "channel": "Nelly",
+    "searchedAt": "2026-12-21"
+  },
+  "ashanti - foolish": {
+    "year": 2002,
+    "title": "Foolish",
+    "artist": "Ashanti",
+    "videoId": "gUPrnu3BEU8",
+    "source": "search",
+    "videoTitle": "Ashanti - Foolish",
+    "channel": "ashanti",
+    "searchedAt": "2026-12-21"
+  },
+  "avril lavigne - i'm with you": {
+    "year": 2002,
+    "title": "I'm with You",
+    "artist": "Avril Lavigne",
+    "videoId": "dGR65RWwzg8",
+    "source": "search",
+    "videoTitle": "Avril Lavigne - I'm With You (Official Video)",
+    "channel": "Avril Lavigne",
+    "searchedAt": "2026-12-21"
+  },
+  "justin timberlake - cry me a river": {
+    "year": 2002,
+    "title": "Cry Me a River",
+    "artist": "Justin Timberlake",
+    "videoId": "DksSPZTZES0",
+    "source": "search",
+    "videoTitle": "Justin Timberlake - Cry Me A River (Official Video)",
+    "channel": "Justin Timberlake",
+    "searchedAt": "2026-12-21"
+  },
+  "50 cent - in da club": {
+    "year": 2003,
+    "title": "In da Club",
+    "artist": "50 Cent",
+    "videoId": "5qm8PH4xAss",
+    "source": "search",
+    "videoTitle": "50 Cent - In Da Club (Official Music Video)",
+    "channel": "50 Cent",
+    "searchedAt": "2026-12-21"
+  },
+  "evanescence - bring me to life": {
+    "year": 2003,
+    "title": "Bring Me to Life",
+    "artist": "Evanescence",
+    "videoId": "3YxaaGgTQYM",
+    "source": "search",
+    "videoTitle": "Evanescence - Bring Me To Life (Official HD Music Video) ft. Paul McCoy",
+    "channel": "Evanescence",
+    "searchedAt": "2026-12-21"
+  },
+  "beyoncé - crazy in love": {
+    "year": 2003,
+    "title": "Crazy in Love",
+    "artist": "Beyoncé",
+    "videoId": "ViwtNLUqkMY",
+    "source": "search",
+    "videoTitle": "Beyoncé - Crazy In Love ft. JAY Z",
+    "channel": "Beyoncé",
+    "searchedAt": "2026-12-21"
+  },
+  "outkast - hey ya!": {
+    "year": 2003,
+    "title": "Hey Ya!",
+    "artist": "Outkast",
+    "videoId": "PWgvGjAhvIw",
+    "source": "search",
+    "videoTitle": "Outkast - Hey Ya! (Official HD Video)",
+    "channel": "Outkast",
+    "searchedAt": "2026-12-21"
+  },
+  "linkin park - numb": {
+    "year": 2003,
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "videoId": "kXYiU_JCYtU",
+    "source": "search",
+    "videoTitle": "Numb (Official Music Video) [4K UPGRADE] – Linkin Park",
+    "channel": "Linkin Park",
+    "searchedAt": "2026-12-21"
+  },
+  "sean paul - get busy": {
+    "year": 2003,
+    "title": "Get Busy",
+    "artist": "Sean Paul",
+    "videoId": "HXceurkQcCs",
+    "source": "search",
+    "videoTitle": "Get Busy",
+    "channel": "Sean Paul",
+    "searchedAt": "2026-12-21"
+  },
+  "busta rhymes & mariah carey featuring the flipmode squad - i know what you want": {
+    "year": 2003,
+    "title": "I Know What You Want",
+    "artist": "Busta Rhymes & Mariah Carey featuring the Flipmode Squad",
+    "videoId": "WDaNJW_jEBo",
+    "source": "search",
+    "videoTitle": "Busta Rhymes, Mariah Carey - I Know What You Want (Official HD Video) ft. Flipmode Squad",
+    "channel": "Busta Rhymes",
+    "searchedAt": "2026-12-21"
+  },
+  "evanescence - my immortal": {
+    "year": 2003,
+    "title": "My Immortal",
+    "artist": "Evanescence",
+    "videoId": "5anLPw0Efmo",
+    "source": "search",
+    "videoTitle": "Evanescence - My Immortal (Official HD Music Video)",
+    "channel": "Evanescence",
+    "searchedAt": "2026-12-21"
+  },
+  "3 doors down - here without you": {
+    "year": 2003,
+    "title": "Here Without You",
+    "artist": "3 Doors Down",
+    "videoId": "kPBzTxZQG5Q",
+    "source": "search",
+    "videoTitle": "3 Doors Down - Here Without You (Official Music Video)",
+    "channel": "3doorsdown",
+    "searchedAt": "2026-12-21"
+  },
+  "mario - let me love you": {
+    "year": 2004,
+    "title": "Let Me Love You",
+    "artist": "Mario",
+    "videoId": "H64QG4UsrGI",
+    "source": "search",
+    "videoTitle": "Mario - Let Me Love You (Official Video)",
+    "channel": "Mario",
+    "searchedAt": "2026-12-21"
+  },
+  "green day - boulevard of broken dreams": {
+    "year": 2004,
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "videoId": "Soa3gO7tL-c",
+    "source": "search",
+    "videoTitle": "Green Day - Boulevard Of Broken Dreams [Official Music Video] [4K Upgrade]",
+    "channel": "Green Day",
+    "searchedAt": "2026-12-21"
+  },
+  "hoobastank - the reason": {
+    "year": 2004,
+    "title": "The Reason",
+    "artist": "Hoobastank",
+    "videoId": "fV4DiAyExN0",
+    "source": "search",
+    "videoTitle": "Hoobastank - The Reason (Official Music Video)",
+    "channel": "Hoobastank",
+    "searchedAt": "2026-12-21"
+  },
+  "maroon 5 - this love": {
+    "year": 2004,
+    "title": "This Love",
+    "artist": "Maroon 5",
+    "videoId": "XPpTgCho5ZA",
+    "source": "search",
+    "videoTitle": "Maroon 5 - This Love",
+    "channel": "Maroon 5",
+    "searchedAt": "2026-12-21"
+  },
+  "usher - burn": {
+    "year": 2004,
+    "title": "Burn",
+    "artist": "Usher",
+    "videoId": "t5XNWFw5HVw",
+    "source": "search",
+    "videoTitle": "Usher - Burn (Official Video)",
+    "channel": "Usher",
+    "searchedAt": "2026-12-21"
+  },
+  "alicia keys - if i ain't got you": {
+    "year": 2004,
+    "title": "If I Ain't Got You",
+    "artist": "Alicia Keys",
+    "videoId": "Ju8Hr50Ckwk",
+    "source": "search",
+    "videoTitle": "Alicia Keys - If I Ain't Got You (Official HD Video)",
+    "channel": "Alicia Keys",
+    "searchedAt": "2026-12-21"
+  },
+  "ciara featuring missy elliott - 1, 2 step": {
+    "year": 2004,
+    "title": "1, 2 Step",
+    "artist": "Ciara featuring Missy Elliott",
+    "videoId": "iBHNgV6_znU",
+    "source": "search",
+    "videoTitle": "Ciara - 1, 2 Step (Official Video) ft. Missy Elliott",
+    "channel": "Ciara",
+    "searchedAt": "2026-12-21"
+  },
+  "natasha bedingfield - unwritten": {
+    "year": 2004,
+    "title": "Unwritten",
+    "artist": "Natasha Bedingfield",
+    "videoId": "b7k0a5hYnSI",
+    "source": "search",
+    "videoTitle": "Natasha Bedingfield - Unwritten (Official Video) (as featured in Anyone But You)",
+    "channel": "Natasha Bedingfield",
+    "searchedAt": "2026-12-21"
+  },
+  "kelly clarkson - since u been gone": {
+    "year": 2004,
+    "title": "Since U Been Gone",
+    "artist": "Kelly Clarkson",
+    "videoId": "R7UrFYvl5TE",
+    "source": "search",
+    "videoTitle": "Kelly Clarkson - Since U Been Gone (Official Video)",
+    "channel": "Kelly Clarkson",
+    "searchedAt": "2026-12-21"
+  },
+  "50 cent featuring olivia - candy shop": {
+    "year": 2005,
+    "title": "Candy Shop",
+    "artist": "50 Cent featuring Olivia",
+    "videoId": "SRcnnId15BA",
+    "source": "search",
+    "videoTitle": "50 Cent - Candy Shop (Official Music Video) ft. Olivia",
+    "channel": "50 Cent",
+    "searchedAt": "2026-12-21"
+  },
+  "gorillaz - feel good inc.": {
+    "year": 2005,
+    "title": "Feel Good Inc.",
+    "artist": "Gorillaz",
+    "videoId": "HyHNuVaZJ-k",
+    "source": "search",
+    "videoTitle": "Gorillaz - Feel Good Inc. (Official Video)",
+    "channel": "Gorillaz",
+    "searchedAt": "2026-12-21"
+  },
+  "daniel powter - bad day": {
+    "year": 2005,
+    "title": "Bad Day",
+    "artist": "Daniel Powter",
+    "videoId": "gH476CxJxfg",
+    "source": "search",
+    "videoTitle": "Daniel Powter - Bad Day (Official Music Video) [HD]",
+    "channel": "Daniel Powter",
+    "searchedAt": "2026-12-21"
+  },
+  "the fray - how to save a life": {
+    "year": 2005,
+    "title": "How to Save a Life",
+    "artist": "The Fray",
+    "videoId": "cjVQ36NhbMk",
+    "source": "search",
+    "videoTitle": "The Fray - How To Save A Life (Official Video)",
+    "channel": "The Fray",
+    "searchedAt": "2026-12-21"
+  },
+  "chamillionaire featuring krayzie bone - ridin'": {
+    "year": 2005,
+    "title": "Ridin'",
+    "artist": "Chamillionaire featuring Krayzie Bone",
+    "videoId": "CtwJvgPJ9xw",
+    "source": "search",
+    "videoTitle": "Chamillionaire - Ridin' (Official Music Video) ft. Krayzie Bone",
+    "channel": "ChamillionaireVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "sean paul - temperature": {
+    "year": 2005,
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "videoId": "dW2MmuA1nI4",
+    "source": "search",
+    "videoTitle": "Sean Paul - Temperature (Official Video)",
+    "channel": "VP Records",
+    "searchedAt": "2026-12-21"
+  },
+  "50 cent - just a lil bit": {
+    "year": 2005,
+    "title": "Just a Lil Bit",
+    "artist": "50 Cent",
+    "videoId": "GllEDACUbNo",
+    "source": "search",
+    "videoTitle": "50 Cent - Just A Lil Bit",
+    "channel": "50 Cent",
+    "searchedAt": "2026-12-21"
+  },
+  "nelly furtado featuring timbaland - promiscuous": {
+    "year": 2006,
+    "title": "Promiscuous",
+    "artist": "Nelly Furtado featuring Timbaland",
+    "videoId": "0J3vgcE5i2o",
+    "source": "search",
+    "videoTitle": "Nelly Furtado - Promiscuous (Official Music Video) ft. Timbaland",
+    "channel": "Nelly Furtado",
+    "searchedAt": "2026-12-21"
+  },
+  "nelly furtado - say it right": {
+    "year": 2006,
+    "title": "Say It Right",
+    "artist": "Nelly Furtado",
+    "videoId": "6JnGBs88sL0",
+    "source": "search",
+    "videoTitle": "Nelly Furtado - Say It Right (Official Music Video)",
+    "channel": "Nelly Furtado",
+    "searchedAt": "2026-12-21"
+  },
+  "akon featuring eminem - smack that": {
+    "year": 2006,
+    "title": "Smack That",
+    "artist": "Akon featuring Eminem",
+    "videoId": "bKDdT_nyP54",
+    "source": "search",
+    "videoTitle": "Akon - Smack That (Official Music Video) ft. Eminem",
+    "channel": "Akon",
+    "searchedAt": "2026-12-21"
+  },
+  "onerepublic - apologize": {
+    "year": 2006,
+    "title": "Apologize",
+    "artist": "OneRepublic",
+    "videoId": "8OiXinljqhw",
+    "source": "search",
+    "videoTitle": "Apologize",
+    "channel": "OneRepublic",
+    "searchedAt": "2026-12-21"
+  },
+  "beyoncé - irreplaceable": {
+    "year": 2006,
+    "title": "Irreplaceable",
+    "artist": "Beyoncé",
+    "videoId": "2EwViQxSJJQ",
+    "source": "search",
+    "videoTitle": "Beyoncé - Irreplaceable",
+    "channel": "Beyoncé",
+    "searchedAt": "2026-12-21"
+  },
+  "plain white t's - hey there delilah": {
+    "year": 2006,
+    "title": "Hey There Delilah",
+    "artist": "Plain White T's",
+    "videoId": "h_m-BjrxmgI",
+    "source": "search",
+    "videoTitle": "Plain White T's - Hey There Delilah",
+    "channel": "HollywoodRecordsVEVO",
+    "searchedAt": "2026-12-21"
+  },
+  "akon featuring snoop dogg - i wanna love you": {
+    "year": 2006,
+    "title": "I Wanna Love You",
+    "artist": "Akon featuring Snoop Dogg",
+    "videoId": "GJzF7H2e3Tw",
+    "source": "search",
+    "videoTitle": "Akon - I Wanna Love You ft. Snoop Dogg",
+    "channel": "Akon",
+    "searchedAt": "2026-12-21"
+  },
+  "alicia keys - no one": {
+    "year": 2007,
+    "title": "No One",
+    "artist": "Alicia Keys",
+    "videoId": "rywUS-ohqeE",
+    "source": "search",
+    "videoTitle": "Alicia Keys - No One (Official Music Video)",
+    "channel": "Alicia Keys",
+    "searchedAt": "2026-12-21"
+  },
+  "flo rida featuring t-pain - low": {
+    "year": 2007,
+    "title": "Low",
+    "artist": "Flo Rida featuring T-Pain",
+    "videoId": "U2waT9TxPU0",
+    "source": "search",
+    "videoTitle": "Flo Rida - Low (feat. T-Pain) [Official Video]",
+    "channel": "Flo Rida",
+    "searchedAt": "2026-12-21"
+  },
+  "avril lavigne - girlfriend": {
+    "year": 2007,
+    "title": "Girlfriend",
+    "artist": "Avril Lavigne",
+    "videoId": "Bg59q4puhmg",
+    "source": "search",
+    "videoTitle": "Avril Lavigne - Girlfriend (Official Video)",
+    "channel": "Avril Lavigne",
+    "searchedAt": "2026-12-21"
+  },
+  "linkin park - what i've done": {
+    "year": 2007,
+    "title": "What I've Done",
+    "artist": "Linkin Park",
+    "videoId": "8sgycukafqQ",
+    "source": "search",
+    "videoTitle": "What I've Done (Official 4k Music Video) - Linkin Park",
+    "channel": "Linkin Park",
+    "searchedAt": "2026-12-21"
+  },
+  "fergie - big girls don't cry": {
+    "year": 2007,
+    "title": "Big Girls Don't Cry",
+    "artist": "Fergie",
+    "videoId": "agrXgrAgQ0U",
+    "source": "search",
+    "videoTitle": "Fergie - Big Girls Don't Cry (Personal) (Official Music Video)",
+    "channel": "Fergie",
+    "searchedAt": "2026-12-21"
+  },
+  "akon - don't matter": {
+    "year": 2007,
+    "title": "Don't Matter",
+    "artist": "Akon",
+    "videoId": "JWA5hJl4Dv0",
+    "source": "search",
+    "videoTitle": "Akon - Don't Matter (Official Music Video)",
+    "channel": "Akon",
+    "searchedAt": "2026-12-21"
+  },
+  "chris brown - with you": {
+    "year": 2007,
+    "title": "With You",
+    "artist": "Chris Brown",
+    "videoId": "nmjdaBaZe8Y",
+    "source": "search",
+    "videoTitle": "Chris Brown - With You (Official HD Video)",
+    "channel": "Chris Brown",
+    "searchedAt": "2026-12-21"
+  },
+  "beyoncé - single ladies (put a ring on it)": {
+    "year": 2008,
+    "title": "Single Ladies (Put a Ring on It)",
+    "artist": "Beyoncé",
+    "videoId": "4m1EFMoRFvY",
+    "source": "search",
+    "videoTitle": "Beyoncé - Single Ladies (Put a Ring on It) (Video Version)",
+    "channel": "Beyoncé",
+    "searchedAt": "2026-12-21"
+  },
+  "rihanna - take a bow": {
+    "year": 2008,
+    "title": "Take a Bow",
+    "artist": "Rihanna",
+    "videoId": "J3UjJ4wKLkg",
+    "source": "search",
+    "videoTitle": "Rihanna - Take A Bow",
+    "channel": "Rihanna",
+    "searchedAt": "2026-12-21"
+  },
+  "taylor swift - love story": {
+    "year": 2008,
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "videoId": "8xg3vE8Ie_E",
+    "source": "search",
+    "videoTitle": "Taylor Swift - Love Story",
+    "channel": "Taylor Swift",
+    "searchedAt": "2026-12-21"
+  },
+  "jason mraz - i'm yours": {
+    "year": 2008,
+    "title": "I'm Yours",
+    "artist": "Jason Mraz",
+    "videoId": "EkHTsc9PU2A",
+    "source": "search",
+    "videoTitle": "Jason Mraz - I'm Yours (Official Video) [4K Remaster]",
+    "channel": "Jason Mraz",
+    "searchedAt": "2026-12-21"
+  },
+  "jordin sparks & chris brown - no air": {
+    "year": 2008,
+    "title": "No Air",
+    "artist": "Jordin Sparks & Chris Brown",
+    "videoId": "WBKnpyoFEBo",
+    "source": "search",
+    "videoTitle": "Jordin Sparks, Chris Brown - No Air (Official Video) ft. Chris Brown",
+    "channel": "Jordin Sparks",
+    "searchedAt": "2026-12-21"
+  },
+  "katy perry - hot n cold": {
+    "year": 2008,
+    "title": "Hot n Cold",
+    "artist": "Katy Perry",
+    "videoId": "kTHNpusq654",
+    "source": "search",
+    "videoTitle": "Katy Perry - Hot N Cold (Official Music Video)",
+    "channel": "Katy Perry",
+    "searchedAt": "2026-12-21"
+  },
+  "lady gaga - bad romance": {
+    "year": 2009,
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "videoId": "qrO4YZeyl0I",
+    "source": "search",
+    "videoTitle": "Lady Gaga - Bad Romance (Official Music Video)",
+    "channel": "Lady Gaga",
+    "searchedAt": "2026-12-21"
+  },
+  "the black eyed peas - i gotta feeling": {
+    "year": 2009,
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "videoId": "uSD4vsh1zDA",
+    "source": "search",
+    "videoTitle": "The Black Eyed Peas - I Gotta Feeling (Official Music Video)",
+    "channel": "Black Eyed Peas",
+    "searchedAt": "2026-12-21"
+  },
+  "flo rida featuring kesha - right round": {
+    "year": 2009,
+    "title": "Right Round",
+    "artist": "Flo Rida featuring Kesha",
+    "videoId": "CcCw1ggftuQ",
+    "source": "search",
+    "videoTitle": "Flo Rida - Right Round (feat. Ke$ha) [Official Video]",
+    "channel": "Flo Rida",
+    "searchedAt": "2026-12-21"
+  },
+  "beyoncé - halo": {
+    "year": 2009,
+    "title": "Halo",
+    "artist": "Beyoncé",
+    "videoId": "bnVUHWCynig",
+    "source": "search",
+    "videoTitle": "Beyoncé - Halo",
+    "channel": "Beyoncé",
+    "searchedAt": "2026-12-21"
+  },
+  "the black eyed peas - boom boom pow": {
+    "year": 2009,
+    "title": "Boom Boom Pow",
+    "artist": "The Black Eyed Peas",
+    "videoId": "4m48GqaOz90",
+    "source": "search",
+    "videoTitle": "The Black Eyed Peas - Boom Boom Pow (Official Music Video)",
+    "channel": "Black Eyed Peas",
+    "searchedAt": "2026-12-21"
+  },
+  "jay-z featuring alicia keys - empire state of mind": {
+    "year": 2009,
+    "title": "Empire State of Mind",
+    "artist": "Jay-Z featuring Alicia Keys",
+    "videoId": "vk6014HuxcE",
+    "source": "search",
+    "videoTitle": "JAŸ-Z - Empire State Of Mind ft. Alicia Keys",
+    "channel": "JAŸ-Z",
+    "searchedAt": "2026-12-21"
+  },
+  "lady antebellum - need you now": {
+    "year": 2009,
+    "title": "Need You Now",
+    "artist": "Lady Antebellum",
+    "videoId": "PMootRNTC-A",
+    "source": "search",
+    "videoTitle": "Lady Antebellum - Need You Now (Official Music Video)",
+    "channel": "Parlophone Music Norway",
+    "searchedAt": "2026-12-21"
+  },
+  "taio cruz - break your heart": {
+    "year": 2009,
+    "title": "Break Your Heart",
+    "artist": "Taio Cruz",
+    "videoId": "y_SI2EDM6Lo",
+    "source": "search",
+    "videoTitle": "Taio Cruz - Break Your Heart (Official Video) ft. Ludacris",
+    "channel": "Taio Cruz",
+    "searchedAt": "2026-12-21"
+  },
+  "train - hey, soul sister": {
+    "year": 2009,
+    "title": "Hey, Soul Sister",
+    "artist": "Train",
+    "videoId": "kVpv8-5XWOI",
+    "source": "search",
+    "videoTitle": "Train - Hey, Soul Sister (Official Video)",
+    "channel": "Train",
+    "searchedAt": "2026-12-21"
+  },
+  "katy perry - firework": {
+    "year": 2010,
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "videoId": "QGJuMBdaqIw",
+    "source": "search",
+    "videoTitle": "Katy Perry - Firework (Official Music Video)",
+    "channel": "Katy Perry",
+    "searchedAt": "2026-12-21"
+  },
+  "foster the people - pumped up kicks": {
+    "year": 2010,
+    "title": "Pumped Up Kicks",
+    "artist": "Foster the People",
+    "videoId": "SDTZ7iX4vTQ",
+    "source": "search",
+    "videoTitle": "Foster The People - Pumped Up Kicks (Official Video)",
+    "channel": "FosterThePeople",
+    "searchedAt": "2026-12-21"
+  },
+  "rihanna featuring drake - what's my name?": {
+    "year": 2010,
+    "title": "What's My Name?",
+    "artist": "Rihanna featuring Drake",
+    "videoId": "U0CGsw6h60k",
+    "source": "search",
+    "videoTitle": "Rihanna - What's My Name? ft. Drake",
+    "channel": "Rihanna",
+    "searchedAt": "2026-12-21"
+  },
+  "one direction - what makes you beautiful": {
+    "year": 2011,
+    "title": "What Makes You Beautiful",
+    "artist": "One Direction",
+    "videoId": "QJO3ROT-A4E",
+    "source": "search",
+    "videoTitle": "One Direction - What Makes You Beautiful (Official Video)",
+    "channel": "One Direction",
+    "searchedAt": "2026-12-21"
+  },
+  "rihanna - diamonds": {
+    "year": 2012,
+    "title": "Diamonds",
+    "artist": "Rihanna",
+    "videoId": "lWA2pjMjpBs",
+    "source": "search",
+    "videoTitle": "Rihanna - Diamonds",
+    "channel": "Rihanna",
+    "searchedAt": "2026-12-21"
+  },
+  "bruno mars - locked out of heaven": {
+    "year": 2012,
+    "title": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "videoId": "e-fA-gBCkj0",
+    "source": "search",
+    "videoTitle": "Bruno Mars - Locked Out Of Heaven (Official Music Video)",
+    "channel": "Bruno Mars",
+    "searchedAt": "2026-12-21"
+  },
+  "rihanna featuring mikky ekko - stay": {
+    "year": 2012,
+    "title": "Stay",
+    "artist": "Rihanna featuring Mikky Ekko",
+    "videoId": "JF8BRvqGCNs",
+    "source": "search",
+    "videoTitle": "Rihanna - Stay ft. Mikky Ekko",
+    "channel": "Rihanna",
+    "searchedAt": "2026-12-21"
+  },
+  "imagine dragons - radioactive": {
+    "year": 2012,
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "videoId": "ktvTqknDobU",
+    "source": "search",
+    "videoTitle": "Imagine Dragons - Radioactive",
+    "channel": "ImagineDragons",
+    "searchedAt": "2026-12-21"
+  },
+  "rihanna - where have you been": {
+    "year": 2012,
+    "title": "Where Have You Been",
+    "artist": "Rihanna",
+    "videoId": "HBxt_v0WF6Y",
+    "source": "search",
+    "videoTitle": "Rihanna - Where Have You Been",
+    "channel": "Rihanna",
+    "searchedAt": "2026-12-21"
+  },
+  "maroon 5 - one more night": {
+    "year": 2012,
+    "title": "One More Night",
+    "artist": "Maroon 5",
+    "videoId": "fwK7ggA3-bU",
+    "source": "search",
+    "videoTitle": "Maroon 5 - One More Night (Official Music Video)",
+    "channel": "Maroon 5",
+    "searchedAt": "2026-12-21"
+  },
+  "katy perry - dark horse": {
+    "year": 2013,
+    "title": "Dark Horse",
+    "artist": "Katy Perry",
+    "videoId": "0KSOMA3QBU0",
+    "source": "search",
+    "videoTitle": "Katy Perry - Dark Horse ft. Juicy J",
+    "channel": "Katy Perry",
+    "searchedAt": "2026-12-21"
+  },
+  "bruno mars - when i was your man": {
+    "year": 2013,
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "videoId": "ekzHIouo8Q4",
+    "source": "search",
+    "videoTitle": "Bruno Mars - When I Was Your Man (Official Music Video)",
+    "channel": "Bruno Mars",
+    "searchedAt": "2026-12-21"
+  },
+  "magic! - rude": {
+    "year": 2013,
+    "title": "Rude",
+    "artist": "Magic!",
+    "videoId": "PIh2xe4jnpk",
+    "source": "search",
+    "videoTitle": "MAGIC! - Rude (Official Video)",
+    "channel": "MAGIC!",
+    "searchedAt": "2026-12-21"
+  },
+  "taylor swift - shake it off": {
+    "year": 2014,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "videoId": "nfWlot6h_JM",
+    "source": "search",
+    "videoTitle": "Taylor Swift - Shake It Off",
+    "channel": "Taylor Swift",
+    "searchedAt": "2026-12-21"
+  },
+  "taylor swift - blank space": {
+    "year": 2014,
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "videoId": "e-ORhEE9VVg",
+    "source": "search",
+    "videoTitle": "Taylor Swift - Blank Space",
+    "channel": "Taylor Swift",
+    "searchedAt": "2026-12-21"
+  },
+  "sia - chandelier": {
+    "year": 2014,
+    "title": "Chandelier",
+    "artist": "Sia",
+    "videoId": "2vjPBrBU-TM",
+    "source": "search",
+    "videoTitle": "Sia - Chandelier (Official Video)",
+    "channel": "Sia",
+    "searchedAt": "2026-12-21"
+  },
+  "walk the moon - shut up and dance": {
+    "year": 2014,
+    "title": "Shut Up and Dance",
+    "artist": "Walk the Moon",
+    "videoId": "6JCLY0Rlx6Q",
+    "source": "search",
+    "videoTitle": "WALK THE MOON - Shut Up and Dance (Official Video)",
+    "channel": "WALK THE MOON",
+    "searchedAt": "2026-12-21"
+  },
+  "sam smith - i'm not the only one": {
+    "year": 2014,
+    "title": "I'm Not the Only One",
+    "artist": "Sam Smith",
+    "videoId": "nCkpzqqog4k",
+    "source": "search",
+    "videoTitle": "Sam Smith - I'm Not The Only One (Official Music Video)",
+    "channel": "SAM SMITH",
+    "searchedAt": "2026-12-21"
+  },
+  "calvin harris - summer": {
+    "year": 2014,
+    "title": "Summer",
+    "artist": "Calvin Harris",
+    "videoId": "ebXbLfLACGM",
+    "source": "search",
+    "videoTitle": "Calvin Harris - Summer (Official Video)",
+    "channel": "Calvin Harris",
+    "searchedAt": "2026-12-21"
+  },
+  "twenty one pilots - stressed out": {
+    "year": 2015,
+    "title": "Stressed Out",
+    "artist": "Twenty One Pilots",
+    "videoId": "pXRviuL6vMY",
+    "source": "search",
+    "videoTitle": "twenty one pilots: Stressed Out [OFFICIAL VIDEO]",
+    "channel": "Fueled By Ramen and twenty one pilots",
+    "searchedAt": "2026-12-21"
+  },
+  "maroon 5 - sugar": {
+    "year": 2015,
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "videoId": "09R8_2nJtjg",
+    "source": "search",
+    "videoTitle": "Maroon 5 - Sugar (Official Music Video)",
+    "channel": "Maroon 5",
+    "searchedAt": "2026-12-21"
+  },
+  "the weeknd - the hills": {
+    "year": 2015,
+    "title": "The Hills",
+    "artist": "The Weeknd",
+    "videoId": "yzTuBuRdAyA",
+    "source": "search",
+    "videoTitle": "The Weeknd - The Hills (Official Video)",
+    "channel": "The Weeknd",
+    "searchedAt": "2026-12-21"
+  },
+  "the weeknd - starboy": {
+    "year": 2016,
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "videoId": "34Na4j8AVgA",
+    "source": "search",
+    "videoTitle": "The Weeknd - Starboy ft. Daft Punk (Official Video)",
+    "channel": "The Weeknd",
+    "searchedAt": "2026-12-21"
+  },
+  "the chainsmokers - don't let me down": {
+    "year": 2016,
+    "title": "Don't Let Me Down",
+    "artist": "The Chainsmokers",
+    "videoId": "Io0fBr1XBUA",
+    "source": "search",
+    "videoTitle": "The Chainsmokers - Don't Let Me Down (Official Video) ft. Daya",
+    "channel": "The Chainsmokers",
+    "searchedAt": "2026-12-21"
+  },
+  "james arthur - say you won't let go": {
+    "year": 2016,
+    "title": "Say You Won't Let Go",
+    "artist": "James Arthur",
+    "videoId": "0yW7w8F2TVA",
+    "source": "search",
+    "videoTitle": "James Arthur - Say You Won't Let Go",
+    "channel": "James Arthur",
+    "searchedAt": "2026-12-21"
+  },
+  "clean bandit - rockabye": {
+    "year": 2016,
+    "title": "Rockabye",
+    "artist": "Clean Bandit",
+    "videoId": "papuvlVeZg8",
+    "source": "search",
+    "videoTitle": "Clean Bandit - Rockabye (feat. Sean Paul & Anne-Marie) [Official Video]",
+    "channel": "Clean Bandit",
+    "searchedAt": "2026-12-21"
+  },
+  "shawn mendes - treat you better": {
+    "year": 2016,
+    "title": "Treat You Better",
+    "artist": "Shawn Mendes",
+    "videoId": "lY2yjAdbvdQ",
+    "source": "search",
+    "videoTitle": "Shawn Mendes - Treat You Better",
+    "channel": "Shawn Mendes",
+    "searchedAt": "2026-12-21"
+  },
+  "camila cabello - havana": {
+    "year": 2017,
+    "title": "Havana",
+    "artist": "Camila Cabello",
+    "videoId": "HCjNJDNzw8Y",
+    "source": "search",
+    "videoTitle": "Camila Cabello - Havana (Official Audio) ft. Young Thug",
+    "channel": "Camila Cabello",
+    "searchedAt": "2026-12-21"
+  },
+  "imagine dragons - believer": {
+    "year": 2017,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "videoId": "7wtfhZwyrcc",
+    "source": "search",
+    "videoTitle": "Imagine Dragons - Believer (Official Music Video)",
+    "channel": "ImagineDragons",
+    "searchedAt": "2026-12-21"
+  },
+  "bruno mars - that's what i like": {
+    "year": 2017,
+    "title": "That's What I Like",
+    "artist": "Bruno Mars",
+    "videoId": "PMivT7MJ41M",
+    "source": "search",
+    "videoTitle": "Bruno Mars - That’s What I Like [Official Music Video]",
+    "channel": "Bruno Mars",
+    "searchedAt": "2026-12-21"
+  },
+  "post malone - rockstar": {
+    "year": 2017,
+    "title": "Rockstar",
+    "artist": "Post Malone",
+    "videoId": "UceaB4D0jpo",
+    "source": "search",
+    "videoTitle": "Post Malone - rockstar (Official Music Video) ft. 21 Savage",
+    "channel": "Post Malone",
+    "searchedAt": "2026-12-21"
+  },
+  "imagine dragons - thunder": {
+    "year": 2017,
+    "title": "Thunder",
+    "artist": "Imagine Dragons",
+    "videoId": "fKopy74weus",
+    "source": "search",
+    "videoTitle": "Imagine Dragons - Thunder",
+    "channel": "ImagineDragons",
+    "searchedAt": "2026-12-21"
+  },
+  "post malone & swae lee - sunflower": {
+    "year": 2018,
+    "title": "Sunflower",
+    "artist": "Post Malone & Swae Lee",
+    "videoId": "ApXoWvfEYVU",
+    "source": "search",
+    "videoTitle": "Post Malone, Swae Lee - Sunflower (Spider-Man: Into the Spider-Verse)",
+    "channel": "Post Malone",
+    "searchedAt": "2026-12-21"
+  },
+  "maroon 5 - girls like you": {
+    "year": 2018,
+    "title": "Girls Like You",
+    "artist": "Maroon 5",
+    "videoId": "aJOTlE1K90k",
+    "source": "search",
+    "videoTitle": "Maroon 5 - Girls Like You ft. Cardi B (Official Music Video)",
+    "channel": "Maroon 5",
+    "searchedAt": "2026-12-21"
+  },
+  "lady gaga & bradley cooper - shallow": {
+    "year": 2018,
+    "title": "Shallow",
+    "artist": "Lady Gaga & Bradley Cooper",
+    "videoId": "bo_efYhYU2A",
+    "source": "search",
+    "videoTitle": "Lady Gaga, Bradley Cooper - Shallow (from A Star Is Born) (Official Music Video)",
+    "channel": "Lady Gaga",
+    "searchedAt": "2026-12-21"
+  },
+  "ariana grande - thank u, next": {
+    "year": 2018,
+    "title": "Thank U, Next",
+    "artist": "Ariana Grande",
+    "videoId": "gl1aHhXnN1k",
+    "source": "search",
+    "videoTitle": "Ariana Grande - thank u, next (Official Video)",
+    "channel": "Ariana Grande",
+    "searchedAt": "2026-12-21"
+  },
+  "travis scott - sicko mode": {
+    "year": 2018,
+    "title": "Sicko Mode",
+    "artist": "Travis Scott",
+    "videoId": "6ONRf7h3Mdk",
+    "source": "search",
+    "videoTitle": "Travis Scott - SICKO MODE (Official Video) ft. Drake",
+    "channel": "Travis Scott",
+    "searchedAt": "2026-12-21"
+  },
+  "halsey - without me": {
+    "year": 2018,
+    "title": "Without Me",
+    "artist": "Halsey",
+    "videoId": "aYr4fDuLhXg",
+    "source": "search",
+    "videoTitle": "Halsey - Without Me (Official Audio)",
+    "channel": "Halsey",
+    "searchedAt": "2026-12-21"
+  },
+  "lil nas x featuring billy ray cyrus - old town road": {
+    "year": 2018,
+    "title": "Old Town Road",
+    "artist": "Lil Nas X featuring Billy Ray Cyrus",
+    "videoId": "r7qovpFAGrQ",
+    "source": "search",
+    "videoTitle": "Lil Nas X - Old Town Road (Official Video) ft. Billy Ray Cyrus",
+    "channel": "Lil Nas X",
+    "searchedAt": "2026-12-21"
+  },
+  "marshmello & bastille - happier": {
+    "year": 2018,
+    "title": "Happier",
+    "artist": "Marshmello & Bastille",
+    "videoId": "m7Bc3pLyij0",
+    "source": "search",
+    "videoTitle": "Marshmello ft. Bastille - Happier (Official Music Video)",
+    "channel": "Marshmello",
+    "searchedAt": "2026-12-21"
+  },
+  "ariana grande - 7 rings": {
+    "year": 2019,
+    "title": "7 Rings",
+    "artist": "Ariana Grande",
+    "videoId": "QYh6mYIJG2Y",
+    "source": "search",
+    "videoTitle": "Ariana Grande - 7 rings (Official Video)",
+    "channel": "Ariana Grande",
+    "searchedAt": "2026-12-21"
+  },
+  "maroon 5 - memories": {
+    "year": 2019,
+    "title": "Memories",
+    "artist": "Maroon 5",
+    "videoId": "SlPhMPnQ58k",
+    "source": "search",
+    "videoTitle": "Maroon 5 - Memories (Official Video)",
+    "channel": "Maroon 5",
+    "searchedAt": "2026-12-21"
+  },
+  "post malone - circles": {
+    "year": 2019,
+    "title": "Circles",
+    "artist": "Post Malone",
+    "videoId": "wXhTHyIgQ_U",
+    "source": "search",
+    "videoTitle": "Post Malone - Circles",
+    "channel": "Post Malone",
+    "searchedAt": "2026-12-21"
+  },
+  "sam smith & normani - dancing with a stranger": {
+    "year": 2019,
+    "title": "Dancing with a Stranger",
+    "artist": "Sam Smith & Normani",
+    "videoId": "av5JD1dfj_c",
+    "source": "search",
+    "videoTitle": "Sam Smith, Normani - Dancing With A Stranger (Official Music Video)",
+    "channel": "SAM SMITH",
+    "searchedAt": "2026-12-21"
+  },
+  "roddy ricch - the box": {
+    "year": 2020,
+    "title": "The Box",
+    "artist": "Roddy Ricch",
+    "videoId": "UNZqm3dxd2w",
+    "source": "search",
+    "videoTitle": "Roddy Ricch - The Box [Official Music Video]",
+    "channel": "Roddy Ricch",
+    "searchedAt": "2026-12-21"
+  },
+  "24kgoldn featuring iann dior - mood": {
+    "year": 2020,
+    "title": "Mood",
+    "artist": "24kGoldn featuring Iann Dior",
+    "videoId": "GrAchTdepsU",
+    "source": "search",
+    "videoTitle": "24kGoldn - Mood (Official Video) ft. iann dior",
+    "channel": "24kGoldn",
+    "searchedAt": "2026-12-21"
+  },
+  "future featuring drake - life is good": {
+    "year": 2020,
+    "title": "Life Is Good",
+    "artist": "Future featuring Drake",
+    "videoId": "l0U7SxXHkPY",
+    "source": "search",
+    "videoTitle": "Future - Life Is Good (Official Music Video) ft. Drake",
+    "channel": "Future",
+    "searchedAt": "2026-12-21"
+  },
+  "bad bunny and jhay cortez - dakiti": {
+    "year": 2020,
+    "title": "Dakiti",
+    "artist": "Bad Bunny and Jhay Cortez",
+    "videoId": "TmKh7lAwnBI",
+    "source": "search",
+    "videoTitle": "BAD BUNNY x JHAY CORTEZ - DÁKITI | EL ÚLTIMO TOUR DEL MUNDO (Official Video)",
+    "channel": "Bad Bunny",
+    "searchedAt": "2026-12-21"
+  },
+  "doja cat - say so": {
+    "year": 2020,
+    "title": "Say So",
+    "artist": "Doja Cat",
+    "videoId": "pok8H_KF1FA",
+    "source": "search",
+    "videoTitle": "Doja Cat - Say So (Official Video)",
+    "channel": "Doja Cat",
+    "searchedAt": "2026-12-21"
+  },
+  "ariana grande - positions": {
+    "year": 2020,
+    "title": "Positions",
+    "artist": "Ariana Grande",
+    "videoId": "tcYodQoapMg",
+    "source": "search",
+    "videoTitle": "Ariana Grande - positions (official video)",
+    "channel": "Ariana Grande",
+    "searchedAt": "2026-12-21"
+  },
+  "dua lipa - break my heart": {
+    "year": 2020,
+    "title": "Break My Heart",
+    "artist": "Dua Lipa",
+    "videoId": "Nj2U6rhnucI",
+    "source": "search",
+    "videoTitle": "Dua Lipa - Break My Heart (Official Video)",
+    "channel": "Dua Lipa",
+    "searchedAt": "2026-12-21"
+  },
+  "elton john & dua lipa - cold heart (pnau remix)": {
+    "year": 2021,
+    "title": "Cold Heart (Pnau remix)",
+    "artist": "Elton John & Dua Lipa",
+    "videoId": "qod03PVTLqk",
+    "source": "search",
+    "videoTitle": "Elton John, Dua Lipa - Cold Heart (PNAU Remix) (Official Video)",
+    "channel": "Elton John",
+    "searchedAt": "2026-12-21"
+  },
+  "olivia rodrigo - deja vu": {
+    "year": 2021,
+    "title": "Deja Vu",
+    "artist": "Olivia Rodrigo",
+    "videoId": "cii6ruuycQA",
+    "source": "search",
+    "videoTitle": "Olivia Rodrigo - deja vu (Official Video)",
+    "channel": "Olivia Rodrigo",
+    "searchedAt": "2026-12-21"
+  },
+  "justin bieber featuring daniel caesar & givēon - peaches": {
+    "year": 2021,
+    "title": "Peaches",
+    "artist": "Justin Bieber featuring Daniel Caesar & Givēon",
+    "videoId": "tQ0yjYUFKAE",
+    "source": "search",
+    "videoTitle": "Justin Bieber - Peaches ft. Daniel Caesar, Giveon",
+    "channel": "Justin Bieber",
+    "searchedAt": "2026-12-21"
+  },
+  "doja cat featuring sza - kiss me more": {
+    "year": 2021,
+    "title": "Kiss Me More",
+    "artist": "Doja Cat featuring SZA",
+    "videoId": "0EVVKs6DQLo",
+    "source": "search",
+    "videoTitle": "Doja Cat - Kiss Me More (Official Video) ft. SZA",
+    "channel": "Doja Cat",
+    "searchedAt": "2026-12-21"
+  },
+  "bad bunny - tití me preguntó": {
+    "year": 2022,
+    "title": "Tití Me Preguntó",
+    "artist": "Bad Bunny",
+    "videoId": "Cr8K88UcO0s",
+    "source": "search",
+    "videoTitle": "Bad Bunny - Tití Me Preguntó (Official Video) | Un Verano Sin Ti",
+    "channel": "Bad Bunny",
+    "searchedAt": "2026-12-21"
+  },
+  "david guetta & bebe rexha - i'm good (blue)": {
+    "year": 2022,
+    "title": "I'm Good (Blue)",
+    "artist": "David Guetta & Bebe Rexha",
+    "videoId": "90RLzVUuXe4",
+    "source": "search",
+    "videoTitle": "David Guetta & Bebe Rexha - I'm Good (Blue) [Official Music Video]",
+    "channel": "David Guetta",
+    "searchedAt": "2026-12-21"
+  },
+  "sam smith & kim petras - unholy": {
+    "year": 2022,
+    "title": "Unholy",
+    "artist": "Sam Smith & Kim Petras",
+    "videoId": "Uq9gPaIzbe8",
+    "source": "search",
+    "videoTitle": "Sam Smith, Kim Petras - Unholy (Official Music Video)",
+    "channel": "SAM SMITH",
+    "searchedAt": "2026-12-21"
+  },
+  "chris brown - under the influence": {
+    "year": 2022,
+    "title": "Under the Influence",
+    "artist": "Chris Brown",
+    "videoId": "pfxyk1glEq4",
+    "source": "search",
+    "videoTitle": "Chris Brown - Under The Influence (Official Video)",
+    "channel": "Chris Brown",
+    "searchedAt": "2026-12-21"
+  },
+  "bad bunny and chencho corleone - me porto bonito": {
+    "year": 2022,
+    "title": "Me Porto Bonito",
+    "artist": "Bad Bunny and Chencho Corleone",
+    "videoId": "saGYMhApaH8",
+    "source": "search",
+    "videoTitle": "Bad Bunny (ft. Chencho Corleone) - Me Porto Bonito (Official Video) | Un Verano Sin Ti",
+    "channel": "Bad Bunny",
+    "searchedAt": "2026-12-21"
+  },
+  "onerepublic - i ain't worried": {
+    "year": 2022,
+    "title": "I Ain't Worried",
+    "artist": "OneRepublic",
+    "videoId": "mNEUkkoUoIA",
+    "source": "search",
+    "videoTitle": "OneRepublic - I Ain’t Worried (From “Top Gun: Maverick”) [Official Music Video]",
+    "channel": "OneRepublic",
+    "searchedAt": "2026-12-21"
+  },
+  "jack harlow - first class": {
+    "year": 2022,
+    "title": "First Class",
+    "artist": "Jack Harlow",
+    "videoId": "yQBImEeXNZ4",
+    "source": "search",
+    "videoTitle": "Jack Harlow - First Class [Official Music Video]",
+    "channel": "Jack Harlow",
+    "searchedAt": "2026-12-21"
+  },
+  "tate mcrae - greedy": {
+    "year": 2023,
+    "title": "Greedy",
+    "artist": "Tate McRae",
+    "videoId": "To4SWGZkEPk",
+    "source": "search",
+    "videoTitle": "Tate McRae - greedy (Official Video)",
+    "channel": "Tate McRae",
+    "searchedAt": "2026-12-21"
+  },
+  "taylor swift - cruel summer": {
+    "year": 2023,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "videoId": "ic8j13piAhQ",
+    "source": "search",
+    "videoTitle": "Taylor Swift - Cruel Summer (Official Audio)",
+    "channel": "Taylor Swift",
+    "searchedAt": "2026-12-21"
+  },
+  "doja cat - paint the town red": {
+    "year": 2023,
+    "title": "Paint the Town Red",
+    "artist": "Doja Cat",
+    "videoId": "m4_9TFeMfJE",
+    "source": "search",
+    "videoTitle": "Doja Cat - Paint The Town Red (Official Video)",
+    "channel": "Doja Cat",
+    "searchedAt": "2026-12-21"
+  },
+  "jack harlow - lovin on me": {
+    "year": 2023,
+    "title": "Lovin on Me",
+    "artist": "Jack Harlow",
+    "videoId": "Iq8h3GEe22o",
+    "source": "search",
+    "videoTitle": "Jack Harlow - Lovin On Me [Official Music Video]",
+    "channel": "Jack Harlow",
+    "searchedAt": "2026-12-21"
+  },
+  "sza - snooze": {
+    "year": 2023,
+    "title": "Snooze",
+    "artist": "SZA",
+    "videoId": "LDY_XyxBu8A",
+    "source": "search",
+    "videoTitle": "SZA - Snooze (Official Video)",
+    "channel": "SZA",
+    "searchedAt": "2026-12-21"
+  },
+  "tyla - water": {
+    "year": 2023,
+    "title": "Water",
+    "artist": "Tyla",
+    "videoId": "XoiOOiuH8iI",
+    "source": "search",
+    "videoTitle": "Tyla - Water (Official Music Video)",
+    "channel": "Tyla",
+    "searchedAt": "2026-12-21"
+  },
+  "dua lipa - houdini": {
+    "year": 2023,
+    "title": "Houdini",
+    "artist": "Dua Lipa",
+    "videoId": "suAR1PYFNYA",
+    "source": "search",
+    "videoTitle": "Dua Lipa - Houdini (Official Music Video)",
+    "channel": "Dua Lipa",
+    "searchedAt": "2026-12-21"
+  },
+  "kendrick lamar - not like us": {
+    "year": 2024,
+    "title": "Not Like Us",
+    "artist": "Kendrick Lamar",
+    "videoId": "H58vbez_m4E",
+    "source": "search",
+    "videoTitle": "Kendrick Lamar - Not Like Us",
+    "channel": "Kendrick Lamar",
+    "searchedAt": "2026-12-21"
+  },
+  "post malone featuring morgan wallen - i had some help": {
+    "year": 2024,
+    "title": "I Had Some Help",
+    "artist": "Post Malone featuring Morgan Wallen",
+    "videoId": "4QIZE708gJ4",
+    "source": "search",
+    "videoTitle": "Post Malone - I Had Some Help (feat. Morgan Wallen) (Official Video)",
+    "channel": "Post Malone",
+    "searchedAt": "2026-12-21"
+  },
+  "taylor swift - the fate of ophelia": {
+    "year": 2025,
+    "title": "The Fate of Ophelia",
+    "artist": "Taylor Swift",
+    "videoId": "ko70cExuzZM",
+    "source": "search",
+    "videoTitle": "Taylor Swift - The Fate of Ophelia (Official Music Video)",
+    "channel": "Taylor Swift",
+    "searchedAt": "2026-12-21"
+  },
+  "raye - where is my husband!": {
+    "year": 2025,
+    "title": "Where Is My Husband!",
+    "artist": "Raye",
+    "videoId": "rK5TyISxZ_M",
+    "source": "search",
+    "videoTitle": "RAYE - WHERE IS MY HUSBAND! (Official Music Video)",
+    "channel": "RAYE",
+    "searchedAt": "2026-12-21"
+  },
+  "olivia dean - so easy (to fall in love)": {
+    "year": 2025,
+    "title": "So Easy (To Fall in Love)",
+    "artist": "Olivia Dean",
+    "videoId": "3sur4BmjQt8",
+    "source": "search",
+    "videoTitle": "Olivia Dean - So Easy (To Fall In Love)",
+    "channel": "Olivia Dean",
+    "searchedAt": "2026-12-21"
+  },
+  "sabrina carpenter - manchild": {
+    "year": 2025,
+    "title": "Manchild",
+    "artist": "Sabrina Carpenter",
+    "videoId": "aSugSGCC12I",
+    "source": "search",
+    "videoTitle": "Sabrina Carpenter - Manchild (Official Video)",
+    "channel": "Sabrina Carpenter",
+    "searchedAt": "2026-12-21"
+  },
+  "bad bunny - dtmf": {
+    "year": 2025,
+    "title": "DTMF",
+    "artist": "Bad Bunny",
+    "videoId": "v_Tgq5OUrmE",
+    "source": "search",
+    "videoTitle": "Bad bunny  dtmf  video official",
+    "channel": "Bad Bunny jr",
+    "searchedAt": "2026-12-21"
+  },
+  "kehlani - folded": {
+    "year": 2025,
+    "title": "Folded",
+    "artist": "Kehlani",
+    "videoId": "KFMYx1TibeQ",
+    "source": "search",
+    "videoTitle": "Kehlani - Folded [Official Music Video]",
+    "channel": "Kehlani",
+    "searchedAt": "2026-12-21"
+  },
+  "sam fender & olivia dean - rein me in": {
+    "year": 2025,
+    "title": "Rein Me In",
+    "artist": "Sam Fender & Olivia Dean",
+    "videoId": "3triLkS0nq4",
+    "source": "search",
+    "videoTitle": "Sam Fender, Olivia Dean - Rein Me In (Official Video)",
+    "channel": "Sam Fender",
+    "searchedAt": "2026-12-21"
+  },
+  "sienna spiro - die on this hill": {
+    "year": 2025,
+    "title": "Die on This Hill",
+    "artist": "Sienna Spiro",
+    "videoId": "5RNy_1odv20",
+    "source": "search",
+    "videoTitle": "SIENNA SPIRO - Die On This Hill (Official Music Video)",
+    "channel": "Lyrical Lemonade and SIENNA SPIRO",
+    "searchedAt": "2026-12-21"
+  },
+  "the rolling stones - brown sugar / bitch / let it rock": {
+    "year": 1971,
+    "title": "Brown Sugar / Bitch / Let It Rock",
+    "artist": "The Rolling Stones",
+    "videoId": "Bar7SzNLnY0",
+    "source": "search",
+    "videoTitle": "Brown Sugar (Remastered 2009)",
+    "channel": "The Rolling Stones",
+    "searchedAt": "2026-12-21"
+  },
+  "the love unlimited orchestra - love's theme": {
+    "year": 1973,
+    "title": "Love's Theme",
+    "artist": "The Love Unlimited Orchestra",
+    "videoId": "-Onp0-5_rdI",
+    "source": "search",
+    "videoTitle": "Love's Theme",
+    "channel": "The Love Unlimited Orchestra - Topic",
+    "searchedAt": "2026-12-21"
+  },
+  "minnie riperton - lovin' you": {
+    "year": 1974,
+    "title": "Lovin' You",
+    "artist": "Minnie Riperton",
+    "videoId": "9I3UTG1dSTc",
+    "source": "search",
+    "videoTitle": "Minnie Riperton - Lovin' You (Official Video)",
+    "channel": "Minnie Riperton",
+    "searchedAt": "2026-12-21"
+  },
+  "stevie wonder - sir duke": {
+    "year": 1977,
+    "title": "Sir Duke",
+    "artist": "Stevie Wonder",
+    "videoId": "ETFvmkIA6S4",
+    "source": "search",
+    "videoTitle": "Sir Duke",
+    "channel": "Stevie Wonder",
+    "searchedAt": "2026-12-21"
+  },
+  "m.c. sar & real mccoy - another night": {
+    "year": 1993,
+    "title": "Another Night",
+    "artist": "M.C. Sar & Real McCoy",
+    "videoId": "Pav2f4b-1ZE",
+    "source": "search",
+    "videoTitle": "Real McCoy - Another Night (Videoclip)",
+    "channel": "Real McCoy",
+    "searchedAt": "2026-12-21"
+  },
+  "gwen stefani featuring akon - the sweet escape": {
+    "year": 2006,
+    "title": "The Sweet Escape",
+    "artist": "Gwen Stefani featuring Akon",
+    "videoId": "O0lf_fE3HwA",
+    "source": "search",
+    "videoTitle": "Gwen Stefani - The Sweet Escape ft. Akon",
+    "channel": "Gwen Stefani",
+    "searchedAt": "2026-12-21"
   }
 }

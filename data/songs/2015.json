@@ -1,0 +1,276 @@
+{
+  "year": 2015,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2015-01",
+      "rank": 1,
+      "title": "Hello",
+      "artist": "Adele",
+      "score": 75,
+      "parts": {
+        "charts": 86,
+        "youtube": 71,
+        "deezer": 64
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2015-11-05"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 3293812554,
+      "deezerRank": 896464
+    },
+    {
+      "id": "2015-02",
+      "rank": 2,
+      "title": "See You Again",
+      "artist": "Wiz Khalifa",
+      "score": 75,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 36
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2015-04-25"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 7185858102,
+      "deezerRank": 862019
+    },
+    {
+      "id": "2015-03",
+      "rank": 3,
+      "title": "What Do You Mean?",
+      "artist": "Justin Bieber",
+      "score": 65,
+      "parts": {
+        "charts": 93,
+        "youtube": 50,
+        "deezer": 43
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2015-09-10"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 2334211418,
+      "deezerRank": 863610
+    },
+    {
+      "id": "2015-04",
+      "rank": 4,
+      "title": "Stressed Out",
+      "artist": "Twenty One Pilots",
+      "score": 65,
+      "parts": {
+        "charts": 36,
+        "youtube": 79,
+        "deezer": 93
+      },
+      "released": 2015,
+      "chartYear": 2016,
+      "uk": null,
+      "us": {
+        "pos": 5,
+        "years": [
+          2016
+        ]
+      },
+      "youtubeViews": 3304664729,
+      "deezerRank": 945468
+    },
+    {
+      "id": "2015-05",
+      "rank": 5,
+      "title": "Love Yourself",
+      "artist": "Justin Bieber",
+      "score": 64,
+      "parts": {
+        "charts": 100,
+        "youtube": 29,
+        "deezer": 57
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2015-11-26"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2016
+        ]
+      },
+      "youtubeViews": 1842413338,
+      "deezerRank": 888127
+    },
+    {
+      "id": "2015-06",
+      "rank": 6,
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake",
+      "score": 59,
+      "parts": {
+        "charts": 29,
+        "youtube": 86,
+        "deezer": 71
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 12,
+        "firstDate": "2015-06-27"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 4003900544,
+      "deezerRank": 907141
+    },
+    {
+      "id": "2015-07",
+      "rank": 7,
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "score": 58,
+      "parts": {
+        "charts": 64,
+        "youtube": 93,
+        "deezer": 0
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 11,
+        "firstDate": "2015-02-28"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 4464336455,
+      "deezerRank": 820349
+    },
+    {
+      "id": "2015-08",
+      "rank": 8,
+      "title": "Love Me like You Do",
+      "artist": "Ellie Goulding",
+      "score": 48,
+      "parts": {
+        "charts": 50,
+        "youtube": 64,
+        "deezer": 21
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2015-02-14"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 2424003656,
+      "deezerRank": 854364
+    },
+    {
+      "id": "2015-09",
+      "rank": 9,
+      "title": "The Hills",
+      "artist": "The Weeknd",
+      "score": 43,
+      "parts": {
+        "charts": 7,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 7,
+        "firstDate": "2015-10-22"
+      },
+      "us": {
+        "pos": 32,
+        "years": [
+          2016
+        ]
+      },
+      "youtubeViews": 2346115297,
+      "deezerRank": 925884
+    },
+    {
+      "id": "2015-10",
+      "rank": 10,
+      "title": "Cheap Thrills",
+      "artist": "Sia",
+      "score": 42,
+      "parts": {
+        "charts": 57,
+        "youtube": 36,
+        "deezer": 29
+      },
+      "released": 2015,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 16,
+        "firstDate": "2016-04-14"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2016
+        ]
+      },
+      "youtubeViews": 1993694417,
+      "deezerRank": 859579
+    }
+  ]
+}

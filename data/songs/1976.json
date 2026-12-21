@@ -1,0 +1,271 @@
+{
+  "year": 1976,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1976-01",
+      "rank": 1,
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "score": 97,
+      "parts": {
+        "charts": 93,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1976-09-04"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 1174694376,
+      "deezerRank": 908295
+    },
+    {
+      "id": "1976-02",
+      "rank": 2,
+      "title": "Don't Go Breaking My Heart",
+      "artist": "Elton John & Kiki Dee",
+      "score": 91,
+      "parts": {
+        "charts": 100,
+        "youtube": 79,
+        "deezer": 93
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1976-07-24"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1976
+        ]
+      },
+      "youtubeViews": 146349557,
+      "deezerRank": 847148
+    },
+    {
+      "id": "1976-03",
+      "rank": 3,
+      "title": "Kiss and Say Goodbye",
+      "artist": "The Manhattans",
+      "score": 66,
+      "parts": {
+        "charts": 71,
+        "youtube": 93,
+        "deezer": 21
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 5,
+        "firstDate": "1976-07-31"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1976
+        ]
+      },
+      "youtubeViews": 377950713,
+      "deezerRank": 583038
+    },
+    {
+      "id": "1976-04",
+      "rank": 4,
+      "title": "Fernando",
+      "artist": "ABBA",
+      "score": 58,
+      "parts": {
+        "charts": 21,
+        "youtube": 86,
+        "deezer": 79
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1976-04-10"
+      },
+      "us": null,
+      "youtubeViews": 203859542,
+      "deezerRank": 760540
+    },
+    {
+      "id": "1976-05",
+      "rank": 5,
+      "title": "Play That Funky Music",
+      "artist": "Wild Cherry",
+      "score": 56,
+      "parts": {
+        "charts": 64,
+        "youtube": 57,
+        "deezer": 43
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 4,
+        "firstDate": "1976-11-06"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1976
+        ]
+      },
+      "youtubeViews": 27979936,
+      "deezerRank": 640439
+    },
+    {
+      "id": "1976-06",
+      "rank": 6,
+      "title": "If You Leave Me Now",
+      "artist": "Chicago",
+      "score": 55,
+      "parts": {
+        "charts": 29,
+        "youtube": 64,
+        "deezer": 86
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1976-10-23"
+      },
+      "us": {
+        "pos": 48,
+        "years": [
+          1976
+        ]
+      },
+      "youtubeViews": 28788831,
+      "deezerRank": 778268
+    },
+    {
+      "id": "1976-07",
+      "rank": 7,
+      "title": "Tonight's the Night (Gonna Be Alright)",
+      "artist": "Rod Stewart",
+      "score": 51,
+      "parts": {
+        "charts": 79,
+        "youtube": 50,
+        "deezer": 7
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 4,
+        "firstDate": "1976-06-26"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 23240292,
+      "deezerRank": 482367
+    },
+    {
+      "id": "1976-08",
+      "rank": 8,
+      "title": "Evergreen (Love Theme from A Star Is Born)",
+      "artist": "Barbra Streisand",
+      "score": 50,
+      "parts": {
+        "charts": 86,
+        "youtube": 36,
+        "deezer": 14
+      },
+      "released": 1976,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1977-05-28"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 18777272,
+      "deezerRank": 490442
+    },
+    {
+      "id": "1976-09",
+      "rank": 9,
+      "title": "You Should Be Dancing",
+      "artist": "Bee Gees",
+      "score": 49,
+      "parts": {
+        "charts": 14,
+        "youtube": 71,
+        "deezer": 71
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 4,
+        "firstDate": "1976-09-11"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          1976
+        ]
+      },
+      "youtubeViews": 90225667,
+      "deezerRank": 743320
+    },
+    {
+      "id": "1976-10",
+      "rank": 10,
+      "title": "You Make Me Feel Like Dancing",
+      "artist": "Leo Sayer",
+      "score": 38,
+      "parts": {
+        "charts": 50,
+        "youtube": 14,
+        "deezer": 50
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1976-11-13"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 11263696,
+      "deezerRank": 644065
+    }
+  ]
+}

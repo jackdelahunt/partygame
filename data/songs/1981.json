@@ -1,0 +1,272 @@
+{
+  "year": 1981,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1981-01",
+      "rank": 1,
+      "title": "Bette Davis Eyes",
+      "artist": "Kim Carnes",
+      "score": 81,
+      "parts": {
+        "charts": 64,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 10,
+        "weeksInTop10": 2,
+        "firstDate": "1981-05-23"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 380881288,
+      "deezerRank": 897454
+    },
+    {
+      "id": "1981-02",
+      "rank": 2,
+      "title": "Tainted Love",
+      "artist": "Soft Cell",
+      "score": 80,
+      "parts": {
+        "charts": 93,
+        "youtube": 50,
+        "deezer": 100
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1981-09-05"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 71416628,
+      "deezerRank": 931433
+    },
+    {
+      "id": "1981-03",
+      "rank": 3,
+      "title": "Don't You Want Me",
+      "artist": "The Human League",
+      "score": 77,
+      "parts": {
+        "charts": 100,
+        "youtube": 86,
+        "deezer": 29
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1981-12-12"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 266072342,
+      "deezerRank": 627363
+    },
+    {
+      "id": "1981-04",
+      "rank": 4,
+      "title": "Woman",
+      "artist": "John Lennon",
+      "score": 68,
+      "parts": {
+        "charts": 57,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1981-01-24"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 169765905,
+      "deezerRank": 714709
+    },
+    {
+      "id": "1981-05",
+      "rank": 5,
+      "title": "Let's Groove",
+      "artist": "Earth, Wind & Fire",
+      "score": 56,
+      "parts": {
+        "charts": 0,
+        "youtube": 100,
+        "deezer": 86
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1981-11-28"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 396017655,
+      "deezerRank": 848455
+    },
+    {
+      "id": "1981-06",
+      "rank": 6,
+      "title": "Physical",
+      "artist": "Olivia Newton-John",
+      "score": 52,
+      "parts": {
+        "charts": 71,
+        "youtube": 36,
+        "deezer": 43
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1981-11-21"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 46547539,
+      "deezerRank": 660698
+    },
+    {
+      "id": "1981-07",
+      "rank": 7,
+      "title": "Centerfold",
+      "artist": "The J. Geils Band",
+      "score": 50,
+      "parts": {
+        "charts": 86,
+        "youtube": 29,
+        "deezer": 21
+      },
+      "released": 1981,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1982-02-27"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 43106351,
+      "deezerRank": 571979
+    },
+    {
+      "id": "1981-08",
+      "rank": 8,
+      "title": "Waiting for a Girl Like You",
+      "artist": "Foreigner",
+      "score": 47,
+      "parts": {
+        "charts": 14,
+        "youtube": 71,
+        "deezer": 64
+      },
+      "released": 1981,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 1,
+        "firstDate": "1982-01-23"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 137604945,
+      "deezerRank": 702137
+    },
+    {
+      "id": "1981-09",
+      "rank": 9,
+      "title": "Endless Love",
+      "artist": "Diana Ross & Lionel Richie",
+      "score": 46,
+      "parts": {
+        "charts": 79,
+        "youtube": 7,
+        "deezer": 50
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 3,
+        "firstDate": "1981-09-26"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 23284667,
+      "deezerRank": 673412
+    },
+    {
+      "id": "1981-10",
+      "rank": 10,
+      "title": "I Can't Go for That (No Can Do)",
+      "artist": "Daryl Hall & John Oates",
+      "score": 45,
+      "parts": {
+        "charts": 21,
+        "youtube": 64,
+        "deezer": 57
+      },
+      "released": 1981,
+      "chartYear": 1982,
+      "uk": null,
+      "us": {
+        "pos": 15,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 127601537,
+      "deezerRank": 687352
+    }
+  ]
+}

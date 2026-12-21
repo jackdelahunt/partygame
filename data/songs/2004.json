@@ -1,0 +1,268 @@
+{
+  "year": 2004,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2004-01",
+      "rank": 1,
+      "title": "Yeah!",
+      "artist": "Usher featuring Lil Jon & Ludacris",
+      "score": 94,
+      "parts": {
+        "charts": 100,
+        "youtube": 93,
+        "deezer": 86
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2004-03-27"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 1317424845,
+      "deezerRank": 910078
+    },
+    {
+      "id": "2004-02",
+      "rank": 2,
+      "title": "Let Me Love You",
+      "artist": "Mario",
+      "score": 73,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 57
+      },
+      "released": 2004,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "2005-04-02"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2005
+        ]
+      },
+      "youtubeViews": 777484758,
+      "deezerRank": 836976
+    },
+    {
+      "id": "2004-03",
+      "rank": 3,
+      "title": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "score": 70,
+      "parts": {
+        "charts": 43,
+        "youtube": 86,
+        "deezer": 93
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 6,
+        "firstDate": "2004-12-11"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2005
+        ]
+      },
+      "youtubeViews": 978944528,
+      "deezerRank": 913266
+    },
+    {
+      "id": "2004-04",
+      "rank": 4,
+      "title": "The Reason",
+      "artist": "Hoobastank",
+      "score": 66,
+      "parts": {
+        "charts": 14,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": null,
+      "us": {
+        "pos": 6,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 1336206537,
+      "deezerRank": 917440
+    },
+    {
+      "id": "2004-05",
+      "rank": 5,
+      "title": "This Love",
+      "artist": "Maroon 5",
+      "score": 64,
+      "parts": {
+        "charts": 64,
+        "youtube": 64,
+        "deezer": 64
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "2004-05-01"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 425952070,
+      "deezerRank": 839133
+    },
+    {
+      "id": "2004-06",
+      "rank": 6,
+      "title": "Burn",
+      "artist": "Usher",
+      "score": 64,
+      "parts": {
+        "charts": 93,
+        "youtube": 71,
+        "deezer": 7
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2004-07-10"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 427924607,
+      "deezerRank": 655172
+    },
+    {
+      "id": "2004-07",
+      "rank": 7,
+      "title": "If I Ain't Got You",
+      "artist": "Alicia Keys",
+      "score": 48,
+      "parts": {
+        "charts": 21,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 413034296,
+      "deezerRank": 907742
+    },
+    {
+      "id": "2004-08",
+      "rank": 8,
+      "title": "1, 2 Step",
+      "artist": "Ciara featuring Missy Elliott",
+      "score": 46,
+      "parts": {
+        "charts": 57,
+        "youtube": 50,
+        "deezer": 21
+      },
+      "released": 2004,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2005-04-23"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2005
+        ]
+      },
+      "youtubeViews": 373923187,
+      "deezerRank": 731472
+    },
+    {
+      "id": "2004-09",
+      "rank": 9,
+      "title": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "score": 42,
+      "parts": {
+        "charts": 36,
+        "youtube": 29,
+        "deezer": 71
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "2004-12-11"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2006
+        ]
+      },
+      "youtubeViews": 199067566,
+      "deezerRank": 879086
+    },
+    {
+      "id": "2004-10",
+      "rank": 10,
+      "title": "Since U Been Gone",
+      "artist": "Kelly Clarkson",
+      "score": 41,
+      "parts": {
+        "charts": 71,
+        "youtube": 14,
+        "deezer": 29
+      },
+      "released": 2004,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 7,
+        "firstDate": "2005-07-16"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2005
+        ]
+      },
+      "youtubeViews": 142478768,
+      "deezerRank": 761951
+    }
+  ]
+}

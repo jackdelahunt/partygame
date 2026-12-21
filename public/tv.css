@@ -143,7 +143,7 @@ body[data-phase='reveal'] #stage { position: relative; z-index: 1; }
 .results { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 .result {
   display: grid;
-  grid-template-columns: 2em 1fr auto;
+  grid-template-columns: 2em 1fr 2.5em auto;
   align-items: center;
   gap: 16px;
   min-height: 2.6em;
@@ -151,7 +151,9 @@ body[data-phase='reveal'] #stage { position: relative; z-index: 1; }
   border-radius: var(--radius-sm);
 }
 .result.favourite .t { color: var(--accent); }
-.result.number-one { grid-template-columns: 2em 1fr auto; padding: 16px; background: var(--surface-2); box-shadow: inset 4px 0 0 var(--accent); font-size: 1.35em; }
+.result .score { color: var(--text-3); font-size: 0.85em; text-align: right; }
+.result.number-one .score { color: var(--accent); }
+.result.number-one { grid-template-columns: 2em 1fr 2.5em auto; padding: 16px; background: var(--surface-2); box-shadow: inset 4px 0 0 var(--accent); font-size: 1.35em; }
 .result.number-one .rank { color: var(--accent); font-weight: 500; }
 .result.number-one .guessed { grid-column: 2 / -1; display: flex; align-items: center; gap: 6px; font-size: 0.65em; color: var(--text-2); }
 .result.number-one.enter { animation: land 900ms var(--ease) both; animation-delay: var(--d); }

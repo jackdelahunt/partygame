@@ -1,0 +1,275 @@
+{
+  "year": 2025,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2025-01",
+      "rank": 1,
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "score": 91,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2025-10-16"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 616606909,
+      "deezerRank": 999852
+    },
+    {
+      "id": "2025-02",
+      "rank": 2,
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "score": 89,
+      "parts": {
+        "charts": 93,
+        "youtube": 93,
+        "deezer": 79
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 26,
+        "firstDate": "2025-03-27"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "youtubeViews": 528184951,
+      "deezerRank": 990241
+    },
+    {
+      "id": "2025-03",
+      "rank": 3,
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "score": 84,
+      "parts": {
+        "charts": 100,
+        "youtube": 64,
+        "deezer": 86
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 39,
+        "firstDate": "2025-08-28"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 141986980,
+      "deezerRank": 991622
+    },
+    {
+      "id": "2025-04",
+      "rank": 4,
+      "title": "Where Is My Husband!",
+      "artist": "Raye",
+      "score": 71,
+      "parts": {
+        "charts": 57,
+        "youtube": 71,
+        "deezer": 93
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 19,
+        "firstDate": "2025-10-02"
+      },
+      "us": {
+        "pos": 26,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 188505656,
+      "deezerRank": 991846
+    },
+    {
+      "id": "2025-05",
+      "rank": 5,
+      "title": "So Easy (To Fall in Love)",
+      "artist": "Olivia Dean",
+      "score": 63,
+      "parts": {
+        "charts": 71,
+        "youtube": 57,
+        "deezer": 57
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 23,
+        "firstDate": "2025-10-09"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 129116109,
+      "deezerRank": 959362
+    },
+    {
+      "id": "2025-06",
+      "rank": 6,
+      "title": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "score": 51,
+      "parts": {
+        "charts": 36,
+        "youtube": 86,
+        "deezer": 29
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2025-06-19"
+      },
+      "us": {
+        "pos": 38,
+        "years": [
+          2025
+        ]
+      },
+      "youtubeViews": 261711378,
+      "deezerRank": 879384
+    },
+    {
+      "id": "2025-07",
+      "rank": 7,
+      "title": "DTMF",
+      "artist": "Bad Bunny",
+      "score": 45,
+      "parts": {
+        "charts": 0,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 3,
+        "firstDate": "2026-02-19"
+      },
+      "us": {
+        "pos": 51,
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "youtubeViews": 252185162,
+      "deezerRank": 981279
+    },
+    {
+      "id": "2025-08",
+      "rank": 8,
+      "title": "Folded",
+      "artist": "Kehlani",
+      "score": 43,
+      "parts": {
+        "charts": 64,
+        "youtube": 50,
+        "deezer": 0
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": null,
+      "us": {
+        "pos": 10,
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "youtubeViews": 126585966,
+      "deezerRank": 799709
+    },
+    {
+      "id": "2025-09",
+      "rank": 9,
+      "title": "Rein Me In",
+      "artist": "Sam Fender & Olivia Dean",
+      "score": 42,
+      "parts": {
+        "charts": 86,
+        "youtube": 7,
+        "deezer": 21
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 55,
+        "firstDate": "2025-07-03"
+      },
+      "us": {
+        "pos": 77,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 32667601,
+      "deezerRank": 868046
+    },
+    {
+      "id": "2025-10",
+      "rank": 10,
+      "title": "Die on This Hill",
+      "artist": "Sienna Spiro",
+      "score": 41,
+      "parts": {
+        "charts": 43,
+        "youtube": 21,
+        "deezer": 64
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 9,
+        "weeksInTop10": 5,
+        "firstDate": "2025-11-27"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          2026
+        ]
+      },
+      "youtubeViews": 41613543,
+      "deezerRank": 959880
+    }
+  ]
+}

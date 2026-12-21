@@ -1,0 +1,270 @@
+{
+  "year": 1996,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1996-01",
+      "rank": 1,
+      "title": "Wannabe",
+      "artist": "Spice Girls",
+      "score": 95,
+      "parts": {
+        "charts": 100,
+        "youtube": 86,
+        "deezer": 100
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1996-07-27"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1997
+        ]
+      },
+      "youtubeViews": 735907445,
+      "deezerRank": 952990
+    },
+    {
+      "id": "1996-02",
+      "rank": 2,
+      "title": "Un-Break My Heart",
+      "artist": "Toni Braxton",
+      "score": 80,
+      "parts": {
+        "charts": 86,
+        "youtube": 100,
+        "deezer": 43
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 12,
+        "firstDate": "1996-11-02"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1996,
+          1997
+        ]
+      },
+      "youtubeViews": 909464571,
+      "deezerRank": 764848
+    },
+    {
+      "id": "1996-03",
+      "rank": 3,
+      "title": "Return of the Mack",
+      "artist": "Mark Morrison",
+      "score": 66,
+      "parts": {
+        "charts": 79,
+        "youtube": 64,
+        "deezer": 50
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1996-04-20"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          1997
+        ]
+      },
+      "youtubeViews": 345705725,
+      "deezerRank": 764983
+    },
+    {
+      "id": "1996-04",
+      "rank": 4,
+      "title": "Killing Me Softly",
+      "artist": "Fugees",
+      "score": 61,
+      "parts": {
+        "charts": 14,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1996-06-08"
+      },
+      "us": null,
+      "youtubeViews": 879329195,
+      "deezerRank": 933513
+    },
+    {
+      "id": "1996-05",
+      "rank": 5,
+      "title": "Always Be My Baby",
+      "artist": "Mariah Carey",
+      "score": 56,
+      "parts": {
+        "charts": 57,
+        "youtube": 79,
+        "deezer": 21
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 3,
+        "firstDate": "1996-06-22"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 480095116,
+      "deezerRank": 664275
+    },
+    {
+      "id": "1996-06",
+      "rank": 6,
+      "title": "Ironic",
+      "artist": "Alanis Morissette",
+      "score": 48,
+      "parts": {
+        "charts": 21,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": null,
+      "us": {
+        "pos": 13,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 320984757,
+      "deezerRank": 814470
+    },
+    {
+      "id": "1996-07",
+      "rank": 7,
+      "title": "Because You Loved Me",
+      "artist": "Celine Dion",
+      "score": 45,
+      "parts": {
+        "charts": 71,
+        "youtube": 7,
+        "deezer": 57
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 8,
+        "firstDate": "1996-06-22"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 44965347,
+      "deezerRank": 789920
+    },
+    {
+      "id": "1996-08",
+      "rank": 8,
+      "title": "Don't Let Go (Love)",
+      "artist": "En Vogue",
+      "score": 44,
+      "parts": {
+        "charts": 64,
+        "youtube": 43,
+        "deezer": 14
+      },
+      "released": 1996,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 8,
+        "firstDate": "1997-01-11"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1997
+        ]
+      },
+      "youtubeViews": 106831345,
+      "deezerRank": 652161
+    },
+    {
+      "id": "1996-09",
+      "rank": 9,
+      "title": "No Diggity",
+      "artist": "Blackstreet featuring Dr. Dre",
+      "score": 44,
+      "parts": {
+        "charts": 7,
+        "youtube": 71,
+        "deezer": 64
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 9,
+        "weeksInTop10": 1,
+        "firstDate": "1996-10-19"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          1996,
+          1997
+        ]
+      },
+      "youtubeViews": 463881571,
+      "deezerRank": 800717
+    },
+    {
+      "id": "1996-10",
+      "rank": 10,
+      "title": "Quit Playing Games (with My Heart)",
+      "artist": "Backstreet Boys",
+      "score": 42,
+      "parts": {
+        "charts": 43,
+        "youtube": 50,
+        "deezer": 29
+      },
+      "released": 1996,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 2,
+        "firstDate": "1997-01-18"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1997,
+          1998
+        ]
+      },
+      "youtubeViews": 308090329,
+      "deezerRank": 683258
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "year": 2010,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2010-01",
+      "rank": 1,
+      "title": "Rolling in the Deep",
+      "artist": "Adele",
+      "score": 96,
+      "parts": {
+        "charts": 100,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 2010,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2011-01-29"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2011,
+          2012
+        ]
+      },
+      "youtubeViews": 2977880878,
+      "deezerRank": 940194
+    },
+    {
+      "id": "2010-02",
+      "rank": 2,
+      "title": "Love the Way You Lie",
+      "artist": "Eminem featuring Rihanna",
+      "score": 91,
+      "parts": {
+        "charts": 86,
+        "youtube": 100,
+        "deezer": 86
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2010-07-31"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2010
+        ]
+      },
+      "youtubeViews": 3257080844,
+      "deezerRank": 930512
+    },
+    {
+      "id": "2010-03",
+      "rank": 3,
+      "title": "Grenade",
+      "artist": "Bruno Mars",
+      "score": 76,
+      "parts": {
+        "charts": 93,
+        "youtube": 64,
+        "deezer": 64
+      },
+      "released": 2010,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2011-01-22"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2011
+        ]
+      },
+      "youtubeViews": 1288689193,
+      "deezerRank": 913195
+    },
+    {
+      "id": "2010-04",
+      "rank": 4,
+      "title": "Only Girl (In the World)",
+      "artist": "Rihanna",
+      "score": 68,
+      "parts": {
+        "charts": 64,
+        "youtube": 50,
+        "deezer": 100
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2010-11-06"
+      },
+      "us": {
+        "pos": 40,
+        "years": [
+          2010,
+          2011
+        ]
+      },
+      "youtubeViews": 1058602567,
+      "deezerRank": 965751
+    },
+    {
+      "id": "2010-05",
+      "rank": 5,
+      "title": "Just the Way You Are",
+      "artist": "Bruno Mars",
+      "score": 65,
+      "parts": {
+        "charts": 43,
+        "youtube": 86,
+        "deezer": 71
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2010-10-02"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          2010,
+          2011
+        ]
+      },
+      "youtubeViews": 2244322790,
+      "deezerRank": 917300
+    },
+    {
+      "id": "2010-06",
+      "rank": 6,
+      "title": "California Gurls",
+      "artist": "Katy Perry featuring Snoop Dogg",
+      "score": 61,
+      "parts": {
+        "charts": 79,
+        "youtube": 43,
+        "deezer": 57
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2010-07-03"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2010
+        ]
+      },
+      "youtubeViews": 847747784,
+      "deezerRank": 898180
+    },
+    {
+      "id": "2010-07",
+      "rank": 7,
+      "title": "Firework",
+      "artist": "Katy Perry",
+      "score": 52,
+      "parts": {
+        "charts": 57,
+        "youtube": 79,
+        "deezer": 7
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2010-10-30"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2011
+        ]
+      },
+      "youtubeViews": 1594237913,
+      "deezerRank": 768987
+    },
+    {
+      "id": "2010-08",
+      "rank": 8,
+      "title": "What's My Name?",
+      "artist": "Rihanna featuring Drake",
+      "score": 45,
+      "parts": {
+        "charts": 36,
+        "youtube": 57,
+        "deezer": 43
+      },
+      "released": 2010,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2011-01-15"
+      },
+      "us": {
+        "pos": 20,
+        "years": [
+          2011
+        ]
+      },
+      "youtubeViews": 1188098413,
+      "deezerRank": 847815
+    },
+    {
+      "id": "2010-09",
+      "rank": 9,
+      "title": "Pumped Up Kicks",
+      "artist": "Foster the People",
+      "score": 45,
+      "parts": {
+        "charts": 0,
+        "youtube": 71,
+        "deezer": 79
+      },
+      "released": 2010,
+      "chartYear": 2011,
+      "uk": null,
+      "us": {
+        "pos": 13,
+        "years": [
+          2011
+        ]
+      },
+      "youtubeViews": 1296312789,
+      "deezerRank": 927750
+    },
+    {
+      "id": "2010-10",
+      "rank": 10,
+      "title": "OMG",
+      "artist": "Usher featuring will.i.am",
+      "score": 34,
+      "parts": {
+        "charts": 71,
+        "youtube": 14,
+        "deezer": 0
+      },
+      "released": 2010,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2010-04-24"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2010
+        ]
+      },
+      "youtubeViews": 239569237,
+      "deezerRank": 761959
+    }
+  ]
+}

@@ -7,14 +7,14 @@ export const SCORE_NAMES = {
   crowd: { label: 'Crowd', award: 'Crowd pleaser', blurb: 'Liked what everyone else liked' },
   maverick: { label: 'Maverick', award: 'Maverick', blurb: 'Picked the songs nobody else would' },
   mind: { label: 'Mind reader', award: 'Mind reader', blurb: 'Called the room favourite' },
-  chart: { label: 'Chart nerd', award: 'Chart nerd', blurb: 'Knew the real number ones' },
+  chart: { label: 'Chart nerd', award: 'Chart nerd', blurb: 'Knew the biggest songs of each year' },
 };
 
 /** The three picks, in the order the phone asks for them. */
 export const PICK_STEPS = [
   { kind: 'favourite', title: 'Your favourite', hint: 'The one you liked best' },
   { kind: 'room', title: 'What will the room pick?', hint: 'Points if you call the room favourite' },
-  { kind: 'number1', title: 'Which was number one?', hint: 'The biggest hit of the year' },
+  { kind: 'number1', title: 'Which was number one?', hint: 'The biggest song of the year, by charts then and plays today' },
 ];
 
 /** Escape text for use inside innerHTML. */

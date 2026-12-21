@@ -578,6 +578,7 @@ export class Game {
         .sort((a, b) => a.rank - b.rank)
         .map((s) => ({
           ...this.songView(s),
+          score: s.score ?? null,
           pickers: results.pickers[s.id] ?? [],
           favourite: results.favourites.includes(s.id),
           numberOne: s.id === results.numberOne,

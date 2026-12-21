@@ -1,0 +1,271 @@
+{
+  "year": 1978,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1978-01",
+      "rank": 1,
+      "title": "You're the One That I Want",
+      "artist": "John Travolta & Olivia Newton-John",
+      "score": 88,
+      "parts": {
+        "charts": 100,
+        "youtube": 64,
+        "deezer": 100
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "1978-06-03"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          1978
+        ]
+      },
+      "youtubeViews": 138411138,
+      "deezerRank": 858785
+    },
+    {
+      "id": "1978-02",
+      "rank": 2,
+      "title": "Da Ya Think I'm Sexy?",
+      "artist": "Rod Stewart",
+      "score": 85,
+      "parts": {
+        "charts": 79,
+        "youtube": 93,
+        "deezer": 86
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1978-11-25"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 410420659,
+      "deezerRank": 826054
+    },
+    {
+      "id": "1978-03",
+      "rank": 3,
+      "title": "I Will Survive",
+      "artist": "Gloria Gaynor",
+      "score": 85,
+      "parts": {
+        "charts": 86,
+        "youtube": 79,
+        "deezer": 93
+      },
+      "released": 1978,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1979-03-17"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 210097734,
+      "deezerRank": 836922
+    },
+    {
+      "id": "1978-04",
+      "rank": 4,
+      "title": "Night Fever",
+      "artist": "Bee Gees",
+      "score": 80,
+      "parts": {
+        "charts": 93,
+        "youtube": 71,
+        "deezer": 71
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1978-04-22"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1978
+        ]
+      },
+      "youtubeViews": 184995919,
+      "deezerRank": 808760
+    },
+    {
+      "id": "1978-05",
+      "rank": 5,
+      "title": "Heart of Glass",
+      "artist": "Blondie",
+      "score": 75,
+      "parts": {
+        "charts": 50,
+        "youtube": 100,
+        "deezer": 79
+      },
+      "released": 1978,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1979-02-03"
+      },
+      "us": {
+        "pos": 18,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 690832332,
+      "deezerRank": 815117
+    },
+    {
+      "id": "1978-06",
+      "rank": 6,
+      "title": "Too Much Heaven",
+      "artist": "Bee Gees",
+      "score": 53,
+      "parts": {
+        "charts": 43,
+        "youtube": 86,
+        "deezer": 21
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1978-12-09"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 341989520,
+      "deezerRank": 683521
+    },
+    {
+      "id": "1978-07",
+      "rank": 7,
+      "title": "Miss You",
+      "artist": "The Rolling Stones",
+      "score": 48,
+      "parts": {
+        "charts": 29,
+        "youtube": 57,
+        "deezer": 64
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1978-06-17"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          1978
+        ]
+      },
+      "youtubeViews": 110683745,
+      "deezerRank": 765671
+    },
+    {
+      "id": "1978-08",
+      "rank": 8,
+      "title": "Le Freak",
+      "artist": "Chic",
+      "score": 46,
+      "parts": {
+        "charts": 71,
+        "youtube": 14,
+        "deezer": 50
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 8,
+        "firstDate": "1978-12-16"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 38053392,
+      "deezerRank": 735820
+    },
+    {
+      "id": "1978-09",
+      "rank": 9,
+      "title": "Rivers of Babylon / Brown Girl in the Ring",
+      "artist": "Boney M.",
+      "score": 35,
+      "parts": {
+        "charts": 21,
+        "youtube": 50,
+        "deezer": 36
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 19,
+        "firstDate": "1978-05-06"
+      },
+      "us": null,
+      "youtubeViews": 94397442,
+      "deezerRank": 721048
+    },
+    {
+      "id": "1978-10",
+      "rank": 10,
+      "title": "Kiss You All Over",
+      "artist": "Exile",
+      "score": 33,
+      "parts": {
+        "charts": 64,
+        "youtube": 21,
+        "deezer": 0
+      },
+      "released": 1978,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "1978-09-23"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1978
+        ]
+      },
+      "youtubeViews": 41641218,
+      "deezerRank": 562441
+    }
+  ]
+}

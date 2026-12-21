@@ -1,0 +1,285 @@
+{
+  "year": 2024,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2024-01",
+      "rank": 1,
+      "title": "Die with a Smile",
+      "artist": "Lady Gaga & Bruno Mars",
+      "score": 94,
+      "parts": {
+        "charts": 86,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2024-08-29"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 2000022435,
+      "deezerRank": 997757
+    },
+    {
+      "id": "2024-02",
+      "rank": 2,
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
+      "score": 89,
+      "parts": {
+        "charts": 100,
+        "youtube": 93,
+        "deezer": 64
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 34,
+        "firstDate": "2024-02-15"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 1175626000,
+      "deezerRank": 963402
+    },
+    {
+      "id": "2024-03",
+      "rank": 3,
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "score": 77,
+      "parts": {
+        "charts": 93,
+        "youtube": 79,
+        "deezer": 50
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 23,
+        "firstDate": "2024-04-25"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 732575546,
+      "deezerRank": 947013
+    },
+    {
+      "id": "2024-04",
+      "rank": 4,
+      "title": "Birds of a Feather",
+      "artist": "Billie Eilish",
+      "score": 73,
+      "parts": {
+        "charts": 71,
+        "youtube": 86,
+        "deezer": 57
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 16,
+        "firstDate": "2024-08-01"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 1052805129,
+      "deezerRank": 963029
+    },
+    {
+      "id": "2024-05",
+      "rank": 5,
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "score": 59,
+      "parts": {
+        "charts": 79,
+        "youtube": 64,
+        "deezer": 21
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 13,
+        "firstDate": "2024-05-09"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 428262498,
+      "deezerRank": 858677
+    },
+    {
+      "id": "2024-06",
+      "rank": 6,
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "score": 55,
+      "parts": {
+        "charts": 57,
+        "youtube": 71,
+        "deezer": 29
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2024-05-16"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 529454707,
+      "deezerRank": 871792
+    },
+    {
+      "id": "2024-07",
+      "rank": 7,
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter",
+      "score": 41,
+      "parts": {
+        "charts": 43,
+        "youtube": 57,
+        "deezer": 14
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2024-06-20"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 327156738,
+      "deezerRank": 787777
+    },
+    {
+      "id": "2024-08",
+      "rank": 8,
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "score": 38,
+      "parts": {
+        "charts": 29,
+        "youtube": 50,
+        "deezer": 36
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2024-04-18"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 312410242,
+      "deezerRank": 926977
+    },
+    {
+      "id": "2024-09",
+      "rank": 9,
+      "title": "That's So True",
+      "artist": "Gracie Abrams",
+      "score": 36,
+      "parts": {
+        "charts": 64,
+        "youtube": 0,
+        "deezer": 43
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2024-11-07"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2025
+        ]
+      },
+      "youtubeViews": 107306105,
+      "deezerRank": 938322
+    },
+    {
+      "id": "2024-10",
+      "rank": 10,
+      "title": "I Had Some Help",
+      "artist": "Post Malone featuring Morgan Wallen",
+      "score": 35,
+      "parts": {
+        "charts": 50,
+        "youtube": 43,
+        "deezer": 0
+      },
+      "released": 2024,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2024-05-23"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "youtubeViews": 268236625,
+      "deezerRank": 750941
+    }
+  ]
+}

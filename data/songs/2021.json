@@ -1,0 +1,280 @@
+{
+  "year": 2021,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2021-01",
+      "rank": 1,
+      "title": "Stay",
+      "artist": "The Kid Laroi & Justin Bieber",
+      "score": 86,
+      "parts": {
+        "charts": 64,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2021-07-29"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 1167126743,
+      "deezerRank": 943988
+    },
+    {
+      "id": "2021-02",
+      "rank": 2,
+      "title": "Bad Habits",
+      "artist": "Ed Sheeran",
+      "score": 81,
+      "parts": {
+        "charts": 100,
+        "youtube": 86,
+        "deezer": 43
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2021-07-08"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 761483956,
+      "deezerRank": 856076
+    },
+    {
+      "id": "2021-03",
+      "rank": 3,
+      "title": "Easy on Me",
+      "artist": "Adele",
+      "score": 71,
+      "parts": {
+        "charts": 93,
+        "youtube": 36,
+        "deezer": 86
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2021-10-28"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2022
+        ]
+      },
+      "youtubeViews": 537923834,
+      "deezerRank": 920837
+    },
+    {
+      "id": "2021-04",
+      "rank": 4,
+      "title": "Drivers License",
+      "artist": "Olivia Rodrigo",
+      "score": 64,
+      "parts": {
+        "charts": 86,
+        "youtube": 64,
+        "deezer": 29
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2021-01-21"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 653188179,
+      "deezerRank": 836553
+    },
+    {
+      "id": "2021-05",
+      "rank": 5,
+      "title": "Good 4 U",
+      "artist": "Olivia Rodrigo",
+      "score": 61,
+      "parts": {
+        "charts": 71,
+        "youtube": 43,
+        "deezer": 71
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2021-05-27"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 542949900,
+      "deezerRank": 869429
+    },
+    {
+      "id": "2021-06",
+      "rank": 6,
+      "title": "Cold Heart (Pnau remix)",
+      "artist": "Elton John & Dua Lipa",
+      "score": 59,
+      "parts": {
+        "charts": 43,
+        "youtube": 79,
+        "deezer": 57
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2021-10-21"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2022
+        ]
+      },
+      "youtubeViews": 710588327,
+      "deezerRank": 866313
+    },
+    {
+      "id": "2021-07",
+      "rank": 7,
+      "title": "Deja Vu",
+      "artist": "Olivia Rodrigo",
+      "score": 57,
+      "parts": {
+        "charts": 21,
+        "youtube": 71,
+        "deezer": 93
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "2021-06-03"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 677868697,
+      "deezerRank": 929666
+    },
+    {
+      "id": "2021-08",
+      "rank": 8,
+      "title": "Peaches",
+      "artist": "Justin Bieber featuring Daniel Caesar & Givēon",
+      "score": 47,
+      "parts": {
+        "charts": 36,
+        "youtube": 93,
+        "deezer": 0
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "2021-04-01"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 909164225,
+      "deezerRank": 808000
+    },
+    {
+      "id": "2021-09",
+      "rank": 9,
+      "title": "Montero (Call Me by Your Name)",
+      "artist": "Lil Nas X",
+      "score": 45,
+      "parts": {
+        "charts": 57,
+        "youtube": 57,
+        "deezer": 7
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2021-04-08"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 646088395,
+      "deezerRank": 814365
+    },
+    {
+      "id": "2021-10",
+      "rank": 10,
+      "title": "Kiss Me More",
+      "artist": "Doja Cat featuring SZA",
+      "score": 43,
+      "parts": {
+        "charts": 50,
+        "youtube": 50,
+        "deezer": 21
+      },
+      "released": 2021,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 11,
+        "firstDate": "2021-05-13"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 550471903,
+      "deezerRank": 827816
+    }
+  ]
+}

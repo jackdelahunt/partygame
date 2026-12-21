@@ -1,0 +1,275 @@
+{
+  "year": 2006,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2006-01",
+      "rank": 1,
+      "title": "Hips Don't Lie",
+      "artist": "Shakira featuring Wyclef Jean",
+      "score": 86,
+      "parts": {
+        "charts": 93,
+        "youtube": 100,
+        "deezer": 57
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 16,
+        "firstDate": "2006-06-24"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2006
+        ]
+      },
+      "youtubeViews": 1967843764,
+      "deezerRank": 888298
+    },
+    {
+      "id": "2006-02",
+      "rank": 2,
+      "title": "Crazy",
+      "artist": "Gnarls Barkley",
+      "score": 75,
+      "parts": {
+        "charts": 100,
+        "youtube": 43,
+        "deezer": 79
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2006-04-08"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2006
+        ]
+      },
+      "youtubeViews": 483103056,
+      "deezerRank": 900321
+    },
+    {
+      "id": "2006-03",
+      "rank": 3,
+      "title": "Promiscuous",
+      "artist": "Nelly Furtado featuring Timbaland",
+      "score": 74,
+      "parts": {
+        "charts": 64,
+        "youtube": 71,
+        "deezer": 93
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2006-09-16"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2006
+        ]
+      },
+      "youtubeViews": 794571084,
+      "deezerRank": 909563
+    },
+    {
+      "id": "2006-04",
+      "rank": 4,
+      "title": "Say It Right",
+      "artist": "Nelly Furtado",
+      "score": 63,
+      "parts": {
+        "charts": 29,
+        "youtube": 86,
+        "deezer": 86
+      },
+      "released": 2006,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 10,
+        "weeksInTop10": 1,
+        "firstDate": "2007-03-17"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 1362438418,
+      "deezerRank": 900673
+    },
+    {
+      "id": "2006-05",
+      "rank": 5,
+      "title": "Smack That",
+      "artist": "Akon featuring Eminem",
+      "score": 60,
+      "parts": {
+        "charts": 43,
+        "youtube": 93,
+        "deezer": 43
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2006-11-25"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          2006,
+          2007
+        ]
+      },
+      "youtubeViews": 1714806799,
+      "deezerRank": 860263
+    },
+    {
+      "id": "2006-06",
+      "rank": 6,
+      "title": "Apologize",
+      "artist": "OneRepublic",
+      "score": 60,
+      "parts": {
+        "charts": 36,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 2006,
+      "chartYear": 2007,
+      "uk": null,
+      "us": {
+        "pos": 5,
+        "years": [
+          2007,
+          2008
+        ]
+      },
+      "youtubeViews": 984708574,
+      "deezerRank": 892524
+    },
+    {
+      "id": "2006-07",
+      "rank": 7,
+      "title": "Irreplaceable",
+      "artist": "Beyoncé",
+      "score": 56,
+      "parts": {
+        "charts": 79,
+        "youtube": 64,
+        "deezer": 7
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 7,
+        "firstDate": "2006-11-11"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 631565758,
+      "deezerRank": 769175
+    },
+    {
+      "id": "2006-08",
+      "rank": 8,
+      "title": "Hey There Delilah",
+      "artist": "Plain White T's",
+      "score": 54,
+      "parts": {
+        "charts": 71,
+        "youtube": 0,
+        "deezer": 100
+      },
+      "released": 2006,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "2007-09-15"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 152916954,
+      "deezerRank": 935259
+    },
+    {
+      "id": "2006-09",
+      "rank": 9,
+      "title": "SexyBack",
+      "artist": "Justin Timberlake",
+      "score": 49,
+      "parts": {
+        "charts": 57,
+        "youtube": 29,
+        "deezer": 64
+      },
+      "released": 2006,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2006-09-09"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2006,
+          2007
+        ]
+      },
+      "youtubeViews": 345108704,
+      "deezerRank": 889424
+    },
+    {
+      "id": "2006-10",
+      "rank": 10,
+      "title": "I Wanna Love You",
+      "artist": "Akon featuring Snoop Dogg",
+      "score": 45,
+      "parts": {
+        "charts": 50,
+        "youtube": 57,
+        "deezer": 21
+      },
+      "released": 2006,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "2007-02-24"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 618484676,
+      "deezerRank": 833507
+    }
+  ]
+}

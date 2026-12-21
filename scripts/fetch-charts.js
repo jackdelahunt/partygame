@@ -9,7 +9,8 @@
 // Output: data/charts/uk/<year>.json (one file per year). Raw wikitext is cached in
 // data/cache/wikipedia/ so re-running only re-parses and never re-downloads.
 import { mkdir, writeFile } from 'node:fs/promises';
-import { getWikitext, splitTopLevel, stripCellAttrs, firstLinkTarget, plain, parseDts } from './lib/wiki.js';
+import { getWikitext } from './lib/wiki.js';
+import { ukSongs } from './lib/charts.js';
 
 const ROOT = new URL('../', import.meta.url);
 const FIRST_YEAR = 1970;
@@ -32,64 +33,6 @@ function parseYears(args) {
   return years;
 }
 
-/** Extract the main top-ten table rows from the page's "Top-ten singles" section. */
-function extractRows(wikitext) {
-  const start = wikitext.search(/==\s*Top-ten singles\s*==/i);
-  if (start < 0) throw new Error('No "Top-ten singles" section');
-  const rest = wikitext.slice(start + 5);
-  const end = rest.search(/\n==[^=]/);
-  const section = end < 0 ? rest : rest.slice(0, end);
-
-  // The big table is the sortable one (the first table is just the symbol key).
-  const tStart = section.search(/\{\|\s*class="wikitable sortable/i);
-  if (tStart < 0) throw new Error('No sortable table in section');
-  const table = section.slice(tStart);
-
-  const rows = [];
-  for (const rawRow of table.split(/\n\|-/)) {
-    const cells = [];
-    for (const line of rawRow.split('\n')) {
-      if (!line.startsWith('|') || /^\|[-}+]/.test(line)) continue;
-      for (const c of splitTopLevel(line.slice(1), '||')) cells.push(stripCellAttrs(c).trim());
-    }
-    if (cells.length) rows.push(cells);
-  }
-  return rows;
-}
-
-const num = (s) => {
-  const n = parseInt(plain(s ?? ''), 10);
-  return Number.isFinite(n) ? n : null;
-};
-
-/** `prevArtistCell` fills in an artist cell that spans several rows (rowspan) on the rows after the first. */
-function parseSong(cells, prevArtistCell) {
-  // Title cell starts with a quote: "[[Song]]", [[Song|"Song"]], or italic ''"[[EP]]"''.
-  const t = cells.findIndex((c) => /^(?:'')?("|\[\[[^\]|]*\|\s*")/.test(c));
-  if (t < 0) return null;
-  // Artist missing (covered by the previous row's rowspan): next cells are already peak, peak date.
-  if (/^\s*\d+\s*$/.test(plain(cells[t + 1] ?? '')) && /\{\{dts/i.test(cells[t + 2] ?? '') && prevArtistCell) {
-    cells = [...cells.slice(0, t + 1), prevArtistCell, ...cells.slice(t + 1)];
-  }
-  const titleCell = cells[t];
-  const yearEnd = titleCell.match(/\(#(\d+)\)/);
-  // Double A-sides look like "[[A]]"/"[[B]]": show as `A / B`, link to the first.
-  const title = plain(titleCell).replace(/"\s*[\/,]\s*"/g, ' / ').replace(/"/g, '').trim();
-  return {
-    title,
-    artist: plain(cells[t + 1] ?? ''),
-    peak: num(cells[t + 2]),
-    peakDate: parseDts(cells[t + 3] ?? ''),
-    weeksAtPeak: num(cells[t + 4]),
-    weeksInTop10: num(cells[t - 1]),
-    entered: t >= 2 ? parseDts(cells[t - 2]) : null,
-    yearEndRank: yearEnd ? +yearEnd[1] : null,
-    wikiTitle: firstLinkTarget(titleCell),
-    artistWikiTitle: firstLinkTarget(cells[t + 1] ?? ''),
-    artistCell: cells[t + 1],
-  };
-}
-
 /** Heuristic popularity score for songs without an official year-end rank. */
 const score = (s) =>
   (s.weeksInTop10 ?? 0) + (s.peak === 1 ? 2 * (s.weeksAtPeak ?? 0) : 0) + (10 - (s.peak ?? 10)) * 0.5;
@@ -101,12 +44,7 @@ async function buildYear(year) {
 
   const seen = new Set();
   const songs = [];
-  let prevArtistCell = null;
-  for (const cells of extractRows(wt)) {
-    const parsed = parseSong(cells, prevArtistCell);
-    if (!parsed || !parsed.title) continue;
-    const { artistCell, ...s } = parsed;
-    prevArtistCell = artistCell;
+  for (const s of ukSongs(wt)) {
     // A song "belongs" to the year it peaked in (or the year it has an official year-end rank).
     const peakYear = s.peakDate ? +s.peakDate.slice(0, 4) : null;
     if (peakYear !== year && s.yearEndRank == null) continue;

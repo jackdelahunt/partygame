@@ -1,0 +1,276 @@
+{
+  "year": 1987,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1987-01",
+      "rank": 1,
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley",
+      "score": 86,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 43
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1987-08-22"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 1848502798,
+      "deezerRank": 769702
+    },
+    {
+      "id": "1987-02",
+      "rank": 2,
+      "title": "Nothing's Gonna Stop Us Now",
+      "artist": "Starship",
+      "score": 81,
+      "parts": {
+        "charts": 93,
+        "youtube": 86,
+        "deezer": 57
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1987-05-02"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 777480017,
+      "deezerRank": 796264
+    },
+    {
+      "id": "1987-03",
+      "rank": 3,
+      "title": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "score": 80,
+      "parts": {
+        "charts": 86,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1987-06-06"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 586413825,
+      "deezerRank": 841880
+    },
+    {
+      "id": "1987-04",
+      "rank": 4,
+      "title": "With or Without You",
+      "artist": "U2",
+      "score": 59,
+      "parts": {
+        "charts": 29,
+        "youtube": 64,
+        "deezer": 100
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1987-03-28"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 510585513,
+      "deezerRank": 972705
+    },
+    {
+      "id": "1987-05",
+      "rank": 5,
+      "title": "La Isla Bonita",
+      "artist": "Madonna",
+      "score": 56,
+      "parts": {
+        "charts": 0,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1987-04-25"
+      },
+      "us": {
+        "pos": 58,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 1236562369,
+      "deezerRank": 943913
+    },
+    {
+      "id": "1987-06",
+      "rank": 6,
+      "title": "Got My Mind Set on You",
+      "artist": "George Harrison",
+      "score": 51,
+      "parts": {
+        "charts": 71,
+        "youtube": 29,
+        "deezer": 50
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1987-11-14"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 87536131,
+      "deezerRank": 778053
+    },
+    {
+      "id": "1987-07",
+      "rank": 7,
+      "title": "Heaven Is a Place on Earth",
+      "artist": "Belinda Carlisle",
+      "score": 51,
+      "parts": {
+        "charts": 79,
+        "youtube": 36,
+        "deezer": 29
+      },
+      "released": 1987,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1988-01-16"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 153250439,
+      "deezerRank": 743792
+    },
+    {
+      "id": "1987-08",
+      "rank": 8,
+      "title": "Alone",
+      "artist": "Heart",
+      "score": 50,
+      "parts": {
+        "charts": 57,
+        "youtube": 71,
+        "deezer": 7
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1987-08-08"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 543295716,
+      "deezerRank": 692811
+    },
+    {
+      "id": "1987-09",
+      "rank": 9,
+      "title": "Need You Tonight",
+      "artist": "INXS",
+      "score": 47,
+      "parts": {
+        "charts": 50,
+        "youtube": 21,
+        "deezer": 79
+      },
+      "released": 1987,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 3,
+        "firstDate": "1988-11-19"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 77686160,
+      "deezerRank": 850301
+    },
+    {
+      "id": "1987-10",
+      "rank": 10,
+      "title": "Faith",
+      "artist": "George Michael",
+      "score": 42,
+      "parts": {
+        "charts": 64,
+        "youtube": 0,
+        "deezer": 64
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 4,
+        "firstDate": "1987-10-31"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 63081937,
+      "deezerRank": 812885
+    }
+  ]
+}

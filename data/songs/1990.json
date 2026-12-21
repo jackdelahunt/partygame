@@ -1,0 +1,263 @@
+{
+  "year": 1990,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1990-01",
+      "rank": 1,
+      "title": "Nothing Compares 2 U",
+      "artist": "Sinéad O'Connor",
+      "score": 98,
+      "parts": {
+        "charts": 100,
+        "youtube": 93,
+        "deezer": 100
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1990-01-27"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 589411646,
+      "deezerRank": 831988
+    },
+    {
+      "id": "1990-02",
+      "rank": 2,
+      "title": "Vogue",
+      "artist": "Madonna",
+      "score": 85,
+      "parts": {
+        "charts": 93,
+        "youtube": 71,
+        "deezer": 93
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1990-04-07"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 182064144,
+      "deezerRank": 797330
+    },
+    {
+      "id": "1990-03",
+      "rank": 3,
+      "title": "Ice Ice Baby",
+      "artist": "Vanilla Ice",
+      "score": 82,
+      "parts": {
+        "charts": 64,
+        "youtube": 100,
+        "deezer": 86
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1990-11-24"
+      },
+      "us": {
+        "pos": 45,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 698604688,
+      "deezerRank": 714129
+    },
+    {
+      "id": "1990-04",
+      "rank": 4,
+      "title": "Gonna Make You Sweat (Everybody Dance Now)",
+      "artist": "C+C Music Factory featuring Freedom Williams",
+      "score": 66,
+      "parts": {
+        "charts": 79,
+        "youtube": 64,
+        "deezer": 50
+      },
+      "released": 1990,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1991-01-19"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 180949301,
+      "deezerRank": 619798
+    },
+    {
+      "id": "1990-05",
+      "rank": 5,
+      "title": "Blaze of Glory",
+      "artist": "Jon Bon Jovi",
+      "score": 59,
+      "parts": {
+        "charts": 29,
+        "youtube": 86,
+        "deezer": 71
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": null,
+      "us": {
+        "pos": 10,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 226308169,
+      "deezerRank": 660901
+    },
+    {
+      "id": "1990-06",
+      "rank": 6,
+      "title": "Hold On",
+      "artist": "Wilson Phillips",
+      "score": 59,
+      "parts": {
+        "charts": 86,
+        "youtube": 50,
+        "deezer": 29
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "1990-06-30"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 118428361,
+      "deezerRank": 558173
+    },
+    {
+      "id": "1990-07",
+      "rank": 7,
+      "title": "The Shoop Shoop Song (It's in His Kiss)",
+      "artist": "Cher",
+      "score": 50,
+      "parts": {
+        "charts": 57,
+        "youtube": 21,
+        "deezer": 79
+      },
+      "released": 1990,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1991-04-27"
+      },
+      "us": null,
+      "youtubeViews": 48115606,
+      "deezerRank": 700320
+    },
+    {
+      "id": "1990-08",
+      "rank": 8,
+      "title": "Poison",
+      "artist": "Bell Biv DeVoe",
+      "score": 38,
+      "parts": {
+        "charts": 43,
+        "youtube": 14,
+        "deezer": 64
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": null,
+      "us": {
+        "pos": 4,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 46382993,
+      "deezerRank": 659079
+    },
+    {
+      "id": "1990-09",
+      "rank": 9,
+      "title": "Unbelievable",
+      "artist": "EMF",
+      "score": 38,
+      "parts": {
+        "charts": 71,
+        "youtube": 0,
+        "deezer": 36
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1990-12-01"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 16157947,
+      "deezerRank": 592293
+    },
+    {
+      "id": "1990-10",
+      "rank": 10,
+      "title": "All I Wanna Do Is Make Love to You",
+      "artist": "Heart",
+      "score": 36,
+      "parts": {
+        "charts": 7,
+        "youtube": 79,
+        "deezer": 21
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 3,
+        "firstDate": "1990-04-21"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 225273548,
+      "deezerRank": 552559
+    }
+  ]
+}

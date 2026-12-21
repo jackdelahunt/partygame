@@ -1,0 +1,275 @@
+{
+  "year": 2020,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2020-01",
+      "rank": 1,
+      "title": "Heat Waves",
+      "artist": "Glass Animals",
+      "score": 82,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 93
+      },
+      "released": 2020,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 10,
+        "firstDate": "2021-10-14"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 993529974,
+      "deezerRank": 948600
+    },
+    {
+      "id": "2020-02",
+      "rank": 2,
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "score": 80,
+      "parts": {
+        "charts": 71,
+        "youtube": 86,
+        "deezer": 86
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 6,
+        "firstDate": "2020-11-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "youtubeViews": 1196763333,
+      "deezerRank": 902185
+    },
+    {
+      "id": "2020-03",
+      "rank": 3,
+      "title": "The Box",
+      "artist": "Roddy Ricch",
+      "score": 75,
+      "parts": {
+        "charts": 86,
+        "youtube": 71,
+        "deezer": 64
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "2020-01-30"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 822339057,
+      "deezerRank": 825432
+    },
+    {
+      "id": "2020-04",
+      "rank": 4,
+      "title": "Mood",
+      "artist": "24kGoldn featuring Iann Dior",
+      "score": 62,
+      "parts": {
+        "charts": 93,
+        "youtube": 36,
+        "deezer": 50
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2020-09-10"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2020,
+          2021
+        ]
+      },
+      "youtubeViews": 579131919,
+      "deezerRank": 804105
+    },
+    {
+      "id": "2020-05",
+      "rank": 5,
+      "title": "Life Is Good",
+      "artist": "Future featuring Drake",
+      "score": 62,
+      "parts": {
+        "charts": 50,
+        "youtube": 100,
+        "deezer": 29
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 7,
+        "firstDate": "2020-01-23"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 2289148035,
+      "deezerRank": 775000
+    },
+    {
+      "id": "2020-06",
+      "rank": 6,
+      "title": "Dakiti",
+      "artist": "Bad Bunny and Jhay Cortez",
+      "score": 60,
+      "parts": {
+        "charts": 7,
+        "youtube": 93,
+        "deezer": 100
+      },
+      "released": 2020,
+      "chartYear": 2021,
+      "uk": null,
+      "us": {
+        "pos": 28,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 1841535005,
+      "deezerRank": 950236
+    },
+    {
+      "id": "2020-07",
+      "rank": 7,
+      "title": "Say So",
+      "artist": "Doja Cat",
+      "score": 58,
+      "parts": {
+        "charts": 57,
+        "youtube": 50,
+        "deezer": 71
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2020-05-14"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 646471073,
+      "deezerRank": 860260
+    },
+    {
+      "id": "2020-08",
+      "rank": 8,
+      "title": "Rockstar",
+      "artist": "DaBaby featuring Roddy Ricch",
+      "score": 55,
+      "parts": {
+        "charts": 100,
+        "youtube": 29,
+        "deezer": 21
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2020-05-21"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 464034676,
+      "deezerRank": 772538
+    },
+    {
+      "id": "2020-09",
+      "rank": 9,
+      "title": "Positions",
+      "artist": "Ariana Grande",
+      "score": 48,
+      "parts": {
+        "charts": 64,
+        "youtube": 64,
+        "deezer": 0
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2020-11-05"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2021
+        ]
+      },
+      "youtubeViews": 726146753,
+      "deezerRank": 747323
+    },
+    {
+      "id": "2020-10",
+      "rank": 10,
+      "title": "Break My Heart",
+      "artist": "Dua Lipa",
+      "score": 34,
+      "parts": {
+        "charts": 0,
+        "youtube": 57,
+        "deezer": 57
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "2020-04-09"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 700562883,
+      "deezerRank": 815966
+    }
+  ]
+}

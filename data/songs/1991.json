@@ -1,0 +1,272 @@
+{
+  "year": 1991,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1991-01",
+      "rank": 1,
+      "title": "(Everything I Do) I Do It for You",
+      "artist": "Bryan Adams",
+      "score": 91,
+      "parts": {
+        "charts": 100,
+        "youtube": 86,
+        "deezer": 86
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 21,
+        "firstDate": "1991-07-13"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 1135572844,
+      "deezerRank": 902554
+    },
+    {
+      "id": "1991-02",
+      "rank": 2,
+      "title": "More Than Words",
+      "artist": "Extreme",
+      "score": 75,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 64
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1991-08-03"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 907738224,
+      "deezerRank": 796506
+    },
+    {
+      "id": "1991-03",
+      "rank": 3,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "score": 66,
+      "parts": {
+        "charts": 14,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 3,
+        "firstDate": "1991-12-07"
+      },
+      "us": {
+        "pos": 32,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 2295042237,
+      "deezerRank": 985641
+    },
+    {
+      "id": "1991-04",
+      "rank": 4,
+      "title": "Tears in Heaven",
+      "artist": "Eric Clapton",
+      "score": 63,
+      "parts": {
+        "charts": 71,
+        "youtube": 57,
+        "deezer": 57
+      },
+      "released": 1991,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 3,
+        "firstDate": "1992-03-21"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 128543892,
+      "deezerRank": 762286
+    },
+    {
+      "id": "1991-05",
+      "rank": 5,
+      "title": "Black or White",
+      "artist": "Michael Jackson",
+      "score": 62,
+      "parts": {
+        "charts": 43,
+        "youtube": 71,
+        "deezer": 79
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1991-11-23"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 596656986,
+      "deezerRank": 891451
+    },
+    {
+      "id": "1991-06",
+      "rank": 6,
+      "title": "Wind of Change",
+      "artist": "Scorpions",
+      "score": 59,
+      "parts": {
+        "charts": 7,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1991-10-05"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 1287129020,
+      "deezerRank": 916862
+    },
+    {
+      "id": "1991-07",
+      "rank": 7,
+      "title": "To Be with You",
+      "artist": "Mr. Big",
+      "score": 55,
+      "parts": {
+        "charts": 50,
+        "youtube": 64,
+        "deezer": 50
+      },
+      "released": 1991,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1992-03-28"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 152927018,
+      "deezerRank": 706436
+    },
+    {
+      "id": "1991-08",
+      "rank": 8,
+      "title": "Rush Rush",
+      "artist": "Paula Abdul",
+      "score": 49,
+      "parts": {
+        "charts": 86,
+        "youtube": 43,
+        "deezer": 0
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "1991-07-06"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 102443889,
+      "deezerRank": 511584
+    },
+    {
+      "id": "1991-09",
+      "rank": 9,
+      "title": "I Wanna Sex You Up",
+      "artist": "Color Me Badd",
+      "score": 43,
+      "parts": {
+        "charts": 93,
+        "youtube": 0,
+        "deezer": 21
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1991-05-25"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 0,
+      "deezerRank": 561408
+    },
+    {
+      "id": "1991-10",
+      "rank": 10,
+      "title": "It Ain't Over 'til It's Over",
+      "artist": "Lenny Kravitz",
+      "score": 35,
+      "parts": {
+        "charts": 0,
+        "youtube": 50,
+        "deezer": 71
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": null,
+      "us": {
+        "pos": 35,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 126232343,
+      "deezerRank": 817667
+    }
+  ]
+}

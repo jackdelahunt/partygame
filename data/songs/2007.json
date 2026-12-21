@@ -1,0 +1,279 @@
+{
+  "year": 2007,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2007-01",
+      "rank": 1,
+      "title": "Umbrella",
+      "artist": "Rihanna featuring Jay-Z",
+      "score": 100,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2007-05-26"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 1320627200,
+      "deezerRank": 958984
+    },
+    {
+      "id": "2007-02",
+      "rank": 2,
+      "title": "No One",
+      "artist": "Alicia Keys",
+      "score": 81,
+      "parts": {
+        "charts": 71,
+        "youtube": 93,
+        "deezer": 79
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 6,
+        "firstDate": "2007-11-17"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2007,
+          2008
+        ]
+      },
+      "youtubeViews": 978420206,
+      "deezerRank": 878144
+    },
+    {
+      "id": "2007-03",
+      "rank": 3,
+      "title": "The Way I Are",
+      "artist": "Timbaland featuring Keri Hilson & D.O.E.",
+      "score": 71,
+      "parts": {
+        "charts": 50,
+        "youtube": 86,
+        "deezer": 86
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2007-08-04"
+      },
+      "us": {
+        "pos": 18,
+        "years": [
+          2007,
+          2008
+        ]
+      },
+      "youtubeViews": 941905447,
+      "deezerRank": 913752
+    },
+    {
+      "id": "2007-04",
+      "rank": 4,
+      "title": "Low",
+      "artist": "Flo Rida featuring T-Pain",
+      "score": 68,
+      "parts": {
+        "charts": 86,
+        "youtube": 50,
+        "deezer": 64
+      },
+      "released": 2007,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2008-04-05"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2008
+        ]
+      },
+      "youtubeViews": 692626376,
+      "deezerRank": 828040
+    },
+    {
+      "id": "2007-05",
+      "rank": 5,
+      "title": "Bleeding Love",
+      "artist": "Leona Lewis",
+      "score": 59,
+      "parts": {
+        "charts": 93,
+        "youtube": 21,
+        "deezer": 57
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2007-11-03"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2008
+        ]
+      },
+      "youtubeViews": 446640931,
+      "deezerRank": 816491
+    },
+    {
+      "id": "2007-06",
+      "rank": 6,
+      "title": "Girlfriend",
+      "artist": "Avril Lavigne",
+      "score": 52,
+      "parts": {
+        "charts": 57,
+        "youtube": 57,
+        "deezer": 36
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "2007-03-31"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 732954957,
+      "deezerRank": 785561
+    },
+    {
+      "id": "2007-07",
+      "rank": 7,
+      "title": "What I've Done",
+      "artist": "Linkin Park",
+      "score": 46,
+      "parts": {
+        "charts": 0,
+        "youtube": 64,
+        "deezer": 93
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 1,
+        "firstDate": "2007-05-19"
+      },
+      "us": {
+        "pos": 38,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 851281861,
+      "deezerRank": 923059
+    },
+    {
+      "id": "2007-08",
+      "rank": 8,
+      "title": "Big Girls Don't Cry",
+      "artist": "Fergie",
+      "score": 45,
+      "parts": {
+        "charts": 79,
+        "youtube": 29,
+        "deezer": 14
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "2007-07-21"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2007,
+          2008
+        ]
+      },
+      "youtubeViews": 500097984,
+      "deezerRank": 742738
+    },
+    {
+      "id": "2007-09",
+      "rank": 9,
+      "title": "Don't Matter",
+      "artist": "Akon",
+      "score": 45,
+      "parts": {
+        "charts": 39,
+        "youtube": 79,
+        "deezer": 7
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2007-05-19"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 904629027,
+      "deezerRank": 742034
+    },
+    {
+      "id": "2007-10",
+      "rank": 10,
+      "title": "With You",
+      "artist": "Chris Brown",
+      "score": 44,
+      "parts": {
+        "charts": 29,
+        "youtube": 71,
+        "deezer": 29
+      },
+      "released": 2007,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 3,
+        "firstDate": "2008-04-05"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2008
+        ]
+      },
+      "youtubeViews": 888844316,
+      "deezerRank": 763454
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "year": 2019,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2019-01",
+      "rank": 1,
+      "title": "Dance Monkey",
+      "artist": "Tones and I",
+      "score": 94,
+      "parts": {
+        "charts": 93,
+        "youtube": 100,
+        "deezer": 86
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 16,
+        "firstDate": "2019-10-03"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 2325886321,
+      "deezerRank": 921950
+    },
+    {
+      "id": "2019-02",
+      "rank": 2,
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "score": 88,
+      "parts": {
+        "charts": 100,
+        "youtube": 64,
+        "deezer": 100
+      },
+      "released": 2019,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2020-02-13"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2020,
+          2021
+        ]
+      },
+      "youtubeViews": 1094991390,
+      "deezerRank": 984833
+    },
+    {
+      "id": "2019-03",
+      "rank": 3,
+      "title": "7 Rings",
+      "artist": "Ariana Grande",
+      "score": 79,
+      "parts": {
+        "charts": 64,
+        "youtube": 86,
+        "deezer": 93
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2019-01-31"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2019
+        ]
+      },
+      "youtubeViews": 1662314094,
+      "deezerRank": 924859
+    },
+    {
+      "id": "2019-04",
+      "rank": 4,
+      "title": "Bad Guy",
+      "artist": "Billie Eilish",
+      "score": 77,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 15,
+        "firstDate": "2019-04-11"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      "youtubeViews": 1363936470,
+      "deezerRank": 896298
+    },
+    {
+      "id": "2019-05",
+      "rank": 5,
+      "title": "Señorita",
+      "artist": "Shawn Mendes & Camila Cabello",
+      "score": 63,
+      "parts": {
+        "charts": 50,
+        "youtube": 93,
+        "deezer": 43
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2019-07-04"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      "youtubeViews": 2099006518,
+      "deezerRank": 844854
+    },
+    {
+      "id": "2019-06",
+      "rank": 6,
+      "title": "Memories",
+      "artist": "Maroon 5",
+      "score": 56,
+      "parts": {
+        "charts": 43,
+        "youtube": 71,
+        "deezer": 57
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 8,
+        "firstDate": "2019-11-28"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 1287509682,
+      "deezerRank": 878180
+    },
+    {
+      "id": "2019-07",
+      "rank": 7,
+      "title": "Don't Start Now",
+      "artist": "Dua Lipa",
+      "score": 53,
+      "parts": {
+        "charts": 86,
+        "youtube": 43,
+        "deezer": 14
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 25,
+        "firstDate": "2019-11-14"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2020
+        ]
+      },
+      "youtubeViews": 784859155,
+      "deezerRank": 801022
+    },
+    {
+      "id": "2019-08",
+      "rank": 8,
+      "title": "Circles",
+      "artist": "Post Malone",
+      "score": 46,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 0
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 10,
+        "firstDate": "2019-09-19"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      "youtubeViews": 837041457,
+      "deezerRank": 774159
+    },
+    {
+      "id": "2019-09",
+      "rank": 9,
+      "title": "I Don't Care",
+      "artist": "Ed Sheeran & Justin Bieber",
+      "score": 41,
+      "parts": {
+        "charts": 57,
+        "youtube": 36,
+        "deezer": 21
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2019-05-23"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2019
+        ]
+      },
+      "youtubeViews": 667114258,
+      "deezerRank": 809840
+    },
+    {
+      "id": "2019-10",
+      "rank": 10,
+      "title": "Dancing with a Stranger",
+      "artist": "Sam Smith & Normani",
+      "score": 33,
+      "parts": {
+        "charts": 29,
+        "youtube": 57,
+        "deezer": 7
+      },
+      "released": 2019,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2019-01-24"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2019
+        ]
+      },
+      "youtubeViews": 1065498038,
+      "deezerRank": 798512
+    }
+  ]
+}

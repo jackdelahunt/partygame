@@ -1,0 +1,263 @@
+{
+  "year": 1979,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1979-01",
+      "rank": 1,
+      "title": "Crazy Little Thing Called Love",
+      "artist": "Queen",
+      "score": 88,
+      "parts": {
+        "charts": 93,
+        "youtube": 93,
+        "deezer": 71
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1979-11-24"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 227827935,
+      "deezerRank": 769459
+    },
+    {
+      "id": "1979-02",
+      "rank": 2,
+      "title": "Rock with You",
+      "artist": "Michael Jackson",
+      "score": 82,
+      "parts": {
+        "charts": 64,
+        "youtube": 100,
+        "deezer": 86
+      },
+      "released": 1979,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1980-03-01"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 553658280,
+      "deezerRank": 842468
+    },
+    {
+      "id": "1979-03",
+      "rank": 3,
+      "title": "Another Brick in the Wall (Part 2)",
+      "artist": "Pink Floyd",
+      "score": 78,
+      "parts": {
+        "charts": 57,
+        "youtube": 86,
+        "deezer": 100
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1979-12-08"
+      },
+      "us": null,
+      "youtubeViews": 146890001,
+      "deezerRank": 887839
+    },
+    {
+      "id": "1979-04",
+      "rank": 4,
+      "title": "My Sharona",
+      "artist": "The Knack",
+      "score": 73,
+      "parts": {
+        "charts": 86,
+        "youtube": 64,
+        "deezer": 64
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 2,
+        "firstDate": "1979-07-28"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 48521356,
+      "deezerRank": 756545
+    },
+    {
+      "id": "1979-05",
+      "rank": 5,
+      "title": "Tragedy",
+      "artist": "Bee Gees",
+      "score": 60,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 57
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1979-03-03"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 37903876,
+      "deezerRank": 740148
+    },
+    {
+      "id": "1979-06",
+      "rank": 6,
+      "title": "Ring My Bell",
+      "artist": "Anita Ward",
+      "score": 59,
+      "parts": {
+        "charts": 100,
+        "youtube": 29,
+        "deezer": 36
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1979-06-09"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 31044668,
+      "deezerRank": 728194
+    },
+    {
+      "id": "1979-07",
+      "rank": 7,
+      "title": "Hot Stuff",
+      "artist": "Donna Summer",
+      "score": 57,
+      "parts": {
+        "charts": 43,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": null,
+      "us": {
+        "pos": 7,
+        "years": [
+          1979
+        ]
+      },
+      "youtubeViews": 41496516,
+      "deezerRank": 784022
+    },
+    {
+      "id": "1979-08",
+      "rank": 8,
+      "title": "Escape (The Piña Colada Song)",
+      "artist": "Rupert Holmes",
+      "score": 51,
+      "parts": {
+        "charts": 29,
+        "youtube": 79,
+        "deezer": 50
+      },
+      "released": 1979,
+      "chartYear": 1980,
+      "uk": null,
+      "us": {
+        "pos": 11,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 108593804,
+      "deezerRank": 735102
+    },
+    {
+      "id": "1979-09",
+      "rank": 9,
+      "title": "Cars",
+      "artist": "Gary Numan",
+      "score": 44,
+      "parts": {
+        "charts": 79,
+        "youtube": 36,
+        "deezer": 0
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1979-09-08"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 32592799,
+      "deezerRank": 604393
+    },
+    {
+      "id": "1979-10",
+      "rank": 10,
+      "title": "Please Don't Go",
+      "artist": "KC and the Sunshine Band",
+      "score": 41,
+      "parts": {
+        "charts": 36,
+        "youtube": 71,
+        "deezer": 7
+      },
+      "released": 1979,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1980-01-19"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 84203128,
+      "deezerRank": 632663
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "year": 1980,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1980-01",
+      "rank": 1,
+      "title": "Call Me",
+      "artist": "Blondie",
+      "score": 88,
+      "parts": {
+        "charts": 93,
+        "youtube": 79,
+        "deezer": 93
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 4,
+        "firstDate": "1980-04-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 132369925,
+      "deezerRank": 854839
+    },
+    {
+      "id": "1980-02",
+      "rank": 2,
+      "title": "Celebration",
+      "artist": "Kool & the Gang",
+      "score": 73,
+      "parts": {
+        "charts": 50,
+        "youtube": 100,
+        "deezer": 71
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1980-11-29"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 406646132,
+      "deezerRank": 797469
+    },
+    {
+      "id": "1980-03",
+      "rank": 3,
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "score": 66,
+      "parts": {
+        "charts": 21,
+        "youtube": 93,
+        "deezer": 100
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1980-08-09"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 295520053,
+      "deezerRank": 930393
+    },
+    {
+      "id": "1980-04",
+      "rank": 4,
+      "title": "Funkytown",
+      "artist": "Lipps Inc.",
+      "score": 60,
+      "parts": {
+        "charts": 79,
+        "youtube": 57,
+        "deezer": 36
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "1980-06-28"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 97690937,
+      "deezerRank": 723462
+    },
+    {
+      "id": "1980-05",
+      "rank": 5,
+      "title": "Woman in Love",
+      "artist": "Barbra Streisand",
+      "score": 60,
+      "parts": {
+        "charts": 71,
+        "youtube": 43,
+        "deezer": 64
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1980-10-25"
+      },
+      "us": {
+        "pos": 35,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 60752269,
+      "deezerRank": 784094
+    },
+    {
+      "id": "1980-06",
+      "rank": 6,
+      "title": "Super Trouper",
+      "artist": "ABBA",
+      "score": 54,
+      "parts": {
+        "charts": 7,
+        "youtube": 86,
+        "deezer": 86
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1980-11-22"
+      },
+      "us": null,
+      "youtubeViews": 145063869,
+      "deezerRank": 843831
+    },
+    {
+      "id": "1980-07",
+      "rank": 7,
+      "title": "9 To 5",
+      "artist": "Dolly Parton",
+      "score": 52,
+      "parts": {
+        "charts": 36,
+        "youtube": 71,
+        "deezer": 50
+      },
+      "released": 1980,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 2,
+        "firstDate": "2026-09-10"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 126533051,
+      "deezerRank": 758057
+    },
+    {
+      "id": "1980-08",
+      "rank": 8,
+      "title": "(Just Like) Starting Over",
+      "artist": "John Lennon",
+      "score": 52,
+      "parts": {
+        "charts": 100,
+        "youtube": 29,
+        "deezer": 7
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1980-11-29"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 24130264,
+      "deezerRank": 564223
+    },
+    {
+      "id": "1980-09",
+      "rank": 9,
+      "title": "Don't Stand So Close to Me",
+      "artist": "The Police",
+      "score": 46,
+      "parts": {
+        "charts": 57,
+        "youtube": 36,
+        "deezer": 43
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1980-09-27"
+      },
+      "us": {
+        "pos": 71,
+        "years": [
+          1981
+        ]
+      },
+      "youtubeViews": 51127512,
+      "deezerRank": 737385
+    },
+    {
+      "id": "1980-10",
+      "rank": 10,
+      "title": "Fame",
+      "artist": "Irene Cara",
+      "score": 44,
+      "parts": {
+        "charts": 86,
+        "youtube": 7,
+        "deezer": 29
+      },
+      "released": 1980,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1982-07-10"
+      },
+      "us": {
+        "pos": 66,
+        "years": [
+          1980
+        ]
+      },
+      "youtubeViews": 15490450,
+      "deezerRank": 678699
+    }
+  ]
+}

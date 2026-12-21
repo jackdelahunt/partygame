@@ -1,0 +1,4 @@
+{
+  "_help": "Fixes by hand, per year. Write songs as \"Artist - Title\". include puts a song in that year's list even if it scored too low. exclude takes it out. Run npm run data:songs -- --offline afterwards to rebuild without going online.",
+  "years": {}
+}

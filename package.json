@@ -10,7 +10,8 @@
     "data:charts": "node scripts/fetch-charts.js",
     "data:youtube": "node scripts/match-youtube.js",
     "data:search": "node scripts/search-youtube.js",
-    "data:check": "node scripts/check-charts.js"
+    "data:check": "node scripts/check-charts.js",
+    "data:songs": "node scripts/build-songs.js"
   },
   "dependencies": {
     "qrcode": "^1.5.4"

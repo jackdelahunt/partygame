@@ -199,7 +199,7 @@ const screens = {
       <div class="vote">
         <p class="label">${s.year}</p>
         <h1 class="headline">Make your picks on your phone</h1>
-        <p class="secondary">Your favourite, what the room will pick, and the real number one</p>
+        <p class="secondary">Your favourite, what the room will pick, and the year's biggest song</p>
         <ul class="voters">${here
           .map(
             (p) => `
@@ -240,8 +240,8 @@ const screens = {
     if (cur.type === 'tease') {
       return `
         <div class="reveal-intro">
-          <p class="label">${s.year} &middot; The real chart</p>
-          <h1 class="headline-xl enter">But the real number one was<span class="dots-wait"><i>.</i><i>.</i><i>.</i></span></h1>
+          <p class="label">${s.year} &middot; Charts, YouTube views and streams</p>
+          <h1 class="headline-xl enter">But the year's biggest song was<span class="dots-wait"><i>.</i><i>.</i><i>.</i></span></h1>
         </div>`;
     }
 
@@ -256,6 +256,7 @@ const screens = {
           <li class="result ${x.numberOne ? 'number-one' : ''} ${x.favourite ? 'favourite' : ''} ${entering ? 'enter' : ''}" style="--d: ${delay}ms">
             <span class="rank">${x.rank}</span>
             <span class="what"><span class="t">${esc(x.title)}</span><span class="a">${esc(x.artist)}</span></span>
+            ${x.score != null ? `<span class="score" title="Score out of 100">${x.score}</span>` : ''}
             <span class="pickers">${x.favourite ? '<span class="badge">Room favourite</span>' : ''}${faces(x.pickers)}</span>
             ${x.numberOne ? `<span class="guessed">${x.guessers.length ? `Called it: ${faces(x.guessers)}` : 'Nobody called it'}</span>` : ''}
           </li>`;
@@ -280,7 +281,7 @@ const screens = {
       return `
         <div class="reveal ${cur.type === 'points' ? 'with-points' : ''}">
           <div class="chart">
-            <h1 class="label">${s.year} &middot; The real top ${n}</h1>
+            <h1 class="label">${s.year} &middot; The year's top ${n}, scored out of 100</h1>
             <ol class="results">${rows}</ol>
           </div>
           ${pointsPanel}

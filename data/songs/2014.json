@@ -1,0 +1,280 @@
+{
+  "year": 2014,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2014-01",
+      "rank": 1,
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson",
+      "score": 100,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 18,
+        "firstDate": "2014-12-20"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 5966622836,
+      "deezerRank": 951385
+    },
+    {
+      "id": "2014-02",
+      "rank": 2,
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran",
+      "score": 82,
+      "parts": {
+        "charts": 93,
+        "youtube": 93,
+        "deezer": 50
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 20,
+        "firstDate": "2014-10-18"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 4076356228,
+      "deezerRank": 878396
+    },
+    {
+      "id": "2014-03",
+      "rank": 3,
+      "title": "Shake It Off",
+      "artist": "Taylor Swift",
+      "score": 65,
+      "parts": {
+        "charts": 50,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 12,
+        "firstDate": "2014-10-25"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "youtubeViews": 3765951814,
+      "deezerRank": 892566
+    },
+    {
+      "id": "2014-04",
+      "rank": 4,
+      "title": "Blank Space",
+      "artist": "Taylor Swift",
+      "score": 62,
+      "parts": {
+        "charts": 71,
+        "youtube": 86,
+        "deezer": 14
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 10,
+        "firstDate": "2014-12-13"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 3900816937,
+      "deezerRank": 856483
+    },
+    {
+      "id": "2014-05",
+      "rank": 5,
+      "title": "Chandelier",
+      "artist": "Sia",
+      "score": 57,
+      "parts": {
+        "charts": 21,
+        "youtube": 71,
+        "deezer": 93
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 2,
+        "firstDate": "2014-07-12"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "youtubeViews": 2969868496,
+      "deezerRank": 937345
+    },
+    {
+      "id": "2014-06",
+      "rank": 6,
+      "title": "All About That Bass",
+      "artist": "Meghan Trainor",
+      "score": 57,
+      "parts": {
+        "charts": 86,
+        "youtube": 64,
+        "deezer": 0
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2014-10-11"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "youtubeViews": 2722540919,
+      "deezerRank": 745479
+    },
+    {
+      "id": "2014-07",
+      "rank": 7,
+      "title": "Shut Up and Dance",
+      "artist": "Walk the Moon",
+      "score": 55,
+      "parts": {
+        "charts": 79,
+        "youtube": 7,
+        "deezer": 86
+      },
+      "released": 2014,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 13,
+        "firstDate": "2015-06-20"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 488501216,
+      "deezerRank": 909190
+    },
+    {
+      "id": "2014-08",
+      "rank": 8,
+      "title": "I'm Not the Only One",
+      "artist": "Sam Smith",
+      "score": 48,
+      "parts": {
+        "charts": 36,
+        "youtube": 50,
+        "deezer": 64
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 10,
+        "firstDate": "2014-09-20"
+      },
+      "us": {
+        "pos": 26,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 1781374567,
+      "deezerRank": 891200
+    },
+    {
+      "id": "2014-09",
+      "rank": 9,
+      "title": "Stay with Me",
+      "artist": "Sam Smith",
+      "score": 47,
+      "parts": {
+        "charts": 64,
+        "youtube": 36,
+        "deezer": 36
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2014-05-31"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "youtubeViews": 1300745005,
+      "deezerRank": 865987
+    },
+    {
+      "id": "2014-10",
+      "rank": 10,
+      "title": "Summer",
+      "artist": "Calvin Harris",
+      "score": 43,
+      "parts": {
+        "charts": 7,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2014-05-10"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 1815640420,
+      "deezerRank": 901999
+    }
+  ]
+}

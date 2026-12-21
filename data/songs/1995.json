@@ -1,0 +1,265 @@
+{
+  "year": 1995,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1995-01",
+      "rank": 1,
+      "title": "Gangsta's Paradise",
+      "artist": "Coolio featuring L.V.",
+      "score": 98,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 93
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1995-10-28"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1995,
+          1996
+        ]
+      },
+      "youtubeViews": 2149896830,
+      "deezerRank": 968342
+    },
+    {
+      "id": "1995-02",
+      "rank": 2,
+      "title": "Earth Song",
+      "artist": "Michael Jackson",
+      "score": 81,
+      "parts": {
+        "charts": 79,
+        "youtube": 86,
+        "deezer": 79
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1995-12-09"
+      },
+      "us": null,
+      "youtubeViews": 596687341,
+      "deezerRank": 820217
+    },
+    {
+      "id": "1995-03",
+      "rank": 3,
+      "title": "You Are Not Alone",
+      "artist": "Michael Jackson",
+      "score": 74,
+      "parts": {
+        "charts": 71,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1995-09-02"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 458906726,
+      "deezerRank": 812446
+    },
+    {
+      "id": "1995-04",
+      "rank": 4,
+      "title": "Fantasy",
+      "artist": "Mariah Carey",
+      "score": 61,
+      "parts": {
+        "charts": 86,
+        "youtube": 36,
+        "deezer": 57
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 5,
+        "firstDate": "1995-09-23"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1995,
+          1996
+        ]
+      },
+      "youtubeViews": 161857755,
+      "deezerRank": 796129
+    },
+    {
+      "id": "1995-05",
+      "rank": 5,
+      "title": "Boombastic",
+      "artist": "Shaggy",
+      "score": 59,
+      "parts": {
+        "charts": 64,
+        "youtube": 64,
+        "deezer": 43
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1995-09-23"
+      },
+      "us": {
+        "pos": 18,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 223236061,
+      "deezerRank": 755266
+    },
+    {
+      "id": "1995-06",
+      "rank": 6,
+      "title": "Waterfalls",
+      "artist": "TLC",
+      "score": 58,
+      "parts": {
+        "charts": 93,
+        "youtube": 43,
+        "deezer": 21
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 6,
+        "firstDate": "1995-08-19"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 183143320,
+      "deezerRank": 696272
+    },
+    {
+      "id": "1995-07",
+      "rank": 7,
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "score": 57,
+      "parts": {
+        "charts": 0,
+        "youtube": 93,
+        "deezer": 100
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "1995-11-11"
+      },
+      "us": {
+        "pos": 56,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 726666815,
+      "deezerRank": 988464
+    },
+    {
+      "id": "1995-08",
+      "rank": 8,
+      "title": "Be My Lover",
+      "artist": "La Bouche",
+      "score": 50,
+      "parts": {
+        "charts": 21,
+        "youtube": 71,
+        "deezer": 64
+      },
+      "released": 1995,
+      "chartYear": 1996,
+      "uk": null,
+      "us": {
+        "pos": 23,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 381966793,
+      "deezerRank": 808872
+    },
+    {
+      "id": "1995-09",
+      "rank": 9,
+      "title": "This Is How We Do It",
+      "artist": "Montell Jordan",
+      "score": 42,
+      "parts": {
+        "charts": 50,
+        "youtube": 57,
+        "deezer": 7
+      },
+      "released": 1995,
+      "chartYear": 1995,
+      "uk": null,
+      "us": {
+        "pos": 10,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 219329844,
+      "deezerRank": 674517
+    },
+    {
+      "id": "1995-10",
+      "rank": 10,
+      "title": "One of Us",
+      "artist": "Joan Osborne",
+      "score": 37,
+      "parts": {
+        "charts": 14,
+        "youtube": 29,
+        "deezer": 86
+      },
+      "released": 1995,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1996-02-10"
+      },
+      "us": {
+        "pos": 30,
+        "years": [
+          1996
+        ]
+      },
+      "youtubeViews": 144071785,
+      "deezerRank": 843075
+    }
+  ]
+}

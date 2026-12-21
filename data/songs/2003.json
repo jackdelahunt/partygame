@@ -1,0 +1,269 @@
+{
+  "year": 2003,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2003-01",
+      "rank": 1,
+      "title": "In da Club",
+      "artist": "50 Cent",
+      "score": 87,
+      "parts": {
+        "charts": 86,
+        "youtube": 100,
+        "deezer": 71
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2003-04-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 2871448129,
+      "deezerRank": 924879
+    },
+    {
+      "id": "2003-02",
+      "rank": 2,
+      "title": "Bring Me to Life",
+      "artist": "Evanescence",
+      "score": 86,
+      "parts": {
+        "charts": 79,
+        "youtube": 86,
+        "deezer": 100
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2003-06-14"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 1842604741,
+      "deezerRank": 976882
+    },
+    {
+      "id": "2003-03",
+      "rank": 3,
+      "title": "Where Is the Love?",
+      "artist": "Black Eyed Peas",
+      "score": 82,
+      "parts": {
+        "charts": 100,
+        "youtube": 79,
+        "deezer": 57
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2003-09-13"
+      },
+      "us": {
+        "pos": 26,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 1408454865,
+      "deezerRank": 875473
+    },
+    {
+      "id": "2003-04",
+      "rank": 4,
+      "title": "Crazy in Love",
+      "artist": "Beyoncé",
+      "score": 77,
+      "parts": {
+        "charts": 93,
+        "youtube": 57,
+        "deezer": 79
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "2003-07-12"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 1025838184,
+      "deezerRank": 927130
+    },
+    {
+      "id": "2003-05",
+      "rank": 5,
+      "title": "Hey Ya!",
+      "artist": "Outkast",
+      "score": 62,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 64
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 12,
+        "firstDate": "2003-11-22"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 811228410,
+      "deezerRank": 891263
+    },
+    {
+      "id": "2003-06",
+      "rank": 6,
+      "title": "Numb",
+      "artist": "Linkin Park",
+      "score": 56,
+      "parts": {
+        "charts": 0,
+        "youtube": 93,
+        "deezer": 93
+      },
+      "released": 2003,
+      "chartYear": 2004,
+      "uk": null,
+      "us": {
+        "pos": 33,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 2856775484,
+      "deezerRank": 974827
+    },
+    {
+      "id": "2003-07",
+      "rank": 7,
+      "title": "Get Busy",
+      "artist": "Sean Paul",
+      "score": 43,
+      "parts": {
+        "charts": 64,
+        "youtube": 29,
+        "deezer": 29
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 5,
+        "firstDate": "2003-05-24"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 313597815,
+      "deezerRank": 821572
+    },
+    {
+      "id": "2003-08",
+      "rank": 8,
+      "title": "I Know What You Want",
+      "artist": "Busta Rhymes & Mariah Carey featuring the Flipmode Squad",
+      "score": 41,
+      "parts": {
+        "charts": 50,
+        "youtube": 36,
+        "deezer": 36
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "2003-06-07"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2003
+        ]
+      },
+      "youtubeViews": 510485349,
+      "deezerRank": 857965
+    },
+    {
+      "id": "2003-09",
+      "rank": 9,
+      "title": "My Immortal",
+      "artist": "Evanescence",
+      "score": 41,
+      "parts": {
+        "charts": 14,
+        "youtube": 71,
+        "deezer": 43
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 1,
+        "firstDate": "2003-12-20"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          2004
+        ]
+      },
+      "youtubeViews": 1141553510,
+      "deezerRank": 864072
+    },
+    {
+      "id": "2003-10",
+      "rank": 10,
+      "title": "Here Without You",
+      "artist": "3 Doors Down",
+      "score": 39,
+      "parts": {
+        "charts": 29,
+        "youtube": 64,
+        "deezer": 21
+      },
+      "released": 2003,
+      "chartYear": 2003,
+      "uk": null,
+      "us": {
+        "pos": 15,
+        "years": [
+          2003,
+          2004
+        ]
+      },
+      "youtubeViews": 1116603292,
+      "deezerRank": 809355
+    }
+  ]
+}

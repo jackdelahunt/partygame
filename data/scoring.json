@@ -1,0 +1,9 @@
+{
+  "weights": { "charts": 0.4, "youtube": 0.35, "deezer": 0.25 },
+  "bothCountriesBonus": 0.25,
+  "shortlist": 25,
+  "releaseLookups": 35,
+  "songsPerYear": 10,
+  "firstYear": 1970,
+  "lastYear": 2025
+}

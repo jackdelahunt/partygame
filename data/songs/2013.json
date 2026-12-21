@@ -1,0 +1,278 @@
+{
+  "year": 2013,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2013-01",
+      "rank": 1,
+      "title": "All of Me",
+      "artist": "John Legend",
+      "score": 81,
+      "parts": {
+        "charts": 86,
+        "youtube": 79,
+        "deezer": 79
+      },
+      "released": 2013,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 19,
+        "firstDate": "2014-04-12"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 2763957622,
+      "deezerRank": 947070
+    },
+    {
+      "id": "2013-02",
+      "rank": 2,
+      "title": "Counting Stars",
+      "artist": "OneRepublic",
+      "score": 75,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 36
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2013-09-21"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2013,
+          2014
+        ]
+      },
+      "youtubeViews": 4586917721,
+      "deezerRank": 893204
+    },
+    {
+      "id": "2013-03",
+      "rank": 3,
+      "title": "Dark Horse",
+      "artist": "Katy Perry",
+      "score": 74,
+      "parts": {
+        "charts": 64,
+        "youtube": 86,
+        "deezer": 71
+      },
+      "released": 2013,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 8,
+        "firstDate": "2014-03-08"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 4304526082,
+      "deezerRank": 944277
+    },
+    {
+      "id": "2013-04",
+      "rank": 4,
+      "title": "Happy",
+      "artist": "Pharrell Williams",
+      "score": 72,
+      "parts": {
+        "charts": 100,
+        "youtube": 50,
+        "deezer": 57
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 20,
+        "firstDate": "2013-12-21"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 1599333748,
+      "deezerRank": 923864
+    },
+    {
+      "id": "2013-05",
+      "rank": 5,
+      "title": "Roar",
+      "artist": "Katy Perry",
+      "score": 60,
+      "parts": {
+        "charts": 43,
+        "youtube": 93,
+        "deezer": 43
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2013-09-14"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2013,
+          2014
+        ]
+      },
+      "youtubeViews": 4421772618,
+      "deezerRank": 896113
+    },
+    {
+      "id": "2013-06",
+      "rank": 6,
+      "title": "When I Was Your Man",
+      "artist": "Bruno Mars",
+      "score": 51,
+      "parts": {
+        "charts": 36,
+        "youtube": 43,
+        "deezer": 86
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "2013-03-16"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2013
+        ]
+      },
+      "youtubeViews": 1595011039,
+      "deezerRank": 949124
+    },
+    {
+      "id": "2013-07",
+      "rank": 7,
+      "title": "Get Lucky",
+      "artist": "Daft Punk featuring Pharrell Williams",
+      "score": 49,
+      "parts": {
+        "charts": 57,
+        "youtube": 7,
+        "deezer": 93
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2013-05-04"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2013
+        ]
+      },
+      "youtubeViews": 889842904,
+      "deezerRank": 954234
+    },
+    {
+      "id": "2013-08",
+      "rank": 8,
+      "title": "Rude",
+      "artist": "Magic!",
+      "score": 47,
+      "parts": {
+        "charts": 50,
+        "youtube": 71,
+        "deezer": 7
+      },
+      "released": 2013,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2014-08-09"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 2750679964,
+      "deezerRank": 797917
+    },
+    {
+      "id": "2013-09",
+      "rank": 9,
+      "title": "Mirrors",
+      "artist": "Justin Timberlake",
+      "score": 45,
+      "parts": {
+        "charts": 71,
+        "youtube": 36,
+        "deezer": 14
+      },
+      "released": 2013,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2013-03-09"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2013
+        ]
+      },
+      "youtubeViews": 1532779658,
+      "deezerRank": 858943
+    },
+    {
+      "id": "2013-10",
+      "rank": 10,
+      "title": "Timber",
+      "artist": "Pitbull",
+      "score": 44,
+      "parts": {
+        "charts": 29,
+        "youtube": 57,
+        "deezer": 50
+      },
+      "released": 2013,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2014-01-11"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2014
+        ]
+      },
+      "youtubeViews": 1613946723,
+      "deezerRank": 898957
+    }
+  ]
+}

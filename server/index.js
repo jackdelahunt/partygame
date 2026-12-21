@@ -142,7 +142,7 @@ async function handleApi(req, res, path) {
     const player = game.auth(body.id, body.token);
     if (!player) return json(res, 401, { error: 'Unknown player' });
     const [, action] = pl;
-    if (action === 'vote') game.vote(player, body.songId);
+    if (action === 'vote') game.vote(player, body.kind, body.songId);
     else if (action === 'react') game.react(player, body.type);
     else game.hostAction(player, action, body);
     return json(res, 200, { ok: true });

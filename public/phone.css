@@ -83,10 +83,47 @@ input, select {
 .option .a { font-size: 14px; color: var(--text-2); }
 .option.on { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--accent); }
 
-/* reveal + final */
-.points { display: flex; gap: 32px; }
-.points p { display: grid; justify-items: center; gap: 4px; }
-.points .n { font-size: 48px; font-weight: 500; }
+/* the three picks: a dot per pick, filled once made */
+.dots { display: flex; gap: 8px; margin-bottom: 8px; }
+.dot { width: 28px; height: 6px; padding: 0; border: 0; border-radius: 3px; background: var(--line); cursor: pointer; }
+.dot.done { background: var(--text-3); }
+.dot.here { background: var(--accent); }
+.summary { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.summary .option .t { font-size: 18px; }
+.btn.ghost { background: none; border: 0; color: var(--text-2); justify-self: start; padding-left: 0; }
+
+/* reveal: cards pile up as the TV reaches each beat */
+.reveal-phone { flex: 1; display: grid; align-content: start; gap: 12px; }
+.wait { display: grid; justify-items: center; gap: 16px; padding-top: 20vh; text-align: center; }
+.card { display: grid; gap: 4px; padding: 16px; border-radius: var(--radius); background: var(--surface); }
+.card .t { font-size: 20px; font-weight: 500; }
+.card .v { color: var(--text-2); }
+.card.good { box-shadow: inset 4px 0 0 var(--accent); }
+.card.good .v { color: var(--text); }
+.card.total { justify-items: center; text-align: center; padding: 20px; }
+.card.arrive { animation: arrive 420ms var(--ease) both; }
+@keyframes arrive { from { opacity: 0; transform: translateY(16px) scale(0.97); } }
+.reactions.small { flex: 0; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.reactions.small .react { font-size: 26px; border-radius: var(--radius-sm); }
+
+/* full screen colour flash for good news during the reveal */
+body.flash::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: var(--flash);
+  pointer-events: none;
+  animation: flash 700ms var(--ease) both;
+}
+@keyframes flash { from { opacity: 0.45; } to { opacity: 0; } }
+
+/* final */
+.big { font-size: 64px; font-weight: 500; line-height: 1; }
+.breakdown { color: var(--text-2); font-size: 14px; }
+.awards { display: grid; gap: 8px; width: 100%; }
+.award { display: grid; gap: 2px; padding: 12px 16px; border-radius: var(--radius-sm); background: var(--surface); box-shadow: inset 4px 0 0 var(--accent); text-align: left; }
+.award .t { font-weight: 500; }
+.award .a { font-size: 14px; color: var(--text-2); }
 
 /* host controls */
 .host { display: grid; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line); }

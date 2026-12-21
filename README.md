@@ -1,7 +1,8 @@
 # partygame
 
 A party game about music through the years. The host screen plays each year's biggest UK songs on
-the TV. Players join from their phones, react while songs play, and pick a favourite for every year.
+the TV. Players join from their phones and react while songs play. For every year they pick a
+favourite, predict the room's favourite and guess the real number one, then the TV reveals it all.
 
 ## Running a game
 
@@ -19,7 +20,7 @@ the right arrow skips 15 seconds, N skips to the next song, and Enter does the o
 on each screen.
 
 To test on your own, start the server with simulated players: `npm start -- --bots 4`. Bots join
-with made-up names, react while songs play and vote about a second after voting opens. They never
+with made-up names, react while songs play and make their picks about a second after voting opens. They never
 become the host, so the first real phone to join still runs the game. You can also open the phone
 page in extra tabs with `?slot=2`, `?slot=3` and so on to play more than one real player.
 
@@ -35,7 +36,8 @@ the YouTube player is the only thing that goes online.
 | Step | Command | Output |
 |---|---|---|
 | UK charts per year | `npm run data:charts` | `data/charts/uk/<year>.json` |
-| YouTube videos | `npm run data:youtube` | `data/youtube.json` |
+| YouTube videos from Wikidata | `npm run data:youtube` | `data/youtube.json` |
+| YouTube videos from search, for the rest | `npm run data:search` | `data/youtube.json` |
 | Check the chart data | `npm run data:check` | report in the terminal |
 
 To build only some years, pass them after `--`, like `npm run data:charts -- 1980-1989 2001`.
@@ -46,8 +48,16 @@ which is one round of the game. A few Wikipedia pages are missing a year-end ran
 the script fills the gap with the next biggest hit, judged by weeks in the top 10, weeks at number
 one and peak position.
 
-YouTube video IDs come from Wikidata. The script asks YouTube's public oEmbed endpoint about each
-one and drops any video that's gone or blocks embedding.
+YouTube video IDs come from Wikidata first. The script asks YouTube's public oEmbed endpoint about
+each one and drops any video that's gone or blocks embedding.
+
+For songs Wikidata doesn't cover, `npm run data:search` reads YouTube's search results page, with
+no API key. It prefers official uploads over live versions, covers and lyric videos, and saves
+the video's title and channel so wrong matches are easy to spot. This goes against YouTube's terms
+and can break whenever they change the page, so it only runs at build time. After about 80 quick
+searches YouTube shows a bot check, so the script waits 6 to 10 seconds between searches. If it
+gets blocked anyway it stops, keeps what it found, and carries on from there next time. Add
+`--top 5` to search only each year's top 5, or `--limit 20` for a trial run.
 
 To fix a wrong or missing video, add it to `data/youtube-overrides.json` as
 `{ "artist - title": "videoId" }`. Use the lower-case key from `data/youtube.json`.
@@ -55,4 +65,4 @@ To fix a wrong or missing video, add it to `data/youtube-overrides.json` as
 The chart script caches downloaded Wikipedia pages in `data/cache/`, so a re-run reads them from
 disk instead of hitting Wikipedia again.
 
-You need Node.js and nothing else. There are no npm packages to install.
+You need Node.js and nothing else. The only npm package is `qrcode`, for the join code on the TV.

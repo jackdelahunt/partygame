@@ -172,36 +172,111 @@ test('a video that never starts turns into a title card', () => {
   assert.equal(game.song.status, 'card');
 });
 
-test('voting reveals once every connected player has voted', () => {
+/** Makes all three picks for a player: favourite, room prediction, number one guess. */
+function pickAll(game, player, favourite, room = favourite, number1 = favourite) {
+  game.vote(player, 'favourite', favourite.id);
+  if (game.phase === 'vote') game.vote(player, 'room', room.id);
+  if (game.phase === 'vote') game.vote(player, 'number1', number1.id);
+}
+
+const byRank = (game, rank) => game.round.songs.find((s) => s.rank === rank);
+
+test('the reveal waits until every connected player has made all three picks', () => {
   const { game, clock, players } = setup();
   game.hostAction(players[0], 'start');
   playThroughYear(game, clock);
   assert.equal(game.phase, 'vote');
   const [a, b] = game.round.songs;
-  game.vote(players[0], a.id);
-  game.vote(players[1], a.id);
-  assert.equal(game.phase, 'vote');
-  game.vote(players[1], b.id); // changed mind
-  game.vote(players[2], a.id);
+  pickAll(game, players[0], a);
+  pickAll(game, players[1], a);
+  game.vote(players[1], 'favourite', b.id); // changed mind
+  game.vote(players[2], 'favourite', a.id);
+  game.vote(players[2], 'room', a.id);
+  assert.equal(game.phase, 'vote', 'Cat has not guessed the number one yet');
+  assert.equal(game.tvView().players[2].picked, 2);
+  game.vote(players[2], 'number1', a.id);
   assert.equal(game.phase, 'reveal');
-  assert.deepEqual(game.round.votes.get(players[1].id), b.id);
+  assert.equal(game.round.picks.get(players[1].id).favourite, b.id);
 });
 
-test('room and maverick points', () => {
+test('crowd, maverick, mind reader and chart nerd points', () => {
   const { game, clock, players } = setup(['Ana', 'Ben', 'Cat', 'Dan']);
   game.hostAction(players[0], 'start');
   playThroughYear(game, clock);
-  const [a, b, c] = game.round.songs;
-  game.vote(players[0], a.id);
-  game.vote(players[1], a.id);
-  game.vote(players[2], b.id);
-  game.vote(players[3], c.id);
+  const [one, two, three] = [1, 2, 3].map((r) => byRank(game, r));
+  pickAll(game, players[0], one, one, one); // with the room, read the room, knew the number one
+  pickAll(game, players[1], one, two, two);
+  pickAll(game, players[2], two, one, three); // lone pick
+  pickAll(game, players[3], three, three, one); // lone pick
   const pts = game.round.results.points;
-  assert.deepEqual(pts[players[0].id], { room: 1, maverick: 0 });
-  assert.deepEqual(pts[players[1].id], { room: 1, maverick: 0 });
-  assert.deepEqual(pts[players[2].id], { room: 0, maverick: 3 });
-  assert.deepEqual(pts[players[3].id], { room: 0, maverick: 3 });
-  assert.deepEqual(game.round.results.favourites, [a.id]);
+  assert.deepEqual(pts[players[0].id], { crowd: 1, maverick: 0, mind: 3, chart: 3, total: 7 });
+  assert.deepEqual(pts[players[1].id], { crowd: 1, maverick: 0, mind: 0, chart: 0, total: 1 });
+  assert.deepEqual(pts[players[2].id], { crowd: 0, maverick: 3, mind: 3, chart: 0, total: 6 });
+  assert.deepEqual(pts[players[3].id], { crowd: 0, maverick: 3, mind: 0, chart: 3, total: 6 });
+  assert.deepEqual(game.round.results.favourites, [one.id]);
+});
+
+test('the reveal counts up to the favourite, then the chart, then waits on the points', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  const [one, two] = [1, 2].map((r) => byRank(game, r));
+  pickAll(game, players[0], one);
+  pickAll(game, players[1], one);
+  pickAll(game, players[2], two);
+  const types = game.round.reveal.steps.map((s) => s.type);
+  assert.deepEqual(types.filter((t) => t !== 'callout'), ['intro', 'nobody', 'song', 'favourite', 'tease', 'chart', 'points']);
+  assert.equal(game.tvView().replay, null, 'the winner does not play until its beat');
+  clock.advance(60000);
+  assert.equal(game.round.reveal.step, types.length - 1, 'stops on the points');
+  assert.equal(game.tvView().replay.songId, one.id);
+});
+
+test('with one vote each there is no room favourite, and everyone is a maverick', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  const [one, two, three] = [1, 2, 3].map((r) => byRank(game, r));
+  pickAll(game, players[0], one, two);
+  pickAll(game, players[1], two, two);
+  pickAll(game, players[2], three, two);
+  const { favourites, points } = game.round.results;
+  assert.deepEqual(favourites, []);
+  assert.ok(Object.values(points).every((p) => p.maverick === 2 && p.mind === 0));
+  const steps = game.round.reveal.steps;
+  assert.ok(!steps.some((s) => s.type === 'favourite'));
+  assert.ok(steps.some((s) => s.type === 'callout' && s.text.startsWith('No room favourite')));
+  clock.advance(60000);
+  assert.equal(game.tvView().replay, null);
+});
+
+test('phones only learn their results when the TV gets there', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  const [one, two] = [1, 2].map((r) => byRank(game, r));
+  pickAll(game, players[0], one);
+  pickAll(game, players[1], one);
+  pickAll(game, players[2], two);
+  const mine = () => game.playerView(players[0].id).myReveal;
+  assert.equal(mine().favourite, undefined);
+  assert.equal(mine().points, undefined);
+  clock.advance(60000);
+  assert.equal(mine().favourite.others, 1);
+  assert.equal(mine().number1.correct, true);
+  assert.equal(mine().points.total, game.round.results.points[players[0].id].total);
+});
+
+test('the host can skip the reveal, then continue to the next year', () => {
+  const { game, clock, players } = setup(['Ana']);
+  game.hostAction(players[0], 'settings', { from: 1980, to: 1981 });
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  pickAll(game, players[0], byRank(game, 1));
+  game.hostAction(players[0], 'continue');
+  assert.equal(game.round.reveal.steps[game.round.reveal.step].type, 'points');
+  game.hostAction(players[0], 'continue');
+  assert.equal(game.phase, 'year');
 });
 
 test('a player who leaves does not hold up the vote', () => {
@@ -209,28 +284,30 @@ test('a player who leaves does not hold up the vote', () => {
   game.hostAction(players[0], 'start');
   playThroughYear(game, clock);
   const [a] = game.round.songs;
-  game.vote(players[0], a.id);
-  game.vote(players[1], a.id);
+  pickAll(game, players[0], a);
+  pickAll(game, players[1], a);
   game.disconnect(players[2].id);
   assert.equal(game.phase, 'reveal');
 });
 
-test('the game ends after the last year with leaderboards and awards', () => {
+test('the game ends after the last year with a total board and an award per score', () => {
   const { game, clock, players } = setup(['Ana', 'Ben']);
   game.hostAction(players[0], 'settings', { from: 1980, to: 1981 });
   game.hostAction(players[0], 'start');
   for (let y = 0; y < 2; y++) {
     playThroughYear(game, clock);
-    const [a, b] = game.round.songs;
-    game.vote(players[0], a.id);
-    game.vote(players[1], y === 0 ? a.id : b.id);
-    game.hostAction(players[0], 'continue');
+    const [two, three] = [2, 3].map((r) => byRank(game, r));
+    pickAll(game, players[0], two, two, three);
+    pickAll(game, players[1], y === 0 ? two : three, two, three);
+    game.hostAction(players[0], 'continue'); // skip the reveal
+    game.hostAction(players[0], 'continue'); // next year
   }
   assert.equal(game.phase, 'final');
   const final = game.finalView();
-  assert.equal(final.room[0].score, 1);
-  assert.deepEqual(final.room.map((e) => e.rank), [1, 1], 'tied players share first place');
+  assert.equal(final.board[0].crowd, 1);
+  assert.deepEqual(final.board.map((e) => e.rank), [1, 1], 'tied players share first place');
   assert.deepEqual(final.awards.maverick.sort(), [players[0].id, players[1].id].sort());
+  assert.deepEqual(final.awards.chart, [], 'nobody gets an award for zero points');
 });
 
 test('reactions are counted per song and rate limited', () => {

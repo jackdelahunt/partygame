@@ -40,25 +40,33 @@ export function addBots(game, count, { random = Math.random } = {}) {
   setInterval(() => {
     const now = Date.now();
 
-    if (game.phase === 'song' && !game.song.paused && game.song.status !== 'loading') {
+    const playing = game.phase === 'song' && !game.song.paused && game.song.status !== 'loading';
+    if (playing || game.phase === 'reveal') {
+      const rate = game.phase === 'reveal' ? 0.3 : 1; // quieter during the reveal
       for (const b of bots) {
-        if (random() < b.chattiness) game.react(b.player, weighted(REACTIONS, (r) => REACTION_WEIGHTS[r], random));
+        if (random() < b.chattiness * rate) game.react(b.player, weighted(REACTIONS, (r) => REACTION_WEIGHTS[r], random));
       }
     }
 
     if (game.phase === 'vote') {
       const round = `${game.yearIndex}:${game.round.year}`;
+      const songs = game.round.songs;
+      const mid = (songs.length + 1) / 2;
       for (const b of bots) {
-        if (game.phase !== 'vote') break; // the last vote can trigger the reveal mid-loop
+        if (game.phase !== 'vote') break; // the last pick can trigger the reveal mid-loop
         if (b.votedRound !== round) {
           b.votedRound = round;
           b.voteAt = now + 500 + random() * 1000; // about a second after voting opens
         }
-        if (now >= b.voteAt && !game.round.votes.has(b.player.id)) {
-          // Rank 1 to 10 mapped onto the bot's taste: a weight between 1 and 10.
-          const song = weighted(game.round.songs, (s) => Math.max(0.5, 5.5 + b.taste * (s.rank - 5.5)), random);
-          game.vote(b.player, song.id);
-        }
+        if (now < b.voteAt || game.pickCount(b.player.id) === 3) continue;
+        // Favourite: chart position mapped onto the bot's taste.
+        const favourite = weighted(songs, (s) => Math.max(0.5, mid + b.taste * (s.rank - mid)), random);
+        // Room prediction and number one guess: bots assume the bigger hits, with plenty of doubt.
+        const room = weighted(songs, (s) => songs.length + 1 - s.rank, random);
+        const number1 = weighted(songs, (s) => (s.rank === 1 ? songs.length : 1), random);
+        game.vote(b.player, 'favourite', favourite.id);
+        if (game.phase === 'vote') game.vote(b.player, 'room', room.id);
+        if (game.phase === 'vote') game.vote(b.player, 'number1', number1.id);
       }
     }
   }, TICK_MS).unref();

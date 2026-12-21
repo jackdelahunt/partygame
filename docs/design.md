@@ -32,32 +32,55 @@ with a room code or QR code. The host joins on their phone too, as a player with
 6. A song with no playable video gets a title card for a few seconds instead. It still counts in
    the vote.
 
-## The vote
+## The picks
 
-- After the last song, each phone lists the year's 10 songs and each player picks one favourite.
-- Players can change their pick until everyone has voted. The host can close voting early. No timer.
+After the last song, each phone asks for three picks, one screen at a time, from the same list of
+the year's songs:
+
+1. Your favourite.
+2. What the room will pick, a prediction of the room favourite.
+3. Which song was the real number one that year.
+
+Dots at the top show which pick you're on, and a back button goes to the last one. Once all three
+are in, the phone shows them as a summary, and tapping one changes it. Players can change picks
+until everyone is done. The host can close voting early. No timer.
+
+The room favourite is the song with the most favourite votes, and it needs at least two. When
+everyone picks something different there's no room favourite. A tie gives two or more favourites.
 
 ## The reveal
 
-- For now, one results screen shows everything at once: votes per song, who picked what, and the
-  real chart positions. Later we'll animate the results coming in.
-- Each player sees the points they earned this round. The full leaderboard stays hidden until
-  the end of the game.
+The TV plays the results out in two acts, about 30 seconds in all. The host can skip to the end.
+
+- **Act one, the room's verdict.** Songs nobody picked come first, then the rest count up by
+  votes, each with the avatars of who picked it. The room favourite comes last, big, and its clip
+  plays again, blurred behind the screen, until the next year starts.
+- **Callouts,** up to two, like "Raj was the only one who picked Crazy Frog", "Unanimous", "No room
+  favourite" or the year's most cringed-at song.
+- **Act two, the real chart.** "But the real number one was..." then the chart drops in from the
+  bottom, with the number one landing last next to the players who called it.
+- **Points** for the year, per player, with what each point came from.
+
+Phones don't show results until the TV gets there. While the TV plays out, each phone builds up
+the player's own story as cards: what happened to their favourite, whether they read the room,
+whether they knew the number one, then their points. Good news flashes the screen in the player's
+colour and buzzes the phone on Android. Reaction buttons stay on the phone during the reveal, and
+reactions float up on the TV.
 
 ## Points
 
-Two scores, both earned from the favourite vote:
+Four scores:
 
-- **Room score.** Points for picking the song the most people picked.
-- **Maverick score.** Points for picking a song few or no other players picked.
-
-Exact numbers to be decided. A first guess is that each player earns room points equal to the
-number of other players who picked the same song, and maverick points when nobody else did.
+- **Crowd.** One point for each other player who picked the same favourite as you.
+- **Maverick.** When nobody else picked your favourite, one point for each other player who
+  picked something.
+- **Mind reader.** 3 points for predicting the room favourite. With a tie, any of them counts.
+- **Chart nerd.** 3 points for guessing the year's real number one.
 
 ## End of game
 
-The full leaderboard for both scores, plus awards built from them, like the player most in tune
-with the room and the biggest maverick.
+An award for each score, shared between tied players, plus a leaderboard of the total with each
+score broken out. Each phone shows the player's total, place and any awards they won.
 
 ## Look
 
@@ -65,7 +88,8 @@ One consistent visual identity across the whole game. The year is the big visual
 
 ## Open questions
 
-- Exact point values for the room and maverick scores, and how ties work.
+- Whether the point values feel fair. Mind reader and chart nerd are a flat 3, while crowd and
+  maverick grow with the number of players.
 - Which reactions players get.
-- How the reveal animations work.
-- Filling the songs that have no video. About half are missing, mostly from the 1970s and 80s.
+- Sound effects for the reveal, like a drumroll before the number one.
+- A fix-up page for songs with a wrong video or none at all.

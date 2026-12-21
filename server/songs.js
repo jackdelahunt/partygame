@@ -3,7 +3,8 @@ import { readdir, readFile } from 'node:fs/promises';
 
 const DATA = new URL('../data/', import.meta.url);
 
-const songKey = (s) => `${s.artist} - ${s.title}`.toLowerCase().replace(/\s+/g, ' ').trim();
+/** Stable key for a song across re-runs of the data scripts (ranks can shift, titles don't). */
+export const songKey = (s) => `${s.artist} - ${s.title}`.toLowerCase().replace(/\s+/g, ' ').trim();
 
 /** Returns Map<year, songs[]>, each song with its YouTube video id or null. */
 export async function loadSongs() {

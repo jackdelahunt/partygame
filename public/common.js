@@ -2,6 +2,21 @@
 
 export const REACTION_EMOJI = { fire: '🔥', love: '❤️', laugh: '😂', cringe: '😬', nope: '👎' };
 
+/** The four scores: a short label for points, and the award title for the end of the game. */
+export const SCORE_NAMES = {
+  crowd: { label: 'Crowd', award: 'Crowd pleaser', blurb: 'Liked what everyone else liked' },
+  maverick: { label: 'Maverick', award: 'Maverick', blurb: 'Picked the songs nobody else would' },
+  mind: { label: 'Mind reader', award: 'Mind reader', blurb: 'Called the room favourite' },
+  chart: { label: 'Chart nerd', award: 'Chart nerd', blurb: 'Knew the real number ones' },
+};
+
+/** The three picks, in the order the phone asks for them. */
+export const PICK_STEPS = [
+  { kind: 'favourite', title: 'Your favourite', hint: 'The one you liked best' },
+  { kind: 'room', title: 'What will the room pick?', hint: 'Points if you call the room favourite' },
+  { kind: 'number1', title: 'Which was number one?', hint: 'The biggest hit of the year' },
+];
+
 /** Escape text for use inside innerHTML. */
 export function esc(value) {
   return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

@@ -1,5 +1,6 @@
-// A player's phone: join, react while songs play, vote, and run the game if you're the host.
-import { REACTION_EMOJI, esc, post, avatar } from './common.js';
+// A player's phone: join, react while songs play, make the year's picks, follow your own side of
+// the reveal, and run the game if you're the host.
+import { REACTION_EMOJI, SCORE_NAMES, PICK_STEPS, esc, post, avatar } from './common.js';
 
 const app = document.getElementById('app');
 const AVATARS = ['🦊', '🐸', '🐼', '🐙', '🦉', '🐢', '🦄', '🐝', '🐧', '🦁', '🐨', '🐳', '🦖', '🐌', '🦩', '🐶'];
@@ -140,75 +141,189 @@ const screens = {
   },
 
   vote(s) {
+    const step = pickStepFor(s);
+    const voted = `<span id="voted">${s.votedCount} of ${s.voterCount} done</span>`;
+    const host = hostBar('<button class="btn" data-act="closeVote">Close voting</button>');
+    const titleOf = (id) => s.voteOptions.find((o) => o.id === id)?.title;
+    const dots = `<div class="dots">${PICK_STEPS.map((p, i) => `<button class="dot ${i === step ? 'here' : ''} ${s.myPicks[p.kind] ? 'done' : ''}" data-step="${i}" aria-label="${esc(p.title)}"></button>`).join('')}</div>`;
+
+    if (step === PICK_STEPS.length) {
+      return `
+        <div class="now">
+          <p class="label">${s.year}</p>
+          <h2>All picked</h2>
+          <p class="muted">Tap one to change it until everyone's done. ${voted}.</p>
+        </div>
+        <ul class="summary">${PICK_STEPS.map((p, i) => `<li><button class="option" data-step="${i}"><span class="a">${esc(p.title)}</span><span class="t">${esc(titleOf(s.myPicks[p.kind]))}</span></button></li>`).join('')}</ul>
+        ${host}`;
+    }
+
+    const { kind, title, hint } = PICK_STEPS[step];
     return `
       <div class="now">
-        <p class="label">${s.year}</p>
-        <h2>Pick your favourite</h2>
-        <p class="muted">You can change it until everyone has voted. <span id="voted">${s.votedCount} of ${s.voterCount} voted</span>.</p>
+        ${dots}
+        <p class="label">${s.year} &middot; ${step + 1} of ${PICK_STEPS.length}</p>
+        <h2>${esc(title)}</h2>
+        <p class="muted">${esc(hint)}. ${voted}.</p>
       </div>
       <ul class="options">${s.voteOptions
-        .map((o) => `<li><button class="option ${o.id === s.myVote ? 'on' : ''}" data-vote="${o.id}"><span class="t">${esc(o.title)}</span><span class="a">${esc(o.artist)}</span></button></li>`)
+        .map((o) => `<li><button class="option ${o.id === s.myPicks[kind] ? 'on' : ''}" data-pick="${o.id}" data-kind="${kind}"><span class="t">${esc(o.title)}</span><span class="a">${esc(o.artist)}</span></button></li>`)
         .join('')}</ul>
-      ${hostBar('<button class="btn" data-act="closeVote">Close voting</button>')}`;
+      ${step > 0 ? '<button class="btn ghost" data-back>Back</button>' : ''}
+      ${host}`;
   },
 
   reveal(s) {
-    const pts = s.myPoints;
-    const fav = s.results.songs.filter((x) => x.favourite);
-    const mine = s.results.songs.find((x) => x.pickers.includes(s.me.id));
+    const r = s.myReveal;
+    const last = s.results.steps.length - 1;
+    const cards = [];
+    if (r.favourite) {
+      const f = r.favourite;
+      const verdict = f.others === 0 ? 'Only you picked it. Maverick.' : `${f.others} ${f.others === 1 ? 'other' : 'others'} picked it too.`;
+      cards.push(card('favourite', f.isFavourite || f.others === 0, 'Your favourite', f.title, `${verdict}${f.isFavourite ? ' The room favourite.' : ''}`));
+    }
+    if (r.room) {
+      cards.push(card('room', r.room.correct, 'You predicted', r.room.title, r.room.correct ? 'You read the room.' : r.room.answer.length ? `The room went for ${r.room.answer.join(' and ')}.` : 'There was no room favourite.'));
+    }
+    if (r.number1) {
+      cards.push(card('number1', r.number1.correct, 'You said number one was', r.number1.title, r.number1.correct ? 'Right. Chart nerd.' : `It was ${r.number1.answer}.`));
+    }
+    if (r.points) {
+      const p = r.points;
+      cards.push(`
+        <div class="card total" data-card="points">
+          <p class="label">This year</p>
+          <p class="big">+${p.total}</p>
+          <p class="breakdown">${Object.entries(SCORE_NAMES).filter(([k]) => p[k]).map(([k, n]) => `${n.label} +${p[k]}`).join(' &middot; ') || 'No points this time'}</p>
+        </div>`);
+    }
     return `
-      <div class="center">
+      <div class="reveal-phone">
         <p class="label">${s.year} results</p>
-        ${pts ? `<div class="points"><p><span class="n">+${pts.room}</span><span class="label">Room</span></p><p><span class="n">+${pts.maverick}</span><span class="label">Maverick</span></p></div>` : '<p class="secondary">You didn\'t vote this round</p>'}
-        ${mine ? `<p class="secondary">Your pick, ${esc(mine.title)}, was number ${mine.rank} that year</p>` : ''}
-        ${fav.length ? `<p class="muted">Room favourite: ${fav.map((f) => esc(f.title)).join(', ')}</p>` : ''}
-        <p class="muted">Results are on the TV</p>
+        ${cards.length ? cards.join('') : `<div class="wait">${avatar(s.me, 'large')}<h2>Eyes on the TV</h2></div>`}
       </div>
-      ${hostBar(`<button class="btn primary" data-act="continue">${s.yearNumber < s.yearCount ? 'Next year' : 'Final scores'}</button>`)}`;
+      <div class="reactions small">${s.reactions.map((x) => `<button class="react" data-react="${x}" aria-label="${x}">${REACTION_EMOJI[x]}</button>`).join('')}</div>
+      ${hostBar(r.step < last ? '<button class="btn" data-act="skipReveal">Skip to the points</button>' : `<button class="btn primary" data-act="continue">${s.yearNumber < s.yearCount ? 'Next year' : 'Final scores'}</button>`)}`;
   },
 
   final(s) {
-    const place = (list) => list.find((e) => e.id === s.me.id)?.rank ?? '-';
+    const mine = s.final.board.find((e) => e.id === s.me.id);
+    const awards = Object.entries(s.final.awards).filter(([, ids]) => ids.includes(s.me.id));
     return `
       <div class="center">
         <p class="label">Final scores</p>
-        <div class="points"><p><span class="n">${s.me.room}</span><span class="label">Room, #${place(s.final.room)}</span></p><p><span class="n">${s.me.maverick}</span><span class="label">Maverick, #${place(s.final.maverick)}</span></p></div>
+        <p class="big">${mine?.total ?? 0}</p>
+        <p class="secondary">${mine ? `Number ${mine.rank} of ${s.final.board.length}` : ''}</p>
+        ${awards.length ? `<div class="awards">${awards.map(([k]) => `<p class="award"><span class="t">${SCORE_NAMES[k].award}</span><span class="a">${SCORE_NAMES[k].blurb}</span></p>`).join('')}</div>` : ''}
+        <p class="breakdown">${Object.entries(SCORE_NAMES).map(([k, n]) => `${n.label} ${mine?.[k] ?? 0}`).join(' &middot; ')}</p>
         <p class="muted">Full leaderboard on the TV</p>
       </div>
       ${hostBar('<button class="btn" data-act="restart">Back to the lobby</button>')}`;
   },
 };
 
+/** One result card on the phone during the reveal. Good news gets the player's colour. */
+function card(key, good, label, title, verdict) {
+  return `
+    <div class="card ${good ? 'good' : ''}" data-card="${key}">
+      <p class="label">${esc(label)}</p>
+      <p class="t">${esc(title ?? 'Nothing picked')}</p>
+      <p class="v">${esc(verdict)}</p>
+    </div>`;
+}
+
+// ---- picking --------------------------------------------------------------------------------
+// The phone asks for the three picks one at a time. The step lives on the phone only: the server
+// just stores picks. Step 3 is the summary once all three are made.
+
+let pickStep = 0;
+let pickYear = null;
+
+function firstMissing(picks) {
+  const i = PICK_STEPS.findIndex((p) => !picks[p.kind]);
+  return i < 0 ? PICK_STEPS.length : i;
+}
+
+function pickStepFor(s) {
+  if (pickYear !== s.year) {
+    pickYear = s.year;
+    pickStep = firstMissing(s.myPicks);
+  }
+  return pickStep;
+}
+
+// ---- reveal effects -------------------------------------------------------------------------
+// When a card first appears, it slides in. Good news also flashes the screen in the player's
+// colour and buzzes the phone (Android only, iPhones have no vibration API in the browser).
+
+let seenCards = new Set();
+function revealEffects(s) {
+  if (s.phase !== 'reveal') return (seenCards = new Set());
+  for (const el of app.querySelectorAll('[data-card]')) {
+    const key = `${s.year}:${el.dataset.card}`;
+    if (seenCards.has(key)) continue;
+    seenCards.add(key);
+    el.classList.add('arrive');
+    if (el.classList.contains('good') || el.dataset.card === 'points') {
+      document.body.style.setProperty('--flash', s.me.colour);
+      document.body.classList.remove('flash');
+      void document.body.offsetWidth; // restart the animation
+      document.body.classList.add('flash');
+      // Browsers refuse to vibrate until the player has tapped the page at least once.
+      if (navigator.userActivation?.hasBeenActive) navigator.vibrate?.(el.dataset.card === 'points' ? [40, 60, 40] : 80);
+    }
+  }
+}
+
 // Don't redraw under the host's fingers while a dropdown is open.
 let pending = null;
-function render(s) {
+function render(s, { force = false } = {}) {
   const focused = document.activeElement;
-  if (state && s.phase === state.phase && focused?.tagName === 'SELECT' && app.contains(focused)) {
+  if (!force && state && s.phase === state.phase && focused?.tagName === 'SELECT' && app.contains(focused)) {
     pending = s;
     return;
   }
-  // While voting, other people's votes only change the count. Update that in place, so the
-  // list doesn't redraw under someone's thumb.
+  // While picking, other people's picks only change the count. Update that in place, so the
+  // list doesn't redraw under someone's thumb. This phone's own taps redraw with force.
   const votedEl = document.getElementById('voted');
-  if (votedEl && state?.phase === 'vote' && s.phase === 'vote' && s.year === state.year && s.me.isHost === state.me.isHost) {
+  if (!force && votedEl && state?.phase === 'vote' && s.phase === 'vote' && s.year === state.year && s.me.isHost === state.me.isHost) {
     state = s;
-    votedEl.textContent = `${s.votedCount} of ${s.voterCount} voted`;
-    for (const o of app.querySelectorAll('.option')) o.classList.toggle('on', o.dataset.vote === s.myVote);
+    votedEl.textContent = `${s.votedCount} of ${s.voterCount} done`;
     return;
   }
   state = s;
   pending = null;
   app.innerHTML = screens[s.phase]?.(s) ?? '';
+  revealEffects(s);
 }
 document.addEventListener('focusout', () => setTimeout(() => pending && render(pending)));
 
+let advanceTimer;
 app.addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!b || !state) return;
   if (b.dataset.act) act(b.dataset.act);
-  else if (b.dataset.vote) {
+  else if (b.dataset.pick) {
+    // Mark the pick straight away, then move to the next missing pick after a moment, so the
+    // player sees what they tapped. Coming from the summary, go back to the summary.
+    const { kind, pick } = b.dataset;
+    state.myPicks[kind] = pick;
     for (const o of app.querySelectorAll('.option')) o.classList.toggle('on', o === b);
-    act('vote', { songId: b.dataset.vote });
+    act('vote', { kind, songId: pick });
+    clearTimeout(advanceTimer);
+    advanceTimer = setTimeout(() => {
+      if (state.phase !== 'vote') return;
+      pickStep = firstMissing(state.myPicks);
+      render(state, { force: true });
+    }, 350);
+  } else if (b.dataset.step) {
+    clearTimeout(advanceTimer);
+    pickStep = Number(b.dataset.step);
+    render(state, { force: true });
+  } else if ('back' in b.dataset) {
+    clearTimeout(advanceTimer);
+    pickStep = Math.max(0, pickStep - 1);
+    render(state, { force: true });
   } else if (b.dataset.react) {
     b.classList.remove('pop');
     void b.offsetWidth; // restart the animation

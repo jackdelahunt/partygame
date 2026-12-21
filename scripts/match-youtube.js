@@ -10,6 +10,7 @@
 // video exists and allows embedding. Results are cached, so re-runs only look up new songs.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { politeFetch } from './lib/wiki.js';
+import { songKey } from '../server/songs.js';
 
 const ROOT = new URL('../', import.meta.url);
 const OUT = new URL('data/youtube.json', ROOT);
@@ -22,9 +23,6 @@ const readJson = async (url, fallback) => {
     return fallback;
   }
 };
-
-/** Stable key for a song across re-runs (ranks can shift, titles don't). */
-export const songKey = (s) => `${s.artist} - ${s.title}`.toLowerCase().replace(/\s+/g, ' ').trim();
 
 const chunk = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
 

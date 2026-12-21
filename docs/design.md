@@ -54,11 +54,13 @@ The TV plays the results out in two acts, about 30 seconds in all. The host can 
 
 - **Act one, the room's verdict.** Songs nobody picked come first, then the rest count up by
   votes, each with the avatars of who picked it. The room favourite comes last, big, and its clip
-  plays again, blurred behind the screen, until the next year starts.
+  plays again, blurred behind the screen.
 - **Callouts,** up to two, like "Raj was the only one who picked Crazy Frog", "Unanimous", "No room
   favourite" or the year's most cringed-at song.
 - **Act two, the real chart.** "But the real number one was..." then the chart drops in from the
-  bottom, with the number one landing last next to the players who called it.
+  bottom, with the number one landing last next to the players who called it. The music switches
+  to the number one and plays until the next year starts. If the number one has no video, the
+  favourite keeps playing.
 - **Points** for the year, per player, with what each point came from.
 
 Phones don't show results until the TV gets there. While the TV plays out, each phone builds up

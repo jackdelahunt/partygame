@@ -232,6 +232,25 @@ test('the reveal counts up to the favourite, then the chart, then waits on the p
   assert.equal(game.tvView().replay.songId, one.id);
 });
 
+test('the reveal plays the room favourite, then the real number one once the chart lands', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  const [one, three] = [1, 3].map((r) => byRank(game, r)); // both have videos in the test data
+  pickAll(game, players[0], three);
+  pickAll(game, players[1], three);
+  pickAll(game, players[2], one);
+  const stepTo = (type) => {
+    while (game.round.reveal.steps[game.round.reveal.step].type !== type) clock.advance(100);
+  };
+  stepTo('favourite');
+  assert.equal(game.tvView().replay.songId, three.id);
+  stepTo('tease');
+  assert.equal(game.tvView().replay.songId, three.id, 'the favourite plays on through the tease');
+  stepTo('chart');
+  assert.equal(game.tvView().replay.songId, one.id);
+});
+
 test('with one vote each there is no room favourite, and everyone is a maverick', () => {
   const { game, clock, players } = setup();
   game.hostAction(players[0], 'start');
@@ -246,8 +265,9 @@ test('with one vote each there is no room favourite, and everyone is a maverick'
   const steps = game.round.reveal.steps;
   assert.ok(!steps.some((s) => s.type === 'favourite'));
   assert.ok(steps.some((s) => s.type === 'callout' && s.text.startsWith('No room favourite')));
+  assert.equal(game.tvView().replay, null, 'no favourite to play during act one');
   clock.advance(60000);
-  assert.equal(game.tvView().replay, null);
+  assert.equal(game.tvView().replay.songId, one.id, 'the number one still plays when the chart lands');
 });
 
 test('phones only learn their results when the TV gets there', () => {

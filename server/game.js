@@ -587,11 +587,19 @@ export class Game {
     return { board, awards: Object.fromEntries(SCORES.map((k) => [k, winners(k)])) };
   }
 
-  /** The room favourite to play again under the reveal, once the reveal gets to it. */
+  /**
+   * The music under the reveal: the room favourite from its beat, then the real number one once
+   * the chart reveals it. If the number one has no playable video, the favourite carries on.
+   */
   replayView() {
     if (this.phase !== 'reveal') return null;
-    if (this.round.reveal.step < this.stepIndex('favourite')) return null;
-    const s = this.round.songs.find((x) => this.round.results.favourites.includes(x.id) && x.videoId && !x.videoBroken);
+    const { songs, results, reveal } = this.round;
+    const playable = (x) => x.videoId && !x.videoBroken;
+    const favourite = songs.find((x) => results.favourites.includes(x.id) && playable(x));
+    const numberOne = songs.find((x) => x.id === results.numberOne && playable(x));
+    let s = null;
+    if (reveal.step >= this.stepIndex('chart')) s = numberOne ?? favourite;
+    else if (reveal.step >= this.stepIndex('favourite')) s = favourite;
     return s ? { songId: s.id, videoId: s.videoId, startSeconds: TIMING.clipStartSeconds } : null;
   }
 

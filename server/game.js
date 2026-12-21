@@ -34,7 +34,7 @@ export const TIMING = {
   titleDelayMs: 5000, // song title stays hidden this long after playback starts
   noVideoCardMs: 6000, // how long a song with no video shows its title card
   videoStartTimeoutMs: 15000, // give up on a video that hasn't started playing by then
-  clipStartSeconds: 45, // where in the song each clip starts
+  clipStartSeconds: 45, // where a clip starts when its song has no start time (see server/starts.js)
   seekSeconds: 15, // how far the skip-ahead button jumps
   reactionGapMs: 250, // a player can send at most one reaction this often
 };
@@ -56,10 +56,12 @@ export class Game {
    * @param {Map<number, object[]>} opts.years  year -> songs (from songs.js)
    * @param {() => void} opts.onChange          called whenever the views change
    * @param {(r: object) => void} opts.onReaction called for each reaction, for the TV animation
+   * @param {(song: object) => void} opts.onSkip called the first time the host skips ahead in a song
    */
-  constructor({ years, onChange = () => {}, onReaction = () => {}, log = () => {}, clock = realClock, random = Math.random }) {
+  constructor({ years, onChange = () => {}, onReaction = () => {}, onSkip = () => {}, log = () => {}, clock = realClock, random = Math.random }) {
     this.years = years;
     this.log = log;
+    this.onSkip = onSkip;
     this.onChange = onChange;
     this.onReaction = onReaction;
     this.clock = clock;
@@ -326,6 +328,7 @@ export class Game {
   seek() {
     if (this.phase !== 'song' || this.song.status !== 'playing') return;
     this.song.seek = { n: this.song.seek.n + 1, by: TIMING.seekSeconds };
+    if (this.song.seek.n === 1) this.onSkip(this.currentSong());
     this.changed();
   }
 
@@ -617,7 +620,7 @@ export class Game {
     let s = null;
     if (reveal.step >= this.stepIndex('chart')) s = numberOne ?? favourite;
     else if (reveal.step >= this.stepIndex('favourite')) s = favourite;
-    return s ? { songId: s.id, videoId: s.videoId, startSeconds: TIMING.clipStartSeconds } : null;
+    return s ? { songId: s.id, videoId: s.videoId, startSeconds: s.start ?? TIMING.clipStartSeconds } : null;
   }
 
   /**
@@ -651,7 +654,7 @@ export class Game {
       const s = this.currentSong();
       Object.assign(view.song, {
         videoId: this.song.status === 'card' ? null : s.videoId,
-        startSeconds: TIMING.clipStartSeconds,
+        startSeconds: s.start ?? TIMING.clipStartSeconds,
         seek: this.song.seek,
         reactions: this.round.reactions[s.id],
       });

@@ -19,6 +19,11 @@ export async function openStore(url) {
       data[k] = v;
       dirty++;
     },
+    delete(k) {
+      if (!Object.hasOwn(data, k)) return;
+      delete data[k];
+      dirty++;
+    },
     keys: () => Object.keys(data),
     get size() {
       return Object.keys(data).length;

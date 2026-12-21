@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
 import { Game, GameError } from './game.js';
 import { loadSongs } from './songs.js';
+import { openStarts } from './starts.js';
 import { addBots } from './bots.js';
 
 const PORT = Number(process.env.PORT) || 3000;
@@ -62,9 +63,14 @@ function pushState() {
   });
 }
 
+const years = await loadSongs();
+const starts = await openStarts();
+starts.apply(years);
+
 const game = new Game({
-  years: await loadSongs(),
+  years,
   onChange: pushState,
+  onSkip: (song) => starts.recordSkip(song).catch((e) => console.error('Could not save a skip:', e.message)),
   log: (message) => console.warn(message),
   onReaction: (r) => {
     for (const c of clients) if (c.kind === 'tv') send(c.res, 'reaction', r);
@@ -114,8 +120,21 @@ function json(res, status, data) {
   res.end(JSON.stringify(data));
 }
 
+const isLocal = (req) => ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
+
 async function handleApi(req, res, path) {
   const body = await readJson(req);
+
+  // The review page saves start times to files on the laptop, so only the laptop itself may do it.
+  if (path === '/api/review/start') {
+    if (!isLocal(req)) return json(res, 403, { error: 'Start times can only be changed on the laptop running the game' });
+    const { videoId, start } = body;
+    const song = [...years.values()].flat().find((s) => s.videoId === videoId);
+    if (!song) return json(res, 404, { error: 'No song has that video' });
+    if (start != null && !(Number.isFinite(start) && start >= 0)) return json(res, 400, { error: 'start must be a number of seconds' });
+    await starts.setManual(years, videoId, start, `${song.artist} - ${song.title}`);
+    return json(res, 200, { start: starts.startFor(videoId) });
+  }
 
   if (path === '/api/join') {
     const p = game.join(body);
@@ -177,6 +196,8 @@ const server = http.createServer(async (req, res) => {
     if (path === '/') return serveFile(res, 'phone.html');
     if (path === '/tv') return serveFile(res, 'tv.html');
     if (path === '/info') return serveFile(res, 'info.html');
+    if (path === '/review') return serveFile(res, 'review.html');
+    if (path === '/review.json') return json(res, 200, { years: await starts.reviewData(years), local: isLocal(req) });
     if (path === '/info.json') {
       const lists = [...game.years.values()];
       const all = [...game.years.keys()].sort((a, b) => a - b);
@@ -204,5 +225,6 @@ const server = http.createServer(async (req, res) => {
 server.listen(PORT, () => {
   console.log(`TV screen:  http://localhost:${PORT}/tv`);
   console.log(`Phones:     ${joinUrl}`);
+  console.log(`Clip starts: http://localhost:${PORT}/review`);
   if (BOTS) console.log(`Bots:       ${BOTS} simulated players have joined`);
 });

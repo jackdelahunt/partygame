@@ -25,8 +25,8 @@ export async function search(query) {
   if (res.status === 429) throw new Blocked('YouTube returned HTTP 429, too many requests');
   if (!res.ok) throw new Blocked(`YouTube search returned HTTP ${res.status}`);
   const html = await res.text();
-  const m = html.match(/var ytInitialData = (\{.*?\});<\/script>/s);
-  if (!m) throw new Blocked('YouTube search page had no results data. It is probably showing a bot check.', html);
+  const data = initialData(html);
+  if (!data) throw new Blocked('YouTube search page had no results data. It is probably showing a bot check.', html);
   const videos = [];
   (function walk(o) {
     if (!o || typeof o !== 'object') return;
@@ -42,8 +42,18 @@ export async function search(query) {
       return;
     }
     for (const k in o) walk(o[k]);
-  })(JSON.parse(m[1]));
+  })(data);
   return videos.slice(0, 8);
+}
+
+/**
+ * The page data YouTube puts in its HTML, or null. Older pages set it in a script
+ * (var ytInitialData = {...};), newer ones keep it in <script id="yt-initial-data" type="application/json">.
+ * YouTube serves both, sometimes one after the other.
+ */
+function initialData(html) {
+  const m = html.match(/var ytInitialData = (\{.*?\});<\/script>/s) ?? html.match(/<script id="yt-initial-data"[^>]*>(\{.*?\})<\/script>/s);
+  return m ? JSON.parse(m[1]) : null;
 }
 
 /** True if the video can play inside another page, checked with YouTube's oEmbed endpoint. */
@@ -52,6 +62,34 @@ export async function embeddable(videoId) {
   const res = await fetch(url, { headers: { 'User-Agent': BROWSER_UA } });
   await sleep(300);
   return res.ok;
+}
+
+/**
+ * The "most replayed" graph from a video's watch page: { length, heat }, where heat is 100 numbers
+ * from 0 to 100, one per hundredth of the video. heat is null when YouTube shows no graph, which
+ * happens for videos with too few views. Throws Blocked at a bot check.
+ */
+export async function heatmap(videoId) {
+  const url = 'https://www.youtube.com/watch?' + new URLSearchParams({ v: videoId, hl: 'en', gl: 'GB' });
+  const res = await fetch(url, { headers: { 'User-Agent': BROWSER_UA, 'Accept-Language': 'en-GB,en;q=0.9', Cookie: 'SOCS=CAI; CONSENT=YES+1' } });
+  if (res.status === 429) throw new Blocked('YouTube returned HTTP 429, too many requests');
+  if (!res.ok) throw new Blocked(`YouTube watch page returned HTTP ${res.status}`);
+  const html = await res.text();
+  const player = html.match(/var ytInitialPlayerResponse = (\{.*?\});(?:var |<\/script>)/s);
+  const data = initialData(html);
+  if (!player || !data) throw new Blocked('YouTube watch page had no video data. It is probably showing a bot check.', html);
+  const p = JSON.parse(player[1]);
+  const status = p.playabilityStatus ?? {};
+  if (status.status === 'LOGIN_REQUIRED' && /bot/i.test(status.reason ?? '')) throw new Blocked(`YouTube bot check: ${status.reason}`, html);
+  const length = Number(p.videoDetails?.lengthSeconds) || null;
+  let markers = null;
+  (function walk(o) {
+    if (markers || !o || typeof o !== 'object') return;
+    if (o.markersList?.markerType === 'MARKER_TYPE_HEATMAP') markers = o.markersList.markers;
+    else for (const k in o) walk(o[k]);
+  })(data);
+  const heat = markers?.length ? markers.map((m) => Math.round((m.intensityScoreNormalized ?? 0) * 100)) : null;
+  return { length, heat, playable: status.status ?? null };
 }
 
 const BAD = /\b(live|festival|concert|in session|cover|karaoke|instrumental|reaction|remix|sped up|slowed|8d|tutorial|lesson|piano version|acoustic|tribute|medley|extended|full album|nightcore|bass boosted|1 hour|10 hours)\b/;

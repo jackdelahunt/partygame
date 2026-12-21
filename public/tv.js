@@ -109,8 +109,8 @@ function playerRow(p, extra = '') {
 
 const screens = {
   lobby(s) {
-    const { from, to, count, clipSeconds } = s.settings;
-    const years = count === 1 ? '1 year' : `${count} years`;
+    const { from, to, songsPerYear, clipSeconds } = s.settings;
+    const span = from === to ? `${from}` : `Every year from ${from} to ${to}`;
     return `
       <div class="lobby">
         <div class="join">
@@ -121,7 +121,7 @@ const screens = {
         <div class="roster">
           <h2 class="label">Players</h2>
           ${s.players.length ? `<ul class="players">${s.players.map((p) => playerRow(p, p.isHost ? '<span class="tag">Host</span>' : p.isBot ? '<span class="tag">Bot</span>' : '')).join('')}</ul>` : '<p class="muted big">Nobody yet</p>'}
-          <p class="plan">${years} between ${from} and ${to}, ${clipSeconds} second clips</p>
+          <p class="plan">${span}, top ${songsPerYear} songs each, ${clipSeconds} second clips</p>
           <p class="muted">The host starts the game from their phone</p>
         </div>
       </div>`;
@@ -170,9 +170,15 @@ const screens = {
       <div class="vote">
         <p class="label">${s.year}</p>
         <h1 class="headline">Pick your favourite on your phone</h1>
-        <ul class="players wide">${s.players
+        <ul class="voters">${s.players
           .filter((p) => p.connected)
-          .map((p) => playerRow(p, p.voted ? '<span class="tag done">Voted</span>' : '<span class="tag">Thinking</span>'))
+          .map(
+            (p) => `
+            <li class="voter ${p.voted ? 'done' : ''}">
+              ${avatar(p)}
+              <span class="who"><span class="name">${esc(p.name)}</span><span class="status">${p.voted ? 'Voted' : 'Thinking'}</span></span>
+            </li>`,
+          )
           .join('')}</ul>
         <p class="muted">${voted} of ${here} voted</p>
       </div>`;
@@ -200,7 +206,7 @@ const screens = {
     return `
       <div class="reveal">
         <div class="chart">
-          <h1 class="label">${s.year} &middot; The real top 10</h1>
+          <h1 class="label">${s.year} &middot; The real top ${r.songs.length}</h1>
           <ol class="results">${rows}</ol>
         </div>
         <div class="round-points">

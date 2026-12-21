@@ -15,8 +15,9 @@ with a room code or QR code. The host joins on their phone too, as a player with
 
 ## Setting up
 
-- The host picks a year range and how many years to play. The game picks that many years at
-  random from the range and plays them oldest first.
+- The host picks a year range, and the game plays every year in it, oldest first.
+- The host picks how many songs each year plays, from the top 1 to the top 10. The default is
+  the top 5.
 - Players join with a name, a colour and an avatar. The colour and avatar mark them on the TV.
 
 ## A round

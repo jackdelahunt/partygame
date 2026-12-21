@@ -94,19 +94,26 @@ test('only the host can run host actions', () => {
   assert.equal(game.phase, 'year');
 });
 
-test('start picks the right number of years from the range, oldest first', () => {
+test('start plays every year in the range, oldest first', () => {
   const { game, players } = setup();
-  game.hostAction(players[0], 'settings', { from: 1982, to: 1987, count: 3 });
+  game.hostAction(players[0], 'settings', { from: 1982, to: 1985 });
   game.hostAction(players[0], 'start');
-  assert.equal(game.plan.length, 3);
-  assert.ok(game.plan.every((y) => y >= 1982 && y <= 1987));
-  assert.deepEqual(game.plan, [...game.plan].sort((a, b) => a - b));
+  assert.deepEqual(game.plan, [1982, 1983, 1984, 1985]);
 });
 
-test('settings are clamped to the data', () => {
+test('each year plays its top N songs, in a shuffled order', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'settings', { songsPerYear: 4 });
+  game.hostAction(players[0], 'start');
+  clock.advance(TIMING.yearIntroMs);
+  assert.deepEqual(game.round.songs.map((s) => s.rank).sort(), [1, 2, 3, 4]);
+});
+
+test('settings default to 5 songs per year and are clamped to the data', () => {
   const { game, players } = setup();
-  game.hostAction(players[0], 'settings', { from: 1900, to: 2100, count: 99, clipSeconds: 7 });
-  assert.deepEqual(game.settings, { from: 1980, to: 1989, count: 10, clipSeconds: 30 });
+  assert.equal(game.settings.songsPerYear, 5);
+  game.hostAction(players[0], 'settings', { from: 1900, to: 2100, songsPerYear: 99, clipSeconds: 7 });
+  assert.deepEqual(game.settings, { from: 1980, to: 1989, songsPerYear: 10, clipSeconds: 30 });
 });
 
 test('a song with no video shows a title card and moves on by itself', () => {
@@ -210,7 +217,7 @@ test('a player who leaves does not hold up the vote', () => {
 
 test('the game ends after the last year with leaderboards and awards', () => {
   const { game, clock, players } = setup(['Ana', 'Ben']);
-  game.hostAction(players[0], 'settings', { count: 2 });
+  game.hostAction(players[0], 'settings', { from: 1980, to: 1981 });
   game.hostAction(players[0], 'start');
   for (let y = 0; y < 2; y++) {
     playThroughYear(game, clock);

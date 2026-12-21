@@ -75,8 +75,16 @@ body[data-phase='song'][data-video='on'] #video { display: block; }
 .card-song .song-title { font-size: 3.2em; }
 .card-song .song-artist { font-size: 1.8em; }
 
-/* vote */
+/* vote: each player is one block with their status under their name, so a label can't
+   drift next to someone else */
 .vote { display: grid; align-content: center; gap: 28px; }
+.voters { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 16px 40px; }
+.voter { display: flex; align-items: center; gap: 12px; opacity: 0.45; transition: opacity 200ms var(--ease); }
+.voter.done { opacity: 1; }
+.voter .who { display: grid; gap: 2px; }
+.voter .name { font-size: 1.1em; }
+.voter .status { font-size: 0.75em; color: var(--text-3); }
+.voter.done .status { color: var(--accent); }
 
 /* reveal */
 .reveal { display: grid; grid-template-columns: 1fr 22em; gap: 4vw; align-items: start; align-content: center; }

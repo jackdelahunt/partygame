@@ -1,8 +1,8 @@
 // Simulated players, so one person can test the whole flow.
 // Start the server with `npm start -- --bots 4` to add four of them.
 //
-// Bots join with made-up names, avatars and colours, send reactions while songs play, and vote a
-// few seconds after voting opens. Each bot has its own taste, so votes split in a believable way:
+// Bots join with made-up names, avatars and colours, send reactions while songs play, and vote
+// about a second after voting opens. Each bot has its own taste, so votes split in a believable way:
 // some lean towards the big hits, some towards songs lower down the chart.
 import { REACTIONS } from './game.js';
 
@@ -52,7 +52,7 @@ export function addBots(game, count, { random = Math.random } = {}) {
         if (game.phase !== 'vote') break; // the last vote can trigger the reveal mid-loop
         if (b.votedRound !== round) {
           b.votedRound = round;
-          b.voteAt = now + 1500 + random() * 6000;
+          b.voteAt = now + 500 + random() * 1000; // about a second after voting opens
         }
         if (now >= b.voteAt && !game.round.votes.has(b.player.id)) {
           // Rank 1 to 10 mapped onto the bot's taste: a weight between 1 and 10.

@@ -19,7 +19,7 @@ the right arrow skips 15 seconds, N skips to the next song, and Enter does the o
 on each screen.
 
 To test on your own, start the server with simulated players: `npm start -- --bots 4`. Bots join
-with made-up names, react while songs play and vote a few seconds after voting opens. They never
+with made-up names, react while songs play and vote about a second after voting opens. They never
 become the host, so the first real phone to join still runs the game. You can also open the phone
 page in extra tabs with `?slot=2`, `?slot=3` and so on to play more than one real player.
 

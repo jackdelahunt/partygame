@@ -90,8 +90,8 @@ function yearOptions(from, to, selected) {
 
 const screens = {
   lobby(s) {
-    const { from, to, count, clipSeconds } = s.settings;
-    const available = to - from + 1;
+    const { from, to, songsPerYear, clipSeconds } = s.settings;
+    const years = to - from + 1;
     const settings = s.me.isHost
       ? `
         <form class="settings" id="settings">
@@ -101,9 +101,10 @@ const screens = {
             <label class="field"><span class="label">To</span><select name="to">${yearOptions(from, s.bounds.to, to)}</select></label>
           </div>
           <div class="pair">
-            <label class="field"><span class="label">Years to play</span><select name="count">${Array.from({ length: available }, (_, i) => `<option ${i + 1 === count ? 'selected' : ''}>${i + 1}</option>`).join('')}</select></label>
+            <label class="field"><span class="label">Songs per year</span><select name="songsPerYear">${Array.from({ length: s.maxSongsPerYear }, (_, i) => `<option value="${i + 1}" ${i + 1 === songsPerYear ? 'selected' : ''}>Top ${i + 1}</option>`).join('')}</select></label>
             <label class="field"><span class="label">Clip length</span><select name="clipSeconds">${s.clipLengths.map((c) => `<option value="${c}" ${c === clipSeconds ? 'selected' : ''}>${c} seconds</option>`).join('')}</select></label>
           </div>
+          <p class="muted">${years} ${years === 1 ? 'year' : 'years'}, ${years * songsPerYear} songs, about ${Math.round((years * songsPerYear * (clipSeconds + 5)) / 60)} minutes of music</p>
           <button class="btn primary wide" type="button" data-act="start">Start the game</button>
         </form>`
       : `<p class="secondary">Waiting for the host to start</p>`;

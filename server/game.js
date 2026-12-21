@@ -45,7 +45,8 @@ export class Game {
     this.players = new Map();
     const all = [...years.keys()].sort((a, b) => a - b);
     this.bounds = { from: all[0], to: all.at(-1) };
-    this.settings = { from: 1980, to: 1999, count: 5, clipSeconds: 30 };
+    this.maxSongsPerYear = Math.min(...[...years.values()].map((songs) => songs.length));
+    this.settings = { from: 1980, to: 1989, songsPerYear: 5, clipSeconds: 30 };
     this.clampSettings();
     this.timers = new Set();
     this.reset();
@@ -172,7 +173,7 @@ export class Game {
 
   updateSettings(s) {
     if (this.phase !== 'lobby') return;
-    for (const k of ['from', 'to', 'count', 'clipSeconds']) if (s[k] != null) this.settings[k] = Number(s[k]);
+    for (const k of ['from', 'to', 'songsPerYear', 'clipSeconds']) if (s[k] != null) this.settings[k] = Number(s[k]);
     this.clampSettings();
     this.changed();
   }
@@ -183,17 +184,16 @@ export class Game {
     const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, Number.isFinite(v) ? Math.round(v) : lo));
     s.from = clamp(s.from, from, to);
     s.to = clamp(s.to, s.from, to);
-    const available = [...this.years.keys()].filter((y) => y >= s.from && y <= s.to).length;
-    s.count = clamp(s.count, 1, available);
+    s.songsPerYear = clamp(s.songsPerYear, 1, this.maxSongsPerYear);
     if (!CLIP_LENGTHS.includes(s.clipSeconds)) s.clipSeconds = 30;
   }
 
+  /** Every year in the range is played, oldest first. */
   start() {
     if (this.phase !== 'lobby') return;
     if (this.players.size === 0) throw new GameError('Nobody has joined yet');
-    const { from, to, count } = this.settings;
-    const pool = [...this.years.keys()].filter((y) => y >= from && y <= to);
-    this.plan = shuffle(pool, this.random).slice(0, count).sort((a, b) => a - b);
+    const { from, to } = this.settings;
+    this.plan = [...this.years.keys()].filter((y) => y >= from && y <= to).sort((a, b) => a - b);
     for (const p of this.players.values()) p.room = p.maverick = 0;
     this.startYear(0);
   }
@@ -202,7 +202,11 @@ export class Game {
     this.clearTimers();
     this.yearIndex = index;
     const year = this.plan[index];
-    const songs = this.years.get(year).map((s) => ({ ...s }));
+    // The year's top N by chart position, where N is the songs-per-year setting.
+    const songs = [...this.years.get(year)]
+      .sort((a, b) => a.rank - b.rank)
+      .slice(0, this.settings.songsPerYear)
+      .map((s) => ({ ...s }));
     this.round = {
       year,
       songs: shuffle(songs, this.random), // play order; chart order stays in song.rank
@@ -403,6 +407,7 @@ export class Game {
       settings: this.settings,
       bounds: this.bounds,
       clipLengths: CLIP_LENGTHS,
+      maxSongsPerYear: this.maxSongsPerYear,
       yearNumber: this.yearIndex + 1,
       yearCount: this.plan.length,
       year: r?.year ?? null,

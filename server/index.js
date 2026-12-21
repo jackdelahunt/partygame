@@ -176,6 +176,19 @@ const server = http.createServer(async (req, res) => {
     if (req.method !== 'GET') return json(res, 405, { error: 'Method not allowed' });
     if (path === '/') return serveFile(res, 'phone.html');
     if (path === '/tv') return serveFile(res, 'tv.html');
+    if (path === '/info') return serveFile(res, 'info.html');
+    if (path === '/info.json') {
+      const lists = [...game.years.values()];
+      const all = [...game.years.keys()].sort((a, b) => a - b);
+      return json(res, 200, {
+        from: all[0],
+        to: all.at(-1),
+        years: all.length,
+        songs: lists.reduce((n, l) => n + l.length, 0),
+        withVideo: lists.reduce((n, l) => n + l.filter((s) => s.videoId).length, 0),
+        source: 'UK year-end top 10',
+      });
+    }
     if (path === '/qr.svg') {
       res.writeHead(200, { 'Content-Type': 'image/svg+xml' });
       return res.end(qrSvg);

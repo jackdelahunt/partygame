@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How songs are picked</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    /* An info page for the TV. Sized from the viewport like the TV screen, but it scrolls. */
+    body { font-size: clamp(15px, 1.25vw, 24px); line-height: 1.45; }
+    main { max-width: 84em; margin: 0 auto; padding: 5vh 4vw 8vh; display: grid; gap: 64px; }
+    header { display: flex; align-items: flex-start; justify-content: space-between; gap: 32px; }
+    h1 { font-size: 2.6em; font-weight: 500; letter-spacing: -0.01em; line-height: 1.1; }
+    h2 { font-size: 1.4em; font-weight: 500; }
+    .lede { margin-top: 12px; max-width: 42em; color: var(--text-2); }
+    .status {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      box-shadow: inset 3px 0 0 var(--accent);
+      font-size: 0.85em;
+    }
+    section { display: grid; gap: 24px; }
+    .label { font-size: 0.75em; font-weight: 500; color: var(--text-2); letter-spacing: 0.02em; }
+
+    /* the flow: five stages joined by arrows */
+    .flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px; counter-reset: stage; }
+    .stage {
+      position: relative;
+      display: grid;
+      align-content: start;
+      gap: 10px;
+      padding: 20px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      counter-increment: stage;
+    }
+    .stage::before { content: counter(stage); font-size: 0.75em; font-weight: 500; color: var(--accent); }
+    .stage:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      right: -30px;
+      width: 20px;
+      height: 20px;
+      border-top: 2px solid var(--text-3);
+      border-right: 2px solid var(--text-3);
+      transform: translateY(-50%) rotate(45deg);
+    }
+    .stage h3 { font-size: 1.1em; font-weight: 500; }
+    .stage p { color: var(--text-2); font-size: 0.9em; }
+    .stage ul { margin: 0; padding-left: 1.1em; color: var(--text-2); font-size: 0.9em; display: grid; gap: 4px; }
+    .source { display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); font-size: 0.8em; color: var(--text); }
+    .stage .count { margin-top: 6px; font-size: 0.85em; color: var(--accent); }
+    .stage.slow { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent); }
+
+    /* the funnel: song counts at each step, drawn to scale */
+    .funnel { display: grid; gap: 10px; margin-top: 24px; }
+    .bar-row { display: grid; grid-template-columns: 12em 1fr 9em; align-items: center; gap: 16px; }
+    .bar-row .name { color: var(--text-2); }
+    .bar { height: 14px; border-radius: 7px; background: var(--line); overflow: hidden; }
+    .bar i { display: block; height: 100%; border-radius: 7px; background: var(--accent); min-width: 6px; }
+    .bar-row .n { text-align: right; }
+    .note { color: var(--text-3); font-size: 0.85em; }
+
+    /* the score */
+    .score { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+    .measure { display: grid; gap: 8px; align-content: start; padding: 20px; border-radius: var(--radius); background: var(--surface); }
+    .measure .w { font-size: 2em; font-weight: 500; color: var(--accent); line-height: 1; }
+    .measure p { color: var(--text-2); font-size: 0.9em; }
+    .weights { display: flex; height: 40px; border-radius: var(--radius-sm); overflow: hidden; }
+    .weights span { display: grid; place-items: center; font-size: 0.85em; font-weight: 500; color: var(--accent-ink); }
+    .steps { margin: 0; padding-left: 1.3em; display: grid; gap: 8px; color: var(--text-2); }
+    .steps b { color: var(--text); font-weight: 500; }
+
+    /* rules and data */
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card { display: grid; gap: 8px; align-content: start; padding: 20px; border-radius: var(--radius); background: var(--surface); }
+    .card p { color: var(--text-2); }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .stat { display: grid; gap: 4px; padding: 20px; border-radius: var(--radius); background: var(--surface); }
+    .stat .v { font-size: 2em; font-weight: 500; }
+    .stat .k { color: var(--text-2); font-size: 0.85em; }
+    .stat .v.text { font-size: 1.3em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>How songs are picked</h1>
+        <p class="lede">Each year's songs come from a wide pool of UK and US hits, scored on how big they were then and how much people still play them now. Scripts build all of this ahead of time. During a game, nothing gets looked up.</p>
+        <p class="status">This is the plan. Until it's built, the game plays each year's UK year-end top 10.</p>
+      </div>
+      <a class="btn" href="/tv">Back to the TV</a>
+    </header>
+
+    <section>
+      <p class="label">The flow, run once per year from 1970</p>
+      <ol class="flow">
+        <li class="stage">
+          <h3>Gather the pool</h3>
+          <ul>
+            <li>Every song that reached the <span class="source">UK top 10</span></li>
+            <li>The <span class="source">US Billboard</span> year-end top 100</li>
+            <li>Next year's charts too, for songs released late in the year</li>
+          </ul>
+          <p class="count">About 150 songs a year</p>
+        </li>
+        <li class="stage">
+          <h3>First score</h3>
+          <p>Every song in the pool gets a quick score from chart strength and <span class="source">Deezer</span> popularity. Both are fast to look up.</p>
+          <p class="count">Minutes for the whole pool</p>
+        </li>
+        <li class="stage">
+          <h3>Shortlist</h3>
+          <p>Keep each year's top 15. A song that can't reach the top 15 here can't reach the top 10 later, so nothing useful is lost.</p>
+          <p class="count">About 840 songs left</p>
+        </li>
+        <li class="stage slow">
+          <h3>Look up the details</h3>
+          <ul>
+            <li><span class="source">YouTube</span> search finds the video and its view count</li>
+            <li>The song's <span class="source">Wikipedia</span> page gives the single's release date</li>
+          </ul>
+          <p class="count">The slow step. Pauses itself at YouTube's bot check and carries on</p>
+        </li>
+        <li class="stage">
+          <h3>Final score and pick</h3>
+          <p>Songs move to the year they were released. The final score ranks each year, the curation list has the last word, and the top songs go into the game.</p>
+          <p class="count">Top 5 to 10 a year</p>
+        </li>
+      </ol>
+
+      <div class="funnel">
+        <div class="bar-row"><span class="name">Pool</span><span class="bar"><i style="width: 100%"></i></span><span class="n">about 8,400</span></div>
+        <div class="bar-row"><span class="name">Shortlist</span><span class="bar"><i style="width: 10%"></i></span><span class="n">about 840</span></div>
+        <div class="bar-row"><span class="name">In the game, top 5</span><span class="bar"><i style="width: 3.3%"></i></span><span class="n">about 280</span></div>
+        <p class="note">Bars to scale. Only the shortlist goes to YouTube, so the slow step does a tenth of the work.</p>
+      </div>
+    </section>
+
+    <section>
+      <p class="label">How a song's score is made</p>
+      <div class="score">
+        <div class="measure">
+          <span class="w">40%</span>
+          <h2>Charts</h2>
+          <p>How big the song was at the time. UK peak position and weeks in the top 10, and US year-end position. A hit in both countries gets a bonus.</p>
+        </div>
+        <div class="measure">
+          <span class="w">35%</span>
+          <h2>YouTube views</h2>
+          <p>Views of the official video. How much people still watch it today.</p>
+        </div>
+        <div class="measure">
+          <span class="w">25%</span>
+          <h2>Deezer</h2>
+          <p>Deezer's popularity rank. A second measure of listening today, in case YouTube views are skewed by one odd upload.</p>
+        </div>
+      </div>
+      <div class="weights" aria-hidden="true">
+        <span style="width: 40%; background: var(--accent)">Charts</span>
+        <span style="width: 35%; background: color-mix(in srgb, var(--accent) 70%, var(--bg))">YouTube</span>
+        <span style="width: 25%; background: color-mix(in srgb, var(--accent) 45%, var(--bg))">Deezer</span>
+      </div>
+      <ol class="steps">
+        <li><b>Rank within the year.</b> Each measure becomes a value from 0 to 1, compared only with the other songs from the same year. Songs from 2020 don't win just because more people stream music now.</li>
+        <li><b>Weigh and add up.</b> Charts count 40%, YouTube 35% and Deezer 25%. The weights sit in one settings file so we can tune them after playing.</li>
+        <li><b>Sort.</b> The highest score in each year is that year's number one in the game.</li>
+      </ol>
+    </section>
+
+    <section>
+      <p class="label">Rules</p>
+      <div class="cards">
+        <div class="card">
+          <h2>Songs belong to the year they came out</h2>
+          <p>The single's release date decides the year, not the chart. A song released in December that charted in January counts for December's year. A reissue that charted years later drops out, like the Righteous Brothers' 1965 Unchained Melody reaching number one in 1990.</p>
+        </div>
+        <div class="card">
+          <h2>The curation list has the last word</h2>
+          <p>A short file lists songs to always include or never include for each year. It fixes what the numbers get wrong without editing everything by hand.</p>
+        </div>
+        <div class="card">
+          <h2>"Number one" means our number one</h2>
+          <p>The "Which was number one?" pick asks for the song that tops our score for the year, not a single chart.</p>
+        </div>
+        <div class="card">
+          <h2>Built once, saved as JSON</h2>
+          <p>All of this runs as scripts before a game. The game only reads the saved files, so a game never waits on a website.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="label">The song data right now</p>
+      <div class="stats" id="stats"><p class="muted">Loading</p></div>
+    </section>
+  </main>
+  <script type="module">
+    // Live numbers from the song data the server loaded.
+    const el = document.getElementById('stats');
+    try {
+      const d = await (await fetch('/info.json')).json();
+      const stat = (v, k, cls = '') => `<div class="stat"><span class="v ${cls}">${v}</span><span class="k">${k}</span></div>`;
+      el.innerHTML = [
+        stat(`${d.from} to ${d.to}`, `${d.years} years`),
+        stat(d.songs.toLocaleString(), 'songs'),
+        stat(d.withVideo.toLocaleString(), `songs with a video, ${Math.round((100 * d.withVideo) / d.songs)}%`),
+        stat(d.source, 'where the lists come from', 'text'),
+      ].join('');
+    } catch {
+      el.innerHTML = '<p class="muted">Couldn\'t load the numbers from the server.</p>';
+    }
+  </script>
+</body>
+</html>

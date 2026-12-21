@@ -13,6 +13,8 @@ body { overflow: hidden; font-size: clamp(16px, 1.5vw, 28px); }
   text-align: center;
 }
 
+.start-actions { display: flex; gap: 12px; }
+
 #tv {
   height: 100vh;
   display: grid;

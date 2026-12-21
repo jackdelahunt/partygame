@@ -1,6 +1,6 @@
 // A player's phone: join, react while songs play, make the year's picks, follow your own side of
 // the reveal, and run the game if you're the host.
-import { REACTION_EMOJI, SCORE_NAMES, PICK_STEPS, esc, post, avatar } from './common.js';
+import { REACTION_EMOJI, SCORE_NAMES, PICK_STEPS, esc, post, avatar, clipBar, runClipBars } from './common.js';
 
 const app = document.getElementById('app');
 const AVATARS = ['🦊', '🐸', '🐼', '🐙', '🦉', '🐢', '🦄', '🐝', '🐧', '🦁', '🐨', '🐳', '🦖', '🐌', '🦩', '🐶'];
@@ -132,6 +132,7 @@ const screens = {
       <div class="now">
         <p class="label">${s.year} &middot; Song ${s.songNumber} of ${s.songCount}</p>
         ${title}
+        ${song.status === 'card' ? '' : clipBar(song.clip)}
       </div>
       <div class="reactions">${s.reactions.map((r) => `<button class="react" data-react="${r}" aria-label="${r}">${REACTION_EMOJI[r]}</button>`).join('')}</div>
       ${hostBar(`
@@ -294,6 +295,7 @@ function render(s, { force = false } = {}) {
   state = s;
   pending = null;
   app.innerHTML = screens[s.phase]?.(s) ?? '';
+  runClipBars(app);
   revealEffects(s);
 }
 document.addEventListener('focusout', () => setTimeout(() => pending && render(pending)));

@@ -1,5 +1,5 @@
 // The TV screen: shows the game and plays the music through the YouTube player.
-import { REACTION_EMOJI, SCORE_NAMES, esc, post, avatar, playerById } from './common.js';
+import { REACTION_EMOJI, SCORE_NAMES, esc, post, avatar, playerById, clipBar, runClipBars } from './common.js';
 
 const stage = document.getElementById('stage');
 let state = null;
@@ -185,6 +185,7 @@ const screens = {
         <p class="year-small">${s.year}</p>
         <p class="label">Song ${s.songNumber} of ${s.songCount}</p>
         <div class="title-block">${title}</div>
+        ${clipBar(song.clip)}
         ${song.paused ? '<p class="paused">Paused</p>' : song.status === 'loading' ? '<p class="muted">Loading</p>' : ''}
         <ul class="tally">${tally}</ul>
       </div>`;
@@ -364,7 +365,10 @@ function render(s) {
   lastKey = key;
   state = s;
   document.body.dataset.phase = s.phase;
-  if (!same) stage.innerHTML = screens[s.phase]?.(s) ?? '';
+  if (!same) {
+    stage.innerHTML = screens[s.phase]?.(s) ?? '';
+    runClipBars(stage);
+  }
   syncVideo(s);
 }
 

@@ -550,6 +550,22 @@ export class Game {
       status: this.song.status,
       paused: this.song.paused,
       titleShown: this.song.titleShown,
+      clip: this.clipView(),
+    };
+  }
+
+  /**
+   * How much of the clip is left, for the progress bar. Screens animate the bar down from
+   * remainingMs themselves while running is true. Null until the video actually starts.
+   */
+  clipView() {
+    if (this.song.status !== 'playing') return null;
+    const running = !this.song.paused;
+    const elapsed = running ? this.clock.now() - this.song.startedAt : 0;
+    return {
+      totalMs: this.settings.clipSeconds * 1000,
+      remainingMs: Math.max(0, this.song.remainingMs - elapsed),
+      running,
     };
   }
 

@@ -27,6 +27,8 @@ with a room code or QR code. The host joins on their phone too, as a player with
 3. Each clip starts about 45 seconds in. The host's phone has buttons to skip ahead in the song,
    skip to the next song, and pause.
 4. The title and artist stay hidden for the first 5 seconds of each song, then appear.
+   A progress bar on the TV and on phones shows how much of the clip is left. It holds while
+   paused and starts again on the next song.
 5. Players send reactions while a song plays. They float up on the TV with no names attached,
    next to a running count for each reaction. Reactions don't count towards anything.
 6. A song with no playable video gets a title card for a few seconds instead. It still counts in

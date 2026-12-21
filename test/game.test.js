@@ -163,6 +163,21 @@ test('pausing stops the clip timer and resuming keeps the time left', () => {
   assert.equal(game.round.pos, pos + 1);
 });
 
+test('the clip progress counts down while playing and holds while paused', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'settings', { clipSeconds: 30 });
+  game.hostAction(players[0], 'start');
+  clock.advance(TIMING.yearIntroMs);
+  while (game.song.status !== 'loading') game.nextSong();
+  assert.equal(game.tvView().song.clip, null, 'no bar until the video starts');
+  game.videoPlaying(game.song.id);
+  clock.advance(10000);
+  assert.deepEqual(game.tvView().song.clip, { totalMs: 30000, remainingMs: 20000, running: true });
+  game.hostAction(players[0], 'pause');
+  clock.advance(5000);
+  assert.deepEqual(game.playerView(players[1].id).song.clip, { totalMs: 30000, remainingMs: 20000, running: false });
+});
+
 test('a video that never starts turns into a title card', () => {
   const { game, clock, players } = setup();
   game.hostAction(players[0], 'start');

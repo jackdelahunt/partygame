@@ -54,7 +54,6 @@
     .stage ul { margin: 0; padding-left: 1.1em; color: var(--text-2); font-size: 0.9em; display: grid; gap: 4px; }
     .source { display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); font-size: 0.8em; color: var(--text); }
     .stage .count { margin-top: 6px; font-size: 0.85em; color: var(--accent); }
-    .stage.slow { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent); }
 
     /* the funnel: song counts at each step, drawn to scale */
     .funnel { display: grid; gap: 10px; margin-top: 24px; }
@@ -91,129 +90,120 @@
     <header>
       <div>
         <h1>How songs are picked</h1>
-        <p class="lede">Each year's songs come from a wide pool of UK and US hits, scored on how big they were then and how much people still play them now. Scripts build all of this ahead of time. During a game, nothing gets looked up.</p>
-        <p class="status">This is the plan. Until it's built, the game plays each year's UK year-end top 10.</p>
+        <p class="lede">Every year's songs are the biggest hits from the UK and the US, picked for how huge they were at the time and how much people still love them today. Not just what sold the most that year.</p>
+        <p class="status">Coming soon. For now, each year plays the UK's best-selling singles.</p>
       </div>
       <a class="btn" href="/tv">Back to the TV</a>
     </header>
 
     <section>
-      <p class="label">The flow, run once per year from 1970</p>
+      <p class="label">From every hit of the year to the songs you hear</p>
       <ol class="flow">
         <li class="stage">
-          <h3>Gather the pool</h3>
+          <h3>Every hit of the year</h3>
           <ul>
-            <li>Every song that reached the <span class="source">UK top 10</span></li>
-            <li>The <span class="source">US Billboard</span> year-end top 100</li>
-            <li>Next year's charts too, for songs released late in the year</li>
+            <li>Every song that made the <span class="source">UK top 10</span></li>
+            <li>The <span class="source">US</span> year's top 100</li>
           </ul>
           <p class="count">About 150 songs a year</p>
         </li>
         <li class="stage">
-          <h3>First score</h3>
-          <p>Every song in the pool gets a quick score from chart strength and <span class="source">Deezer</span> popularity. Both are fast to look up.</p>
-          <p class="count">Minutes for the whole pool</p>
+          <h3>A first sort</h3>
+          <p>Each song is sorted by how high it charted and how much it's still streamed.</p>
         </li>
         <li class="stage">
-          <h3>Shortlist</h3>
-          <p>Keep each year's top 15. A song that can't reach the top 15 here can't reach the top 10 later, so nothing useful is lost.</p>
-          <p class="count">About 840 songs left</p>
-        </li>
-        <li class="stage slow">
-          <h3>Look up the details</h3>
-          <ul>
-            <li><span class="source">YouTube</span> search finds the video and its view count</li>
-            <li>The song's <span class="source">Wikipedia</span> page gives the single's release date</li>
-          </ul>
-          <p class="count">The slow step. Pauses itself at YouTube's bot check and carries on</p>
+          <h3>The best 15</h3>
+          <p>The top 15 of each year go through to the next round.</p>
         </li>
         <li class="stage">
-          <h3>Final score and pick</h3>
-          <p>Songs move to the year they were released. The final score ranks each year, the curation list has the last word, and the top songs go into the game.</p>
-          <p class="count">Top 5 to 10 a year</p>
+          <h3>Still loved today?</h3>
+          <p>We look at how many people still watch each song on <span class="source">YouTube</span>, and check when the single first came out.</p>
+        </li>
+        <li class="stage">
+          <h3>The year's list</h3>
+          <p>Songs are ranked by their final score. The top 5 to 10 are what you hear in the game.</p>
         </li>
       </ol>
 
       <div class="funnel">
-        <div class="bar-row"><span class="name">Pool</span><span class="bar"><i style="width: 100%"></i></span><span class="n">about 8,400</span></div>
-        <div class="bar-row"><span class="name">Shortlist</span><span class="bar"><i style="width: 10%"></i></span><span class="n">about 840</span></div>
-        <div class="bar-row"><span class="name">In the game, top 5</span><span class="bar"><i style="width: 3.3%"></i></span><span class="n">about 280</span></div>
-        <p class="note">Bars to scale. Only the shortlist goes to YouTube, so the slow step does a tenth of the work.</p>
+        <div class="bar-row"><span class="name">Every hit</span><span class="bar"><i style="width: 100%"></i></span><span class="n">about 8,400</span></div>
+        <div class="bar-row"><span class="name">The best 15</span><span class="bar"><i style="width: 10%"></i></span><span class="n">about 840</span></div>
+        <div class="bar-row"><span class="name">In your game</span><span class="bar"><i style="width: 3.3%"></i></span><span class="n">about 280</span></div>
+        <p class="note">Every year since 1970, all added up.</p>
       </div>
     </section>
 
     <section>
-      <p class="label">How a song's score is made</p>
+      <p class="label">What makes a song score high</p>
       <div class="score">
         <div class="measure">
           <span class="w">40%</span>
-          <h2>Charts</h2>
-          <p>How big the song was at the time. UK peak position and weeks in the top 10, and US year-end position. A hit in both countries gets a bonus.</p>
+          <h2>The charts</h2>
+          <p>How big it was back then. How high it got in the UK, how long it stayed there, and how it did in the US. A hit on both sides of the Atlantic scores extra.</p>
         </div>
         <div class="measure">
           <span class="w">35%</span>
           <h2>YouTube views</h2>
-          <p>Views of the official video. How much people still watch it today.</p>
+          <p>How many people still watch the official video today.</p>
         </div>
         <div class="measure">
           <span class="w">25%</span>
-          <h2>Deezer</h2>
-          <p>Deezer's popularity rank. A second measure of listening today, in case YouTube views are skewed by one odd upload.</p>
+          <h2>Streams</h2>
+          <p>How much it's still played on <span class="source">Deezer</span>, a music streaming service.</p>
         </div>
       </div>
       <div class="weights" aria-hidden="true">
         <span style="width: 40%; background: var(--accent)">Charts</span>
         <span style="width: 35%; background: color-mix(in srgb, var(--accent) 70%, var(--bg))">YouTube</span>
-        <span style="width: 25%; background: color-mix(in srgb, var(--accent) 45%, var(--bg))">Deezer</span>
+        <span style="width: 25%; background: color-mix(in srgb, var(--accent) 45%, var(--bg))">Streams</span>
       </div>
       <ol class="steps">
-        <li><b>Rank within the year.</b> Each measure becomes a value from 0 to 1, compared only with the other songs from the same year. Songs from 2020 don't win just because more people stream music now.</li>
-        <li><b>Weigh and add up.</b> Charts count 40%, YouTube 35% and Deezer 25%. The weights sit in one settings file so we can tune them after playing.</li>
-        <li><b>Sort.</b> The highest score in each year is that year's number one in the game.</li>
+        <li><b>Songs only compete with their own year.</b> A 1975 song is judged against other 1975 songs, so older years aren't pushed down just because fewer people stream them.</li>
+        <li><b>The highest score wins the year.</b> That's the song the "Which was number one?" pick is asking about.</li>
       </ol>
     </section>
 
     <section>
-      <p class="label">Rules</p>
+      <p class="label">Good to know</p>
       <div class="cards">
         <div class="card">
           <h2>Songs belong to the year they came out</h2>
-          <p>The single's release date decides the year, not the chart. A song released in December that charted in January counts for December's year. A reissue that charted years later drops out, like the Righteous Brothers' 1965 Unchained Melody reaching number one in 1990.</p>
+          <p>A song released in December that hit the charts in January counts for the year it came out. Old songs that charted again years later don't count, like the Righteous Brothers' 1965 Unchained Melody topping the charts again in 1990.</p>
         </div>
         <div class="card">
-          <h2>The curation list has the last word</h2>
-          <p>A short file lists songs to always include or never include for each year. It fixes what the numbers get wrong without editing everything by hand.</p>
+          <h2>Why some big sellers are missing</h2>
+          <p>Bob the Builder's Can We Fix It? was the UK's best-selling single of 2000. Hardly anyone plays it now, so it scores low. Stan by Eminem sold less that year but is still everywhere, so it scores high.</p>
         </div>
         <div class="card">
-          <h2>"Number one" means our number one</h2>
-          <p>The "Which was number one?" pick asks for the song that tops our score for the year, not a single chart.</p>
+          <h2>Number one means the year's top song</h2>
+          <p>When you guess the number one, you're guessing which song tops our score for the year. That might not be the song that topped any single chart.</p>
         </div>
         <div class="card">
-          <h2>Built once, saved as JSON</h2>
-          <p>All of this runs as scripts before a game. The game only reads the saved files, so a game never waits on a website.</p>
+          <h2>Every list gets a check by hand</h2>
+          <p>Numbers get things wrong sometimes. Each year's list gets a final look, so a song can be added or taken out if it clearly doesn't belong.</p>
         </div>
       </div>
     </section>
 
     <section>
-      <p class="label">The song data right now</p>
+      <p class="label">The songs so far</p>
       <div class="stats" id="stats"><p class="muted">Loading</p></div>
     </section>
   </main>
   <script type="module">
-    // Live numbers from the song data the server loaded.
+    // Live numbers from the songs the server has loaded.
     const el = document.getElementById('stats');
     try {
       const d = await (await fetch('/info.json')).json();
       const stat = (v, k, cls = '') => `<div class="stat"><span class="v ${cls}">${v}</span><span class="k">${k}</span></div>`;
       el.innerHTML = [
-        stat(`${d.from} to ${d.to}`, `${d.years} years`),
+        stat(`${d.from} to ${d.to}`, `${d.years} years to play`),
         stat(d.songs.toLocaleString(), 'songs'),
-        stat(d.withVideo.toLocaleString(), `songs with a video, ${Math.round((100 * d.withVideo) / d.songs)}%`),
-        stat(d.source, 'where the lists come from', 'text'),
+        stat(`${Math.round((100 * d.withVideo) / d.songs)}%`, 'have a music video, the rest show a title card'),
+        stat(d.source, 'where the songs come from', 'text'),
       ].join('');
     } catch {
-      el.innerHTML = '<p class="muted">Couldn\'t load the numbers from the server.</p>';
+      el.innerHTML = '<p class="muted">Couldn\'t load the numbers.</p>';
     }
   </script>
 </body>

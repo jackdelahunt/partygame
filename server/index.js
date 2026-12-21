@@ -186,7 +186,7 @@ const server = http.createServer(async (req, res) => {
         years: all.length,
         songs: lists.reduce((n, l) => n + l.length, 0),
         withVideo: lists.reduce((n, l) => n + l.filter((s) => s.videoId).length, 0),
-        source: 'UK year-end top 10',
+        source: 'UK best-sellers',
       });
     }
     if (path === '/qr.svg') {

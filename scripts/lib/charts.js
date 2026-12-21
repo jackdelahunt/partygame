@@ -1,6 +1,8 @@
 // Parsers for the chart pages on Wikipedia:
 //   "List of UK top-ten singles in YYYY" (every song that reached the UK top 10)
 //   "Billboard Year-End Hot 100 singles of YYYY" (the US year-end top 100)
+//   "List of number-one singles of YYYY (Ireland)" (every Irish number one, all years)
+//   "List of top 10 singles in YYYY (Ireland)" (every Irish top 10 song, only some years)
 import { splitTopLevel, stripCellAttrs, firstLinkTarget, plain, parseDts } from './wiki.js';
 
 const num = (s) => {
@@ -76,6 +78,90 @@ export function ukSongs(wikitext) {
     const { artistCell, ...song } = s;
     prevArtistCell = artistCell;
     out.push(song);
+  }
+  return out;
+}
+
+// ---- Ireland ------------------------------------------------------------------------------------
+
+const MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December';
+const DATE = new RegExp(`\\b\\d{1,2}\\s+(${MONTHS})\\b|\\b(${MONTHS})\\s+\\d{1,2}\\b|\\{\\{dts`, 'i');
+const TITLE_CELL = /^(?:'')?("|\[\[[^\]|]*\|\s*")/;
+const songTitle = (cell) =>
+  plain(cell)
+    .replace(/"\s*[\/,]\s*"/g, ' / ')
+    .replace(/"/g, '')
+    .replace(/\s*[●◆♦†‡*◁▲]+\s*$/u, '')
+    .trim();
+
+/** Rows of a wikitable, header cells (!) included. `heads` holds a row's header cells. */
+function rowsWithHeads(table) {
+  const out = [];
+  for (const rawRow of table.split(/\n\|-/)) {
+    const cells = [];
+    const heads = [];
+    for (const line of rawRow.split('\n')) {
+      const isHeader = line.startsWith('!');
+      if (!(line.startsWith('|') || isHeader) || /^\|[-}+]/.test(line)) continue;
+      for (const c of splitTopLevel(line.slice(1), isHeader ? '!!' : '||')) {
+        const v = stripCellAttrs(c).trim();
+        cells.push(v);
+        if (isHeader) heads.push(v);
+      }
+    }
+    const header = heads.length >= 2 && !cells.some((c) => TITLE_CELL.test(c));
+    if (cells.length) out.push(Object.assign(cells, { header, heads }));
+  }
+  return out;
+}
+
+/** Every Irish number one on a year's page, with its weeks at number one. One table row is one week. */
+export function ieNumberOnes(wikitext) {
+  const out = [];
+  let cur = null;
+  let prevArtist = '';
+  for (const [table] of wikitext.matchAll(/\{\|\s*class="[^"]*wikitable[\s\S]*?\n\|\}/g)) {
+    if (!/!\s*(?:[^\n]*\b)?(Song|Single|Title)\b/i.test(table)) continue;
+    for (const cells of rowsWithHeads(table)) {
+      const t = cells.findIndex((c) => TITLE_CELL.test(c));
+      if (t >= 0) {
+        // Back-to-back number ones by one artist share a spanning artist cell, so the next cell is a reference.
+        let artist = plain(cells[t + 1] ?? '').replace(/\|+\s*$/, '').trim();
+        if (!artist || DATE.test(artist)) artist = prevArtist;
+        prevArtist = artist;
+        const song = { title: songTitle(cells[t]), artist, weeks: 1, wikiTitle: firstLinkTarget(cells[t]) };
+        cur = out.find((s) => s.title === song.title && s.artist === song.artist);
+        if (cur) cur.weeks++;
+        else out.push((cur = song));
+      } else if (cur && cells.some((c) => DATE.test(plain(c)))) cur.weeks++; // a later week of a rowspan
+    }
+  }
+  return out;
+}
+
+/** Every song on an Irish top 10 page, with its peak. Tables differ, so columns come from each header. */
+export function ieTopTen(wikitext) {
+  const out = [];
+  for (const [table] of wikitext.matchAll(/\{\|\s*class="(?=[^"]*wikitable)(?=[^"]*sortable)[^"]*"[\s\S]*?\n\|\}/g)) {
+    const rows = rowsWithHeads(table);
+    const head = rows.find((r) => r.header)?.heads.map((c) => plain(c).toLowerCase()) ?? [];
+    const ai = head.findIndex((h) => /artist/.test(h));
+    const si = head.findIndex((h) => /single|song|title/.test(h));
+    if (ai < 0 || si < 0) continue;
+    const artistFirst = ai < si;
+    let prevArtist = null;
+    for (const cells of rows) {
+      if (cells.header) continue;
+      const t = cells.findIndex((c) => TITLE_CELL.test(c));
+      if (t < 0) continue;
+      let artistCell = artistFirst ? (t > 0 ? cells[t - 1] : prevArtist) : cells[t + 1];
+      // Artist-first tables span one artist cell over several songs. A date or number there isn't an artist.
+      if (artistFirst && artistCell && (DATE.test(plain(artistCell)) || /^\d+$/.test(plain(artistCell)))) artistCell = prevArtist;
+      if (!artistCell) continue;
+      prevArtist = artistCell;
+      const peak = cells.slice(t + 1).map((c) => plain(c)).map((c) => (/^\d{1,2}$/.test(c) ? +c : null)).find((v) => v != null) ?? null;
+      out.push({ title: songTitle(cells[t]), artist: plain(artistCell), peak, wikiTitle: firstLinkTarget(cells[t]) });
+    }
   }
   return out;
 }

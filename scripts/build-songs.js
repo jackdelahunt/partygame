@@ -1,9 +1,12 @@
 // Builds each year's song list from UK and US charts, Deezer popularity, YouTube views and release dates.
 //
-// Usage: node scripts/build-songs.js [--offline] [--years 1990-1995] [--no-youtube]
+// Usage: node scripts/build-songs.js [--offline] [--years 1990-1995] [--no-youtube] [--ireland] [--trial]
 //   --offline      use only what's already saved, never go online
 //   --years A-B    only look things up for these years (the pool is still read in full)
 //   --no-youtube   skip YouTube searches, years without views score on charts and Deezer only
+//   --ireland      add the Irish charts: number ones for every year, the full top 10 where Wikipedia has it
+//   --trial        write the lists to data/cache/trial/ and compare them with data/songs/, leaving the
+//                  game's lists and data/youtube.json alone. Lookups are still saved as usual.
 //
 // Stages, in order:
 //   1 pool      every song in the UK top 10 and the US year-end top 100, merged across pages
@@ -16,7 +19,7 @@
 // again. Re-running carries on where the last run stopped. Settings live in data/scoring.json.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { getWikitext, politeFetch, plain, splitTopLevel } from './lib/wiki.js';
-import { ukSongs, usSongs } from './lib/charts.js';
+import { ukSongs, usSongs, ieNumberOnes, ieTopTen } from './lib/charts.js';
 import { openStore } from './lib/store.js';
 import { matchKey, mainArtist, mainTitle, artistMatch, titleMatch } from './lib/text.js';
 import { search, embeddable, rankResults, isTheSong, searchQuery, Blocked } from './lib/youtube.js';
@@ -34,6 +37,11 @@ const NO_YOUTUBE = OFFLINE || args.includes('--no-youtube');
 const yearsArg = args[args.indexOf('--years') + 1]?.match(/^(\d{4})(?:-(\d{4}))?$/);
 const ONLY = args.includes('--years') && yearsArg ? [+yearsArg[1], +(yearsArg[2] ?? yearsArg[1])] : [FIRST, LAST];
 const inScope = (y) => y >= ONLY[0] && y <= ONLY[1];
+const IRELAND = args.includes('--ireland');
+const TRIAL = args.includes('--trial');
+const OUT = TRIAL ? 'data/cache/trial/songs/' : 'data/songs/';
+// Years with a full Irish top 10 page on Wikipedia. 2016's page lists only a handful of songs.
+const IE_TOP_TEN_YEARS = new Set([2007, 2008, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(new Date().toTimeString().slice(0, 8), ...a);
@@ -57,7 +65,7 @@ async function buildPool() {
   const pool = new Map();
   const entry = (artist, title) => {
     const key = matchKey(artist, title);
-    if (!pool.has(key)) pool.set(key, { key, artist, title, wikiTitles: new Set(), uk: null, us: [], firstUk: null, firstUs: null });
+    if (!pool.has(key)) pool.set(key, { key, artist, title, wikiTitles: new Set(), uk: null, us: [], ie: null, firstUk: null, firstUs: null, firstIe: null });
     return pool.get(key);
   };
   // Next year's pages too, so a song from late in the last year gets its whole chart run.
@@ -83,7 +91,26 @@ async function buildPool() {
       e.us.push({ year: y, pos: s.pos });
       e.firstUs = minOf(e.firstUs, y);
     }
-    log(`charts ${y}: ${ukCount} UK top 10 rows, ${us.length} US year-end rows`);
+    let ieCount = 0;
+    if (IRELAND) {
+      // Number ones for every year, then the year's whole top 10 where Wikipedia has a page for it.
+      const n1Text = await chartPage(`List of number-one singles of ${y} (Ireland)`, `ie-number-ones-${y}.wikitext`);
+      const t10Text = IE_TOP_TEN_YEARS.has(y) ? await chartPage(`List of top 10 singles in ${y} (Ireland)`, `ie-top-ten-${y}.wikitext`) : null;
+      const rows = [
+        ...(n1Text ? ieNumberOnes(n1Text) : []).map((s) => ({ ...s, peak: 1 })),
+        ...(t10Text ? ieTopTen(t10Text) : []).map((s) => ({ ...s, weeks: 0 })),
+      ];
+      for (const s of rows) {
+        const e = entry(s.artist, s.title);
+        if (s.wikiTitle) e.wikiTitles.add(s.wikiTitle);
+        e.firstIe = minOf(e.firstIe, y);
+        const ie = (e.ie ??= { peak: 99, weeksAtPeak: 0 });
+        if (s.peak != null && s.peak < ie.peak) ie.peak = s.peak;
+        if (s.peak === 1) ie.weeksAtPeak += s.weeks;
+        ieCount++;
+      }
+    }
+    log(`charts ${y}: ${ukCount} UK top 10 rows, ${us.length} US year-end rows${IRELAND ? `, ${ieCount} Irish rows` : ''}`);
   }
   // The same song under a shorter artist name, like "Nilsson" and "Harry Nilsson", becomes one entry.
   const byTitle = new Map();
@@ -103,6 +130,8 @@ async function buildPool() {
         a.firstUk = minOf(a.firstUk, b.firstUk);
         a.firstUs = minOf(a.firstUs, b.firstUs);
         a.us.push(...b.us);
+        a.firstIe = minOf(a.firstIe, b.firstIe);
+        if (b.ie && (!a.ie || b.ie.peak < a.ie.peak)) a.ie = b.ie;
         if (b.uk && (!a.uk || b.uk.peak < a.uk.peak)) a.uk = { ...b.uk, weeksInTop10: Math.max(b.uk.weeksInTop10, a.uk?.weeksInTop10 ?? 0) };
         else if (b.uk) a.uk.weeksInTop10 = Math.max(a.uk.weeksInTop10, b.uk.weeksInTop10);
         pool.delete(b.key);
@@ -110,7 +139,7 @@ async function buildPool() {
     }
   }
   for (const e of pool.values()) {
-    e.chartYear = minOf(yearOf(e.firstUk), e.firstUs);
+    e.chartYear = minOf(minOf(yearOf(e.firstUk), e.firstUs), e.firstIe);
     e.bestUs = e.us.length ? Math.min(...e.us.map((u) => u.pos)) : null;
     e.ukPoints = e.uk ? e.uk.weeksInTop10 + (e.uk.peak === 1 ? 2 * e.uk.weeksAtPeak : 0) + (10 - Math.min(e.uk.peak, 10)) * 0.5 : 0;
   }
@@ -356,6 +385,17 @@ function percentiles(values) {
   });
 }
 
+/**
+ * A song's Irish chart value from 0 to 1. A number one gets 0.7, plus up to 0.3 more for 6 or more weeks
+ * there. A top 10 peak below that gets up to 0.54. Before 2007 Wikipedia only lists number ones, so in
+ * those years a lower Irish peak counts as nothing.
+ */
+function irishPoints(s) {
+  if (!s.ie) return 0;
+  if (s.ie.peak === 1) return 0.7 + (0.3 * Math.min(s.ie.weeksAtPeak, 6)) / 6;
+  return s.ie.peak <= 10 ? (0.6 * (11 - s.ie.peak)) / 10 : 0;
+}
+
 /** Scores a year's songs on charts and Deezer, with YouTube too when `withYoutube`. Highest first. */
 function scoreYear(songs, withYoutube) {
   const w = config.weights;
@@ -363,7 +403,8 @@ function scoreYear(songs, withYoutube) {
   const chartRaw = songs.map((s) => {
     const uk = s.ukPoints / maxUk;
     const us = s.bestUs ? (101 - s.bestUs) / 100 : 0;
-    return Math.max(uk, us) + config.bothCountriesBonus * Math.min(uk, us);
+    const [best, ...rest] = [uk, us, irishPoints(s)].sort((a, b) => b - a);
+    return best + config.bothCountriesBonus * (rest[0] + rest[1]);
   });
   const charts = percentiles(chartRaw);
   const deezer = percentiles(songs.map((s) => s.deezer ?? 0));
@@ -391,6 +432,58 @@ async function saveAll() {
   await wikiStore.save();
   await ytStore.save();
   await embedStore.save();
+}
+
+/**
+ * Compares the trial lists with the game's lists in data/songs/ and writes the differences to
+ * data/cache/trial/report.md: per year, which songs come in and which drop out, then every Irish
+ * number one that still isn't in its year's top 10, and why.
+ */
+async function compareWithGame() {
+  const lines = ['# Trial compared with the game lists', ''];
+  const label = (s) => `${s.artist} - ${s.title}`;
+  let changedYears = 0, swaps = 0, irishOnlyIn = 0;
+  const missed = [];
+  for (const y of [...years.keys()].sort((a, b) => a - b)) {
+    let game;
+    try {
+      game = JSON.parse(await readFile(at(`data/songs/${y}.json`), 'utf8')).songs;
+    } catch {
+      continue;
+    }
+    const trial = JSON.parse(await readFile(at(`${OUT}${y}.json`), 'utf8')).songs;
+    const keyOf = (s) => matchKey(s.artist, s.title);
+    const gameKeys = new Set(game.map(keyOf));
+    const trialKeys = new Set(trial.map(keyOf));
+    const ins = trial.filter((s) => !gameKeys.has(keyOf(s)));
+    const outs = game.filter((s) => !trialKeys.has(keyOf(s)));
+    const topChanged = keyOf(trial[0]) !== keyOf(game[0]);
+    if (ins.length || topChanged) {
+      changedYears++;
+      swaps += ins.length;
+      lines.push(`## ${y}`);
+      if (topChanged) lines.push(`Number one: ${label(game[0])} becomes ${label(trial[0])}`);
+      for (const s of ins) {
+        const irishOnly = s.ie && !s.uk && !s.us;
+        if (irishOnly) irishOnlyIn++;
+        lines.push(`- In at ${s.rank}: ${label(s)} (Irish peak ${s.ie?.peak ?? '-'}${irishOnly ? ', Irish chart only' : ''})`);
+      }
+      for (const s of outs) lines.push(`- Out from ${s.rank}: ${label(s)}`);
+      lines.push('');
+    }
+    // Irish number ones from this year that the trial still leaves out.
+    const ranked = scoreYear(years.get(y), false);
+    for (const s of years.get(y)) {
+      if (s.ie?.peak !== 1 || trialKeys.has(s.key)) continue;
+      const place = ranked.indexOf(s) + 1;
+      const why = !s.uk && !s.bestUs ? 'Irish chart only' : 'also charted in the UK or US';
+      missed.push(`- ${y} ${label(s)}: ${s.ie.weeksAtPeak} weeks at number one, ${why}, ${place} of ${ranked.length} before YouTube, Deezer rank ${s.deezer ?? 'not found'}`);
+    }
+  }
+  lines.splice(2, 0, `${changedYears} years change. ${swaps} songs come in, ${irishOnlyIn} of them only charted in Ireland.`, '');
+  lines.push('## Irish number ones still left out', '', ...missed, '');
+  await writeFile(at('data/cache/trial/report.md'), lines.join('\n'));
+  log(`trial: ${changedYears} years change, ${swaps} songs come in (${irishOnlyIn} Irish chart only). Report in data/cache/trial/report.md`);
 }
 
 // ---- run ---------------------------------------------------------------------------------------
@@ -453,7 +546,7 @@ if (!NO_YOUTUBE) {
 }
 
 // Final scores. A year scores on YouTube only once its whole shortlist has views.
-await mkdir(at('data/songs/'), { recursive: true });
+await mkdir(at(OUT), { recursive: true });
 const summary = [];
 for (const y of [...years.keys()].sort((a, b) => a - b)) {
   const fix = curation[y] ?? {};
@@ -475,7 +568,7 @@ for (const y of [...years.keys()].sort((a, b) => a - b)) {
 
   const pct = (v) => (v == null ? null : Math.round(v * 100));
   await writeFile(
-    at(`data/songs/${y}.json`),
+    at(`${OUT}${y}.json`),
     JSON.stringify(
       {
         year: y,
@@ -491,6 +584,7 @@ for (const y of [...years.keys()].sort((a, b) => a - b)) {
           chartYear: s.chartYear,
           uk: s.uk ? { peak: s.uk.peak, weeksInTop10: s.uk.weeksInTop10, firstDate: s.firstUk } : null,
           us: s.bestUs ? { pos: s.bestUs, years: s.us.map((u) => u.year) } : null,
+          ...(IRELAND ? { ie: s.ie ? { peak: s.ie.peak, weeksAtNumberOne: s.ie.weeksAtPeak || undefined } : null } : {}),
           youtubeViews: s.views,
           deezerRank: s.deezer,
         })),
@@ -501,8 +595,9 @@ for (const y of [...years.keys()].sort((a, b) => a - b)) {
   );
   summary.push(`${y}${withYoutube ? '' : '*'} ${list.slice(0, 3).map((s) => `${s.artist} - ${s.title}`).join(' | ')}`);
 }
-await writeFile(videoFile, JSON.stringify(videos, null, 2) + '\n');
+if (!TRIAL) await writeFile(videoFile, JSON.stringify(videos, null, 2) + '\n');
 await saveAll();
+if (TRIAL) await compareWithGame();
 log(`score: wrote data/songs for ${years.size} years. * means no YouTube views yet.\n${summary.join('\n')}`);
 if (!youtubeOk) {
   console.error('\nYouTube kept blocking, so the run stopped early. Everything found so far is saved, and the next run carries on from there.');

@@ -1,0 +1,126 @@
+{{short description|None}}
+
+This is a list of the [[Irish Recorded Music Association]]'s '''[[Irish Singles Chart|Irish Singles Chart Top 50]]''' number-ones of 2000.
+
+{|  class="wikitable"
+! Issue date !! Song !! Artist
+|-
+| 1 January || rowspan=3|"[[I Have a Dream (ABBA song)|I Have a Dream]]"/"[[Seasons in the Sun]]" || rowspan=3|[[Westlife]]
+|-
+| 8 January 
+|-
+| 15 January 
+|-
+| 22 January || rowspan=2|"[[Born to Make You Happy]]" || rowspan=2|[[Britney Spears]]
+|-
+| 29 January 
+|-
+| 5 February || "[[Silence (Delerium song)|Silence]]" || [[Delerium]]
+|-
+| 12 February || "[[Go Let It Out]]" || [[Oasis (band)|Oasis]]
+|-
+| 19 February || "[[Rise (Gabrielle song)|Rise]]" || [[Gabrielle (singer)|Gabrielle]]
+|-
+| 26 February || "[[Pure Shores]]" || [[All Saints (group)|All Saints]]
+|-
+| 4 March || rowspan=10|"[[Maniac 2000]]" || rowspan=10|[[Mark McCabe]]
+|-
+| 11 March 
+|-
+| 18 March 
+|-
+| 25 March 
+|-
+| 1 April
+|-
+| 8 April 
+|-
+| 15 April
+|-
+| 22 April 
+|-
+| 29 April 
+|-
+| 6 May 
+|-
+| 13 May || rowspan=4|"[[The Bad Touch]]" || rowspan=4|[[Bloodhound Gang]]
+|-
+| 20 May 
+|-
+| 27 May 
+|-
+| 3 June
+|-
+| 10 June || rowspan=5|"[[Gotta Tell You (song)|Gotta Tell You]]" || rowspan=5|[[Samantha Mumba]]
+|-
+| 17 June 
+|-
+| 24 June 
+|-
+| 1 July 
+|-
+| 8 July 
+|-
+| 15 July || "[[Life Is a Rollercoaster]]" || [[Ronan Keating]]
+|-
+| 22 July || rowspan=2|"[[The Real Slim Shady]]"|| rowspan=2|[[Eminem]]
+|-
+| 29 July 
+|-
+| 5 August || rowspan=4|"[[Rock DJ]]" || rowspan=4|[[Robbie Williams]]
+|-
+| 12 August 
+|-
+| 19 August 
+|-
+| 26 August 
+|-
+| 2 September || rowspan=2|"[[Groovejet (If This Ain't Love)]]" || rowspan=2|[[Spiller]]
+|-
+| 9 September 
+|-
+| 16 September || "[[Lady (Hear Me Tonight)]]" || [[Modjo]]
+|-
+| 23 September || rowspan=3|"[[Against All Odds (Take a Look at Me Now) (Mariah Carey recording)|Against All Odds]]" || rowspan=3|[[Mariah Carey]] featuring Westlife
+|-
+| 30 September 
+|-
+| 7 October 
+|-
+| 14 October || rowspan=3|"[[Beautiful Day]]" || rowspan=3|[[U2]]
+|-
+| 21 October 
+|-
+| 28 October 
+|-
+| 4 November || rowspan=3|"[[My Love (Westlife song)|My Love]]" || rowspan=3|Westlife
+|-
+| 11 November 
+|-
+| 18 November 
+|-
+| 25 November || rowspan=2|"[[Can't Fight the Moonlight]]" || rowspan=2|[[LeAnn Rimes]]
+|-
+| 2 December 
+|-
+| 9 December || rowspan=4|"[[Stan (song)|Stan]]" || rowspan=4|Eminem
+|-
+| 16 December 
+|-
+| 23 December 
+|-
+| 30 December 
+|}
+
+==See also==
+*[[2000 in music]]
+*[[List of artists who reached number one in Ireland]]
+
+==External links==
+*[https://web.archive.org/web/20120918210908/http://www.irma.ie/aucharts.asp Current Irish Singles Chart &ndash; Top 50 Positions]
+
+{{Irish Music Charts}}
+
+[[Category:2000 in Irish music]]
+[[Category:2000 record charts]]
+[[Category:Lists of number-one songs in Ireland|2000]]

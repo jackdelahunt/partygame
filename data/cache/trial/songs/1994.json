@@ -1,0 +1,296 @@
+{
+  "year": 1994,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1994-01",
+      "rank": 1,
+      "title": "Always",
+      "artist": "Bon Jovi",
+      "score": 93,
+      "parts": {
+        "charts": 88,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "1994-09-24"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          1994,
+          1995
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1226725243,
+      "deezerRank": 818575
+    },
+    {
+      "id": "1994-02",
+      "rank": 2,
+      "title": "Streets of Philadelphia",
+      "artist": "Bruce Springsteen",
+      "score": 90,
+      "parts": {
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "1994-03-19"
+      },
+      "us": {
+        "pos": 54,
+        "years": [
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 242898087,
+      "deezerRank": 873530
+    },
+    {
+      "id": "1994-03",
+      "rank": 3,
+      "title": "Without You",
+      "artist": "Mariah Carey",
+      "score": 86,
+      "parts": {
+        "charts": 100,
+        "youtube": 92,
+        "deezer": 54
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1994-02-19"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 597552916,
+      "deezerRank": 745389
+    },
+    {
+      "id": "1994-04",
+      "rank": 4,
+      "title": "Think Twice",
+      "artist": "Celine Dion",
+      "score": 71,
+      "parts": {
+        "charts": 96,
+        "youtube": 71,
+        "deezer": 33
+      },
+      "released": 1994,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "1995-02-04"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 9
+      },
+      "youtubeViews": 115004268,
+      "deezerRank": 619907
+    },
+    {
+      "id": "1994-05",
+      "rank": 5,
+      "title": "Kiss from a Rose / I'm Alive",
+      "artist": "Seal",
+      "score": 66,
+      "parts": {
+        "charts": 75,
+        "youtube": 42,
+        "deezer": 88
+      },
+      "released": 1994,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 6,
+        "firstDate": "1995-07-22"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1995
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 53778396,
+      "deezerRank": 815689
+    },
+    {
+      "id": "1994-06",
+      "rank": 6,
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "score": 65,
+      "parts": {
+        "charts": 17,
+        "youtube": 96,
+        "deezer": 100
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1994-12-10"
+      },
+      "us": {
+        "pos": 43,
+        "years": [
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 1054921503,
+      "deezerRank": 986710
+    },
+    {
+      "id": "1994-07",
+      "rank": 7,
+      "title": "I'll Make Love to You",
+      "artist": "Boyz II Men",
+      "score": 64,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 17
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 5,
+        "firstDate": "1994-09-03"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1994,
+          1995
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 239102892,
+      "deezerRank": 578748
+    },
+    {
+      "id": "1994-08",
+      "rank": 8,
+      "title": "Love Is All Around",
+      "artist": "Wet Wet Wet",
+      "score": 63,
+      "parts": {
+        "charts": 71,
+        "youtube": 63,
+        "deezer": 50
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 20,
+        "firstDate": "1994-05-21"
+      },
+      "us": null,
+      "ie": null,
+      "youtubeViews": 103562176,
+      "deezerRank": 742607
+    },
+    {
+      "id": "1994-09",
+      "rank": 9,
+      "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+      "artist": "Scatman John",
+      "score": 63,
+      "parts": {
+        "charts": 33,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 1994,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1995-05-27"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 309758987,
+      "deezerRank": 792139
+    },
+    {
+      "id": "1994-10",
+      "rank": 10,
+      "title": "Missing (Todd Terry Remix)",
+      "artist": "Everything but the Girl",
+      "score": 61,
+      "parts": {
+        "charts": 67,
+        "youtube": 50,
+        "deezer": 67
+      },
+      "released": 1994,
+      "chartYear": 1995,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 14,
+        "firstDate": "1995-11-25"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1996
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 62228518,
+      "deezerRank": 760384
+    }
+  ]
+}

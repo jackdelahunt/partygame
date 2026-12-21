@@ -1,0 +1,277 @@
+{
+  "year": 1973,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1973-01",
+      "rank": 1,
+      "title": "Seasons in the Sun",
+      "artist": "Terry Jacks",
+      "score": 88,
+      "parts": {
+        "charts": 100,
+        "youtube": 92,
+        "deezer": 63
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1974-03-30"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1974
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 62869671,
+      "deezerRank": 619850
+    },
+    {
+      "id": "1973-02",
+      "rank": 2,
+      "title": "The Joker",
+      "artist": "Steve Miller Band",
+      "score": 81,
+      "parts": {
+        "charts": 83,
+        "youtube": 79,
+        "deezer": 79
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1990-09-15"
+      },
+      "us": {
+        "pos": 40,
+        "years": [
+          1974
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 54965334,
+      "deezerRank": 734101
+    },
+    {
+      "id": "1973-03",
+      "rank": 3,
+      "title": "Killing Me Softly with His Song",
+      "artist": "Roberta Flack",
+      "score": 73,
+      "parts": {
+        "charts": 75,
+        "youtube": 50,
+        "deezer": 100
+      },
+      "released": 1973,
+      "chartYear": 1973,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 5,
+        "firstDate": "1973-03-24"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1973
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 16681158,
+      "deezerRank": 790071
+    },
+    {
+      "id": "1973-04",
+      "rank": 4,
+      "title": "Let's Get It On",
+      "artist": "Marvin Gaye",
+      "score": 71,
+      "parts": {
+        "charts": 50,
+        "youtube": 96,
+        "deezer": 71
+      },
+      "released": 1973,
+      "chartYear": 1973,
+      "uk": null,
+      "us": {
+        "pos": 4,
+        "years": [
+          1973
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 147321490,
+      "deezerRank": 666859
+    },
+    {
+      "id": "1973-05",
+      "rank": 5,
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "score": 68,
+      "parts": {
+        "charts": 96,
+        "youtube": 21,
+        "deezer": 88
+      },
+      "released": 1973,
+      "chartYear": 1973,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1973-12-15"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 6851273,
+      "deezerRank": 743140
+    },
+    {
+      "id": "1973-06",
+      "rank": 6,
+      "title": "Hooked on a Feeling",
+      "artist": "Blue Swede",
+      "score": 66,
+      "parts": {
+        "charts": 21,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 20,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 212023614,
+      "deezerRank": 754339
+    },
+    {
+      "id": "1973-07",
+      "rank": 7,
+      "title": "Love's Theme",
+      "artist": "The Love Unlimited Orchestra",
+      "score": 64,
+      "parts": {
+        "charts": 63,
+        "youtube": 75,
+        "deezer": 50
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 10,
+        "weeksInTop10": 1,
+        "firstDate": "1974-02-23"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 36503408,
+      "deezerRank": 564664
+    },
+    {
+      "id": "1973-08",
+      "rank": 8,
+      "title": "The Ballroom Blitz",
+      "artist": "Sweet",
+      "score": 64,
+      "parts": {
+        "charts": 92,
+        "youtube": 71,
+        "deezer": 8
+      },
+      "released": 1973,
+      "chartYear": 1973,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1973-09-22"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          1975
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 30701446,
+      "deezerRank": 354521
+    },
+    {
+      "id": "1973-09",
+      "rank": 9,
+      "title": "The Way We Were",
+      "artist": "Barbra Streisand",
+      "score": 61,
+      "parts": {
+        "charts": 69,
+        "youtube": 63,
+        "deezer": 46
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 1,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 23827037,
+      "deezerRank": 564343
+    },
+    {
+      "id": "1973-10",
+      "rank": 10,
+      "title": "Time in a Bottle",
+      "artist": "Jim Croce",
+      "score": 56,
+      "parts": {
+        "charts": 15,
+        "youtube": 83,
+        "deezer": 83
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 24,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 58431169,
+      "deezerRank": 736845
+    }
+  ]
+}

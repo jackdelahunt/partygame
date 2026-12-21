@@ -1,0 +1,308 @@
+{
+  "year": 2005,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2005-01",
+      "rank": 1,
+      "title": "Lonely",
+      "artist": "Akon",
+      "score": 90,
+      "parts": {
+        "charts": 83,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2005-05-14"
+      },
+      "us": {
+        "pos": 44,
+        "years": [
+          2005
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1424460329,
+      "deezerRank": 909781
+    },
+    {
+      "id": "2005-02",
+      "rank": 2,
+      "title": "You're Beautiful",
+      "artist": "James Blunt",
+      "score": 80,
+      "parts": {
+        "charts": 100,
+        "youtube": 79,
+        "deezer": 50
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2005-07-23"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2006
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 993075303,
+      "deezerRank": 795030
+    },
+    {
+      "id": "2005-03",
+      "rank": 3,
+      "title": "Axel F",
+      "artist": "Crazy Frog",
+      "score": 76,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 38
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2005-06-04"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 6370607981,
+      "deezerRank": 755624
+    },
+    {
+      "id": "2005-04",
+      "rank": 4,
+      "title": "Candy Shop",
+      "artist": "50 Cent featuring Olivia",
+      "score": 71,
+      "parts": {
+        "charts": 60,
+        "youtube": 88,
+        "deezer": 67
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 5,
+        "firstDate": "2005-04-02"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2005
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1197455987,
+      "deezerRank": 826932
+    },
+    {
+      "id": "2005-05",
+      "rank": 5,
+      "title": "My Humps",
+      "artist": "Black Eyed Peas",
+      "score": 69,
+      "parts": {
+        "charts": 71,
+        "youtube": 83,
+        "deezer": 46
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "2005-11-26"
+      },
+      "us": {
+        "pos": 32,
+        "years": [
+          2005,
+          2006
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 1039320495,
+      "deezerRank": 769316
+    },
+    {
+      "id": "2005-06",
+      "rank": 6,
+      "title": "How to Save a Life",
+      "artist": "The Fray",
+      "score": 69,
+      "parts": {
+        "charts": 75,
+        "youtube": 42,
+        "deezer": 96
+      },
+      "released": 2005,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 11,
+        "firstDate": "2007-04-14"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2006,
+          2007
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 368802286,
+      "deezerRank": 951475
+    },
+    {
+      "id": "2005-07",
+      "rank": 7,
+      "title": "Bad Day",
+      "artist": "Daniel Powter",
+      "score": 68,
+      "parts": {
+        "charts": 96,
+        "youtube": 33,
+        "deezer": 71
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 13,
+        "firstDate": "2005-08-06"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2006
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 300971847,
+      "deezerRank": 828982
+    },
+    {
+      "id": "2005-08",
+      "rank": 8,
+      "title": "Everytime We Touch",
+      "artist": "Cascada",
+      "score": 66,
+      "parts": {
+        "charts": 88,
+        "youtube": 29,
+        "deezer": 83
+      },
+      "released": 2005,
+      "chartYear": 2006,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "2006-08-12"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          2006
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 279040346,
+      "deezerRank": 879866
+    },
+    {
+      "id": "2005-09",
+      "rank": 9,
+      "title": "Feel Good Inc.",
+      "artist": "Gorillaz",
+      "score": 62,
+      "parts": {
+        "charts": 13,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "2005-05-21"
+      },
+      "us": {
+        "pos": 37,
+        "years": [
+          2005,
+          2006
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1221998025,
+      "deezerRank": 963489
+    },
+    {
+      "id": "2005-10",
+      "rank": 10,
+      "title": "Don't Cha",
+      "artist": "The Pussycat Dolls featuring Busta Rhymes",
+      "score": 61,
+      "parts": {
+        "charts": 92,
+        "youtube": 71,
+        "deezer": 0
+      },
+      "released": 2005,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2005-09-17"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2005
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 674688954,
+      "deezerRank": 615624
+    }
+  ]
+}

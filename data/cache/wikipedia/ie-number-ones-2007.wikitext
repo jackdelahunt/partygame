@@ -1,0 +1,134 @@
+{{Use Irish English|date=November 2025}}
+{{Use dmy dates|date=November 2025}}
+{{short description|None}}
+
+This is a list of the [[Irish Recorded Music Association]]'s '''[[Irish Singles Chart|Irish Singles Chart Top 50]]''' number-ones of 2007.
+
+{|  class="wikitable"
+! Issue date !! Song !! Artist !! ref
+|-
+| 4 January || rowspan=4|"[[A Moment Like This#Leona Lewis version|A Moment Like This]]" || rowspan=4|[[Leona Lewis]] || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 4th January 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070109222311/http://www.irma.ie:80/aucharts.asp |archive-date=9 January 2007 |access-date=3 November 2025}}</ref>
+|-
+| 11 January || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 11th January 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070114111838/http://www.irma.ie:80/aucharts.asp |archive-date=14 January 2007 |access-date=3 November 2025}}</ref>
+|-
+| 18 January || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 18th January 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070124080518/http://www.irma.ie/aucharts.asp |archive-date=24 January 2007 |access-date=3 November 2025}}</ref>
+|-
+| 25 January || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 25th January 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070129090920/http://www.irma.ie/aucharts.asp |archive-date=29 January 2007 |access-date=3 November 2025}}</ref>
+|-
+| 1 February || rowspan=7|"[[Grace Kelly (song)|Grace Kelly]]" || rowspan=7|[[Mika (singer)|Mika]] || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 1st February 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070202165046/http://www.irma.ie/aucharts.asp |archive-date=2 February 2007 |access-date=3 November 2025}}</ref>
+|-
+| 8 February || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 8th February 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070210020839/http://www.irma.ie/aucharts.asp |archive-date=10 February 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 15 February || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 15th February 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070217165310/http://www.irma.ie/aucharts.asp |archive-date=17 February 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 22 February || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 22nd February 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070225124030/http://www.irma.ie/aucharts.asp |archive-date=25 February 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 1 March || <ref>{{cite web |title=March 1 |url=https://www.irma.ie/birthday-number-ones/?date_day=01&date_month=03&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=18 September 2026}}</ref>
+|-
+| 8 March || <ref name="15 March" /><!--ref mentioned that in the previous week this song is at number 1--> 
+|-
+| 15 March || <ref name="15 March">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 15th March 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070322223807/http://www.irma.ie/aucharts.asp |archive-date=22 March 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 22 March || "[[Give Me a Minute]]" || [[Kodaline|21 Demands]] || <ref>{{cite web |title=March 22 |url=https://www.irma.ie/birthday-number-ones/?date_day=22&date_month=03&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=18 September 2026}}</ref>
+|-
+| 29 March || "[[How to Save a Life]]" ||  [[The Fray]] || <ref name="5 april" /><!--ref mentioned that in the previous week this song is at number 1-->
+|-
+| 5 April || rowspan=2|"[[Girlfriend (Avril Lavigne song)|Girlfriend]]" || rowspan=2|[[Avril Lavigne]] || <ref name="5 april">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 5th April 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070406182550/http://www.irma.ie/aucharts.asp |archive-date=6 April 2007 |access-date=3 November 2025}}</ref>
+|-
+| 12 April || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 12th April 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070420001403/http://www.irma.ie/aucharts.asp |archive-date=20 April 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 19 April || "[[Beautiful Liar]]" || [[Beyoncé Knowles|Beyoncé]] and [[Shakira]] || <ref>{{cite web |title=April 19 |url=https://www.irma.ie/birthday-number-ones/?date_day=19&date_month=04&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=18 September 2026}}</ref>
+|-
+| 26 April || "[[Like Only a Woman Can]]" || [[Brian McFadden]] || <ref>{{cite web |title=April 26 |url=https://www.irma.ie/birthday-number-ones/?date_day=26&date_month=04&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=18 September 2026}}</ref>
+|-
+| 3 May || "Beautiful Liar" || Beyoncé and Shakira || <ref>{{cite web |title=May 3 |url=https://www.irma.ie/birthday-number-ones/?date_day=05&date_month=05&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 10 May || "Girlfriend" || Avril Lavigne || <ref>{{cite web |title=May 10 |url=https://www.irma.ie/birthday-number-ones/?date_day=10&date_month=05&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 17 May || "[[Don't Matter]]" || [[Akon]] || <ref>{{cite web |title=May 17 |url=https://www.irma.ie/birthday-number-ones/?date_day=03&date_month=05&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 24 May || rowspan=8|"[[Umbrella (song)|Umbrella]]" || rowspan=8|[[Rihanna]] featuring [[Jay-Z]] || <ref>{{cite web |title=May 24 |url=https://www.irma.ie/birthday-number-ones/?date_day=24&date_month=05&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 31 May || <ref>{{cite web |title=May 24 |url=https://www.irma.ie/birthday-number-ones/?date_day=31&date_month=05&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 7 June || <ref>{{cite web |title=May 24 |url=https://www.irma.ie/birthday-number-ones/?date_day=07&date_month=06&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 14 June || <ref>{{cite web |title=May 24 |url=https://www.irma.ie/birthday-number-ones/?date_day=14&date_month=06&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 21 June || <ref>{{cite web |title=May 24 |url=https://www.irma.ie/birthday-number-ones/?date_day=21&date_month=06&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=23 October 2026}}</ref>
+|-
+| 28 June || <ref name="28 June">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 28th June 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070701151149/http://www.irma.ie/aucharts.asp |archive-date=1 July 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 5 July || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 5th July 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070708094930/http://www.irma.ie/aucharts.asp |archive-date=8 July 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 12 July || <ref>{{cite web |title=July 12 |url=https://www.irma.ie/birthday-number-ones/?date_day=12&date_month=07&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 19 July || "[[Big Girls Don't Cry (Fergie song)|Big Girls Don't Cry]]" || [[Fergie (singer)|Fergie]] || <ref>{{cite web |title=July 19 |url=https://www.irma.ie/birthday-number-ones/?date_day=19&date_month=07&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 26 July || rowspan=5|"[[The Way I Are]]" || rowspan=5|[[Timbaland]] featuring [[Keri Hilson]] and D.O.E. || <ref name="2 August" /><!--ref mentioned that in the previous week this song is at number 1-->
+|-
+| 2 August || <ref name="2 August">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 2nd August 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070806121805/http://www.irma.ie/aucharts.asp |archive-date=6 August 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 9 August || <ref name="16 August" /><!--ref mentioned that in the previous week this song is at number 1--> 
+|-
+| 16 August || <ref name="16 August">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 16th August 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070822011444/http://www.irma.ie/aucharts.asp |archive-date=22 August 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 23 August
+|<ref>{{cite web |title=September 6 |url=https://www.irma.ie/birthday-number-ones/?date_day=23&date_month=08&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=16 October 2026}}</ref>
+|-
+| 30 August || rowspan=4|"[[Beautiful Girls (Sean Kingston song)|Beautiful Girls]]" || rowspan=4|[[Sean Kingston]]
+|<ref>{{cite web |title=September 30 |url=https://www.irma.ie/birthday-number-ones/?date_day=30&date_month=08&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=16 October 2026}}</ref>
+|-
+| 6 September
+|<ref>{{cite web |title=September 6 |url=https://www.irma.ie/birthday-number-ones/?date_day=06&date_month=09&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=16 October 2026}}</ref>
+|-
+| 13 September || <ref name="20 September" /><!--ref mentioned that in the previous week this song is at number 1--> 
+|-
+| 20 September || <ref name="20 September">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 20th September 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20070922062841/http://www.irma.ie/aucharts.asp |archive-date=22 September 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 27 September  || rowspan=4|"[[If That's OK with You]]" || rowspan=4|[[Shayne Ward]] || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 27th September 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20071001150547/http://www.irma.ie/aucharts.asp |archive-date=1 October 2007 |access-date=3 November 2025}}</ref>
+|-
+| 4 October || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 4th October 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20071006195029/http://www.irma.ie/aucharts.asp |archive-date=6 October 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 11 October ||<ref name="18 October" /><!--ref mentioned that in the previous week this song is at number 1--> 
+|-
+| 18 October || <ref name="18 October">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 18th October 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20071019211627/http://www.irma.ie/aucharts.asp |archive-date=19 October 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 25 October || rowspan=8|"[[Bleeding Love]]" || rowspan=8|Leona Lewis || <ref>{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 25th October 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20071027034629/http://www.irma.ie/aucharts.asp |archive-date=27 October 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 1 November
+|<ref>{{cite web |title=November 1 |url=https://www.irma.ie/birthday-number-ones/?date_day=01&date_month=11&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=9 October 2026}}</ref>
+|-
+| 8 November || <ref name="15 November" /><!--ref mentioned that in the previous week this song is at number 1--> 
+|-
+| 15 November || <ref name="15 November">{{cite web |url=http://www.irma.ie/aucharts.asp |title=Top 50 Singles Week ending 15th November 2007 |work=IRMA |url-status=dead |archive-url=https://web.archive.org/web/20071118192331/http://www.irma.ie/aucharts.asp |archive-date=18 November 2007 |access-date=3 November 2025}}</ref> 
+|-
+| 22 November || <ref>{{cite web |title=November 22 |url=https://www.irma.ie/birthday-number-ones/?date_day=22&date_month=11&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 29 November || <ref>{{cite web |title=November 29 |url=https://www.irma.ie/birthday-number-ones/?date_day=29&date_month=11&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 6 December || <ref>{{cite web |title=December 6 |url=https://www.irma.ie/birthday-number-ones/?date_day=06&date_month=12&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 13 December || <ref>{{cite web |title=December 13 |url=https://www.irma.ie/birthday-number-ones/?date_day=13&date_month=12&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=25 September 2026}}</ref>
+|-
+| 20 December || rowspan=2|"[[When You Believe#Leon Jackson version|When You Believe]]" || rowspan=2|[[Leon Jackson]] || <ref>{{cite web |title=December 20 |url=https://www.irma.ie/birthday-number-ones/?date_day=20&date_month=12&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=30 October 2026}}</ref>
+|-
+| 27 December || <ref>{{cite web |title=December 27 |url=https://www.irma.ie/birthday-number-ones/?date_day=27&date_month=12&date_year=2007 |website=[[Irish Recorded Music Association|IRMA]] |access-date=30 October 2026}}</ref>
+|}
+
+==See also==
+*[[2007 in music]]
+*[[List of artists who reached number one in Ireland]]
+*[[Irish Singles Chart]]
+
+==References==
+{{reflist}}
+
+==External links==
+*[https://web.archive.org/web/20120918210908/http://www.irma.ie/aucharts.asp Current Irish Singles Chart &ndash; Top 50 Positions]
+
+{{Irish Music Charts}}
+
+[[Category:2007 in Irish music|Number-one singles]]
+[[Category:2007 record charts|Ireland]]
+[[Category:Lists of number-one songs in Ireland|2007]]

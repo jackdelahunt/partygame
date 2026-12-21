@@ -1,0 +1,296 @@
+{
+  "year": 1991,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1991-01",
+      "rank": 1,
+      "title": "(Everything I Do) I Do It for You",
+      "artist": "Bryan Adams",
+      "score": 95,
+      "parts": {
+        "charts": 100,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 21,
+        "firstDate": "1991-07-13"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1991
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 11
+      },
+      "youtubeViews": 1135572844,
+      "deezerRank": 902554
+    },
+    {
+      "id": "1991-02",
+      "rank": 2,
+      "title": "Black or White",
+      "artist": "Michael Jackson",
+      "score": 85,
+      "parts": {
+        "charts": 88,
+        "youtube": 79,
+        "deezer": 88
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1991-11-23"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 596656986,
+      "deezerRank": 891451
+    },
+    {
+      "id": "1991-03",
+      "rank": 3,
+      "title": "Tears in Heaven",
+      "artist": "Eric Clapton",
+      "score": 80,
+      "parts": {
+        "charts": 96,
+        "youtube": 71,
+        "deezer": 67
+      },
+      "released": 1991,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 3,
+        "firstDate": "1992-03-21"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 128543892,
+      "deezerRank": 762286
+    },
+    {
+      "id": "1991-04",
+      "rank": 4,
+      "title": "More Than Words",
+      "artist": "Extreme",
+      "score": 75,
+      "parts": {
+        "charts": 71,
+        "youtube": 83,
+        "deezer": 71
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1991-08-03"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1991
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 907738224,
+      "deezerRank": 796506
+    },
+    {
+      "id": "1991-05",
+      "rank": 5,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "score": 67,
+      "parts": {
+        "charts": 17,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 3,
+        "firstDate": "1991-12-07"
+      },
+      "us": {
+        "pos": 32,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2295042237,
+      "deezerRank": 985641
+    },
+    {
+      "id": "1991-06",
+      "rank": 6,
+      "title": "To Be with You",
+      "artist": "Mr. Big",
+      "score": 65,
+      "parts": {
+        "charts": 58,
+        "youtube": 75,
+        "deezer": 63
+      },
+      "released": 1991,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1992-03-28"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 152927018,
+      "deezerRank": 706436
+    },
+    {
+      "id": "1991-07",
+      "rank": 7,
+      "title": "Wind of Change",
+      "artist": "Scorpions",
+      "score": 63,
+      "parts": {
+        "charts": 13,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1991-10-05"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          1991
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1287129020,
+      "deezerRank": 916862
+    },
+    {
+      "id": "1991-08",
+      "rank": 8,
+      "title": "Don't Cry",
+      "artist": "Guns N' Roses",
+      "score": 61,
+      "parts": {
+        "charts": 25,
+        "youtube": 88,
+        "deezer": 83
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 1,
+        "firstDate": "1991-09-21"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 929300264,
+      "deezerRank": 886795
+    },
+    {
+      "id": "1991-09",
+      "rank": 9,
+      "title": "I'm Too Sexy",
+      "artist": "Right Said Fred",
+      "score": 60,
+      "parts": {
+        "charts": 92,
+        "youtube": 46,
+        "deezer": 29
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "1991-08-10"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 40254950,
+      "deezerRank": 559935
+    },
+    {
+      "id": "1991-10",
+      "rank": 10,
+      "title": "Rush Rush",
+      "artist": "Paula Abdul",
+      "score": 59,
+      "parts": {
+        "charts": 79,
+        "youtube": 63,
+        "deezer": 21
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "1991-07-06"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1991
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 102443889,
+      "deezerRank": 511584
+    }
+  ]
+}

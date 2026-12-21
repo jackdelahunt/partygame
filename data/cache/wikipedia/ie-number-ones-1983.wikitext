@@ -1,0 +1,193 @@
+{{short description|None}}
+
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1983.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 1 January ||rowspan=3 align=center| "[[Save Your Love (Renée and Renato song)|Save Your Love]]" ||rowspan=3 align=center| [[Renée and Renato]]
+|
+|-
+| 8 January 
+|
+|-
+| 15 January 
+|
+|-
+| 22 January ||align=center| "[[You Can't Hurry Love]]" ||align=center| [[Phil Collins]]
+|
+|-
+| 29 January ||rowspan=4 align=center| "[[Down Under (song)|Down Under]]" ||rowspan=4 align=center| [[Men at Work]]
+|
+|-
+| 5 February 
+|
+|-
+| 12 February 
+|
+|-
+| 19 February 
+|
+|-
+| 26 February ||align=center| "[[Too Shy]]" ||align=center| [[Kajagoogoo]]
+|
+|-
+| 5 March ||rowspan=2 align=center| "[[Billie Jean]]" ||rowspan=2 align=center| [[Michael Jackson]]
+|
+|-
+| 12 March 
+|
+|-
+| 19 March ||rowspan=3 align=center| "[[Total Eclipse of the Heart]]" ||rowspan=3 align=center| [[Bonnie Tyler]]
+|
+|-
+| 26 March 
+|
+|-
+| 2 April 
+|
+|-
+| 9 April ||rowspan=2 align=center| "[[Let's Dance (David Bowie song)|Let's Dance]]" ||rowspan=2 align=center| [[David Bowie]]
+|
+|-
+| 16 April 
+|
+|-
+| 23 April ||rowspan=3 align=center| "[[Words (F. R. David song)|Words]]" ||rowspan=3 align=center| [[F. R. David]]
+|
+|-
+| 30 April 
+|
+|-
+| 7 May 
+|
+|-
+| 14 May ||align=center| "[[True (Spandau Ballet song)|True]]" ||align=center| [[Spandau Ballet]]
+|
+|-
+| 21 May ||rowspan=2 align=center| "Words" ||rowspan=2 align=center| F. R. David 
+|
+|-
+| 28 May 
+|
+|-
+| 4 June ||rowspan=4 align=center| "[[Every Breath You Take]]" ||rowspan=4 align=center| [[The Police]]
+|
+|-
+| 11 June 
+|
+|-
+| 18 June 
+|
+|-
+| 25 June 
+|
+|-
+| 2 July ||rowspan=2 align=center| "[[Baby Jane (Rod Stewart song)|Baby Jane]]" ||rowspan=2 align=center| [[Rod Stewart]]
+|
+|-
+| 9 July 
+|
+|-
+| 16 July ||align=center| "[[Moonlight Shadow]]" ||align=center| [[Mike Oldfield]]
+|
+|-
+| 23 July ||align=center| "[[Wherever I Lay My Hat (That's My Home)]]" ||align=center| [[Paul Young (singer and guitarist)|Paul Young]]
+|
+|-
+| 30 July ||rowspan=3 align=center| "[[Wrapped Around Your Finger]]" ||rowspan=3 align=center| The Police
+|
+|-
+| 6 August 
+|
+|-
+| 13 August 
+|
+|-
+| 20 August || rowspan=2 align=center|"[[Give It Up (KC song)|Give it Up]]" ||rowspan=2 align=center| [[KC and the Sunshine Band]]
+|
+|-
+| 27 August 
+|
+|-
+| 3 September ||align=center| "[[Wings of a Dove (Madness song)|Wings of a Dove]]" ||align=center| [[Madness (band)|Madness]]
+|
+|-
+| 10 September ||rowspan=3 align=center| "[[Red Red Wine]]" ||rowspan=3 align=center| [[UB40]]
+|
+|-
+| 17 September 
+|
+|-
+| 24 September 
+|
+|-
+| 1 October ||rowspan=4 align=center| "[[Karma Chameleon]]" || rowspan=4 align=center| [[Culture Club]]
+|
+|-
+| 8 October 
+|
+|-
+| 15 October 
+|
+|-
+| 22 October 
+|
+|-
+| 29 October ||rowspan=2 align=center| "[[They Don't Know (Kirsty MacColl song)|They Don't Know]]" ||rowspan=2 align=center| [[Tracey Ullman]]
+|
+|-
+| 5 November 
+|
+|-
+| 12 November ||rowspan=3 align=center| "[[Uptown Girl]]" ||rowspan=3 align=center| [[Billy Joel]]
+|
+|-
+| 19 November 
+|<ref>{{Cite news |date=25 November 2017 |title=Top tens - this week in 1983 |url=https://www.independent.ie/regionals/sligo/lifestyle/top-tens-this-week-in-1983/36337572.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 26 November 
+|
+|-
+| 3 December ||rowspan=2 align=center| "[[Love of the Common People (song)|Love of the Common People]]" ||rowspan=2 align=center|Paul Young
+|
+|-
+| 10 December 
+|
+|-
+| 17 December ||rowspan=3 align=center| "[[Only You (Yazoo song)|Only You]]" ||rowspan=3 align=center| [[The Flying Pickets]] 
+|
+|-
+| 24 December 
+|
+|-
+| 31 December 
+|<ref>{{cite web |title=December 31|url=https://www.irma.ie/birthday-number-ones/?date_day=26&date_month=12&date_year=1983 |website=[[Irish Recorded Music Association|IRMA]] |access-date=31 October 2026}}</ref>
+|}
+
+*22 Number Ones
+*Most weeks at No. 1 (song): "Words" - F. R. David (5)
+*Most weeks at No. 1 (artist): The Police (7)
+*Most No. 1s: The Police, Paul Young (2 each)
+
+==See also==
+*[[1983 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1983 in Irish music]]
+[[Category:1983 record charts]]
+[[Category:Lists of number-one songs in Ireland|1983]]

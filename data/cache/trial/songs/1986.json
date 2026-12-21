@@ -1,0 +1,297 @@
+{
+  "year": 1986,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1986-01",
+      "rank": 1,
+      "title": "Take My Breath Away",
+      "artist": "Berlin",
+      "score": 91,
+      "parts": {
+        "charts": 96,
+        "youtube": 92,
+        "deezer": 83
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1986-11-01"
+      },
+      "us": {
+        "pos": 27,
+        "years": [
+          1986
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 701843603,
+      "deezerRank": 833282
+    },
+    {
+      "id": "1986-02",
+      "rank": 2,
+      "title": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "score": 85,
+      "parts": {
+        "charts": 63,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 7,
+        "firstDate": "1986-12-06"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1987
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1543997310,
+      "deezerRank": 936708
+    },
+    {
+      "id": "1986-03",
+      "rank": 3,
+      "title": "The Final Countdown",
+      "artist": "Europe",
+      "score": 75,
+      "parts": {
+        "charts": 50,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1986-11-22"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1481821186,
+      "deezerRank": 847358
+    },
+    {
+      "id": "1986-04",
+      "rank": 4,
+      "title": "Walk Like an Egyptian",
+      "artist": "The Bangles",
+      "score": 73,
+      "parts": {
+        "charts": 75,
+        "youtube": 71,
+        "deezer": 71
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1986-11-15"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1987
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 198082553,
+      "deezerRank": 778512
+    },
+    {
+      "id": "1986-05",
+      "rank": 5,
+      "title": "Papa Don't Preach",
+      "artist": "Madonna",
+      "score": 70,
+      "parts": {
+        "charts": 83,
+        "youtube": 75,
+        "deezer": 42
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1986-07-05"
+      },
+      "us": {
+        "pos": 29,
+        "years": [
+          1986
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 275167902,
+      "deezerRank": 683597
+    },
+    {
+      "id": "1986-06",
+      "rank": 6,
+      "title": "Nothing's Gonna Change My Love for You",
+      "artist": "Glenn Medeiros",
+      "score": 61,
+      "parts": {
+        "charts": 79,
+        "youtube": 50,
+        "deezer": 46
+      },
+      "released": 1986,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1988-07-09"
+      },
+      "us": {
+        "pos": 85,
+        "years": [
+          1987
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 104828146,
+      "deezerRank": 688645
+    },
+    {
+      "id": "1986-07",
+      "rank": 7,
+      "title": "The Lady in Red",
+      "artist": "Chris de Burgh",
+      "score": 60,
+      "parts": {
+        "charts": 100,
+        "youtube": 0,
+        "deezer": 79
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1986-08-02"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          1987
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 70035,
+      "deezerRank": 832605
+    },
+    {
+      "id": "1986-08",
+      "rank": 8,
+      "title": "Don't Leave Me This Way",
+      "artist": "The Communards",
+      "score": 58,
+      "parts": {
+        "charts": 88,
+        "youtube": 21,
+        "deezer": 63
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1986-09-13"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 55899424,
+      "deezerRank": 741572
+    },
+    {
+      "id": "1986-09",
+      "rank": 9,
+      "title": "On My Own",
+      "artist": "Patti LaBelle & Michael McDonald",
+      "score": 57,
+      "parts": {
+        "charts": 92,
+        "youtube": 54,
+        "deezer": 4
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1986-05-10"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1986
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 140993551,
+      "deezerRank": 544483
+    },
+    {
+      "id": "1986-10",
+      "rank": 10,
+      "title": "(I Just) Died in Your Arms",
+      "artist": "Cutting Crew",
+      "score": 56,
+      "parts": {
+        "charts": 8,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 1986,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1986-09-20"
+      },
+      "us": {
+        "pos": 32,
+        "years": [
+          1987
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 437696283,
+      "deezerRank": 894437
+    }
+  ]
+}

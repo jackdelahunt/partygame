@@ -1,0 +1,187 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1978.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 7 January || rowspan="6" align="center" | "[[Mull of Kintyre (song)|Mull of Kintyre]]" || rowspan="6" align="center" | [[Wings (band)|Wings]]
+|
+|-
+| 14 January 
+|
+|-
+| 21 January 
+|
+|-
+| 28 January 
+|
+|-
+| 4 February 
+|
+|-
+| 11 February 
+|
+|-
+| 18 February || align="center" | "[[Figaro (song)|Figaro]]" || align="center" | [[Brotherhood of Man]]
+|
+|-
+| 25 February || align="center" | "[[Take a Chance on Me]]" || align="center" | [[ABBA]]
+|
+|-
+| 4 March || rowspan="2" align="center" | "[[The Rare Ould Times|The Rare Auld Times]]" || rowspan="2" align="center" | [[Danny Doyle (singer)|Danny Doyle]]
+|
+|-
+| 11 March 
+|
+|-
+| 18 March || rowspan="3" align="center" | "[[Wuthering Heights (song)|Wuthering Heights]]" || rowspan="3" align="center" | [[Kate Bush]]
+|
+|-
+| 25 March 
+|
+|-
+| 1 April 
+|
+|-
+| 8 April || rowspan="3" align="center" | "[[Matchstalk Men and Matchstalk Cats and Dogs]]" || rowspan="3" align="center" | [[Brian and Michael]]
+|
+|-
+| 15 April 
+|
+|-
+| 22 April 
+|
+|-
+| 29 April || rowspan="3" align="center" | "[[Night Fever]]" || rowspan="3" align="center" | [[The Bee Gees]]
+|
+|-
+| 6 May 
+|
+|-
+| 13 May 
+|
+|-
+| 20 May || rowspan="5" align="center" | "[[Rivers of Babylon]]" || rowspan="5" align="center" | [[Boney M]]
+|
+|-
+| 27 May 
+|
+|-
+| 3 June 
+|
+|-
+| 10 June 
+|
+|-
+| 17 June
+|
+|-
+| 24 June || rowspan="8" align="center" | "[[You're the One That I Want]]" || rowspan="8" align="center" | [[John Travolta]] and [[Olivia Newton-John]]
+|
+|-
+| 1 July 
+|
+|-
+| 8 July 
+|
+|-
+| 15 July 
+|<ref>{{Cite news |date=12 July 2023 |title=Retro Irish Top Ten Chart 1978: The "Grease" smash hit that may never have been released |url=https://www.independent.ie/regionals/wexford/lifestyle/retro-irish-top-ten-chart-1978-the-grease-smash-hit-that-may-never-have-been-released/a1694843851.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 22 July 
+|
+|-
+| 29 July 
+|
+|-
+| 5 August 
+|
+|-
+| 12 August 
+|
+|-
+| 19 August || align="center" | "[[Substitute (Righteous Brothers song)|Substitute]]" || align="center" | [[Clout (band)|Clout]]
+|
+|-
+| 26 August || align="center" | "You're the One That I Want"  || align="center" | John Travolta and Olivia Newton-John
+|
+|-
+| 2 September || rowspan="3" align="center" | "[[Three Times a Lady]]" || rowspan="3" align="center" | [[Commodores]]
+|
+|-
+| 9 September 
+|
+|-
+| 16 September 
+|
+|-
+| 23 September || align="center" | "[[Summer Night City]]" || align="center" | ABBA
+|
+|-
+| 30 September || align="center" | "[[One Day at a Time (song)|One Day at a Time]]" || align="center" | [[Gloria (Irish singer)|Gloria]]
+|
+|-
+| 7 October || rowspan="4" align="center" | "[[Summer Nights (John Travolta and Olivia Newton-John song)|Summer Nights]]" || rowspan="4" align="center" | John Travolta and Olivia Newton-John
+|
+|-
+| 14 October 
+|
+|-
+| 21 October 
+|
+|-
+| 28 October 
+|
+|-
+| 4 November || align="center" | "[[Sandy (Grease song)|Sandy]]" || align="center" | John Travolta
+|
+|-
+| 11 November || align="center" | "One Day at a Time" || align="center" | Gloria
+|
+|-
+| 18 November || align="center" | "[[Hopelessly Devoted to You]]" || align="center" | Olivia Newton-John
+|
+|-
+| 25 November || rowspan="6" align="center" | "[[Mary's Boy Child – Oh My Lord]]" || rowspan="6" align="center" | Boney M
+|
+|-
+| 2 December 
+|
+|-
+| 9 December 
+|
+|-
+| 16 December 
+|
+|-
+| 23 December 
+|
+|-
+| 30 December 
+|
+|}
+
+*17 Number Ones
+*Most weeks at No. 1 (artist): John Travolta (14), Olivia Newton-John (14)
+*Most weeks at No. 1 (song): "You're The One That I Want" - John Travolta and Olivia Newton-John (9)
+*Most No.1s: John Travolta (3), Olivia Newton-John (3)
+*4 songs from the film ''[[Grease (film)|Grease]]'' reached No. 1:  "You're The One That I Want", "Summer Nights", "Sandy" and "Hopelessly Devoted to You"
+
+==See also==
+*[[1978 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1978 in Irish music]]
+[[Category:1978 record charts]]
+[[Category:Lists of number-one songs in Ireland|1978]]

@@ -1,0 +1,181 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1974.
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!Ref.
+|-
+| 3 January ||align=center| "[[Merry Xmas Everybody]]" ||align=center| [[Slade]]
+|
+|-
+| 10 January ||rowspan=2 align=center| "I'm Gonna Make It" ||rowspan=2 align=center| Joe Cuddy
+|
+|-
+| 17 January
+|
+|-
+| 24 January ||align=center| "[[You Won't Find Another Fool Like Me]]" ||align=center| [[The New Seekers]]
+|
+|-
+| 31 January ||rowspan=2 align=center| "[[Tiger Feet]]" ||rowspan=2 align=center| [[Mud (band)|Mud]]
+|
+|-
+| 7 February
+|
+|-
+| 14 February ||rowspan=2 align=center| "[[Teenage Rampage]]" ||rowspan=2 align=center| [[The Sweet|Sweet]]
+|
+|-
+| 21 February
+|
+|-
+| 28 February ||align=center| "[[Devil Gate Drive]]" ||align=center| [[Suzi Quatro]]
+|
+|-
+| 7 March ||rowspan=2 align=center| "[[Jealous Mind]]" ||rowspan=2 align=center| [[Alvin Stardust]]
+|
+|-
+| 14 March
+|
+|-
+| 21 March ||rowspan=2 align=center| "[[Cross Your Heart]]" ||rowspan=2 align=center| [[Tina Reynolds|Tina]]
+|<ref>{{Cite news |date=20 March 2024 |title=Ireland's Top Ten Chart 1974: The forgotten Irish hit that took on ABBA at the Eurovision |url=https://www.proquest.com/docview/2973150717 |access-date=2024-06-16 |work=The Sligo Champion |id={{ProQuest|2973150717}}}}</ref>
+|-
+| 28 March
+|
+|-
+| 4 April ||align=center| "[[Billy Don't Be a Hero]]" ||align=center| [[Paper Lace]]
+|
+|-
+| 11 April ||align=center| "Cross Your Heart" ||align=center| Tina
+|
+|-
+| 18 April ||align=center| "[[Seasons in the Sun]]" ||align=center| [[Terry Jacks]]
+|
+|-
+| 25 April ||rowspan=2 align=center| "[[Waterloo (song)|Waterloo]]" ||rowspan=2 align=center| [[ABBA]]
+|
+|-
+| 2 May
+|
+|-
+| 9 May ||rowspan=3 align=center| "[[Any Dream Will Do (song)|Any Dream Will Do]]" ||rowspan=3 align=center| Joe Cuddy
+|
+|-
+| 16 May
+|
+|-
+| 23 May
+|
+|-
+| 30 May ||align=center| "[[I See a Star]]" ||align=center| [[Mouth & MacNeal|Mouth & McNeal]]
+|
+|-
+| 6 June ||rowspan=2 align=center| "Any Dream Will Do" ||rowspan=2 align=center| Joe Cuddy
+|
+|-
+| 13 June
+|
+|-
+| 20 June ||align=center| "I See a Star" ||align=center| Mouth & McNeal
+|
+|-
+| 27 June ||rowspan=2 align=center| "[[Always Yours]]" ||rowspan=2 align=center| [[Gary Glitter]]
+|
+|-
+| 4 July
+|
+|-
+| 11 July ||align=center|  "[[Old Love Letters]]" ||align=center| [[Big Tom]]
+|
+|-
+| 18 July ||align=center| "[[She (Charles Aznavour song)|She]]" ||align=center| [[Charles Aznavour]]
+|
+|-
+| 25 July ||rowspan=4 align=center| "If Ma Could See Me Now" ||rowspan=4 align=center| [[The Swarbriggs|The Times]]
+|
+|-
+| 1 August
+|
+|-
+| 8 August
+|
+|-
+| 15 August
+|
+|-
+| 22 August ||rowspan=3 align=center| "[[Abbeyshrule (song)|Abbeyshrule]]" ||rowspan=3 align=center| [[Brendan Shine]]
+|
+|-
+| 29 August
+|
+|-
+| 5 September
+|
+|-
+| 12 September ||rowspan=3 align=center| "19 Men" ||rowspan=3 align=center| [[Dermot Hegarty]]
+|
+|-
+| 19 September
+|
+|-
+| 26 September
+|
+|-
+| 3 October ||rowspan=2 align=center| "[[Kung Fu Fighting]]" ||rowspan=2 align=center| [[Carl Douglas]]
+|
+|-
+| 10 October
+|
+|-
+| 17 October ||rowspan=2 align=center| "[[Annie's Song]]" ||rowspan=2 align=center| [[John Denver]]
+|
+|-
+| 24 October
+|
+|-
+| 31 October ||rowspan=3 align=center| "[[Everything I Own]]" ||rowspan=3 align=center| [[Ken Boothe]]
+|
+|-
+| 7 November
+|
+|-
+| 14 November
+|
+|-
+| 21 November ||rowspan=4 align=center| "[[Gonna Make You a Star]]" ||rowspan=4 align=center| [[David Essex]]
+|
+|-
+| 28 November
+|
+|-
+| 5 December
+|
+|-
+| 12 December
+|
+|-
+| 19 December ||rowspan=2 align=center| "[[Oh Yes! You're Beautiful]]" ||rowspan=2 align=center| Gary Glitter
+|
+|-
+| 26 December
+|
+|}
+
+== See also ==
+* [[1974 in music]]
+* [[Irish Singles Chart]]
+* [[List of artists who reached number one in Ireland]]
+
+== References ==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1974 in Irish music]]
+[[Category:1974 record charts]]
+[[Category:Lists of number-one songs in Ireland|1974]]

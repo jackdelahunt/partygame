@@ -1,0 +1,126 @@
+{{short description|None}}
+{{more sources|date=May 2023}}
+
+This is a list of the [[Irish Recorded Music Association]]'s '''[[Irish Singles Chart|Irish Singles Chart Top 50]]''' number-ones of 2008.
+
+{|  class="wikitable"
+! Issue date !! Song !! Artist !! ref
+|-
+| 3 January  || "[[When You Believe#Leon Jackson version|When You Believe]]" || [[Leon Jackson]]
+|-
+| 10 January || rowspan=2|"[[Piece of Me (Britney Spears song)|Piece of Me]]" || rowspan=2|[[Britney Spears]]
+|-
+| 17 January 
+|-
+| 24 January || rowspan=5|"[[Now You're Gone (Basshunter song)|Now You're Gone]]" || rowspan=5|[[Basshunter]]
+|-
+| 31 January 
+|-
+| 7 February 
+|-
+| 14 February 
+|-
+| 21 February 
+|-
+| 28 February || "[[Mercy (Duffy song)|Mercy]]" || [[Duffy (singer)|Duffy]]
+|-
+| 6 March || rowspan=2|"[[The Ballad of Ronnie Drew]]" || rowspan=2| [[U2]], [[The Dubliners]], [[Kíla]] and A Band of Bowsies
+|-
+| 13 March 
+|-
+| 20 March || "Mercy" || Duffy
+|-
+| 27 March || "[[Low (Flo Rida song)|Low]]" || [[Flo Rida]] featuring [[T-Pain]]
+|-
+| 3 April  || "The Munster Song"|| Glen Keating and Greg Ryan
+|-
+| 10 April  || rowspan=5|"[[Galway Girl (Steve Earle song)|The Galway Girl]]" || rowspan=5|[[Sharon Shannon]] and [[Mundy]]
+|-
+| 17 April  
+|-
+| 24 April  
+|-
+| 1 May 
+|-
+| 8 May  
+|-
+| 15 May  || "[[4 Minutes]]" || [[Madonna]] featuring [[Justin Timberlake]]
+|-
+| 22 May  || rowspan=4|"[[Take a Bow (Rihanna song)|Take A Bow]]" || rowspan=4|[[Rihanna]]
+|-
+| 29 May  
+|-
+| 5 June 
+|-
+| 12 June 
+|-
+| 19 June  || "[[Forever (Chris Brown song)|Forever]]" || [[Chris Brown (American singer)|Chris Brown]]
+|- 
+| 26 June  || "[[On Wings]]" || [[Leanne Moore]]
+|- 
+| 3 July  || "Forever" || Chris Brown
+|- 
+| 10 July || rowspan=2|"[[All I Ever Wanted (Basshunter song)|All I Ever Wanted]]" || rowspan=2|Basshunter
+|- 
+| 17 July 
+|- 
+| 24 July  || rowspan=4|"[[All Summer Long (Kid Rock song)|All Summer Long]]" || rowspan=4|[[Kid Rock]]
+|- 
+| 31 July 
+|- 
+| 7 August 
+|-
+| 14 August 
+|-
+| 21 August || rowspan=4|"[[I Kissed a Girl]]" || rowspan=4|[[Katy Perry]]
+|-
+| 28 August 
+|-
+| 4 September 
+|-
+| 11 September 
+|-
+| 18 September || rowspan=2|"[[Sex on Fire]]" || rowspan=2|[[Kings of Leon]]
+|-
+| 25 September 
+|-
+| 2 October || rowspan=2|"[[So What (Pink song)|So What]]" || rowspan=2|[[Pink (singer)|Pink]] 
+|-
+| 9 October  
+|-
+| 16 October || "[[About You Now]]" || [[The Saw Doctors]]
+|-
+| 23 October || "So What" || Pink
+|-
+| 30 October || rowspan=3|"[[Hero (Mariah Carey song)#The X Factor UK 2008 finalists version|Hero]]" || rowspan=3|[[List of The X Factor finalists (UK series 5)|''The X Factor'' Finalists 2008]]
+|-
+| 6 November 
+|-
+| 13 November 
+|-
+| 20 November || rowspan=4|"[[Run (Leona Lewis song)|Run]]" || rowspan=4|[[Leona Lewis]]
+|-
+| 27 November 
+|-  
+| 4 December 
+|-  
+| 11 December 
+|-  
+| 18 December || rowspan=2|"[[Hallelujah (Leonard Cohen song)#Alexandra Burke|Hallelujah]]" || rowspan=2|[[Alexandra Burke]]
+|-  
+| 25 December 
+|<ref>{{cite web |title=December 25 |url=https://www.irma.ie/birthday-number-ones/?date_day=25&date_month=12&date_year=2008 |website=[[Irish Recorded Music Association|IRMA]] |access-date=31 October 2026}}</ref>
+|}
+
+==See also==
+*[[2008 in music]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:2008 in Irish music|Number-one singles]]
+[[Category:2008 record charts|Ireland Singles]]
+[[Category:Lists of number-one songs in Ireland|2008]]

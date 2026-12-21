@@ -1,0 +1,278 @@
+{
+  "year": 1974,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1974-01",
+      "rank": 1,
+      "title": "Lonely This Christmas",
+      "artist": "Mud",
+      "score": 83,
+      "parts": {
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 83
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1974-12-14"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 38511654,
+      "deezerRank": 767579
+    },
+    {
+      "id": "1974-02",
+      "rank": 2,
+      "title": "Waterloo",
+      "artist": "ABBA",
+      "score": 83,
+      "parts": {
+        "charts": 75,
+        "youtube": 96,
+        "deezer": 79
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1974-04-27"
+      },
+      "us": {
+        "pos": 49,
+        "years": [
+          1974
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 109816687,
+      "deezerRank": 758040
+    },
+    {
+      "id": "1974-03",
+      "rank": 3,
+      "title": "Come and Get Your Love",
+      "artist": "Redbone",
+      "score": 78,
+      "parts": {
+        "charts": 46,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 4,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 232124794,
+      "deezerRank": 966860
+    },
+    {
+      "id": "1974-04",
+      "rank": 4,
+      "title": "Annie's Song",
+      "artist": "John Denver",
+      "score": 74,
+      "parts": {
+        "charts": 88,
+        "youtube": 92,
+        "deezer": 29
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1974-09-07"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          1974
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 50973100,
+      "deezerRank": 507015
+    },
+    {
+      "id": "1974-05",
+      "rank": 5,
+      "title": "Kung Fu Fighting",
+      "artist": "Carl Douglas",
+      "score": 73,
+      "parts": {
+        "charts": 100,
+        "youtube": 42,
+        "deezer": 75
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1974-09-21"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          1975
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 9607570,
+      "deezerRank": 746356
+    },
+    {
+      "id": "1974-06",
+      "rank": 6,
+      "title": "Rock Your Baby",
+      "artist": "George McCrae",
+      "score": 63,
+      "parts": {
+        "charts": 67,
+        "youtube": 71,
+        "deezer": 46
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1974-07-13"
+      },
+      "us": {
+        "pos": 38,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 18369930,
+      "deezerRank": 604391
+    },
+    {
+      "id": "1974-07",
+      "rank": 7,
+      "title": "She",
+      "artist": "Charles Aznavour",
+      "score": 60,
+      "parts": {
+        "charts": 79,
+        "youtube": 13,
+        "deezer": 96
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1974-06-29"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 5871325,
+      "deezerRank": 877051
+    },
+    {
+      "id": "1974-08",
+      "rank": 8,
+      "title": "Sugar Baby Love",
+      "artist": "The Rubettes",
+      "score": 58,
+      "parts": {
+        "charts": 33,
+        "youtube": 63,
+        "deezer": 92
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1974-05-11"
+      },
+      "us": null,
+      "ie": null,
+      "youtubeViews": 16461960,
+      "deezerRank": 803074
+    },
+    {
+      "id": "1974-09",
+      "rank": 9,
+      "title": "Bennie and the Jets",
+      "artist": "Elton John",
+      "score": 57,
+      "parts": {
+        "charts": 23,
+        "youtube": 88,
+        "deezer": 71
+      },
+      "released": 1974,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 9,
+        "years": [
+          1974
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 42587849,
+      "deezerRank": 740191
+    },
+    {
+      "id": "1974-10",
+      "rank": 10,
+      "title": "Lovin' You",
+      "artist": "Minnie Riperton",
+      "score": 51,
+      "parts": {
+        "charts": 54,
+        "youtube": 38,
+        "deezer": 67
+      },
+      "released": 1974,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1975-05-03"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1975
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 8817706,
+      "deezerRank": 715194
+    }
+  ]
+}

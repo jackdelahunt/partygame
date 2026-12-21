@@ -1,0 +1,188 @@
+{{short description|None}}
+
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which topped the [[Irish Singles Chart]] in 1971.
+
+Note that prior to 1992, the Irish singles chart was compiled from trade shipments from the labels to record stores, rather than on consumer sales. The chart date moved from Friday to Saturday in late January, and then to Thursday in early August.
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!Ref.
+|-
+| 1 January ||rowspan=4 align=center| "[[If Those Lips Could Only Speak]]" ||rowspan=4 align=center| Dermot Henry
+|
+|-
+| 8 January 
+|
+|-
+| 15 January 
+|
+|-
+| 23 January 
+|
+|-
+| 30 January ||rowspan=7 align=center| "[[My Sweet Lord]]" ||rowspan=7 align=center| [[George Harrison]]
+|<ref>{{Cite web |title=Birthday No.1s – 30 January 1971 |url=https://www.irma.ie/birthday-number-ones/ |access-date=2024-06-17 |website=The Irish Charts}}</ref>
+|-
+| 6 February 
+|
+|-
+| 13 February 
+|
+|-
+| 20 February 
+|
+|-
+| 27 February 
+|
+|-
+| 6 March 
+|
+|-
+| 13 March 
+|
+|-
+| 20 March ||align=center| "[[Another Day (Paul McCartney song)|Another Day]]" ||align=center| [[Paul McCartney]]
+|
+|-
+| 27 March ||align=center| "[[Rose Garden (Lynn Anderson song)|Rose Garden]]" ||align=center| [[Lynn Anderson]]
+|
+|-
+| 3 April ||align=center| "[[Hot Love (T. Rex song)|Hot Love]]" ||align=center| [[T. Rex (band)|T. Rex]]
+|
+|-
+| 10 April || align=center| "[[When We Were Young (Pat Lynch song)|When We Were Young]]" ||align=center| [[Pat Lynch (singer)|Pat Lynch]]
+|
+|-
+| 17 April ||rowspan=2 align=center| "Rose Garden" ||rowspan=2 align=center| Lynn Anderson
+|
+|-
+| 24 April 
+|
+|-
+| 1 May ||align=center| "Hot Love" ||align=center| T. Rex
+|
+|-
+| 8 May ||rowspan=4 align=center| "When We Were Young" ||rowspan=4 align=center| Pat Lynch
+|
+|-
+| 15 May 
+|
+|-
+| 22 May 
+|
+|-
+| 29 May 
+|
+|-
+| 5 June ||rowspan=2 align=center| "[[I Am... I Said]]" ||rowspan=2 align=center| [[Neil Diamond]]
+|
+|-
+| 12 June 
+|
+|-
+| 19 June ||rowspan=3 align=center| "[[O'Brien Has No Place to Go]]" ||rowspan=3 align=center| [[Brendan Shine]] || <ref>{{Cite web|url=https://irishnumberones.com/2025/07/17/brendan-shine-obrien-has-no-place-to-go|title=Brendan Shine – "O'Brien Has No Place To Go"|website=irishnumberones.com|publisher=Aidan Curran|accessdate=29 June 2026}}</ref>
+|-
+| 26 June 
+|
+|-
+| 3 July 
+|
+|-
+| 10 July ||rowspan=3 align=center| "[[Chirpy Chirpy Cheep Cheep]]" ||rowspan=3 align=center| [[Middle of the Road (band)|Middle of the Road]]
+|
+|-
+| 17 July 
+|
+|-
+| 24 July 
+|
+|-
+| 31 July ||rowspan=2 align=center| "[[Sometimes (Red Hurley song)|Sometimes]]" ||rowspan=2 align=center| [[Red Hurley]]
+|
+|-
+| 5 August 
+|
+|-
+| 12 August ||rowspan=2 align=center| "[[Get It On (T. Rex song)|Get It On]]" ||rowspan=2 align=center| T. Rex
+|
+|-
+| 19 August 
+|
+|-
+| 26 August ||rowspan=3 align=center| "[[Never Ending Song of Love]]" ||rowspan=3 align=center| [[The New Seekers]]
+|
+|-
+| 2 September
+|
+|-
+| 9 September 
+|
+|-
+| 16 September ||align=center| "[[I'm Still Waiting (Diana Ross song)|I'm Still Waiting]]" ||align=center| [[Diana Ross]]
+|
+|-
+| 23 September ||align=center| "[[What Are You Doing Sunday]]" ||align=center| [[Tony Orlando and Dawn|Dawn]]
+|
+|-
+| 30 September ||align=center| "[[Hey Girl Don't Bother Me]]" || align=center| [[The Tams]]
+|
+|-
+| 7 October ||rowspan=6 align=center| "[[Did You Ever]]" ||rowspan=6 align=center| [[Nancy Sinatra|Nancy]] and [[Lee Hazlewood|Lee]]
+|
+|-
+| 14 October 
+|
+|-
+| 21 October 
+|
+|-
+| 28 October 
+|
+|-
+| 4 November
+|
+|-
+| 11 November 
+|
+|-
+| 18 November ||align=center| "[[Kiss Me Goodbye (song)|Kiss Me Goodbye]]" ||align=center|  Red Hurley
+|
+|-
+| 25 November ||align=center| "[[Coz I Luv You]]" ||align=center| [[Slade]]
+|
+|-
+| 2 December ||align=center| "Kiss Me Goodbye" ||align=center| Red Hurley
+|
+|-
+| 9 December ||rowspan=2 align=center| "[[I Don't Know How to Love Him]]" ||rowspan=2 align=center| [[Tina (Irish singer)|Tina]] & [[The Real McCoy (band)|The Real McCoy]]
+|
+|-
+| 16 December 
+|
+|-
+| 23 December ||rowspan=2 align=center| "[[O Holy Night]]" ||rowspan=2 align=center| Tommy Drennan and the Monarchs
+|
+|-
+| 30 December 
+|
+|}
+
+==See also==
+*[[1971 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1971 in Irish music]]
+[[Category:1971 record charts]]
+[[Category:Lists of number-one songs in Ireland|1971]]

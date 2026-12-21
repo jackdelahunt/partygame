@@ -1,0 +1,294 @@
+{{short description|None}}
+
+The [[Irish Singles Chart]] ranks the best-performing singles in Ireland, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|url=http://www.irma.ie/index.cfm?page=irish-charts&chart=Singles|title=Irish Singles Chart|publisher=[[Irish Recorded Music Association|IRMA]]}}</ref>
+
+{{multiple image
+| direction = vertical
+| width  = 150
+| footer    = With two number one singles each [[Ariana Grande]], [[Billie Eilish]] and [[Dermot Kennedy]] were artists with the most number one hits in 2020.
+| image1    = Ariana Grande (33269921445).jpg
+| alt1     = Ariana Grande
+| image2    = Billie Eilish @Pukkelpop 2019 (48590585507).jpg
+| alt2      = Billie Eilish
+| image3    = Dermot_Kennedy_performing_at_2019_Lowlands_Festival.png
+| alt3     = Dermot Kennedy
+|align=right
+}}
+
+{| class="wikitable"
+|-
+! Issue date
+! Song
+! Artist(s)
+! Reference
+|-
+| 3 January
+| align="center" rowspan="3"| "[[Before You Go (Lewis Capaldi song)|Before You Go]]"
+| align="center" rowspan="3"| [[Lewis Capaldi]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200103/ie7501/ |title=Top 100 Singles, Week Ending 3 January 2020 |publisher=Official Charts Company |accessdate=4 January 2020}}</ref>
+|-
+| 10 January
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200110/ie7501/ |title=Top 100 Singles, Week Ending 10 January 2020 |publisher=Official Charts Company |accessdate=11 January 2020}}</ref>
+|-
+| 17 January
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200117/ie7501/ |title=Top 100 Singles, Week Ending 17 January 2020 |publisher=Official Charts Company |accessdate=18 January 2020}}</ref>
+|-
+| 24 January
+| align="center"| "[[Godzilla (Eminem song)|Godzilla]]"
+| align="center"| [[Eminem]] featuring [[Juice Wrld]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200124/ie7501/ |title=Top 100 Singles, Week Ending 24 January 2020 |publisher=Official Charts Company |accessdate=25 January 2020}}</ref>
+|-
+| 31 January
+| align="center" rowspan="3"| "[[Blinding Lights]]"
+| align="center" rowspan="3"| [[The Weeknd]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200131/ie7501/ |title=Top 100 Singles, Week Ending 31 January 2020 |publisher=Official Charts Company |accessdate=1 February 2020}}</ref>
+|-
+| 7 February
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200207/ie7501/ |title=Top 100 Singles, Week Ending 7 February 2020 |publisher=Official Charts Company |accessdate=8 February 2020}}</ref>
+|-
+| 14 February
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200214/ie7501/ |title=Top 100 Singles, Week Ending 14 February 2020 |publisher=Official Charts Company |accessdate=15 February 2020}}</ref>
+|-
+| 21 February
+| align="center"| "[[No Time to Die (song)|No Time to Die]]"
+| align="center"| [[Billie Eilish]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200221/ie7501/ |title=Top 100 Singles, Week Ending 21 February 2020 |publisher=Official Charts Company |accessdate=22 February 2020}}</ref>
+|-
+| 28 February
+| align="center"| "Blinding Lights"
+| align="center"| The Weeknd
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200228/ie7501/ |title=Top 100 Singles, Week Ending 28 February 2020 |publisher=Official Charts Company |accessdate=29 February 2020}}</ref>
+|-
+| 6 March
+| align="center" rowspan="8"| "[[Roses (Saint Jhn song)|Roses]]"
+| align="center" rowspan="8"| [[Saint Jhn]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200306/ie7501/ |title=Top 100 Singles, Week Ending 6 March 2020 |publisher=Official Charts Company |accessdate=7 March 2020}}</ref>
+|-
+| 13 March
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200313/ie7501/ |title=Top 100 Singles, Week Ending 13 March 2020 |publisher=Official Charts Company |accessdate=14 March 2020}}</ref>
+|-
+| 20 March
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200320/ie7501/ |title=Top 100 Singles, Week Ending 20 March 2020 |publisher=Official Charts Company |accessdate=21 March 2020}}</ref>
+|-
+| 27 March
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200327/ie7501/ |title=Top 100 Singles, Week Ending 27 March 2020 |publisher=Official Charts Company |accessdate=28 March 2020}}</ref>
+|-
+| 3 April
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200403/ie7501/ |title=Top 100 Singles, Week Ending 3 April 2020 |publisher=Official Charts Company |accessdate=3 April 2020}}</ref>
+|-
+| 10 April
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200410/ie7501/ |title=Top 100 Singles, Week Ending 10 April 2020 |publisher=Official Charts Company |accessdate=11 April 2020}}</ref>
+|-
+| 17 April
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200417/ie7501/ |title=Top 100 Singles, Week Ending 17 April 2020 |publisher=Official Charts Company |accessdate=18 April 2020}}</ref>
+|-
+| 24 April
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200424/ie7501/ |title=Top 100 Singles, Week Ending 24 April 2020 |publisher=Official Charts Company |accessdate=24 April 2020}}</ref>
+|-
+| 1 May
+| align="center" rowspan=2 | "[[Toosie Slide]]"
+| align="center" rowspan=2 | [[Drake (musician)|Drake]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200501/ie7501/ |title=Top 100 Singles, Week Ending 1 May 2020 |publisher=Official Charts Company |accessdate=1 May 2020}}</ref>
+|-
+| 8 May
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200508/ie7501/ |title=Top 100 Singles, Week Ending 8 May 2020 |publisher=Official Charts Company |accessdate=8 May 2020}}</ref>
+|-
+| 15 May
+| align="center" rowspan=2 | "[[Rockstar (DaBaby song)|Rockstar]]"
+| align="center" rowspan=2 | [[DaBaby]] featuring [[Roddy Ricch]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200515/ie7501/ |title=Top 100 Singles, Week Ending 15 May 2020 |publisher=Official Charts Company |accessdate=15 May 2020}}</ref>
+|-
+| 22 May
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200522/ie7501/ |title=Top 100 Singles, Week Ending 22 May 2020 |publisher=Official Charts Company |accessdate=22 May 2020}}</ref>
+|-
+| 29 May
+| align="center"| "[[Rain on Me (Lady Gaga and Ariana Grande song)|Rain on Me]]"
+| align="center"| [[Lady Gaga]] and [[Ariana Grande]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200529/ie7501/ |title=Top 100 Singles, Week Ending 29 May 2020 |publisher=Official Charts Company |accessdate=29 May 2020}}</ref>
+|-
+| 5 June
+| align="center" rowspan=6| "Rockstar"
+| align="center" rowspan=6| DaBaby featuring Roddy Ricch
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200605/ie7501/ |title=Top 100 Singles, Week Ending 5 June 2020 |publisher=Official Charts Company |accessdate=5 June 2020}}</ref>
+|-
+| 12 June
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200612/ie7501/ |title=Top 100 Singles, Week Ending 12 June 2020 |publisher=Official Charts Company |accessdate=12 June 2020}}</ref>
+|-
+| 19 June
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200619/ie7501/ |title=Top 100 Singles, Week Ending 19 June 2020 |publisher=Official Charts Company |accessdate=19 June 2020}}</ref>
+|-
+| 26 June
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200626/ie7501/ |title=Top 100 Singles, Week Ending 26 June 2020 |publisher=Official Charts Company |accessdate=26 June 2020}}</ref>
+|-
+| 3 July
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200703/ie7501/ |title=Top 100 Singles, Week Ending 3 July 2020 |publisher=Official Charts Company |accessdate=3 July 2020}}</ref>
+|-
+| 10 July
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200710/ie7501/ |title=Top 100 Singles, Week Ending 10 July 2020 |publisher=Official Charts Company |accessdate=10 July 2020}}</ref>
+|-
+| 17 July
+| align="center"| "[[Savage Love (Laxed – Siren Beat)]]"
+| align="center"| [[Jawsh 685]] and [[Jason Derulo]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200717/ie7501/ |title=Top 100 Singles, Week Ending 17 July 2020 |publisher=Official Charts Company |accessdate=17 July 2020}}</ref>
+|-
+| 24 July
+| align="center" rowspan=5| "[[Head & Heart]]"
+| align="center" rowspan=5| [[Joel Corry]] and [[MNEK]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200724/ie7501/ |title=Top 100 Singles, Week Ending 24 July 2020 |publisher=Official Charts Company |accessdate=24 July 2020}}</ref>
+|-
+| 31 July
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200731/ie7501/ |title=Top 100 Singles, Week Ending 31 July 2020 |publisher=Official Charts Company |accessdate=31 July 2020}}</ref>
+|-
+| 7 August
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200807/ie7501/ |title=Top 100 Singles, Week Ending 7 August 2020 |publisher=Official Charts Company |accessdate=7 August 2020}}</ref>
+|-
+| 14 August
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200814/ie7501/ |title=Top 100 Singles, Week Ending 14 August 2020 |publisher=Official Charts Company |accessdate=14 August 2020}}</ref>
+|-
+| 21 August
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200821/ie7501/ |title=Top 100 Singles, Week Ending 21 August 2020 |publisher=Official Charts Company |accessdate=21 August 2020}}</ref>
+|-
+| 28 August
+| align="center" rowspan=3| "[[WAP (song)|WAP]]"
+| align="center" rowspan=3| [[Cardi B]] featuring [[Megan Thee Stallion]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200828/ie7501/ |title=Top 100 Singles, Week Ending 28 August 2020 |publisher=Official Charts Company |accessdate=28 August 2020}}</ref>
+|-
+| 4 September
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200904/ie7501/ |title=Top 100 Singles, Week Ending 4 September 2020 |publisher=Official Charts Company |accessdate=4 September 2020}}</ref>
+|-
+| 11 September
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200911/ie7501/ |title=Top 100 Singles, Week Ending 11 September 2020 |publisher=Official Charts Company |accessdate=11 September 2020}}</ref>
+|-
+| 18 September
+| align="center" rowspan=4| "[[Mood (24kGoldn song)|Mood]]"
+| align="center" rowspan=4| [[24kGoldn]] featuring [[Iann Dior]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200918/ie7501/ |title=Top 100 Singles, Week Ending 18 September 2020 |publisher=Official Charts Company |accessdate=18 September 2020}}</ref>
+|-
+| 25 September
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20200925/ie7501/ |title=Top 100 Singles, Week Ending 25 September 2020 |publisher=Official Charts Company |accessdate=25 September 2020}}</ref>
+|-
+| 2 October
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201002/ie7501/ |title=Top 100 Singles, Week Ending 2 October 2020 |publisher=Official Charts Company |accessdate=2 October 2020}}</ref>
+|-
+| 9 October
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201009/ie7501/ |title=Top 100 Singles, Week Ending 9 October 2020 |publisher=Official Charts Company |accessdate=9 October 2020}}</ref>
+|-
+| 16 October
+| align="center" rowspan=2| "[[Looking for Me]]"
+| align="center" rowspan=2| [[Paul Woolford (DJ)|Paul Woolford]] and [[Diplo]] featuring Kareen Lomax
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201016/ie7501/ |title=Top 100 Singles, Week Ending 16 October 2020 |publisher=Official Charts Company |accessdate=16 October 2020}}</ref>
+|-
+| 23 October
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201023/ie7501/ |title=Top 100 Singles, Week Ending 23 October 2020 |publisher=Official Charts Company |accessdate=23 October 2020}}</ref>
+|-
+| 30 October
+| align="center" rowspan=3| "[[Positions (song)|Positions]]"
+| align="center" rowspan=3| Ariana Grande
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201030/ie7501/ |title=Top 100 Singles, Week Ending 30 October 2020 |publisher=Official Charts Company |accessdate=30 October 2020}}</ref>
+|-
+| 6 November
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201106/ie7501/ |title=Top 100 Singles, Week Ending 6 November 2020 |publisher=Official Charts Company |accessdate=6 November 2020}}</ref>
+|-
+| 13 November
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201113/ie7501/ |title=Top 100 Singles, Week Ending 13 November 2020 |publisher=Official Charts Company |accessdate=13 November 2020}}</ref>
+|-
+| 20 November
+| align="center"| "[[Therefore I Am (song)|Therefore I Am]]"
+| align="center"| Billie Eilish
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201120/ie7501/ |title=Top 100 Singles, Week Ending 20 November 2020 |publisher=Official Charts Company |accessdate=20 November 2020}}</ref>
+|-
+| 27 November
+| align="center"| "[[Paradise (Meduza song)|Paradise]]"
+| align="center"| [[Meduza (producers)|Meduza]] featuring [[Dermot Kennedy]]
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201127/ie7501/ |title=Top 100 Singles, Week Ending 27 November 2020 |publisher=Official Charts Company |accessdate=27 November 2020}}</ref>
+|-
+| 4 December
+| align="center" rowspan=4| "[[Giants (Dermot Kennedy song)|Giants]]"
+| align="center" rowspan=4| Dermot Kennedy
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201204/ie7501/ |title=Top 100 Singles, Week Ending 4 December 2020 |publisher=Official Charts Company |accessdate=4 December 2020}}</ref>
+|-
+| 11 December
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201211/ie7501/ |title=Top 100 Singles, Week Ending 11 December 2020 |publisher=Official Charts Company |accessdate=13 December 2020}}</ref>
+|-
+| 18 December
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201218/ie7501/ |title=Top 100 Singles, Week Ending 18 December 2020 |publisher=Official Charts Company |accessdate=19 December 2020}}</ref>
+|-
+| 25 December
+| align="center"| <ref>{{cite web |url=http://www.officialcharts.com/charts/irish-singles-chart/20201225/ie7501/ |title=Top 100 Singles, Week Ending 25 December 2020 |publisher=Official Charts Company |accessdate=25 December 2020}}</ref>
+|}
+
+==Number-one artists==
+{| class="wikitable"
+!style="text-align: center;"| Position
+!style="text-align: center;"| Artist
+!style="text-align: center;"| Weeks at No. 1
+|-
+|style="text-align: center;" rowspan="3"| 1
+|style="text-align: center;"| [[Saint Jhn]]
+|style="text-align: center;" rowspan="3"| 8
+|-
+|style="text-align: center;"| [[DaBaby]]
+|-
+|style="text-align: center;"| [[Roddy Ricch]]
+|-
+|style="text-align: center;" rowspan="3"| 4
+|style="text-align: center;"| [[Joel Corry]]
+|style="text-align: center;" rowspan="3"| 5
+|-
+|style="text-align: center;"| [[MNEK]]
+|-
+|style="text-align: center;"| [[Dermot Kennedy]]
+|-
+|style="text-align: center;" rowspan="4"| 7
+|style="text-align: center;"| [[The Weeknd]]
+|style="text-align: center;" rowspan="4"| 4
+|-
+|style="text-align: center;"| [[24kGoldn]]
+|-
+|style="text-align: center;"| [[Iann Dior]]
+|-
+|style="text-align: center;"| [[Ariana Grande]]
+|-
+|style="text-align: center;" rowspan="3"| 11
+|style="text-align: center;"| [[Lewis Capaldi]]
+|style="text-align: center;" rowspan="3"| 3
+|-
+|style="text-align: center;"| [[Cardi B]]
+|-
+|style="text-align: center;"| [[Megan Thee Stallion]]
+|-
+|style="text-align: center;" rowspan="5"| 14
+|style="text-align: center;"| [[Drake (musician)|Drake]]
+|style="text-align: center;" rowspan="5"| 2
+|-
+|style="text-align: center;"| [[Paul Woolford (DJ)|Paul Woolford]]
+|-
+|style="text-align: center;"| [[Diplo]]
+|-
+|style="text-align: center;"| Kareen Lomax
+|-
+|style="text-align: center;"| [[Billie Eilish]]
+|-
+|style="text-align: center;" rowspan="7"| 19
+|style="text-align: center;"| [[Eminem]]
+|style="text-align: center;" rowspan="7"| 1
+|-
+|style="text-align: center;"| [[Juice Wrld]]
+|-
+|style="text-align: center;"| [[Lady Gaga]]
+|-
+|style="text-align: center;"| [[Jawsh 685]]
+|-
+|style="text-align: center;"| [[Jason Derulo]]
+|-
+|style="text-align: center;"| [[Meduza (producers)|Meduza]]
+|}
+
+==References==
+{{Reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:2020 in Irish music|Number-one albums]]
+[[Category:2020 record charts|Ireland Singles]]
+[[Category:Lists of number-one songs in Ireland|2020]]

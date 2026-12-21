@@ -1,0 +1,296 @@
+{
+  "year": 1970,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1970-01",
+      "rank": 1,
+      "title": "My Sweet Lord",
+      "artist": "George Harrison",
+      "score": 93,
+      "parts": {
+        "charts": 96,
+        "youtube": 88,
+        "deezer": 96
+      },
+      "released": 1970,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1971-01-30"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          1971
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 77780219,
+      "deezerRank": 835547
+    },
+    {
+      "id": "1970-02",
+      "rank": 2,
+      "title": "In the Summertime",
+      "artist": "Mungo Jerry",
+      "score": 86,
+      "parts": {
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 63
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1970-06-13"
+      },
+      "us": {
+        "pos": 53,
+        "years": [
+          1970
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 183614569,
+      "deezerRank": 654844
+    },
+    {
+      "id": "1970-03",
+      "rank": 3,
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "score": 78,
+      "parts": {
+        "charts": 46,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 4,
+        "firstDate": "1970-03-14"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          1970
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 225655722,
+      "deezerRank": 892844
+    },
+    {
+      "id": "1970-04",
+      "rank": 4,
+      "title": "Bridge over Troubled Water",
+      "artist": "Simon & Garfunkel",
+      "score": 75,
+      "parts": {
+        "charts": 79,
+        "youtube": 67,
+        "deezer": 79
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1970-03-07"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1970
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 51567249,
+      "deezerRank": 701697
+    },
+    {
+      "id": "1970-05",
+      "rank": 5,
+      "title": "Love Grows (Where My Rosemary Goes)",
+      "artist": "Edison Lighthouse",
+      "score": 74,
+      "parts": {
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 67
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1970-01-31"
+      },
+      "us": {
+        "pos": 40,
+        "years": [
+          1970
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 49893695,
+      "deezerRank": 666186
+    },
+    {
+      "id": "1970-06",
+      "rank": 6,
+      "title": "(They Long to Be) Close to You",
+      "artist": "The Carpenters",
+      "score": 70,
+      "parts": {
+        "charts": 58,
+        "youtube": 83,
+        "deezer": 71
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1970-10-10"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1970
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 65526354,
+      "deezerRank": 688183
+    },
+    {
+      "id": "1970-07",
+      "rank": 7,
+      "title": "I'll Be There",
+      "artist": "The Jackson 5",
+      "score": 66,
+      "parts": {
+        "charts": 63,
+        "youtube": 54,
+        "deezer": 88
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 8,
+        "firstDate": "1970-12-19"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1970
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 43379854,
+      "deezerRank": 718964
+    },
+    {
+      "id": "1970-08",
+      "rank": 8,
+      "title": "ABC",
+      "artist": "The Jackson 5",
+      "score": 59,
+      "parts": {
+        "charts": 21,
+        "youtube": 79,
+        "deezer": 92
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 2,
+        "firstDate": "1970-06-06"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          1970
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 58840864,
+      "deezerRank": 767075
+    },
+    {
+      "id": "1970-09",
+      "rank": 9,
+      "title": "The Wonder of You",
+      "artist": "Elvis Presley",
+      "score": 54,
+      "parts": {
+        "charts": 83,
+        "youtube": 42,
+        "deezer": 25
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1970-07-25"
+      },
+      "us": {
+        "pos": 72,
+        "years": [
+          1970
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 26560055,
+      "deezerRank": 530740
+    },
+    {
+      "id": "1970-10",
+      "rank": 10,
+      "title": "Chirpy Chirpy Cheep Cheep",
+      "artist": "Middle of the Road",
+      "score": 50,
+      "parts": {
+        "charts": 67,
+        "youtube": 58,
+        "deezer": 13
+      },
+      "released": 1970,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1971-06-19"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 46082551,
+      "deezerRank": 421040
+    }
+  ]
+}

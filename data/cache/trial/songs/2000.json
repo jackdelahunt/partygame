@@ -1,0 +1,292 @@
+{
+  "year": 2000,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2000-01",
+      "rank": 1,
+      "title": "The Real Slim Shady",
+      "artist": "Eminem",
+      "score": 98,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2000-07-08"
+      },
+      "us": {
+        "pos": 51,
+        "years": [
+          2000
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1212131698,
+      "deezerRank": 936115
+    },
+    {
+      "id": "2000-02",
+      "rank": 2,
+      "title": "Stan",
+      "artist": "Eminem featuring Dido",
+      "score": 94,
+      "parts": {
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "2000-12-16"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 887822418,
+      "deezerRank": 908779
+    },
+    {
+      "id": "2000-03",
+      "rank": 3,
+      "title": "It Wasn't Me",
+      "artist": "Shaggy featuring Rikrok",
+      "score": 89,
+      "parts": {
+        "charts": 100,
+        "youtube": 75,
+        "deezer": 92
+      },
+      "released": 2000,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2001-03-10"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          2001
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 520135734,
+      "deezerRank": 900194
+    },
+    {
+      "id": "2000-04",
+      "rank": 4,
+      "title": "Thank You",
+      "artist": "Dido",
+      "score": 73,
+      "parts": {
+        "charts": 67,
+        "youtube": 79,
+        "deezer": 75
+      },
+      "released": 2000,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 2,
+        "firstDate": "2001-06-02"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2001
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 546575893,
+      "deezerRank": 861150
+    },
+    {
+      "id": "2000-05",
+      "rank": 5,
+      "title": "Lady (Hear Me Tonight)",
+      "artist": "Modjo",
+      "score": 68,
+      "parts": {
+        "charts": 60,
+        "youtube": 63,
+        "deezer": 88
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2000-09-16"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 406693855,
+      "deezerRank": 890269
+    },
+    {
+      "id": "2000-06",
+      "rank": 6,
+      "title": "Rollin'",
+      "artist": "Limp Bizkit",
+      "score": 61,
+      "parts": {
+        "charts": 60,
+        "youtube": 67,
+        "deezer": 54
+      },
+      "released": 2000,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2001-01-27"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 422258507,
+      "deezerRank": 839576
+    },
+    {
+      "id": "2000-07",
+      "rank": 7,
+      "title": "Beautiful Day",
+      "artist": "U2",
+      "score": 59,
+      "parts": {
+        "charts": 71,
+        "youtube": 42,
+        "deezer": 63
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 2,
+        "firstDate": "2000-10-21"
+      },
+      "us": {
+        "pos": 75,
+        "years": [
+          2001
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 225055903,
+      "deezerRank": 840720
+    },
+    {
+      "id": "2000-08",
+      "rank": 8,
+      "title": "Bye Bye Bye",
+      "artist": "NSYNC",
+      "score": 58,
+      "parts": {
+        "charts": 21,
+        "youtube": 92,
+        "deezer": 71
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 2,
+        "firstDate": "2000-03-11"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          2000
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 653103579,
+      "deezerRank": 851923
+    },
+    {
+      "id": "2000-09",
+      "rank": 9,
+      "title": "Follow Me",
+      "artist": "Uncle Kracker",
+      "score": 52,
+      "parts": {
+        "charts": 83,
+        "youtube": 50,
+        "deezer": 4
+      },
+      "released": 2000,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2001-09-08"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          2001
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 240679429,
+      "deezerRank": 575536
+    },
+    {
+      "id": "2000-10",
+      "rank": 10,
+      "title": "Oops!... I Did It Again",
+      "artist": "Britney Spears",
+      "score": 52,
+      "parts": {
+        "charts": 4,
+        "youtube": 83,
+        "deezer": 83
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2000-05-13"
+      },
+      "us": {
+        "pos": 55,
+        "years": [
+          2000
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 553473746,
+      "deezerRank": 889615
+    }
+  ]
+}

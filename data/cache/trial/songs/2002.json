@@ -1,0 +1,300 @@
+{
+  "year": 2002,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2002-01",
+      "rank": 1,
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "score": 94,
+      "parts": {
+        "charts": 92,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2002-12-14"
+      },
+      "us": {
+        "pos": 28,
+        "years": [
+          2002,
+          2003
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 1443953325,
+      "deezerRank": 980436
+    },
+    {
+      "id": "2002-02",
+      "rank": 2,
+      "title": "Dilemma",
+      "artist": "Nelly featuring Kelly Rowland",
+      "score": 94,
+      "parts": {
+        "charts": 96,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2002-10-26"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1870878604,
+      "deezerRank": 904941
+    },
+    {
+      "id": "2002-03",
+      "rank": 3,
+      "title": "Without Me",
+      "artist": "Eminem",
+      "score": 92,
+      "parts": {
+        "charts": 83,
+        "youtube": 100,
+        "deezer": 96
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2002-06-01"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 2518374845,
+      "deezerRank": 961431
+    },
+    {
+      "id": "2002-04",
+      "rank": 4,
+      "title": "Complicated",
+      "artist": "Avril Lavigne",
+      "score": 82,
+      "parts": {
+        "charts": 79,
+        "youtube": 88,
+        "deezer": 79
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "2002-10-05"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 953526554,
+      "deezerRank": 871298
+    },
+    {
+      "id": "2002-05",
+      "rank": 5,
+      "title": "The Ketchup Song (Aserejé)",
+      "artist": "Las Ketchup",
+      "score": 66,
+      "parts": {
+        "charts": 67,
+        "youtube": 75,
+        "deezer": 54
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2002-10-19"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 480583303,
+      "deezerRank": 769891
+    },
+    {
+      "id": "2002-06",
+      "rank": 6,
+      "title": "What's Luv?",
+      "artist": "Fat Joe featuring Ashanti",
+      "score": 63,
+      "parts": {
+        "charts": 50,
+        "youtube": 71,
+        "deezer": 71
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 3,
+        "firstDate": "2002-05-25"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2002
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 380419562,
+      "deezerRank": 818815
+    },
+    {
+      "id": "2002-07",
+      "rank": 7,
+      "title": "Beautiful",
+      "artist": "Christina Aguilera",
+      "score": 61,
+      "parts": {
+        "charts": 88,
+        "youtube": 33,
+        "deezer": 58
+      },
+      "released": 2002,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 3,
+        "firstDate": "2003-03-08"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2003
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 159481413,
+      "deezerRank": 770022
+    },
+    {
+      "id": "2002-08",
+      "rank": 8,
+      "title": "Hot in Herre",
+      "artist": "Nelly",
+      "score": 59,
+      "parts": {
+        "charts": 75,
+        "youtube": 50,
+        "deezer": 46
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 7,
+        "firstDate": "2002-06-29"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2002
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 231667901,
+      "deezerRank": 753015
+    },
+    {
+      "id": "2002-09",
+      "rank": 9,
+      "title": "I'm with You",
+      "artist": "Avril Lavigne",
+      "score": 54,
+      "parts": {
+        "charts": 29,
+        "youtube": 63,
+        "deezer": 83
+      },
+      "released": 2002,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "2003-04-12"
+      },
+      "us": {
+        "pos": 18,
+        "years": [
+          2003
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 344204629,
+      "deezerRank": 896918
+    },
+    {
+      "id": "2002-10",
+      "rank": 10,
+      "title": "Cry Me a River",
+      "artist": "Justin Timberlake",
+      "score": 53,
+      "parts": {
+        "charts": 13,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 2002,
+      "chartYear": 2003,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "2003-02-15"
+      },
+      "us": {
+        "pos": 30,
+        "years": [
+          2003
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 626724674,
+      "deezerRank": 866866
+    }
+  ]
+}

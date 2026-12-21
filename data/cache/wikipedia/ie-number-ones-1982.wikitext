@@ -1,0 +1,187 @@
+{{short description|None}}
+
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1982.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 2 January ||rowspan=3 align=center| "[[One of Us (ABBA song)|One of Us]]" ||rowspan=3 align=center| [[ABBA]]
+|
+|-
+| 9 January 
+|
+|-
+| 16 January
+|
+|-
+| 23 January ||rowspan=2 align=center| "[[The Land of Make Believe]]" ||rowspan=2 align=center| [[Bucks Fizz (band)|Bucks Fizz]]
+|
+|-
+| 30 January 
+|
+|-
+| 6 February ||rowspan=3 align=center| "[[Oh Julie (Shakin' Stevens song)|Oh Julie]]" ||rowspan=3 align=center| [[Shakin' Stevens]]
+|
+|-
+| 13 February 
+|
+|-
+| 20 February 
+|
+|-
+| 27 February ||rowspan=5 align=center| "[[The Lion Sleeps Tonight]]" ||rowspan=5 align=center| [[Tight Fit]]
+|
+|-
+| 6 March 
+|
+|-
+| 13 March 
+|
+|-
+| 20 March 
+|
+|-
+| 27 March 
+|
+|-
+| 3 April ||rowspan=3 align=center| "[[Seven Tears (song)|Seven Tears]]" ||rowspan=3 align=center| [[Goombay Dance Band]]
+|
+|-
+| 10 April 
+|
+|-
+| 17 April 
+|
+|-
+| 24 April ||rowspan=3 align=center| "[[Ebony and Ivory]]" ||rowspan=3 align=center| [[Paul McCartney]] featuring [[Stevie Wonder]]
+|
+|-
+| 1 May 
+|
+|-
+| 8 May 
+|
+|-
+| 15 May ||rowspan=5 align=center| "[[A Little Peace]]" ||rowspan=5 align=center| [[Nicole (German singer)|Nicole]]
+|
+|-
+| 22 May 
+|
+|-
+| 29 May 
+|
+|-
+| 5 June 
+|
+|-
+| 12 June 
+|
+|-
+| 19 June ||align=center| "[[House of Fun]]" ||align=center| [[Madness (band)|Madness]]
+|
+|-
+| 26 June ||rowspan=3 align=center| "[[I've Never Been to Me]]" ||rowspan=3 align=center| [[Charlene (singer)|Charlene]]
+|
+|-
+| 3 July 
+|
+|-
+| 10 July 
+|
+|-
+| 17 July ||align=center| "[[Happy Talk (song)|Happy Talk]]" ||align=center| [[Captain Sensible]]
+|
+|-
+| 24 July ||rowspan=3 align=center| "[[Fame (Irene Cara song)|Fame]]" ||rowspan=3 align=center| [[Irene Cara]]
+|
+|-
+| 31 July 
+|
+|-
+| 7 August 
+|
+|-
+| 14 August ||rowspan=4 align=center| "[[Come On Eileen]]" ||rowspan=4 align=center| [[Dexys Midnight Runners|Dexys Midnight Runners and the Emerald Express]]
+|
+|-
+| 21 August 
+|<ref>{{Cite news |date=17 August 2019 |title=Retro Top Ten: This week in 1982 |url=https://www.independent.ie/regionals/sligo/lifestyle/retro-top-ten-this-week-in-1982/38406329.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 28 August 
+|
+|-
+| 4 September 
+|
+|-
+| 11 September ||rowspan=3 align=center| "[[Eye of the Tiger]]" ||rowspan=3 align=center| [[Survivor (band)|Survivor]]
+|
+|-
+| 18 September 
+|
+|-
+| 25 September 
+|
+|-
+| 2 October ||rowspan=2 align=center| "[[Hard to Say I'm Sorry]]" ||rowspan=2 align=center| [[Chicago (band)|Chicago]]
+|
+|-
+| 9 October 
+|
+|-
+| 16 October ||rowspan=2 align=center| "[[Pass the Dutchie]]" ||rowspan=2 align=center| [[Musical Youth]]
+|
+|-
+| 23 October 
+|
+|-
+| 30 October ||align=center| "[[Starmaker (song)|Starmaker]]" ||align=center| [[The Kids from "Fame"|The Kids from "''Fame''"]]
+|
+|-
+| 6 November ||align=center| "[[Do You Really Want to Hurt Me]]" ||align=center| [[Culture Club]]
+|
+|-
+| 13 November ||align=center| "Starmaker" ||align=center| The Kids from "Fame"
+|
+|-
+| 20 November ||rowspan=2 align=center| "[[I Don't Wanna Dance (Eddy Grant song)|I Don't Wanna Dance]]" ||rowspan=2 align=center| [[Eddy Grant]]
+|
+|-
+| 27 November
+|
+|-
+| 4 December ||align=center| "[[Mirror Man (The Human League song)|Mirror Man]]" ||align=center| [[The Human League]]
+|
+|-
+| 11 December ||rowspan=3 align=center| "[[Save Your Love (Renée and Renato song)|Save Your Love]]" ||rowspan=3 align=center| [[Renée and Renato]]
+|
+|-
+| 18 December 
+|
+|-
+| 25 December 
+|<ref>{{cite web |title=December 25|url=https://www.irma.ie/birthday-number-ones/?date_day=25&date_month=12&date_year=1982 |website=[[Irish Recorded Music Association|IRMA]] |access-date=31 October 2026}}</ref>
+|}
+
+*20 Number Ones
+*Most weeks at No. 1 (song): "The Lion Sleeps Tonight" - Tight Fit, "A Little Peace" - Nicole (5)
+*Most weeks at No. 1 (artist): Tight Fit, Nicole (5)
+*Most No. 1s: all artists 1 Number One
+
+==See also==
+*[[1982 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1982 in Irish music]]
+[[Category:1982 record charts]]
+[[Category:Lists of number-one songs in Ireland|1982]]

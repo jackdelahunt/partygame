@@ -1,0 +1,305 @@
+{
+  "year": 2016,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2016-01",
+      "rank": 1,
+      "title": "Rockabye",
+      "artist": "Clean Bandit",
+      "score": 85,
+      "parts": {
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 58
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2016-11-17"
+      },
+      "us": {
+        "pos": 44,
+        "years": [
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 3244677031,
+      "deezerRank": 884936
+    },
+    {
+      "id": "2016-02",
+      "rank": 2,
+      "title": "Closer",
+      "artist": "The Chainsmokers",
+      "score": 83,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 38
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 16,
+        "firstDate": "2016-08-25"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2016,
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 3510845890,
+      "deezerRank": 840234
+    },
+    {
+      "id": "2016-03",
+      "rank": 3,
+      "title": "This Is What You Came For",
+      "artist": "Calvin Harris",
+      "score": 81,
+      "parts": {
+        "charts": 79,
+        "youtube": 92,
+        "deezer": 71
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 15,
+        "firstDate": "2016-05-12"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 2987965153,
+      "deezerRank": 907923
+    },
+    {
+      "id": "2016-04",
+      "rank": 4,
+      "title": "Starboy",
+      "artist": "The Weeknd",
+      "score": 74,
+      "parts": {
+        "charts": 50,
+        "youtube": 83,
+        "deezer": 100
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 15,
+        "firstDate": "2016-10-06"
+      },
+      "us": {
+        "pos": 20,
+        "years": [
+          2016,
+          2017
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2836374622,
+      "deezerRank": 975897
+    },
+    {
+      "id": "2016-05",
+      "rank": 5,
+      "title": "Say You Won't Let Go",
+      "artist": "James Arthur",
+      "score": 69,
+      "parts": {
+        "charts": 83,
+        "youtube": 67,
+        "deezer": 50
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 16,
+        "firstDate": "2016-09-29"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1932271136,
+      "deezerRank": 859877
+    },
+    {
+      "id": "2016-06",
+      "rank": 6,
+      "title": "One Dance",
+      "artist": "Drake",
+      "score": 68,
+      "parts": {
+        "charts": 100,
+        "youtube": 13,
+        "deezer": 96
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 23,
+        "firstDate": "2016-04-21"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 11
+      },
+      "youtubeViews": 452336714,
+      "deezerRank": 956192
+    },
+    {
+      "id": "2016-07",
+      "rank": 7,
+      "title": "Don't Let Me Down",
+      "artist": "The Chainsmokers",
+      "score": 68,
+      "parts": {
+        "charts": 67,
+        "youtube": 79,
+        "deezer": 54
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "2016-07-14"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2016
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2385953136,
+      "deezerRank": 882700
+    },
+    {
+      "id": "2016-08",
+      "rank": 8,
+      "title": "Treat You Better",
+      "artist": "Shawn Mendes",
+      "score": 63,
+      "parts": {
+        "charts": 33,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 8,
+        "firstDate": "2016-07-28"
+      },
+      "us": {
+        "pos": 28,
+        "years": [
+          2016,
+          2017
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2892383930,
+      "deezerRank": 914610
+    },
+    {
+      "id": "2016-09",
+      "rank": 9,
+      "title": "Can't Stop the Feeling!",
+      "artist": "Justin Timberlake",
+      "score": 61,
+      "parts": {
+        "charts": 63,
+        "youtube": 71,
+        "deezer": 46
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2016-05-19"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2016,
+          2017
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2021853267,
+      "deezerRank": 859374
+    },
+    {
+      "id": "2016-10",
+      "rank": 10,
+      "title": "24K Magic",
+      "artist": "Bruno Mars",
+      "score": 60,
+      "parts": {
+        "charts": 54,
+        "youtube": 63,
+        "deezer": 67
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 9,
+        "firstDate": "2016-10-20"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2017
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1827931843,
+      "deezerRank": 897807
+    }
+  ]
+}

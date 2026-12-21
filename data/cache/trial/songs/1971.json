@@ -1,0 +1,279 @@
+{
+  "year": 1971,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1971-01",
+      "rank": 1,
+      "title": "American Pie",
+      "artist": "Don McLean",
+      "score": 86,
+      "parts": {
+        "charts": 83,
+        "youtube": 92,
+        "deezer": 83
+      },
+      "released": 1971,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "1972-02-19"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1972
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 93800387,
+      "deezerRank": 814228
+    },
+    {
+      "id": "1971-02",
+      "rank": 2,
+      "title": "Maggie May / Reason to Believe",
+      "artist": "Rod Stewart",
+      "score": 79,
+      "parts": {
+        "charts": 96,
+        "youtube": 79,
+        "deezer": 50
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1971-09-25"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1971
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 57939640,
+      "deezerRank": 617391
+    },
+    {
+      "id": "1971-03",
+      "rank": 3,
+      "title": "Without You",
+      "artist": "Harry Nilsson",
+      "score": 73,
+      "parts": {
+        "charts": 100,
+        "youtube": 50,
+        "deezer": 63
+      },
+      "released": 1971,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1972-02-26"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1972
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 24997946,
+      "deezerRank": 664486
+    },
+    {
+      "id": "1971-04",
+      "rank": 4,
+      "title": "Get It On",
+      "artist": "T. Rex",
+      "score": 68,
+      "parts": {
+        "charts": 67,
+        "youtube": 63,
+        "deezer": 79
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1971-07-17"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 34883088,
+      "deezerRank": 769921
+    },
+    {
+      "id": "1971-05",
+      "rank": 5,
+      "title": "Take Me Home, Country Roads",
+      "artist": "John Denver",
+      "score": 68,
+      "parts": {
+        "charts": 25,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": null,
+      "us": {
+        "pos": 8,
+        "years": [
+          1971
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 585595950,
+      "deezerRank": 849859
+    },
+    {
+      "id": "1971-06",
+      "rank": 6,
+      "title": "It's Too Late / I Feel the Earth Move",
+      "artist": "Carole King",
+      "score": 66,
+      "parts": {
+        "charts": 79,
+        "youtube": 58,
+        "deezer": 54
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1971-09-04"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1971
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 33129053,
+      "deezerRank": 627847
+    },
+    {
+      "id": "1971-07",
+      "rank": 7,
+      "title": "Let's Stay Together",
+      "artist": "Al Green",
+      "score": 62,
+      "parts": {
+        "charts": 38,
+        "youtube": 71,
+        "deezer": 88
+      },
+      "released": 1971,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 4,
+        "firstDate": "1972-02-12"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1972
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 46387089,
+      "deezerRank": 817581
+    },
+    {
+      "id": "1971-08",
+      "rank": 8,
+      "title": "Just My Imagination (Running Away with Me)",
+      "artist": "The Temptations",
+      "score": 60,
+      "parts": {
+        "charts": 50,
+        "youtube": 83,
+        "deezer": 42
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 3,
+        "firstDate": "1971-07-03"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          1971
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 59487614,
+      "deezerRank": 544617
+    },
+    {
+      "id": "1971-09",
+      "rank": 9,
+      "title": "Ain't No Sunshine",
+      "artist": "Bill Withers",
+      "score": 59,
+      "parts": {
+        "charts": 0,
+        "youtube": 96,
+        "deezer": 100
+      },
+      "released": 1971,
+      "chartYear": 1971,
+      "uk": null,
+      "us": {
+        "pos": 23,
+        "years": [
+          1971
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 111155771,
+      "deezerRank": 897553
+    },
+    {
+      "id": "1971-10",
+      "rank": 10,
+      "title": "A Horse with No Name",
+      "artist": "America",
+      "score": 58,
+      "parts": {
+        "charts": 8,
+        "youtube": 88,
+        "deezer": 96
+      },
+      "released": 1971,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1972-01-22"
+      },
+      "us": {
+        "pos": 27,
+        "years": [
+          1972
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 70102971,
+      "deezerRank": 855966
+    }
+  ]
+}

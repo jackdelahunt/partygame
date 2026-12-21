@@ -1,0 +1,541 @@
+{{short description|None}}
+This is a list of [[single (music)|singles]] that have peaked in the top 10 of the [[Irish Singles Chart]] in 2024, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top 10 singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|-
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Sophie Ellis-Bextor]]
+|"[[Murder on the Dancefloor]]" 
+|style="text-align: center;" |2
+|style="text-align: center;" |12 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240112/ie7501/ |publisher=[[Official Charts Company]] |access-date=9 February 2024}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Yes, And?]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |19 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240119/ie7501/ |publisher=Official Charts Company |access-date=9 February 2024}}</ref>
+|-
+|[[Noah Kahan]] and [[Sam Fender]]
+|"[[Homesick (Noah Kahan song)|Homesick]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |26 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240126/ie7501/ |publisher=Official Charts Company |access-date=9 February 2024}}</ref>
+|-
+|[[Natasha Bedingfield]]
+|"[[Unwritten (song)|Unwritten]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |2 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240202/ie7501/ |publisher=Official Charts Company |access-date=9 February 2024}}</ref>
+|-
+|[[Teddy Swims]]
+|"[[Lose Control (Teddy Swims song)|Lose Control]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |2 February
+|style="text-align: center;" |-
+|-
+|[[Dua Lipa]]
+|style="background:#9ff;"|"[[Training Season]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |23 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240223/ie7501/ |publisher=Official Charts Company |access-date=23 February 2024}}</ref>
+|-
+|[[Beyoncé]]
+|"[[Texas Hold 'Em (song)|Texas Hold 'Em]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |23 February
+|style="text-align: center;" |3
+|-
+|[[YG Marley]]
+|"[[Praise Jah in the Moonlight]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |1 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240303/ie7501/ |publisher=Official Charts Company |access-date=3 March 2024}}</ref>
+|-
+|[[NewEra]]
+|"Birds in the Sky"
+|style="text-align: center;" |7
+|style="text-align: center;" |1 March
+|style="text-align: center;" |-
+|-
+|[[¥$]] featuring [[Rich the Kid]] and [[Playboi Carti]] 
+|"[[Carnival (¥$ song)|Carnival]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |8 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240308/ie7501/ |publisher=Official Charts Company |access-date=8 March 2024}}</ref>
+|-
+|[[Joe Keery|Djo]]
+|"[[End of Beginning]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |15 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 11)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240315/ie7501/ |publisher=Official Charts Company |access-date=15 March 2024}}</ref>
+|-
+|[[Benson Boone]]
+|"[[Beautiful Things (Benson Boone song)|Beautiful Things]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |15 March
+|style="text-align: center;" |4
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[We Can't Be Friends (Wait for Your Love)]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |22 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240322/ie7501/ |publisher=Official Charts Company |access-date=22 March 2024}}</ref>
+|-
+|[[Future (rapper)|Future]], [[Metro Boomin]] and [[Kendrick Lamar]]
+|style="background:#9ff;"|"[[Like That (Future, Metro Boomin and Kendrick Lamar song)|Like That]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |29 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240329/ie7501/ |publisher=Official Charts Company |access-date=29 March 2024}}</ref>
+|-
+|[[Michael Marcagi]]
+|"[[Scared to Start]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |12 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240412/ie7501/ |publisher=Official Charts Company |access-date=12 February 2024}}</ref>
+|-
+|[[Hozier]]
+|style="background:#9ff;"|"[[Too Sweet]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |12 April
+|style="text-align: center;" |3
+|-
+|[[Artemas (musician)|Artemas]]
+|"[[I Like the Way You Kiss Me]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |19 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240419/ie7501/ |publisher=Official Charts Company |access-date=19 April 2024}}</ref>
+|-
+|rowspan="2"|[[Taylor Swift]]
+|style="background:#9ff;"|"[[I Can Do It with a Broken Heart]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |26 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240426/ie7501/ |publisher=Official Charts Company |access-date=26 April 2024}}</ref>
+|-
+|style="background:#9ff;"|"[[The Tortured Poets Department (song)|The Tortured Poets Department]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |26 April
+|style="text-align: center;" |-
+|-
+|[[Taylor Swift]] featuring [[Post Malone]]
+|style="background:#9ff;"|"[[Fortnight (song)|Fortnight]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |26 April
+|style="text-align: center;" |-
+|-
+|[[Mark Ambor]]
+|"[[Belong Together]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |3 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240503/ie7501/ |publisher=Official Charts Company |access-date=3 May 2024}}</ref>
+|-
+|[[Sabrina Carpenter]]
+|style="background:#9ff;"|"[[Espresso (song)|Espresso]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |3 May
+|style="text-align: center;" |4
+|-
+|[[Tommy Richman]]
+|"[[Million Dollar Baby (Tommy Richman song)|Million Dollar Baby]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |17 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240517/ie7501/ |publisher=Official Charts Company |access-date=17 May 2024}}</ref>
+|-
+|[[Post Malone]] featuring [[Morgan Wallen]]
+|style="background:#9ff;"|"[[I Had Some Help]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |17 May
+|style="text-align: center;" |1
+|-
+|rowspan="2"|[[Billie Eilish]]
+|style="background:#9ff;"|"[[Chihiro (song)|Chihiro]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |24 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240524/ie7501/ |publisher=Official Charts Company |access-date=24 May 2024}}</ref>
+|-
+|style="background:#9ff;"|"[[Lunch (song)|Lunch]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |31 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240531/ie7501/ |publisher=Official Charts Company |access-date=31 May 2024}}</ref>
+|-
+|[[Shaboozey]]
+|"[[A Bar Song (Tipsy)]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |31 May
+|style="text-align: center;" |1
+|-
+|[[Central Cee]] and [[Lil Baby]]
+|"[[Band4Band]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |7 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 23)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240607/ie7501/ |publisher=Official Charts Company |access-date=7 June 2024}}</ref>
+|-
+|[[Eminem]]
+|style="background:#9ff;"|"[[Houdini (Eminem song)|Houdini]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |7 June
+|style="text-align: center;" |-
+|-
+|[[Sabrina Carpenter]]
+|style="background:#9ff;"|"[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |14 June
+|style="text-align: center;" |7
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240614/ie7501/ |publisher=Official Charts Company |access-date=14 June 2024}}</ref>
+|-
+|[[Myles Smith]]
+|"[[Stargazing (Myles Smith song)|Stargazing]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |12 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240712/ie7501/ |publisher=Official Charts Company |access-date=12 July 2024}}</ref>
+|-
+|[[Billie Eilish]]
+|"[[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |12 July
+|style="text-align: center;" |-
+|-
+|Bl3ss, Camrinwatsin and Bbyclose
+|"[[Kisses (Bl3ss and CamrinWatsin song)|Kisses]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |2 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240802/ie7501/ |publisher=Official Charts Company |access-date=2 August 2024}}</ref>
+|-
+|[[Chappell Roan]]
+|"[[Good Luck, Babe!]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |2 August
+|style="text-align: center;" |3
+|-
+|[[Charli XCX]]
+|"[[Apple (song)|Apple]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |9 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240809/ie7501/ |publisher=Official Charts Company |access-date=9 August 2024}}</ref>
+|-
+|[[Charli XCX]] featuring [[Billie Eilish]]
+|style="background:#9ff;"|"[[Guess (song)|Guess]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |9 August
+|style="text-align: center;" |1
+|-
+|[[Dasha (singer)|Dasha]]
+|"[[Austin (Dasha song)|Austin]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |16 August
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 33)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240816/ie7501/ |publisher=Official Charts Company |access-date=16 August 2024}}</ref>
+|-
+|[[Sabrina Carpenter]]
+|style="background:#9ff;"|"[[Taste (Sabrina Carpenter song)|Taste]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |30 August
+|style="text-align: center;" |7
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240830/ie7501/ |publisher=Official Charts Company |access-date=30 August 2024}}</ref>
+|-
+|rowspan="3"|[[Oasis (band)|Oasis]]
+|"[[Wonderwall]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240906/ie7501/ |publisher=Official Charts Company |access-date=6 September 2024}}</ref>
+|-
+|"[[Live Forever (Oasis song)|Live Forever]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|-
+|"[[Don't Look Back in Anger]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|-
+|rowspan="2"|[[Coldplay]]
+|"[[The Scientist (song)|The Scientist]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[We Pray]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |13 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240913/ie7501/ |publisher=Official Charts Company |access-date=13 September 2024}}</ref>
+|-
+|[[Sabrina Carpenter]]
+|style="background:#9ff;"|"[[Bed Chem]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |13 September
+|style="text-align: center;" |-
+|-
+|[[Lady Gaga]] and [[Bruno Mars]]
+|"[[Die with a Smile]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |27 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20240927/ie7501/ |publisher=Official Charts Company |access-date=27 September 2024}}</ref>
+|-
+|[[The Weeknd]] and [[Playboi Carti]]
+|style="background:#9ff;"|"[[Timeless (The Weeknd and Playboi Carti song)|Timeless]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |4 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241004/ie7501/ |publisher=Official Charts Company |access-date=4 October 2024}}</ref>
+|-
+|[[Charli XCX]] featuring [[Ariana Grande]]
+|"[[Sympathy Is a Knife#Ariana Grande remix|Sympathy Is a Knife]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |18 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241018/ie7501/ |publisher=Official Charts Company |access-date=18 October 2024}}</ref>
+|-
+|[[Chappell Roan]]
+|"[[Hot to Go!]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |18 October
+|style="text-align: center;" |-
+|-
+|[[Gracie Abrams]]
+|"[[I Love You, I'm Sorry]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |18 October
+|style="text-align: center;" |2
+|-
+|[[One Direction]]
+|"[[Night Changes]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |25 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241025/ie7501/ |publisher=Official Charts Company |access-date=25 October 2024}}</ref>
+|-
+|[[Addison Rae]]
+|"[[Diet Pepsi (song)|Diet Pepsi]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |1 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241101/ie7501/ |publisher=Official Charts Company |access-date=1 November 2024}}</ref>
+|-
+|[[Sonny Fodera]], [[Jazzy (singer)|Jazzy]] and [[D.O.D. (DJ)|D.O.D.]]
+|"[[Somedays (song)|Somedays]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |1 November
+|style="text-align: center;" |-
+|-
+|[[Gigi Perez]]
+|"[[Sailor Song (song)|Sailor Song]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |1 November
+|style="text-align: center;" |1
+|-
+|[[Tyler, the Creator]] and [[Daniel Caesar]]
+|"[[St. Chroma]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |8 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241108/ie7501/ |publisher=Official Charts Company |access-date=8 November 2024}}</ref>
+|-
+|[[Teddy Swims]]
+|"[[The Door (Teddy Swims song)|The Door]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |8 November
+|style="text-align: center;" |-
+|-
+|rowspan="2"|[[Gracie Abrams]]
+|style="background:#9ff;"|"[[That's So True]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |8 November
+|style="text-align: center;" |13
+|-
+|"[[Close to You (Gracie Abrams song)|Close to You]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |15 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241115/ie7501/ |publisher=Official Charts Company |access-date=15 November 2024}}</ref>
+|-
+|[[Teddy Swims]]
+|"[[Bad Dreams (song)|Bad Dreams]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |15 November
+|style="text-align: center;" |-
+|-
+|[[Tate McRae]]
+|style="background:#9ff;"|"[[2 Hands]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |22 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241122/ie7501/ |publisher=Official Charts Company |access-date=22 November 2024}}</ref>
+|-
+|[[Kendrick Lamar]] and [[SZA]]
+|style="background:#9ff;"|"[[Luther (song)|Luther]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |29 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241129/ie7501/ |publisher=Official Charts Company |access-date=29 November 2024}}</ref>
+|-
+|[[Kendrick Lamar]] and [[Lefty Gunplay]]
+|style="background:#9ff;"|"[[TV Off]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |29 November
+|style="text-align: center;" |-
+|-
+|[[Kendrick Lamar]]
+|style="background:#9ff;"|"[[Squabble Up]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |29 November
+|style="text-align: center;" |-
+|-
+|[[Cynthia Erivo]] and [[Ariana Grande]]
+|"[[Defying Gravity (song)#Cynthia Erivo version|Defying Gravity]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |6 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241206/ie7501/ |publisher=Official Charts Company |access-date=6 December 2024}}</ref>
+|-
+|[[Sabrina Carpenter]]
+|"[[Nonsense (song)|A Nonsense Christmas]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |20 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241220/ie7501/ |publisher=Official Charts Company |access-date=20 December 2024}}</ref>
+|-
+|[[Mark Ambor]]
+|"[[Run Rudolph Run]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |27 December
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="5"|<ref>{{cite web |title=Official Irish Singles Chart (Week 52)|url=https://www.officialcharts.com/charts/irish-singles-chart/20241227/ie7501/ |publisher=Official Charts Company |access-date=27 December 2024}}</ref>
+|-
+|[[Ariana Grande]]
+|"[[Santa Tell Me]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |27 December
+|style="text-align: center;" |-
+|-
+|[[Laufey (singer)|Laufey]]
+|"[[Winter Wonderland#Laufey version|Winter Wonderland]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |27 December
+|style="text-align: center;" |-
+|-
+|[[Bobby Helms]]
+|"[[Jingle Bell Rock]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |27 December
+|style="text-align: center;" |-
+|-
+|[[Brenda Lee]]
+|"[[Rockin' Around the Christmas Tree]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |27 December
+|style="text-align: center;" |-
+|}
+
+==Entries by artist==
+
+The following table shows artists who achieved two or more top 10 entries in 2024. The figures include both main artists and featured artists and the peak position in brackets. 
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Singles
+|-	
+|style="text-align: center;" rowspan="3"|5
+|[[Ariana Grande]]
+|"[[Yes, And?]]" (2), "[[We Can't Be Friends (Wait for Your Love)]]" (3), "[[Sympathy Is a Knife#Ariana Grande remix|Sympathy Is a Knife]]" (7), "[[Defying Gravity (song)#Cynthia Erivo version|Defying Gravity]]" (10), "[[Santa Tell Me]]" (8)
+|-
+|[[Kendrick Lamar]]
+|"[[Like That (Future, Metro Boomin and Kendrick Lamar song)|Like That]]" (10), "[[Not Like Us]]" (7), "[[Luther (song)|Luther]]" (7), "[[TV Off]]" (5), "[[Squabble Up]]" (3)
+|-
+|[[Sabrina Carpenter]]
+|"[[Espresso (song)|Espresso]]" (1), "[[Please Please Please (Sabrina Carpenter song)|Please Please Please]]" (1), "[[Taste (Sabrina Carpenter song)|Taste]]" (1), "[[Bed Chem]]" (5), "[[Nonsense (song)|A Nonsense Christmas]]" (9)
+|-
+|style="text-align: center;" |4
+|[[Billie Eilish]]
+|"[[Chihiro (song)|Chihiro]]" (7), "[[Lunch (song)|Lunch]]" (4)", [[Birds of a Feather (Billie Eilish song)|Birds of a Feather]]" (3), "[[Guess (song)|Guess]]" (1)
+|-
+|style="text-align: center;" rowspan="6"|3
+|-
+|[[Charli XCX]]
+|"[[Apple (song)|Apple]]" (9), "[[Guess (song)|Guess]]" (1), "[[Sympathy Is a Knife#Ariana Grande remix|Sympathy Is a Knife]]" (7)
+|-
+|[[Gracie Abrams]]
+|"[[I Love You, I'm Sorry]]" (1), "[[That's So True]]" (1), "[[Close to You (Gracie Abrams song)|Close to You]]" (10)
+|-
+|[[Oasis (band)|Oasis]]
+|"[[Wonderwall]]" (10), "[[Live Forever (Oasis song)|Live Forever]]" (7), "[[Don't Look Back in Anger]]" (6)
+|-
+|[[Taylor Swift]]
+|"[[I Can Do It with a Broken Heart]]" (5), "[[The Tortured Poets Department (song)|The Torture Poets Department]]" (4), "[[Fortnight (song)|Fortnight]]" (2)
+|-
+|[[Teddy Swims]]
+|"[[Lose Control (Teddy Swims song)|Lose Control]]" (4), "[[The Door (Teddy Swims song)|The Door]]" (8), "[[Bad Dreams (song)|Bad Dreams]]" (8)
+|-
+|style="text-align: center;" rowspan="6"|2
+|-
+|[[Chappell Roan]]
+|"[[Good Luck, Babe!]]" (1), "[[Hot to Go!]]" (5)
+|-
+|[[Coldplay]]
+|"[[The Scientist (song)|The Scientist]]" (5), "[[We Pray]]" (7)
+|-
+|[[Mark Ambor]]
+|"[[Belong Together]]" (6), "[[Run Rudolph Run]]" (9)
+|-
+|[[Playboi Carti]]
+|"[[Carnival (¥$ song)|Carnival]]" (6), "[[Timeless (The Weeknd and Playboi Carti song)|Timeless]]" (9)
+|-
+|[[Post Malone]]
+|"[[Fortnight (song)|Fortnight]]" (2), "[[I Had Some Help]]" (1)
+|}
+
+==See also==
+*[[2024 in music]]
+*[[List of number-one singles of 2024 (Ireland)]]
+
+==References==
+{{reflist}}
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2024}}
+[[Category:2024 in Irish music]]
+[[Category:Irish record charts]]
+[[Category:2024 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2024]]

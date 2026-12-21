@@ -1,0 +1,308 @@
+{
+  "year": 2020,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2020-01",
+      "rank": 1,
+      "title": "Heat Waves",
+      "artist": "Glass Animals",
+      "score": 82,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 92
+      },
+      "released": 2020,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 10,
+        "firstDate": "2021-10-14"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "ie": {
+        "peak": 5
+      },
+      "youtubeViews": 993529974,
+      "deezerRank": 948600
+    },
+    {
+      "id": "2020-02",
+      "rank": 2,
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "score": 81,
+      "parts": {
+        "charts": 75,
+        "youtube": 83,
+        "deezer": 88
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 6,
+        "firstDate": "2020-11-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2021,
+          2022
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 1196763333,
+      "deezerRank": 902185
+    },
+    {
+      "id": "2020-03",
+      "rank": 3,
+      "title": "The Box",
+      "artist": "Roddy Ricch",
+      "score": 77,
+      "parts": {
+        "charts": 88,
+        "youtube": 75,
+        "deezer": 63
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "2020-01-30"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 822339057,
+      "deezerRank": 825432
+    },
+    {
+      "id": "2020-04",
+      "rank": 4,
+      "title": "Mood",
+      "artist": "24kGoldn featuring Iann Dior",
+      "score": 69,
+      "parts": {
+        "charts": 96,
+        "youtube": 50,
+        "deezer": 54
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2020-09-10"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2020,
+          2021
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 579131919,
+      "deezerRank": 804105
+    },
+    {
+      "id": "2020-05",
+      "rank": 5,
+      "title": "Life Is Good",
+      "artist": "Future featuring Drake",
+      "score": 69,
+      "parts": {
+        "charts": 63,
+        "youtube": 96,
+        "deezer": 42
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 7,
+        "firstDate": "2020-01-23"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 5
+      },
+      "youtubeViews": 2289148035,
+      "deezerRank": 775000
+    },
+    {
+      "id": "2020-06",
+      "rank": 6,
+      "title": "Say So",
+      "artist": "Doja Cat",
+      "score": 69,
+      "parts": {
+        "charts": 71,
+        "youtube": 58,
+        "deezer": 79
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2020-05-14"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 646471073,
+      "deezerRank": 860260
+    },
+    {
+      "id": "2020-07",
+      "rank": 7,
+      "title": "Rockstar",
+      "artist": "DaBaby featuring Roddy Ricch",
+      "score": 64,
+      "parts": {
+        "charts": 100,
+        "youtube": 42,
+        "deezer": 38
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2020-05-21"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 464034676,
+      "deezerRank": 772538
+    },
+    {
+      "id": "2020-08",
+      "rank": 8,
+      "title": "Save Your Tears",
+      "artist": "The Weeknd",
+      "score": 63,
+      "parts": {
+        "charts": 8,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2020,
+      "chartYear": 2021,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2021-06-17"
+      },
+      "us": null,
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 2356552369,
+      "deezerRank": 955918
+    },
+    {
+      "id": "2020-09",
+      "rank": 9,
+      "title": "Positions",
+      "artist": "Ariana Grande",
+      "score": 63,
+      "parts": {
+        "charts": 92,
+        "youtube": 67,
+        "deezer": 13
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2020-11-05"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2021
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 726146753,
+      "deezerRank": 747323
+    },
+    {
+      "id": "2020-10",
+      "rank": 10,
+      "title": "WAP",
+      "artist": "Cardi B featuring Megan Thee Stallion",
+      "score": 56,
+      "parts": {
+        "charts": 83,
+        "youtube": 54,
+        "deezer": 17
+      },
+      "released": 2020,
+      "chartYear": 2020,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2020-08-20"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 597181196,
+      "deezerRank": 751423
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "year": 1992,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1992-01",
+      "rank": 1,
+      "title": "I Will Always Love You",
+      "artist": "Whitney Houston",
+      "score": 98,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "1992-11-21"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1993
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 2002050420,
+      "deezerRank": 852352
+    },
+    {
+      "id": "1992-02",
+      "rank": 2,
+      "title": "Rhythm Is a Dancer",
+      "artist": "Snap!",
+      "score": 86,
+      "parts": {
+        "charts": 96,
+        "youtube": 79,
+        "deezer": 79
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "1992-08-08"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          1992,
+          1993
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 320728114,
+      "deezerRank": 825702
+    },
+    {
+      "id": "1992-03",
+      "rank": 3,
+      "title": "End of the Road",
+      "artist": "Boyz II Men",
+      "score": 82,
+      "parts": {
+        "charts": 88,
+        "youtube": 88,
+        "deezer": 67
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1992-10-31"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 406691000,
+      "deezerRank": 758114
+    },
+    {
+      "id": "1992-04",
+      "rank": 4,
+      "title": "All That She Wants",
+      "artist": "Ace of Base",
+      "score": 78,
+      "parts": {
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 88
+      },
+      "released": 1992,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1993-05-22"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          1993,
+          1994
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 317253284,
+      "deezerRank": 841076
+    },
+    {
+      "id": "1992-05",
+      "rank": 5,
+      "title": "Under the Bridge",
+      "artist": "Red Hot Chili Peppers",
+      "score": 71,
+      "parts": {
+        "charts": 42,
+        "youtube": 83,
+        "deezer": 100
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": null,
+      "us": {
+        "pos": 8,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 363895639,
+      "deezerRank": 951375
+    },
+    {
+      "id": "1992-06",
+      "rank": 6,
+      "title": "Jump",
+      "artist": "Kris Kross",
+      "score": 68,
+      "parts": {
+        "charts": 83,
+        "youtube": 63,
+        "deezer": 50
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1992-06-06"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 182145715,
+      "deezerRank": 681814
+    },
+    {
+      "id": "1992-07",
+      "rank": 7,
+      "title": "Remember the Time",
+      "artist": "Michael Jackson",
+      "score": 60,
+      "parts": {
+        "charts": 13,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1992-02-15"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 739284594,
+      "deezerRank": 850942
+    },
+    {
+      "id": "1992-08",
+      "rank": 8,
+      "title": "November Rain",
+      "artist": "Guns N' Roses",
+      "score": 55,
+      "parts": {
+        "charts": 17,
+        "youtube": 100,
+        "deezer": 54
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 2,
+        "firstDate": "1992-03-07"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2532247141,
+      "deezerRank": 688275
+    },
+    {
+      "id": "1992-09",
+      "rank": 9,
+      "title": "One",
+      "artist": "U2",
+      "score": 54,
+      "parts": {
+        "charts": 21,
+        "youtube": 71,
+        "deezer": 83
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1992-03-14"
+      },
+      "us": {
+        "pos": 60,
+        "years": [
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 272871411,
+      "deezerRank": 830336
+    },
+    {
+      "id": "1992-10",
+      "rank": 10,
+      "title": "Just Another Day",
+      "artist": "Jon Secada",
+      "score": 51,
+      "parts": {
+        "charts": 54,
+        "youtube": 50,
+        "deezer": 46
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 7,
+        "firstDate": "1992-08-22"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1992
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 156344196,
+      "deezerRank": 632433
+    }
+  ]
+}

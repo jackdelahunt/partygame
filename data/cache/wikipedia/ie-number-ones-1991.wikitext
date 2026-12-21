@@ -1,0 +1,133 @@
+{{Short description|none}}
+{{More citations needed|date=May 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=May 2024}}
+
+The following is a list of the ''[[Irish Recorded Music Association|IRMA]]'''s number-one singles of 1991. In 1991, [[Bryan Adams]]'s "[[(Everything I Do) I Do It for You|(Everything I Do) I Do It For You]]" spent 11 weeks at No. 1, while [[The Simpsons]]' "[[Do the Bartman]]" spent 9 weeks at the top of the chart.<ref name="Most Weeks at Number One">{{Cite web |title=Facts and Figures – Most weeks at No. 1 |url=http://www.irishcharts.ie/facts/most_weeks_at_no1.htm |archive-url=https://web.archive.org/web/20120907023415/http://www.irishcharts.ie/facts/most_weeks_at_no1.htm |archive-date=2012-09-07 |access-date=2024-05-28 |website=The Irish Charts – All there is to know}}</ref>
+
+{| class="wikitable"
+! Issue date !! Song !! Artist 
+!Ref.
+|-
+| 3 January || rowspan="2"| "The Christmas No. 1" || rowspan="2"| [[Zig and Zag (puppets)|Zig and Zag]]
+|-
+| 10 January
+|-
+| 17 January || "[[Sadeness (Part I)]]" || [[Enigma (German band)|Enigma]]
+|-
+| 24 January || rowspan="9"| "[[Do the Bartman]]" || rowspan="9"| [[The Simpsons]] || rowspan=9|<ref name="Most Weeks at Number One"/>
+|-
+| 31 January
+|-
+| 7 February
+|-
+| 14 February
+|-
+| 21 February
+|-
+| 28 February
+|-
+| 7 March
+|-
+| 14 March
+|-
+| 21 March
+|-
+| 28 March || "[[Rhythm of My Heart]]" || [[Rod Stewart]]
+|-
+| 4 April || rowspan="4"| "[[Deep, Deep Trouble]]" || rowspan="4"| The Simpsons
+|-
+| 11 April
+|-
+| 18 April
+|-
+| 25 April
+|-
+| 2 May || rowspan="6"| "[[The Shoop Shoop Song (It's in His Kiss)]]" || rowspan="6"| [[Cher]]
+|-
+| 9 May
+|-
+| 16 May
+|-
+| 23 May
+|-
+| 30 May
+|-
+| 6 June
+|-
+| 13 June || rowspan="2"| "[[Light My Fire]]" || rowspan="2"| [[The Doors]]
+|-
+| 20 June
+|-
+| 27 June || "[[Any Dream Will Do (song)|Any Dream Will Do]]" || [[Jason Donovan]]
+|-
+| 4 July || rowspan="10"| "[[(Everything I Do) I Do It for You]]" || rowspan="10"| [[Bryan Adams]] || rowspan=10|<ref name="Most Weeks at Number One"/>
+|-
+| 11 July
+|-
+| 18 July
+|-
+| 25 July
+|-
+| 1 August
+|-
+| 8 August
+|-
+| 15 August
+|-
+| 22 August
+|-
+| 29 August
+|-
+| 5 September
+|-
+| 12 September || "Hay Wrap" || [[The Saw Doctors]]
+|-
+| 19 September || rowspan="2"| "[[Don't Cry]]" || rowspan="2"| [[Guns N' Roses]]
+|-
+| 26 September
+|-
+| 3 October || "[[I'm Too Sexy]]" || [[Right Said Fred]]
+|-
+| 10 October || "(Everything I Do) I Do It for You" || Bryan Adams || <ref name="Most Weeks at Number One"/>
+|-
+| 17 October || "[[Always Look on the Bright Side of Life]]" || [[Monty Python]]
+|-
+| 24 October || rowspan="3"| "[[The Fly (U2 song)|The Fly]]" || rowspan="3"| [[U2]]
+|-
+| 31 October
+|-
+| 7 November
+|-
+| 14 November || rowspan="2"| "Zigzagging" || rowspan="2"| Zig and Zag
+|-
+| 21 November
+|-
+| 28 November || "[[Black or White]]" || [[Michael Jackson]] ||<ref name ="Most Number Ones">{{Cite web |title=Facts & Figures – Artists with most No. 1s |url=http://www.irishcharts.ie/facts/most_no1s.htm |archive-url=https://web.archive.org/web/20070927035448/http://www.irishcharts.ie/facts/most_no1s.htm |url-status=dead |archive-date=27 September 2007 |access-date=2026-07-10 |website=The Irish Charts}}</ref>
+|-
+| 5 December || "Zigzagging" || Zig and Zag
+|-
+| 12 December || "[[Mysterious Ways (song)|Mysterious Ways]]" || U2 || <ref name ="Most Number Ones"/>
+|-
+| 19 December || rowspan="2"| "[[Bohemian Rhapsody]]"/"[[These Are the Days of Our Lives]]" || rowspan="2"| [[Queen (band)|Queen]]
+|-
+| 26 December
+|}
+
+*18 number ones
+*Most number ones: Zig and Zag, The Simpsons, U2 (2)
+*Most weeks at number one (artist): The Simpsons (13 weeks)
+*Most weeks at number one (single): "Everything I Do (I Do it for You)" – Bryan Adams (11 weeks)
+
+==See also==
+*[[1991 in music]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1991 in Irish music]]
+[[Category:1991 record charts]]
+[[Category:Lists of number-one songs in Ireland|1991]]

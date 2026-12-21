@@ -1,0 +1,297 @@
+{
+  "year": 2022,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2022-01",
+      "rank": 1,
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "score": 95,
+      "parts": {
+        "charts": 100,
+        "youtube": 88,
+        "deezer": 96
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 37,
+        "firstDate": "2022-04-14"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2022,
+          2023
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 10
+      },
+      "youtubeViews": 1045736301,
+      "deezerRank": 969095
+    },
+    {
+      "id": "2022-02",
+      "rank": 2,
+      "title": "Escapism",
+      "artist": "Raye featuring 070 Shake",
+      "score": 78,
+      "parts": {
+        "charts": 83,
+        "youtube": 63,
+        "deezer": 92
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2022-12-08"
+      },
+      "us": {
+        "pos": 48,
+        "years": [
+          2023
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 304960984,
+      "deezerRank": 899822
+    },
+    {
+      "id": "2022-03",
+      "rank": 3,
+      "title": "Unholy",
+      "artist": "Sam Smith & Kim Petras",
+      "score": 74,
+      "parts": {
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 63
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2022-10-06"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2022,
+          2023
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 313611825,
+      "deezerRank": 836026
+    },
+    {
+      "id": "2022-04",
+      "rank": 4,
+      "title": "Anti-Hero",
+      "artist": "Taylor Swift",
+      "score": 68,
+      "parts": {
+        "charts": 92,
+        "youtube": 58,
+        "deezer": 42
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2022-11-03"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2023
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 250314861,
+      "deezerRank": 806376
+    },
+    {
+      "id": "2022-05",
+      "rank": 5,
+      "title": "I'm Good (Blue)",
+      "artist": "David Guetta & Bebe Rexha",
+      "score": 66,
+      "parts": {
+        "charts": 58,
+        "youtube": 75,
+        "deezer": 67
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2022-09-29"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2023
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 407828550,
+      "deezerRank": 842370
+    },
+    {
+      "id": "2022-06",
+      "rank": 6,
+      "title": "Tití Me Preguntó",
+      "artist": "Bad Bunny",
+      "score": 65,
+      "parts": {
+        "charts": 21,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": null,
+      "us": {
+        "pos": 22,
+        "years": [
+          2022
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1143503593,
+      "deezerRank": 975674
+    },
+    {
+      "id": "2022-07",
+      "rank": 7,
+      "title": "Under the Influence",
+      "artist": "Chris Brown",
+      "score": 65,
+      "parts": {
+        "charts": 42,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 6,
+        "firstDate": "2022-10-06"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2023
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 594851156,
+      "deezerRank": 850269
+    },
+    {
+      "id": "2022-08",
+      "rank": 8,
+      "title": "Stick Season",
+      "artist": "Noah Kahan",
+      "score": 63,
+      "parts": {
+        "charts": 96,
+        "youtube": 13,
+        "deezer": 79
+      },
+      "released": 2022,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 24,
+        "firstDate": "2023-11-02"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 14
+      },
+      "youtubeViews": 74375924,
+      "deezerRank": 856475
+    },
+    {
+      "id": "2022-09",
+      "rank": 9,
+      "title": "I Ain't Worried",
+      "artist": "OneRepublic",
+      "score": 59,
+      "parts": {
+        "charts": 25,
+        "youtube": 79,
+        "deezer": 83
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 13,
+        "firstDate": "2022-08-11"
+      },
+      "us": {
+        "pos": 37,
+        "years": [
+          2022
+        ]
+      },
+      "ie": {
+        "peak": 5
+      },
+      "youtubeViews": 518893975,
+      "deezerRank": 878698
+    },
+    {
+      "id": "2022-10",
+      "rank": 10,
+      "title": "Me Porto Bonito",
+      "artist": "Bad Bunny and Chencho Corleone",
+      "score": 58,
+      "parts": {
+        "charts": 29,
+        "youtube": 96,
+        "deezer": 50
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": null,
+      "us": {
+        "pos": 20,
+        "years": [
+          2022
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1214484943,
+      "deezerRank": 813534
+    }
+  ]
+}

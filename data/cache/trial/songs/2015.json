@@ -1,0 +1,305 @@
+{
+  "year": 2015,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2015-01",
+      "rank": 1,
+      "title": "See You Again",
+      "artist": "Wiz Khalifa",
+      "score": 81,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 58
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2015-04-25"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 7185858102,
+      "deezerRank": 862019
+    },
+    {
+      "id": "2015-02",
+      "rank": 2,
+      "title": "Hello",
+      "artist": "Adele",
+      "score": 81,
+      "parts": {
+        "charts": 83,
+        "youtube": 79,
+        "deezer": 79
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2015-11-05"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 3293812554,
+      "deezerRank": 896464
+    },
+    {
+      "id": "2015-03",
+      "rank": 3,
+      "title": "Lean On",
+      "artist": "Major Lazer & DJ Snake",
+      "score": 78,
+      "parts": {
+        "charts": 67,
+        "youtube": 88,
+        "deezer": 83
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 12,
+        "firstDate": "2015-06-27"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 4003900544,
+      "deezerRank": 907141
+    },
+    {
+      "id": "2015-04",
+      "rank": 4,
+      "title": "What Do You Mean?",
+      "artist": "Justin Bieber",
+      "score": 76,
+      "parts": {
+        "charts": 96,
+        "youtube": 63,
+        "deezer": 63
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2015-09-10"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 2334211418,
+      "deezerRank": 863610
+    },
+    {
+      "id": "2015-05",
+      "rank": 5,
+      "title": "Love Yourself",
+      "artist": "Justin Bieber",
+      "score": 75,
+      "parts": {
+        "charts": 100,
+        "youtube": 46,
+        "deezer": 75
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2015-11-26"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 1842413338,
+      "deezerRank": 888127
+    },
+    {
+      "id": "2015-06",
+      "rank": 6,
+      "title": "Love Me like You Do",
+      "artist": "Ellie Goulding",
+      "score": 73,
+      "parts": {
+        "charts": 92,
+        "youtube": 71,
+        "deezer": 46
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2015-02-14"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2015
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 2424003656,
+      "deezerRank": 854364
+    },
+    {
+      "id": "2015-07",
+      "rank": 7,
+      "title": "Stressed Out",
+      "artist": "Twenty One Pilots",
+      "score": 70,
+      "parts": {
+        "charts": 42,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 2015,
+      "chartYear": 2016,
+      "uk": null,
+      "us": {
+        "pos": 5,
+        "years": [
+          2016
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 3304664729,
+      "deezerRank": 945468
+    },
+    {
+      "id": "2015-08",
+      "rank": 8,
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "score": 63,
+      "parts": {
+        "charts": 58,
+        "youtube": 96,
+        "deezer": 25
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 11,
+        "firstDate": "2015-02-28"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2015
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 4464336455,
+      "deezerRank": 820349
+    },
+    {
+      "id": "2015-09",
+      "rank": 9,
+      "title": "Cheap Thrills",
+      "artist": "Sia",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 54,
+        "deezer": 50
+      },
+      "released": 2015,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 16,
+        "firstDate": "2016-04-14"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2016
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 1993694417,
+      "deezerRank": 859579
+    },
+    {
+      "id": "2015-10",
+      "rank": 10,
+      "title": "Sorry",
+      "artist": "Justin Bieber",
+      "score": 58,
+      "parts": {
+        "charts": 54,
+        "youtube": 92,
+        "deezer": 17
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 18,
+        "firstDate": "2015-11-26"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 4197993073,
+      "deezerRank": 800014
+    }
+  ]
+}

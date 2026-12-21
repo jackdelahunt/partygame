@@ -1,0 +1,288 @@
+{
+  "year": 2012,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2012-01",
+      "rank": 1,
+      "title": "Thrift Shop",
+      "artist": "Macklemore & Ryan Lewis featuring Wanz",
+      "score": 82,
+      "parts": {
+        "charts": 100,
+        "youtube": 88,
+        "deezer": 46
+      },
+      "released": 2012,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2013-02-09"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2013
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 2000368259,
+      "deezerRank": 866429
+    },
+    {
+      "id": "2012-02",
+      "rank": 2,
+      "title": "Diamonds",
+      "artist": "Rihanna",
+      "score": 79,
+      "parts": {
+        "charts": 63,
+        "youtube": 92,
+        "deezer": 88
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2012-10-13"
+      },
+      "us": {
+        "pos": 27,
+        "years": [
+          2012,
+          2013
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2664147123,
+      "deezerRank": 955912
+    },
+    {
+      "id": "2012-03",
+      "rank": 3,
+      "title": "Locked Out of Heaven",
+      "artist": "Bruno Mars",
+      "score": 74,
+      "parts": {
+        "charts": 58,
+        "youtube": 75,
+        "deezer": 96
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2012-11-24"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2013
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1335041450,
+      "deezerRank": 963294
+    },
+    {
+      "id": "2012-04",
+      "rank": 4,
+      "title": "Let Her Go",
+      "artist": "Passenger",
+      "score": 73,
+      "parts": {
+        "charts": 96,
+        "youtube": 96,
+        "deezer": 4
+      },
+      "released": 2012,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2013-05-11"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          2013,
+          2014
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 4204900501,
+      "deezerRank": 656398
+    },
+    {
+      "id": "2012-05",
+      "rank": 5,
+      "title": "Gangnam Style",
+      "artist": "Psy",
+      "score": 73,
+      "parts": {
+        "charts": 83,
+        "youtube": 100,
+        "deezer": 17
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2012-09-29"
+      },
+      "us": {
+        "pos": 47,
+        "years": [
+          2012,
+          2013
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 6175531758,
+      "deezerRank": 776573
+    },
+    {
+      "id": "2012-06",
+      "rank": 6,
+      "title": "Stay",
+      "artist": "Rihanna featuring Mikky Ekko",
+      "score": 68,
+      "parts": {
+        "charts": 54,
+        "youtube": 67,
+        "deezer": 92
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 10,
+        "firstDate": "2012-12-29"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2013
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1250609434,
+      "deezerRank": 957868
+    },
+    {
+      "id": "2012-07",
+      "rank": 7,
+      "title": "Payphone",
+      "artist": "Maroon 5 featuring Wiz Khalifa",
+      "score": 67,
+      "parts": {
+        "charts": 88,
+        "youtube": 50,
+        "deezer": 58
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2012-06-30"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2012
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1017195316,
+      "deezerRank": 884183
+    },
+    {
+      "id": "2012-08",
+      "rank": 8,
+      "title": "Scream & Shout",
+      "artist": "will.i.am & Britney Spears",
+      "score": 67,
+      "parts": {
+        "charts": 71,
+        "youtube": 63,
+        "deezer": 67
+      },
+      "released": 2012,
+      "chartYear": 2013,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2013-01-19"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1210018688,
+      "deezerRank": 902258
+    },
+    {
+      "id": "2012-09",
+      "rank": 9,
+      "title": "Impossible",
+      "artist": "James Arthur",
+      "score": 60,
+      "parts": {
+        "charts": 92,
+        "youtube": 17,
+        "deezer": 71
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2012-12-22"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 485375807,
+      "deezerRank": 905099
+    },
+    {
+      "id": "2012-10",
+      "rank": 10,
+      "title": "Radioactive",
+      "artist": "Imagine Dragons",
+      "score": 56,
+      "parts": {
+        "charts": 33,
+        "youtube": 83,
+        "deezer": 54
+      },
+      "released": 2012,
+      "chartYear": 2013,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          2013,
+          2014
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1579481898,
+      "deezerRank": 876598
+    }
+  ]
+}

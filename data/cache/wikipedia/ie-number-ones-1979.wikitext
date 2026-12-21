@@ -1,0 +1,190 @@
+{{short description|None}}
+
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1979.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 6 January || align="center" | "[[Mary's Boy Child / Oh My Lord]]" || align="center" |  [[Boney M]]
+|
+|-
+| 13 January || rowspan="4" align="center" |  "[[Y.M.C.A. (song)|Y.M.C.A.]]" || rowspan="4" align="center" | [[Village People]]
+|
+|-
+| 20 January 
+|
+|-
+| 27 January 
+|
+|-
+| 3 February 
+|
+|-
+| 10 February || rowspan="3" align="center" | "[[Chiquitita]]" || rowspan="3" align="center" | [[ABBA]]
+|
+|-
+| 17 February 
+|
+|-
+| 24 February
+|
+|-
+| 3 March || rowspan="2" align="center" | "[[Tragedy (Bee Gees song)|Tragedy]]" || rowspan="2" align="center" | [[The Bee Gees]]
+|
+|-
+| 10 March 
+|
+|-
+| 17 March || rowspan="4" align="center" | "[[I Will Survive]]" || rowspan="4" align="center" | [[Gloria Gaynor]]
+|
+|-
+| 24 March 
+|
+|-
+| 31 March 
+|
+|-
+| 7 April 
+|
+|-
+| 14 April || rowspan="3" align="center" | "[[Bright Eyes (Art Garfunkel song)|Bright Eyes]]" || rowspan="3" align="center" | [[Art Garfunkel]]
+|
+|-
+| 21 April 
+|
+|-
+| 28 April 
+|
+|-
+| 5 May || align="center" | "[[Hallelujah (Milk and Honey song)|Hallelujah]]" || align="center" | [[Milk and Honey (Israeli group)|Milk and Honey]]
+|
+|-
+| 12 May || rowspan="2" align="center" | "Bright Eyes" || rowspan="2" align="center" | Art Garfunkel
+|<ref>{{Cite news |last=Hayes |first=Jim |date=9 May 2015 |title=The top ten chart this week in 1979 |url=https://www.independent.ie/regionals/sligo/lifestyle/the-top-ten-chart-this-week-in-1979/31194346.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 19 May 
+|
+|-
+| 26 May || rowspan="4" align="center" | "[[Sunday Girl]]" || rowspan="4" align="center" | [[Blondie (band)|Blondie]]
+|
+|-
+| 2 June 
+|
+|-
+| 9 June 
+|
+|-
+| 16 June 
+|
+|-
+| 23 June || align="center" | "[[Dance Away]]" || align="center" | [[Roxy Music]]
+|
+|-
+| 30 June || rowspan="4" align="center" | "[[Do You Want Your Old Lobby Washed Down, Con Shine]]"  || rowspan="4" align="center" | [[Brendan Shine]]
+|
+|-
+| 7 July 
+|
+|-
+| 14 July 
+|
+|-
+| 21 July 
+|
+|-
+| 28 July ||  align="center" | "[[Green Fields Of France]]"  || align="center" | [[The Fureys]] and [[Davey Arthur]]
+|
+|-
+| 4 August || rowspan="4" align="center" | "[[I Don't Like Mondays]]" || rowspan="4" align="center" | [[The Boomtown Rats]]
+|
+|-
+| 11 August 
+|
+|-
+| 18 August 
+|
+|-
+| 25 August 
+|
+|-
+| 1 September || rowspan="4" align="center" |  "[[We Don't Talk Anymore (Cliff Richard song)|We Don't Talk Anymore]]" || rowspan="4" align="center" | [[Cliff Richard]]
+|
+|-
+| 8 September 
+|
+|-
+| 15 September 
+|
+|-
+| 22 September 
+|
+|-
+| 29 September || align="center" | "[[Viva IL Papa]]" || align="center" | [[Caitriona Walsh]]
+|
+|-
+| 6 October || rowspan="2" align="center" | "[[Welcome John Paul II]]" || rowspan="2" align="center" | [[Jim Tobin (singer)|Jim Tobin]]
+|
+|-
+| 13 October 
+|
+|-
+| 20 October || align="center" | "[[Message in a Bottle (The Police song)|Message in a Bottle]]" || align="center" | [[The Police]]
+|
+|-
+| 27 October || rowspan="2" align="center" | "[[Video Killed the Radio Star]]" || rowspan="2" align="center" | [[The Buggles]]
+|
+|-
+| 3 November 
+|
+|-
+| 10 November || align="center" | "[[Gimme! Gimme! Gimme! (A Man After Midnight)]]" || align="center" | ABBA
+|
+|-
+| 17 November || rowspan="3" align="center" | "[[When You're in Love with a Beautiful Woman]]" || rowspan="3" align="center" | [[Dr. Hook & the Medicine Show|Dr. Hook]]
+|
+|-
+| 24 November 
+|
+|-
+| 1 December 
+|
+|-
+| 8 December || align="center" | "[[Walking on the Moon]]" || align="center" | The Police
+|
+|-
+| 15 December || rowspan="3" align="center" | "[[Another Brick in the Wall (Part 2)]]" || rowspan="3" align="center" | [[Pink Floyd]]
+|
+|-
+| 22 December 
+|
+|-
+| 29 December 
+|
+|-
+|}
+
+*21 Number Ones
+*Most weeks at No.1 (song): "Bright Eyes" - Art Garfunkel 
+*Most weeks at No.1 (artist): Art Garfunkel
+*Most No.1s: Abba (2), The Police (2)
+*Two songs about the [[visit by Pope John Paul II to Ireland]] reached No. 1
+
+==See also==
+*[[1979 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1979 in Irish music]]
+[[Category:1979 record charts]]
+[[Category:Lists of number-one songs in Ireland|1979]]

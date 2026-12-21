@@ -1,0 +1,280 @@
+{
+  "year": 1977,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1977-01",
+      "rank": 1,
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "score": 91,
+      "parts": {
+        "charts": 79,
+        "youtube": 100,
+        "deezer": 96
+      },
+      "released": 1977,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1978-03-04"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1978
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 961047183,
+      "deezerRank": 923327
+    },
+    {
+      "id": "1977-02",
+      "rank": 2,
+      "title": "How Deep Is Your Love",
+      "artist": "Bee Gees",
+      "score": 90,
+      "parts": {
+        "charts": 88,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 10,
+        "firstDate": "1977-11-19"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1978
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 855816757,
+      "deezerRank": 835870
+    },
+    {
+      "id": "1977-03",
+      "rank": 3,
+      "title": "Knowing Me, Knowing You",
+      "artist": "ABBA",
+      "score": 84,
+      "parts": {
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 71
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1977-04-02"
+      },
+      "us": {
+        "pos": 97,
+        "years": [
+          1977
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 136150050,
+      "deezerRank": 717775
+    },
+    {
+      "id": "1977-04",
+      "rank": 4,
+      "title": "Baby Come Back",
+      "artist": "Player",
+      "score": 74,
+      "parts": {
+        "charts": 63,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 1977,
+      "chartYear": 1978,
+      "uk": null,
+      "us": {
+        "pos": 7,
+        "years": [
+          1978
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 146346124,
+      "deezerRank": 733038
+    },
+    {
+      "id": "1977-05",
+      "rank": 5,
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "score": 64,
+      "parts": {
+        "charts": 29,
+        "youtube": 79,
+        "deezer": 100
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 3,
+        "firstDate": "1977-05-14"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          1977
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 134782478,
+      "deezerRank": 977590
+    },
+    {
+      "id": "1977-06",
+      "rank": 6,
+      "title": "I Just Want to Be Your Everything",
+      "artist": "Andy Gibb",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 63,
+        "deezer": 38
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": null,
+      "us": {
+        "pos": 2,
+        "years": [
+          1977
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 45481511,
+      "deezerRank": 523784
+    },
+    {
+      "id": "1977-07",
+      "rank": 7,
+      "title": "It's a Heartache",
+      "artist": "Bonnie Tyler",
+      "score": 61,
+      "parts": {
+        "charts": 21,
+        "youtube": 92,
+        "deezer": 83
+      },
+      "released": 1977,
+      "chartYear": 1978,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 7,
+        "firstDate": "1978-01-14"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          1978
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 237511719,
+      "deezerRank": 761373
+    },
+    {
+      "id": "1977-08",
+      "rank": 8,
+      "title": "When I Need You",
+      "artist": "Leo Sayer",
+      "score": 59,
+      "parts": {
+        "charts": 96,
+        "youtube": 46,
+        "deezer": 17
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1977-02-05"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          1977
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 31064801,
+      "deezerRank": 479190
+    },
+    {
+      "id": "1977-09",
+      "rank": 9,
+      "title": "Mull of Kintyre / Girls' School",
+      "artist": "Wings",
+      "score": 56,
+      "parts": {
+        "charts": 100,
+        "youtube": 21,
+        "deezer": 33
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1977-11-26"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 10
+      },
+      "youtubeViews": 13813615,
+      "deezerRank": 522380
+    },
+    {
+      "id": "1977-10",
+      "rank": 10,
+      "title": "Yes Sir, I Can Boogie",
+      "artist": "Baccara",
+      "score": 55,
+      "parts": {
+        "charts": 25,
+        "youtube": 71,
+        "deezer": 79
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1977-10-15"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 87391345,
+      "deezerRank": 733046
+    }
+  ]
+}

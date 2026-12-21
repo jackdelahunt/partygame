@@ -1,0 +1,311 @@
+{
+  "year": 1984,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1984-01",
+      "rank": 1,
+      "title": "Careless Whisper",
+      "artist": "George Michael",
+      "score": 93,
+      "parts": {
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1984-08-11"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1644915399,
+      "deezerRank": 934777
+    },
+    {
+      "id": "1984-02",
+      "rank": 2,
+      "title": "Last Christmas / Everything She Wants",
+      "artist": "Wham!",
+      "score": 92,
+      "parts": {
+        "charts": 88,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1984-12-15"
+      },
+      "us": {
+        "pos": 48,
+        "years": [
+          2023,
+          2024,
+          2025,
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1195401209,
+      "deezerRank": 998911
+    },
+    {
+      "id": "1984-03",
+      "rank": 3,
+      "title": "I Want to Know What Love Is",
+      "artist": "Foreigner",
+      "score": 81,
+      "parts": {
+        "charts": 83,
+        "youtube": 88,
+        "deezer": 67
+      },
+      "released": 1984,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1985-01-05"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 676775106,
+      "deezerRank": 862460
+    },
+    {
+      "id": "1984-04",
+      "rank": 4,
+      "title": "Wake Me Up Before You Go-Go",
+      "artist": "Wham!",
+      "score": 75,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 63
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1984-05-26"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 594148191,
+      "deezerRank": 845043
+    },
+    {
+      "id": "1984-05",
+      "rank": 5,
+      "title": "I Just Called to Say I Love You",
+      "artist": "Stevie Wonder",
+      "score": 64,
+      "parts": {
+        "charts": 100,
+        "youtube": 42,
+        "deezer": 38
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1984-08-25"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 165595072,
+      "deezerRank": 805229
+    },
+    {
+      "id": "1984-06",
+      "rank": 6,
+      "title": "Easy Lover",
+      "artist": "Philip Bailey & Phil Collins",
+      "score": 57,
+      "parts": {
+        "charts": 67,
+        "youtube": 25,
+        "deezer": 88
+      },
+      "released": 1984,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1985-03-16"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 133624725,
+      "deezerRank": 911123
+    },
+    {
+      "id": "1984-07",
+      "rank": 7,
+      "title": "Time After Time",
+      "artist": "Cyndi Lauper",
+      "score": 57,
+      "parts": {
+        "charts": 21,
+        "youtube": 83,
+        "deezer": 79
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1984-07-14"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          1984
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 622126697,
+      "deezerRank": 893142
+    },
+    {
+      "id": "1984-08",
+      "rank": 8,
+      "title": "Hello",
+      "artist": "Lionel Richie",
+      "score": 56,
+      "parts": {
+        "charts": 96,
+        "youtube": 33,
+        "deezer": 25
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1984-03-17"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 143771433,
+      "deezerRank": 765615
+    },
+    {
+      "id": "1984-09",
+      "rank": 9,
+      "title": "Against All Odds (Take a Look at Me Now)",
+      "artist": "Phil Collins",
+      "score": 52,
+      "parts": {
+        "charts": 71,
+        "youtube": 8,
+        "deezer": 83
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "1984-04-28"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 78091208,
+      "deezerRank": 901464
+    },
+    {
+      "id": "1984-10",
+      "rank": 10,
+      "title": "Do They Know It's Christmas?",
+      "artist": "Band Aid",
+      "score": 52,
+      "parts": {
+        "charts": 58,
+        "youtube": 13,
+        "deezer": 96
+      },
+      "released": 1984,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1984-12-15"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 96903307,
+      "deezerRank": 969423
+    }
+  ]
+}

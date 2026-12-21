@@ -1,0 +1,291 @@
+{
+  "year": 2004,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2004-01",
+      "rank": 1,
+      "title": "Yeah!",
+      "artist": "Usher featuring Lil Jon & Ludacris",
+      "score": 96,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2004-03-27"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2004
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1317424845,
+      "deezerRank": 910078
+    },
+    {
+      "id": "2004-02",
+      "rank": 2,
+      "title": "Toxic",
+      "artist": "Britney Spears",
+      "score": 87,
+      "parts": {
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 83
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2004-03-13"
+      },
+      "us": {
+        "pos": 48,
+        "years": [
+          2004
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 813712299,
+      "deezerRank": 903632
+    },
+    {
+      "id": "2004-03",
+      "rank": 3,
+      "title": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "score": 74,
+      "parts": {
+        "charts": 46,
+        "youtube": 92,
+        "deezer": 96
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 6,
+        "firstDate": "2004-12-11"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2005
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 978944528,
+      "deezerRank": 913266
+    },
+    {
+      "id": "2004-04",
+      "rank": 4,
+      "title": "The Reason",
+      "artist": "Hoobastank",
+      "score": 73,
+      "parts": {
+        "charts": 33,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": null,
+      "us": {
+        "pos": 6,
+        "years": [
+          2004
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1336206537,
+      "deezerRank": 917440
+    },
+    {
+      "id": "2004-05",
+      "rank": 5,
+      "title": "Let Me Love You",
+      "artist": "Mario",
+      "score": 73,
+      "parts": {
+        "charts": 71,
+        "youtube": 79,
+        "deezer": 67
+      },
+      "released": 2004,
+      "chartYear": 2005,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "2005-04-02"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2005
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 777484758,
+      "deezerRank": 836976
+    },
+    {
+      "id": "2004-06",
+      "rank": 6,
+      "title": "This Love",
+      "artist": "Maroon 5",
+      "score": 68,
+      "parts": {
+        "charts": 63,
+        "youtube": 71,
+        "deezer": 71
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "2004-05-01"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2004
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 425952070,
+      "deezerRank": 839133
+    },
+    {
+      "id": "2004-07",
+      "rank": 7,
+      "title": "Unwritten",
+      "artist": "Natasha Bedingfield",
+      "score": 66,
+      "parts": {
+        "charts": 75,
+        "youtube": 46,
+        "deezer": 79
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "2004-12-11"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2006
+        ]
+      },
+      "ie": {
+        "peak": 6
+      },
+      "youtubeViews": 199067566,
+      "deezerRank": 879086
+    },
+    {
+      "id": "2004-08",
+      "rank": 8,
+      "title": "Everytime",
+      "artist": "Britney Spears",
+      "score": 63,
+      "parts": {
+        "charts": 88,
+        "youtube": 42,
+        "deezer": 54
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2004-06-26"
+      },
+      "us": {
+        "pos": 83,
+        "years": [
+          2004
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 196434310,
+      "deezerRank": 778911
+    },
+    {
+      "id": "2004-09",
+      "rank": 9,
+      "title": "Burn",
+      "artist": "Usher",
+      "score": 63,
+      "parts": {
+        "charts": 83,
+        "youtube": 75,
+        "deezer": 13
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2004-07-10"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2004
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 427924607,
+      "deezerRank": 655172
+    },
+    {
+      "id": "2004-10",
+      "rank": 10,
+      "title": "Call on Me",
+      "artist": "Eric Prydz",
+      "score": 60,
+      "parts": {
+        "charts": 96,
+        "youtube": 21,
+        "deezer": 58
+      },
+      "released": 2004,
+      "chartYear": 2004,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2004-09-25"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 140260827,
+      "deezerRank": 795409
+    }
+  ]
+}

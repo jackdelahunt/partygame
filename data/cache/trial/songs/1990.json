@@ -1,0 +1,285 @@
+{
+  "year": 1990,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1990-01",
+      "rank": 1,
+      "title": "Nothing Compares 2 U",
+      "artist": "Sinéad O'Connor",
+      "score": 97,
+      "parts": {
+        "charts": 100,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1990-01-27"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1990
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 589411646,
+      "deezerRank": 831988
+    },
+    {
+      "id": "1990-02",
+      "rank": 2,
+      "title": "Ice Ice Baby",
+      "artist": "Vanilla Ice",
+      "score": 92,
+      "parts": {
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1990-11-24"
+      },
+      "us": {
+        "pos": 45,
+        "years": [
+          1990
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 698604688,
+      "deezerRank": 714129
+    },
+    {
+      "id": "1990-03",
+      "rank": 3,
+      "title": "Vogue",
+      "artist": "Madonna",
+      "score": 87,
+      "parts": {
+        "charts": 88,
+        "youtube": 79,
+        "deezer": 96
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1990-04-07"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1990
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 182064144,
+      "deezerRank": 797330
+    },
+    {
+      "id": "1990-04",
+      "rank": 4,
+      "title": "The Shoop Shoop Song (It's in His Kiss)",
+      "artist": "Cher",
+      "score": 74,
+      "parts": {
+        "charts": 96,
+        "youtube": 42,
+        "deezer": 83
+      },
+      "released": 1990,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1991-04-27"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 48115606,
+      "deezerRank": 700320
+    },
+    {
+      "id": "1990-05",
+      "rank": 5,
+      "title": "Gonna Make You Sweat (Everybody Dance Now)",
+      "artist": "C+C Music Factory featuring Freedom Williams",
+      "score": 74,
+      "parts": {
+        "charts": 79,
+        "youtube": 75,
+        "deezer": 63
+      },
+      "released": 1990,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1991-01-19"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1991
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 180949301,
+      "deezerRank": 619798
+    },
+    {
+      "id": "1990-06",
+      "rank": 6,
+      "title": "Sadeness (Part I)",
+      "artist": "Enigma",
+      "score": 70,
+      "parts": {
+        "charts": 67,
+        "youtube": 67,
+        "deezer": 79
+      },
+      "released": 1990,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1991-01-19"
+      },
+      "us": {
+        "pos": 63,
+        "years": [
+          1991
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 173209250,
+      "deezerRank": 693610
+    },
+    {
+      "id": "1990-07",
+      "rank": 7,
+      "title": "Hold On",
+      "artist": "Wilson Phillips",
+      "score": 67,
+      "parts": {
+        "charts": 83,
+        "youtube": 63,
+        "deezer": 46
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "1990-06-30"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1990
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 118428361,
+      "deezerRank": 558173
+    },
+    {
+      "id": "1990-08",
+      "rank": 8,
+      "title": "Blaze of Glory",
+      "artist": "Jon Bon Jovi",
+      "score": 64,
+      "parts": {
+        "charts": 38,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": null,
+      "us": {
+        "pos": 10,
+        "years": [
+          1990
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 226308169,
+      "deezerRank": 660901
+    },
+    {
+      "id": "1990-09",
+      "rank": 9,
+      "title": "U Can't Touch This",
+      "artist": "MC Hammer",
+      "score": 58,
+      "parts": {
+        "charts": 0,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1990-07-07"
+      },
+      "us": {
+        "pos": 55,
+        "years": [
+          1990
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 993791889,
+      "deezerRank": 734953
+    },
+    {
+      "id": "1990-10",
+      "rank": 10,
+      "title": "Poison",
+      "artist": "Bell Biv DeVoe",
+      "score": 54,
+      "parts": {
+        "charts": 58,
+        "youtube": 38,
+        "deezer": 71
+      },
+      "released": 1990,
+      "chartYear": 1990,
+      "uk": null,
+      "us": {
+        "pos": 4,
+        "years": [
+          1990
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 46382993,
+      "deezerRank": 659079
+    }
+  ]
+}

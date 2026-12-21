@@ -1,0 +1,315 @@
+{
+  "year": 2018,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2018-01",
+      "rank": 1,
+      "title": "God's Plan",
+      "artist": "Drake",
+      "score": 92,
+      "parts": {
+        "charts": 96,
+        "youtube": 88,
+        "deezer": 92
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2018-02-01"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 10
+      },
+      "youtubeViews": 1741153733,
+      "deezerRank": 937522
+    },
+    {
+      "id": "2018-02",
+      "rank": 2,
+      "title": "Someone You Loved",
+      "artist": "Lewis Capaldi",
+      "score": 87,
+      "parts": {
+        "charts": 100,
+        "youtube": 67,
+        "deezer": 96
+      },
+      "released": 2018,
+      "chartYear": 2019,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 31,
+        "firstDate": "2019-02-07"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2019,
+          2020
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 1429080019,
+      "deezerRank": 961885
+    },
+    {
+      "id": "2018-03",
+      "rank": 3,
+      "title": "Shallow",
+      "artist": "Lady Gaga & Bradley Cooper",
+      "score": 87,
+      "parts": {
+        "charts": 75,
+        "youtube": 92,
+        "deezer": 100
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2018-11-01"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1904512223,
+      "deezerRank": 968235
+    },
+    {
+      "id": "2018-04",
+      "rank": 4,
+      "title": "Sunflower",
+      "artist": "Post Malone & Swae Lee",
+      "score": 87,
+      "parts": {
+        "charts": 79,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 13,
+        "firstDate": "2018-11-01"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 3
+      },
+      "youtubeViews": 3267581879,
+      "deezerRank": 911546
+    },
+    {
+      "id": "2018-05",
+      "rank": 5,
+      "title": "One Kiss",
+      "artist": "Calvin Harris & Dua Lipa",
+      "score": 68,
+      "parts": {
+        "charts": 83,
+        "youtube": 42,
+        "deezer": 79
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2018-04-26"
+      },
+      "us": {
+        "pos": 68,
+        "years": [
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 9
+      },
+      "youtubeViews": 1001516301,
+      "deezerRank": 887462
+    },
+    {
+      "id": "2018-06",
+      "rank": 6,
+      "title": "Thank U, Next",
+      "artist": "Ariana Grande",
+      "score": 68,
+      "parts": {
+        "charts": 92,
+        "youtube": 38,
+        "deezer": 71
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2018-11-15"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 905122805,
+      "deezerRank": 879400
+    },
+    {
+      "id": "2018-07",
+      "rank": 7,
+      "title": "Sweet but Psycho",
+      "artist": "Ava Max",
+      "score": 66,
+      "parts": {
+        "charts": 88,
+        "youtube": 46,
+        "deezer": 58
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2018-12-06"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 1069912279,
+      "deezerRank": 864743
+    },
+    {
+      "id": "2018-08",
+      "rank": 8,
+      "title": "Girls Like You",
+      "artist": "Maroon 5",
+      "score": 61,
+      "parts": {
+        "charts": 38,
+        "youtube": 100,
+        "deezer": 46
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 12,
+        "firstDate": "2018-07-26"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2018,
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 5
+      },
+      "youtubeViews": 4144252421,
+      "deezerRank": 845497
+    },
+    {
+      "id": "2018-09",
+      "rank": 9,
+      "title": "Without Me",
+      "artist": "Halsey",
+      "score": 56,
+      "parts": {
+        "charts": 67,
+        "youtube": 54,
+        "deezer": 42
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2018-12-13"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 3
+      },
+      "youtubeViews": 1228743494,
+      "deezerRank": 822440
+    },
+    {
+      "id": "2018-10",
+      "rank": 10,
+      "title": "Happier",
+      "artist": "Marshmello & Bastille",
+      "score": 53,
+      "parts": {
+        "charts": 58,
+        "youtube": 71,
+        "deezer": 21
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "2018-10-11"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2018,
+          2019
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 1432679804,
+      "deezerRank": 805352
+    }
+  ]
+}

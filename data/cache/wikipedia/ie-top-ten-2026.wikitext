@@ -1,0 +1,550 @@
+{{Short description|Top songs in Ireland in 2026}}
+This is a list of [[single (music)|singles]] that have peaked in the top 10 of the [[Irish Singles Chart]] in 2026, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top 10 singles==
+
+{|class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Dave (rapper)|Dave]] and [[Tems]]
+|"[[Raindance (song)|Raindance]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |2 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260102/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 January 2026}}</ref>
+|-
+|rowspan="2"|{{Sortname|Zach|Bryan}}
+|"[[Plastic Cigarette]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |16 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260116/ie7501/ |publisher=Official Charts Company |access-date=17 January 2026}}</ref>
+|-
+|"[[Say Why]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |23 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260123/ie7501/ |publisher=Official Charts Company |access-date=24 January 2026}}</ref>
+|-
+|[[Harry Styles]]
+|"[[Aperture (song)|Aperture]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|30 January
+|style="text-align: center;"|1
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260130/ie7501/ |publisher=Official Charts Company |access-date=31 January 2026}}</ref>
+|-
+|[[Noah Kahan]]
+|"[[The Great Divide (Noah Kahan song)|The Great Divide]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|6 February
+|style="text-align: center;"|1
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 6)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260206/ie7501/ |publisher=Official Charts Company |access-date=8 February 2026}}</ref>
+|-
+|[[Bad Bunny]]
+|"[[DTMF (song)|DTMF]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|13 February
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260213/ie7501/ |publisher=Official Charts Company |access-date=15 February 2026}}</ref>
+|-
+|[[Sam Fender]] and [[Olivia Dean]]
+|"[[Rein Me In]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |13 February
+|style="text-align: center;" |18
+|-
+|[[Sombr]]
+|"[[Homewrecker (Sombr song)|Homewrecker]]"
+|style="text-align: center;"|4
+|style="text-align: center;"|20 February
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260220/ie7501/ |publisher=Official Charts Company |access-date=21 February 2026}}</ref>
+|-
+|[[Milky]]
+|"[[Just the Way You Are (Milky song)|Just the Way You Are]]"
+|style="text-align: center;"|9
+|style="text-align: center;"|27 February
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260227/ie7501/ |publisher=Official Charts Company |access-date=28 February 2026}}</ref>
+|-
+|[[PinkPantheress]] and [[Zara Larsson]]
+|"[[Stateside (song)|Stateside]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|27 February
+|style="text-align: center;"|-
+|-
+|[[Kingfishr]]
+|"The Blade"
+|style="text-align: center;"|8
+|style="text-align: center;"|6 March
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260306/ie7501/ |publisher=Official Charts Company |access-date=8 March 2026}}</ref>
+|-
+|[[Alex Warren]]
+|"[[Fever Dream (song)|Fever Dream]]"
+|style="text-align: center;"|5
+|style="text-align: center;"|6 March
+|style="text-align: center;"|-
+|-
+|[[Bella Kay]]
+|"[[Iloveitiloveitiloveit]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|6 March
+|style="text-align: center;"|3
+|-
+|rowspan="2"|[[Harry Styles]]
+|"[[Taste Back]]"
+|style="text-align: center;"|7
+|style="text-align: center;"|13 March
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 11)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260313/ie7501/ |publisher=Official Charts Company |access-date=22 March 2026}}</ref>
+|-
+|"[[American Girls (Harry Styles song)|American Girls]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|13 March
+|style="text-align: center;"|-
+|-
+|[[Noah Kahan]]
+|"[[Porch Light]]"
+|style="text-align: center;"|8
+|style="text-align: center;"|20 March
+|style="text-align: center;"|-
+|-
+|rowspan="2"|[[Dominic Fike]]
+|"[[Babydoll (Dominic Fike song)|Babydoll]]"
+|style="text-align: center;"|6
+|style="text-align: center;"|10 April
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260403/ie7501/ |publisher=Official Charts Company |access-date=14 April 2026}}</ref>
+|-
+|"[[White Keys]]"
+|style="text-align: center;"|5
+|style="text-align: center;"|3 April
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260327/ie7501/ |publisher=Official Charts Company |access-date=14 April 2026}}</ref>
+|-
+|[[Ella Langley]]
+|"[[Choosin' Texas]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|8 May
+|style="text-align: center;"|3
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260417/ie7501/ |publisher=Official Charts Company |access-date=19 April 2026}}</ref>
+|-
+|[[Tame Impala]]
+|"[[Dracula (song)|Dracula]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|17 April
+|style="text-align: center | -
+|-
+|[[Olivia Rodrigo]]
+|"[[Drop Dead]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|24 April
+| align=center|2
+|style="text-align: center" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260424/ie7501/ |publisher=Official Charts Company |access-date=8 May 2026}}</ref>
+|-
+|[[Justin Bieber]] featuring [[Nicki Minaj]]
+|"[[Beauty and a Beat]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|24 April
+|style="text-align: center  | -
+|-
+|[[Justin Bieber]] 
+|"[[Daisies (Justin Bieber song)|Daisies]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|24 April
+|style="text-align: center  | -
+|-
+| [[Noah Kahan]]
+|"[[Doors (Noah Kahan song)|Doors]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|1 May
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260501/ie7501/ |publisher=Official Charts Company |access-date=8 May 2026}}</ref>
+|-
+| rowspan=3|[[Michael Jackson]]
+| "[[Billie Jean]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|15 May
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan=3|<ref>{{cite web |title=Official Irish Singles Chart (Week 19)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260515/ie7501/ |publisher=Official Charts Company |access-date=15 May 2026}}</ref>
+|-
+|"[[Beat It (song)|Beat It]]"
+|style="text-align: center;"|5
+|style="text-align: center;"|15 May
+|style="text-align: center;"|-
+|-
+|"[[Don't Stop 'Til You Get Enough]]"
+|style="text-align: center;"|6
+|style="text-align: center;"|15 May
+|style="text-align: center;"|-
+|-
+| rowspan=3|[[Drake (musician)|Drake]]
+| "[[National Treasures (song)|National Treasures]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|22 May
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan=3|<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260522/ie7501/ |publisher=Official Charts Company |access-date=5 June 2026}}</ref>
+|-
+|"[[Janice STFU]]"
+|style="text-align: center;"|5
+|style="text-align: center;"|22 May
+|style="text-align: center;"|-
+|-
+|"[[Make Them Cry]]"
+|style="text-align: center;"|10
+|style="text-align: center;"|22 May
+|style="text-align: center;"|-
+|-
+| {{Sortname|Olivia|Rodrigo}}
+|"[[The Cure (Olivia Rodrigo song)|The Cure]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|29 May
+|style="text-align: center;"|1
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260529/ie7501/ |publisher=Official Charts Company |access-date=12 June 2026}}</ref>
+|-
+| [[Kingfishr]]
+|"[[The Sun Will Never Settle]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|5 June
+|style="text-align: center;"|2
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260605/ie7501/ |publisher=Official Charts Company |access-date=19 June 2026}}</ref>
+|-
+| {{Sortname|Ariana|Grande}}
+|"[[Hate That I Made You Love Me]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|5 June
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260605/ie7501/ |publisher=Official Charts Company |access-date=19 June 2026}}</ref>
+|-
+| {{Sortname|Taylor|Swift}}
+|"[[I Knew It, I Knew You]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|12 June
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 23)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260612/ie7501/ |publisher=Official Charts Company |access-date=26 June 2026}}</ref>
+|-
+| {{Sortname|Olivia|Rodrigo}}
+|"[[Stupid Song (Olivia Rodrigo song)|Stupid Song]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|19 June
+|style="text-align: center;"|1
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260619/ie7501/ |publisher=Official Charts Company |access-date=26 June 2026}}</ref>
+|-
+| {{Sortname|Stella|Lefty}}
+|"[[Boston (Stella Lefty song)|Boston]]"
+|style="text-align: center;"|8
+|style="text-align: center;"|10 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260710/ie7501/ |publisher=Official Charts Company |access-date=24 July 2026}}</ref>
+|-
+|[[Prospa]] and Cloonee
+|"[[Free Your Mind (Prospa and Cloonee song)|Free Your Mind]]"
+|style="text-align: center;"|10
+|style="text-align: center;"|10 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260710/ie7501/ |publisher=Official Charts Company |access-date=24 July 2026}}</ref>
+|-
+| [[Anotr]]/[[54 Ultra]]
+|"[[Talk to You (Anotr song)|Talk to You]]"
+|style="text-align: center;"|8
+|style="text-align: center;"|17 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260717/ie7501/ |publisher=Official Charts Company |access-date=7 August 2026}}</ref>
+|-
+| [[Amble (band)|Amble]]
+|"Lonely Island"
+|style="text-align: center;"|9
+|style="text-align: center;"|17 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260717/ie7501/ |publisher=Official Charts Company |access-date=7 August 2026}}</ref>
+|-
+| [[Shakra]] and {{Sortname|Burna|Boy}}
+|"[[Dai Dai]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|31 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260731/ie7501/ |publisher=Official Charts Company |access-date=7 August 2026}}</ref>
+|-
+| [[The Saw Doctors]]
+|"Green and Red of Mayo"
+|style="text-align: center;"|6
+|style="text-align: center;"|31 July
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260731/ie7501/ |publisher=Official Charts Company |access-date=7 August 2026}}</ref>
+|-
+| [[Glen Hansard]]
+|"Falling Slowly"
+|style="text-align: center;"|7
+|style="text-align: center;"|7 August
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260807/ie7501/ |publisher=Official Charts Company |access-date=21 August 2026}}</ref>
+|-
+| [[Ariana Grande]]
+|"[[Petal (song)|Petal]]"
+|style="text-align: center;"|9
+|style="text-align: center;"|7 August
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260807/ie7501/ |publisher=Official Charts Company |access-date=21 August 2026}}</ref>
+|-
+| rowspan=2|[[Dolly Parton]]
+|"[[Jolene]]"
+|style="text-align: center;"|7
+|style="text-align: center;"|4 September
+|style="text-align: center;"|-
+|style="text-align: center;" rowspan=2|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260904/ie7501/ |publisher=Official Charts Company |access-date=4 September 2026}}</ref>
+|-
+|"[[9 to 5 (Dolly Parton song)|9 to 5]]"
+|style="text-align: center;"|8
+|style="text-align: center;"|4 September
+|style="text-align: center;"|-
+|-
+| [[Amble (band)|Amble]]
+|"The Swell"
+|style="text-align: center;"|1
+|style="text-align: center;"|11 September
+|style="text-align: center;"|2
+|style="text-align: center;" rowspan=2|<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260911/ie7501/ |publisher=Official Charts Company |access-date=11 September 2026}}</ref>
+|-
+| [[Fontaines D.C.]]
+|"[[Marianne (Fontaines D.C. song)|Marianne]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|11 September
+|style="text-align: center;"|-
+|-
+| [[Sienna Spiro]]
+|"[[Great Expectation (song)|Great Expectation]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|18 September
+|style="text-align: center;"|-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 38)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260918/ie7501/ |publisher=Official Charts Company |access-date=18 September 2026}}</ref>
+|-
+| [[Adéla (singer)|Adéla]]
+|"[[Ain't in LA]]"
+|style="text-align: center;"|9
+|style="text-align: center;"|18 September
+|style="text-align: center;"|-
+|-
+| [[Sombr]]
+|"[[My Body Isn't Ready]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|25 September
+|style="text-align: center;"|4
+|style="text-align: center;" rowspan=3|<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20260925/ie7501/ |publisher=Official Charts Company |access-date=25 September 2026}}</ref>
+|-
+| {{Sortname|Noah|Kahan}}
+|"[[Willing and Able (Noah Kahan song)|Willing and Able]]"
+|style="text-align: center;"|6
+|style="text-align: center;"|25 September
+|style="text-align: center;"|-
+|-
+| [[Adéla (singer)|Adéla]]
+|"[[Nicole Kidman (song)|Nicole Kidman]]"
+|style="text-align: center;"|6
+|style="text-align: center;"|16 October
+|style="text-align: center;"|-
+|-
+| rowspan=3|{{Sortname|Taylor|Swift}}
+| "[[Patient Zero (song)|Patient Zero]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|2 October
+|style="text-align: center;"|1
+|style="text-align: center;" rowspan=3|<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261002/ie7501/ |publisher=Official Charts Company |access-date=2 October 2026}}</ref>
+|-
+|"Cleveland!"
+|style="text-align: center;"|9
+|style="text-align: center;"|2 October
+|style="text-align: center;"|-
+|-
+|"[[Babylon (Taylor Swift song)|Babylon]]"
+|style="text-align: center;"|10
+|style="text-align: center;"|2 October
+|style="text-align: center;"|-
+|-
+| [[Ashe (singer)|Ashe]]
+|"[[Stop the Wedding!]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|9 October
+|style="text-align: center;"|2
+|style="text-align: center;" rowspan=2|<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261009/ie7501/ |publisher=Official Charts Company |access-date=9 October 2026}}</ref>
+|-
+|[[Noah Kahan]]
+|"[[Draw You Out]]"
+|style="text-align: center;"|9
+|style="text-align: center;"|9 October
+|style="text-align: center;"|-
+|-
+| {{Sortname|Tate|McRae}}
+|"[[Housewife (Tate McRae song)|Housewife]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|23 October
+|style="text-align: center;"|3
+|style="text-align: center;" rowspan=6|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261023/ie7501/ |publisher=Official Charts Company |access-date=23 October 2026}}</ref>
+|-
+|{{Sortname|Olivia|Rodrigo}} featuring {{Sortname|Chappell|Roan}}
+|"[[Expectations (Olivia Rodrigo song)|Expectation]]"
+|style="text-align: center;"|2
+|style="text-align: center;"|23 October
+|style="text-align: center;"|-
+|-
+|{{Sortname|Zach|Bryan}} featuring [[Lana Del Rey]]
+|"[[Lies (Zach Bryan song)|Lies]]"
+|style="text-align: center;"|3
+|style="text-align: center;"|23 October
+|style="text-align: center;"|-
+|-
+|rowspan=2|[[Fontaines D.C.]]
+|"[[Japan (Fontaines D.C. song)|Japan]]"
+|style="text-align: center;"|5
+|style="text-align: center;"|23 October
+|style="text-align: center;"|-
+|-
+|"[[Where Is Gone?]]" with [[Rosalía]]
+|style="text-align: center;"|6
+|style="text-align: center;"|23 October
+|style="text-align: center;"|-
+|-
+|{{Sortname|Zach|Bryan}} 
+|"Lodi When"
+|style="text-align: center;"|8
+|style="text-align: center;"|23 October
+|style="text-align: center;"|-
+|-
+|[[Bobby Pickett|Bobby "Boris" Pickett]] and the Crypt-Kickers
+|"[[Monster Mash]]"
+|style="text-align: center;"|7
+|style="text-align: center;"|6 November
+|style="text-align: center;"|-
+|style="text-align: center;"rowspan=3|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261106/ie7501/ |publisher=Official Charts Company |access-date=6 November 2026}}</ref>
+|-
+|{{Sortname|Michael|Jackson}}
+|"[[Thriller (song)|Thriller]]"
+|style="text-align: center;"|8
+|style="text-align: center;"|6 November
+|style="text-align: center;"|-
+|-
+|[[Ray Parker Jr.]]
+|"[[Ghostbusters (song)|Ghostbusters]]"
+|style="text-align: center;"|10
+|style="text-align: center;"|6 November
+|style="text-align: center;"|-
+|-
+| [[Jamie Miller (singer)|Jamie Miller]]
+|"[[Babydoll (Jamie Miller song)|Babydoll]]"
+|style="text-align: center;"|1
+|style="text-align: center;"|13 November
+|style="text-align: center;"| '''3'''
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261113/ie7501/ |publisher=Official Charts Company |access-date=16 November 2026}}</ref>
+|-
+|Abigail Rose/Weston Hunter
+|"Betty's in the Band"
+|style="text-align: center;"|6
+|style="text-align: center;"|20 November
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261120/ie7501/ |publisher=Official Charts Company |access-date=20 November 2026}}</ref>
+|-
+|[[Justice (band)|Justice]] featuring [[Tame Impala]], [[SZA]], and [[King Gizzard & the Lizard Wizard]]
+|"[[Flower in a Hurricane]]"
+|style="text-align: center;"|4
+|style="text-align: center;"|27 November
+|style="text-align: center;"|-
+|style="text-align: center;"rowspan=2|<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261127/ie7501/ |publisher=Official Charts Company |access-date=27 November 2026}}</ref>
+|-
+|{{Sortname|Noah|Kahan}}
+|"[[Orbiter (Noah Kahan song)|Orbiter]]"
+|style="text-align: center;"|6
+|style="text-align: center;"|27 November
+|style="text-align: center;"|-
+|-
+|[[Elton John]]
+|"[[Step into Christmas]]"
+|style="text-align: center;"|9
+|style="text-align: center;"|18 December
+|style="text-align: center;"|-
+|style="text-align: center;"|<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20261218/ie7501/ |publisher=Official Charts Company |access-date=18 December 2026}}</ref>
+
+|}
+
+==Entries by artist==
+
+The following table shows artists who achieved two or more top 10 entries in 2026. The figures include both main artists and featured artists and the peak position in brackets. 
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-	
+|style="text-align: center;" |6
+|[[Noah Kahan]] 
+|"[[The Great Divide (Noah Kahan song)|The Great Divide]]" (1), [[Porch Light]]" (8), "[[Doors (Noah Kahan song)|Doors]]" (3), "[[Willing and Able (Noah Kahan song)|Willing and Able]]" (6), "[[Draw You Out]]" (9), "[[Orbiter (Noah Kahan song)|Orbiter]]" (6)
+|-
+|style="text-align: center;" rowspan=4|4
+|[[Taylor Swift]]
+|"[[I Knew It, I Knew You]]" (2) , "[[Patient Zero (song)|Patient Zero]]" (1), "Cleveland" (9), "[[Babylon (Taylor Swift song)|Babylon]]" (10)
+|-
+|[[Olivia Rodrigo]]
+|"[[Drop Dead (Olivia Rodrigo song)|Drop Dead]]" (1), "[[The Cure (Olivia Rodrigo song)|The Cure]]" (1), "[[Stupid Song (Olivia Rodrigo song)|Stupid Song]]" (1), "[[Expectations (Olivia Rodrigo song)|Expectation]]" (2)
+|-
+|[[Zach Bryan]]
+|"[[Say Why]]" (7), "[[Plastic Cigarette]]" (5), "[[Lies (Zach Bryan song)|Lies]]" (3), "Lodi When" (8)
+|-
+|[[Michael Jackson]]
+|"[[Billie Jean]]" (2), "[[Beat It (song)|Beat It]]" (5), "[[Don't Stop 'Til You Get Enough]]" (6) "[[Thriller (song)|Thriller]]" (8)
+|-
+|style="text-align: center;" rowspan=3|3
+|[[Harry Styles]]
+|"[[Aperture (song)|Aperture]]" (1), "[[Taste Back]] (7)", "[[American Girls (Harry Styles song)|American Girls]]" (3)
+|-
+|[[Drake (musician)|Drake]]
+|"[[National Treasures (song)|National Treasures]]" (3), "[[Janice STFU]]" (5), "[[Make Them Cry]]" (10)
+|-
+|[[Fontaines D.C.]]
+|"[[Marianne (Fontaines D.C. song)|Marianne]]" (2), "[[Japan (Fontaines D.C. song)|Japan]]" (5), "[[Where Is Gone?]] (6)
+|-
+|style="text-align: center;" rowspan="10"|2
+|[[Dominic Fike]]
+|"[[White Keys]]" (5), "[[Babydoll (Dominic Fike song)|Babydoll]]" (6)
+|-
+|[[Justin Bieber]]
+|"[[Beauty and a Beat]]" (2), "[[Daisies (Justin Bieber song)|Daisies]]" (3)
+|-
+| [[Kingfishr]]
+|"The Blade" (8), "[[The Sun Will Never Settle]]" (1)
+|-
+| [[Amble (band)|Amble]]
+| "The Swell" (1), "Lonely Island" (9)
+|-
+| [[Ariana Grande]]
+| "[[Hate That I Made You Love Me]]" (3), "[[Petal (song)|Petal]]" (9)
+|-
+| [[Dolly Parton]] 
+| "[[Jolene]]" (7), "[[9 to 5 (Dolly Parton song)|9 to 5]]" (8)
+|-
+| [[Sombr]]
+| "[[Homewrecker (Sombr song)|Homewrecker]]" (4), "[[My Body Isn't Ready]]" (1)
+|-
+| [[Adéla (singer)|Adéla]]  
+| "[[Ain't in LA]]" (9), "[[Nicole Kidman (song)|Nicole Kidman]]" (6)
+|-
+| [[Tame Impala]]
+| "[[Dracula (song)|Dracula]]" (3), "[[Flower in a Hurricane]]" (4)
+|}
+
+==See also==
+*[[2026 in music]]
+*[[List of number-one singles of 2026 (Ireland)]]
+
+==References==
+{{reflist}}
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2026}}
+[[Category:2026 in Irish music]]
+[[Category:Irish record charts]]
+[[Category:2026 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2026]]

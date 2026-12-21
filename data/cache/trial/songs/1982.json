@@ -1,0 +1,293 @@
+{
+  "year": 1982,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1982-01",
+      "rank": 1,
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "score": 98,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1982-08-14"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1982
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1253486682,
+      "deezerRank": 886061
+    },
+    {
+      "id": "1982-02",
+      "rank": 2,
+      "title": "Do You Really Want to Hurt Me",
+      "artist": "Culture Club",
+      "score": 77,
+      "parts": {
+        "charts": 96,
+        "youtube": 71,
+        "deezer": 54
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1982-10-09"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 161413883,
+      "deezerRank": 745072
+    },
+    {
+      "id": "1982-03",
+      "rank": 3,
+      "title": "Maneater",
+      "artist": "Daryl Hall & John Oates",
+      "score": 76,
+      "parts": {
+        "charts": 52,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1982,
+      "chartYear": 1983,
+      "uk": null,
+      "us": {
+        "pos": 7,
+        "years": [
+          1983
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 425273494,
+      "deezerRank": 882146
+    },
+    {
+      "id": "1982-04",
+      "rank": 4,
+      "title": "Hard to Say I'm Sorry",
+      "artist": "Chicago",
+      "score": 74,
+      "parts": {
+        "charts": 88,
+        "youtube": 79,
+        "deezer": 46
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1982-10-09"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1982
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 210876128,
+      "deezerRank": 710290
+    },
+    {
+      "id": "1982-05",
+      "rank": 5,
+      "title": "Africa",
+      "artist": "Toto",
+      "score": 72,
+      "parts": {
+        "charts": 29,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1982,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1983-02-26"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          1983
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1327319648,
+      "deezerRank": 964180
+    },
+    {
+      "id": "1982-06",
+      "rank": 6,
+      "title": "Come On Eileen",
+      "artist": "Dexys Midnight Runners & The Emerald Express",
+      "score": 69,
+      "parts": {
+        "charts": 92,
+        "youtube": 44,
+        "deezer": 69
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1982-08-07"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 47709495,
+      "deezerRank": 789717
+    },
+    {
+      "id": "1982-07",
+      "rank": 7,
+      "title": "I Love Rock 'n' Roll",
+      "artist": "Joan Jett & the Blackhearts",
+      "score": 67,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 83
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1982-05-08"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1982
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 51106042,
+      "deezerRank": 834141
+    },
+    {
+      "id": "1982-08",
+      "rank": 8,
+      "title": "Pass the Dutchie",
+      "artist": "Musical Youth",
+      "score": 66,
+      "parts": {
+        "charts": 63,
+        "youtube": 63,
+        "deezer": 75
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1982-10-02"
+      },
+      "us": {
+        "pos": 91,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 83659320,
+      "deezerRank": 791849
+    },
+    {
+      "id": "1982-09",
+      "rank": 9,
+      "title": "Words",
+      "artist": "F. R. David",
+      "score": 62,
+      "parts": {
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 4
+      },
+      "released": 1982,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1983-04-30"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 250595757,
+      "deezerRank": 533860
+    },
+    {
+      "id": "1982-10",
+      "rank": 10,
+      "title": "You Can't Hurry Love",
+      "artist": "Phil Collins",
+      "score": 57,
+      "parts": {
+        "charts": 79,
+        "youtube": 17,
+        "deezer": 79
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1982-12-25"
+      },
+      "us": {
+        "pos": 37,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 18574802,
+      "deezerRank": 831909
+    }
+  ]
+}

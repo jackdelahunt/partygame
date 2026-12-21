@@ -1,0 +1,318 @@
+{
+  "year": 2023,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2023-01",
+      "rank": 1,
+      "title": "Flowers",
+      "artist": "Miley Cyrus",
+      "score": 100,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2023-01-26"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 10
+      },
+      "youtubeViews": 1321428939,
+      "deezerRank": 966114
+    },
+    {
+      "id": "2023-02",
+      "rank": 2,
+      "title": "Lose Control",
+      "artist": "Teddy Swims",
+      "score": 91,
+      "parts": {
+        "charts": 96,
+        "youtube": 88,
+        "deezer": 88
+      },
+      "released": 2023,
+      "chartYear": 2024,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 18,
+        "firstDate": "2024-01-18"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2024,
+          2025
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 570701883,
+      "deezerRank": 923960
+    },
+    {
+      "id": "2023-03",
+      "rank": 3,
+      "title": "Paint the Town Red",
+      "artist": "Doja Cat",
+      "score": 78,
+      "parts": {
+        "charts": 79,
+        "youtube": 83,
+        "deezer": 67
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2023-08-31"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 430794101,
+      "deezerRank": 886320
+    },
+    {
+      "id": "2023-04",
+      "rank": 4,
+      "title": "Greedy",
+      "artist": "Tate McRae",
+      "score": 75,
+      "parts": {
+        "charts": 71,
+        "youtube": 67,
+        "deezer": 92
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 20,
+        "firstDate": "2023-09-28"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 290609880,
+      "deezerRank": 930668
+    },
+    {
+      "id": "2023-05",
+      "rank": 5,
+      "title": "Cruel Summer",
+      "artist": "Taylor Swift",
+      "score": 74,
+      "parts": {
+        "charts": 83,
+        "youtube": 71,
+        "deezer": 63
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 29,
+        "firstDate": "2023-07-13"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 314315049,
+      "deezerRank": 876283
+    },
+    {
+      "id": "2023-06",
+      "rank": 6,
+      "title": "What Was I Made For?",
+      "artist": "Billie Eilish",
+      "score": 62,
+      "parts": {
+        "charts": 54,
+        "youtube": 58,
+        "deezer": 79
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2023-08-24"
+      },
+      "us": {
+        "pos": 46,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 269918298,
+      "deezerRank": 911507
+    },
+    {
+      "id": "2023-07",
+      "rank": 7,
+      "title": "Vampire",
+      "artist": "Olivia Rodrigo",
+      "score": 60,
+      "parts": {
+        "charts": 63,
+        "youtube": 42,
+        "deezer": 83
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2023-07-13"
+      },
+      "us": {
+        "pos": 30,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 198093641,
+      "deezerRank": 912777
+    },
+    {
+      "id": "2023-08",
+      "rank": 8,
+      "title": "Water",
+      "artist": "Tyla",
+      "score": 58,
+      "parts": {
+        "charts": 42,
+        "youtube": 79,
+        "deezer": 54
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 12,
+        "firstDate": "2023-10-12"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 6
+      },
+      "youtubeViews": 428292606,
+      "deezerRank": 840708
+    },
+    {
+      "id": "2023-09",
+      "rank": 9,
+      "title": "Dance the Night",
+      "artist": "Dua Lipa",
+      "score": 57,
+      "parts": {
+        "charts": 58,
+        "youtube": 54,
+        "deezer": 58
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2023-08-03"
+      },
+      "us": {
+        "pos": 35,
+        "years": [
+          2023,
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 240954187,
+      "deezerRank": 854700
+    },
+    {
+      "id": "2023-10",
+      "rank": 10,
+      "title": "Lovin on Me",
+      "artist": "Jack Harlow",
+      "score": 55,
+      "parts": {
+        "charts": 92,
+        "youtube": 50,
+        "deezer": 4
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2023-11-23"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2024
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 240475231,
+      "deezerRank": 688149
+    }
+  ]
+}

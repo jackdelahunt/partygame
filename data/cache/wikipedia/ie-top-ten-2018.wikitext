@@ -1,0 +1,609 @@
+{{Short description|none}}
+{{Use dmy dates|date=June 2025}}
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] during 2018, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[MK (DJ)|MK]]
+|"[[17 (MK song)|17]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |12 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180112/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Rita Ora]]
+|"[[Anywhere (Rita Ora song)|Anywhere]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |12 January
+|style="text-align: center;" |-
+|-
+|[[Clean Bandit]] featuring [[Julia Michaels]]
+|"[[I Miss You (Clean Bandit song)|I Miss You]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |12 January
+|style="text-align: center;" |-
+|-
+|[[Camila Cabello]]
+|"[[Never Be the Same (Camila Cabello song)|Never Be the Same]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |19 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180119/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Dua Lipa]]
+|"[[IDGAF (Dua Lipa song)|IDGAF]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |26 January
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180126/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[God's Plan (song)|God's Plan]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |2 February
+|style="text-align: center;" |10
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180202/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Jax Jones]] featuring [[Ina Wroldsen]]
+|"[[Breathe (Jax Jones song)|Breathe]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |9 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 6)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180209/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Bruno Mars]] and [[Cardi B]]
+|"[[Finesse (Bruno Mars song)|Finesse]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |16 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180216/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Kendrick Lamar]] and [[SZA]]
+|"[[All the Stars]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |16 February
+|style="text-align: center;" |-
+|-
+|[[Rudimental]] featuring [[Jess Glynne]], [[Macklemore]] and [[Dan Caplen]]
+|"[[These Days (Rudimental song)|These Days]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |23 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180223/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Sigrid (singer)|Sigrid]]
+|"[[Strangers (Sigrid song)|Strangers]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |2 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180302/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Post Malone]] featuring [[Ty Dolla Sign]]
+|style="background:#9ff;"|"[[Psycho (Post Malone song)|Psycho]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |2 March
+|style="text-align: center;" |-
+|-
+|[[Ramz (rapper)|Ramz]]
+|"[[Barking (song)|Barking]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |2 March
+|style="text-align: center;" |-
+|-
+|[[Marshmello]] and [[Anne-Marie]]
+|"[[Friends (Marshmello and Anne-Marie song)|Friends]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |16 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 11)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180316/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Zedd]], [[Maren Morris]] and [[Grey (duo)|Grey]]
+|"[[The Middle (Zedd, Maren Morris and Grey song)|The Middle]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |16 March
+|style="text-align: center;" |-
+|-
+|[[Picture This (band)|Picture This]]
+|style="background:#9ff;"|"[[Picture This (band)#Discography|This Morning]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |30 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180330/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[The Weeknd]]
+|style="background:#9ff;"|"[[Call Out My Name]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |6 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180406/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Portugal. The Man]]
+|"[[Feel It Still]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |6 April
+|style="text-align: center;" |-
+|-
+|[[Calvin Harris]] and [[Dua Lipa]]
+|style="background:#9ff;"|"[[One Kiss]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |13 April
+|style="text-align: center;" |9
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180413/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Khalid (American singer)|Khalid]] and [[Normani]]
+|"[[Love Lies (song)|Love Lies]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |20 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180420/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lil Dicky]] featuring [[Chris Brown]]
+|"[[Freaky Friday (song)|Freaky Friday]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |20 April
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Nice for What]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |20 April
+|style="text-align: center;" |-
+|-
+|[[George Ezra]]
+|"[[Paradise (George Ezra song)|Paradise]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |27 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180427/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Sigala]] and [[Paloma Faith]]
+|"[[Lullaby (Sigala and Paloma Faith song)|Lullaby]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |27 April
+|style="text-align: center;" |-
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[No Tears Left to Cry]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |27 April
+|style="text-align: center;" |1
+|-
+|rowspan=2|[[Post Malone]]
+|style="background:#9ff;"|"[[Better Now]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |4 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180504/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Paranoid (Post Malone song)|Paranoid]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |4 May
+|style="text-align: center;" |-
+|-
+|[[Childish Gambino]]
+|"[[This Is America (song)|This Is America]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |18 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180518/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Anne-Marie]]
+|"[[2002 (song)|2002]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |25 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180525/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Banx & Ranx]] and [[Ella Eyre]] featuring [[Yxng Bane]]
+|"[[Answerphone (Banx & Ranx and Ella Eyre song)|Answerphone]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |1 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180601/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Jess Glynne]]
+|"[[I'll Be There (Jess Glynne song)|I'll Be There]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |8 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 23)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180608/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Selena Gomez]]
+|"[[Back to You (Selena Gomez song)|Back to You]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |15 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180615/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Clean Bandit]] featuring [[Demi Lovato]]
+|"[[Solo (Clean Bandit song)|Solo]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |22 June
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 25)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180622/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[XXXTentacion]]
+|"[[Sad!]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |29 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180629/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[George Ezra]]
+|"[[Shotgun (George Ezra song)|Shotgun]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |29 June
+|style="text-align: center;" |9
+|-
+|[[5 Seconds of Summer]]
+|"[[Youngblood (5 Seconds of Summer song)|Youngblood]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |6 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 27)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180706/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]] featuring [[Michael Jackson]]
+|style="background:#9ff;"|"[[Don't Matter to Me]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |6 July
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Nonstop (song)|Nonstop]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |6 July
+|style="text-align: center;" |-
+|-
+|[[Cardi B]], [[Bad Bunny]] and [[J Balvin]]
+|"[[I Like It (Cardi B, Bad Bunny and J Balvin song)|I Like It]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |6 July
+|style="text-align: center;" |-
+|-
+|[[Jonas Blue]] featuring [[Jack & Jack]]
+|"[[Rise (Jonas Blue song)|Rise]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |13 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180713/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Years & Years]]
+|"[[If You're Over Me]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |13 July
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[In My Feelings]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |20 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180720/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[God Is a Woman]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |20 July
+|style="text-align: center;" |-
+|-
+|[[Tiësto]] and [[Dzeko (DJ)|Dzeko]] featuring [[Preme]] and [[Post Malone]]
+|"[[Jackie Chan (song)|Jackie Chan]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |27 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 30)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180727/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Maroon 5]] featuring [[Cardi B]]
+|"[[Girls Like You]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |10 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180810/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[DJ Khaled]] featuring [[Justin Bieber]], [[Quavo]] and [[Chance the Rapper]]
+|style="background:#9ff;"|"[[No Brainer (song)|No Brainer]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |10 August
+|style="text-align: center;" |-
+|-
+|[[Loud Luxury]] featuring [[Brando (singer)|Brando]]
+|"[[Body (Loud Luxury song)|Body]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |24 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 34)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180824/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Breathin]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |24 August
+|style="text-align: center;" |-
+|-
+|[[Benny Blanco]], [[Halsey (singer)|Halsey]] and [[Khalid (American singer)|Khalid]]
+|"[[Eastside (song)|Eastside]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |31 August
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180831/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Dynoro]] and [[Gigi D'Agostino]]
+|"[[In My Mind (Ivan Gough and Feenixpawl song) #Dynoro and Gigi D'Agostino version|In My Mind]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |31 August
+|style="text-align: center;" |-
+|-
+|[[Calvin Harris]] and [[Sam Smith]]
+|style="background:#9ff;"|"[[Promises (Calvin Harris and Sam Smith song)|Promises]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |7 September
+|style="text-align: center;" |5
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180907/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Eminem]]
+|style="background:#9ff;"|"[[The Ringer (song)|The Ringer]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |7 September
+|style="text-align: center;" |-
+|-
+|[[Eminem]] featuring [[Joyner Lucas]]
+|style="background:#9ff;"|"[[Lucky You (Eminem song)|Lucky You]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |7 September
+|style="text-align: center;" |-
+|-
+|[[Hozier]] featuring [[Mavis Staples]]
+|style="background:#9ff;"|"[[Nina Cried Power]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |14 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180914/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Kanye West]] and [[Lil Pump]]
+|style="background:#9ff;"|"[[I Love It (Lil Pump and Kanye West song)|I Love It]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |21 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 38)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180921/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Lil Peep]] and [[XXXTentacion]]
+|style="background:#9ff;"|"[[Falling Down (Lil Peep and XXXTentacion song)|Falling Down]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |28 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20180928/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Silk City (duo)|Silk City]] and [[Dua Lipa]]
+|style="background:#9ff;"|"[[Electricity (Silk City and Dua Lipa song)|Electricity]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |12 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181012/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[LSD (group)|LSD]]
+|"[[Thunderclouds (song)|Thunderclouds]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |12 October
+|style="text-align: center;" |-
+|-
+|[[Lady Gaga]] and [[Bradley Cooper]]
+|"[[Shallow (Lady Gaga and Bradley Cooper song)|Shallow]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |12 October
+|style="text-align: center;" |4
+|-
+|[[Jess Glynne]]
+|"[[All I Am (Jess Glynne song)|All I Am]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |12 October
+|style="text-align: center;" |-
+|-
+|[[Dean Lewis]]
+|"[[Be Alright (Dean Lewis song)|Be Alright]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |19 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181019/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Marshmello]] and [[Bastille (band)|Bastille]]
+|"[[Happier (Marshmello and Bastille song)|Happier]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |26 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="5"|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181026/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Rita Ora]]
+|"[[Let You Love Me]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |26 October
+|style="text-align: center;" |-
+|-
+|[[Lady Gaga]]
+|"[[Always Remember Us This Way]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |26 October
+|style="text-align: center;" |-
+|-
+|[[Khalid (American singer)|Khalid]]
+|"[[Better (Khalid song)|Better]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |26 October
+|style="text-align: center;" |-
+|-
+|[[Lady Gaga]] and [[Bradley Cooper]]
+|"[[I'll Never Love Again]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |26 October
+|style="text-align: center;" |-
+|-
+|[[XXXTentacion]] and [[Lil Pump]] featuring [[Maluma]] and [[Swae Lee]]
+|style="background:#9ff;"|"[[Arms Around You]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |2 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181102/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Little Mix]] featuring [[Nicki Minaj]]
+|style="background:#9ff;"|"[[Woman Like Me]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |9 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181109/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Thank U, Next (song)|Thank U, Next]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |9 November
+|style="text-align: center;" |6
+|-
+|[[Billie Eilish]]
+|"[[When the Party's Over (song)|When the Party's Over]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |30 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181130/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Halsey (singer)|Halsey]]
+|"[[Without Me (Halsey song)|Without Me]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |7 December
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181207/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Zara Larsson]]
+|"[[Ruin My Life]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |7 December
+|style="text-align: center;" |-
+|-
+|[[Jess Glynne]]
+|"[[Thursday (Jess Glynne song)|Thursday]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |7 December
+|style="text-align: center;" |-
+|-
+|[[Picture This (band)|Picture This]]
+|style="background:#9ff;"|"[[Picture This (band)#Discography|Everything or Nothing]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |14 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 50)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181214/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Ava Max]]
+|"[[Sweet but Psycho]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |21 December
+|style="text-align: center;" |5
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20181221/ie7501/ |publisher=[[Official Charts Company]] |access-date=15 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Imagine (Ariana Grande song)|Imagine]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |21 December
+|style="text-align: center;" |-
+|}
+
+==Entries by artist==
+The following table shows artists who achieved two or more top 10 entries in 2018. The figures include both main artists and featured artists and the peak position in brackets.
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-
+| style="text-align:center" rowspan=2 | 5
+| [[Drake (musician)|Drake]]
+| "[[God's Plan (song)|God's Plan]]" (1), "[[Nice for What]]" (2), "[[Don't Matter to Me]]" (3), "[[Nonstop (Drake song)|Nonstop]]" (5), "[[In My Feelings (song)|In My Feelings]]" (2)
+|-
+| [[Ariana Grande]]
+| "[[No Tears Left to Cry]]" (1), "[[God Is a Woman]]" (4), "[[Breathin (song)|Breathin]]" (5), "[[Thank U, Next (song)|Thank U, Next]]" (1), "[[Imagine (Ariana Grande song)|Imagine]]" (4)
+|-
+| style="text-align:center" rowspan=2 | 4
+| [[Post Malone]]
+| "[[Psycho (Post Malone song)|Psycho]]" (2), "[[Better Now (Post Malone song)|Better Now]]" (4), [[Paranoid (Post Malone song)|Paranoid]]" (7), "[[Jackie Chan (song)|Jackie Chan]]" (6)
+|-
+| [[Jess Glynne]]
+| "[[These Days (Rudimental song)|These Days]]" (2), "[[I'll Be There (Jess Glynne song)|I'll Be There]]" (8), "[[All I Am (Jess Glynne song)|All I Am]]" (10), "[[Thursday (Jess Glynne song)|Thursday]]" (9)
+|-
+| style="text-align:center" rowspan=5 | 3
+| [[Dua Lipa]]
+| "[[IDGAF (Dua Lipa song)|IDGAF]]" (1), "[[One Kiss (song)|One Kiss]]" (1), "[[Electricity (Silk City and Dua Lipa song)|Electricity]]" (6)
+|-
+| [[Cardi B]]
+| "[[Finesse (Bruno Mars song)|Finesse]]" (5), "[[Girls Like You]]" (5), "[[I Like It (Cardi B, Bad Bunny and J Balvin song)|I Like It]]" (10)
+|-
+| [[Khalid (American singer)|Khalid]]
+| "[[Love Lies (song)|Love Lies]]" (8), "[[Eastside (song)|Eastside]]" (1), "[[Better (Khalid song)|Better]]" (8)
+|-
+| [[Lady Gaga]]
+| "[[Shallow (Lady Gaga and Bradley Cooper song)|Shallow]]" (1), "[[Always Remember Us This Way]]" (3), "[[I'll Never Love Again]]" (10)
+|-
+| [[XXXTentacion]]
+| "[[Sad!]]" (8), "[[Falling Down (Lil Peep and XXXTentacion song)|Falling Down]]" (8), "[[Arms Around You]]" (8)
+|-
+| style="text-align:center" rowspan=11 | 2
+| [[Eminem]]
+| "[[The Ringer (song)|The Ringer]]" (6), "[[Lucky You (Eminem song)|Lucky You]]" (7)
+|-
+| [[Marshmello]]
+| "[[Friends (Marshmello and Anne-Marie song)|Friends]]" (3), "[[Happier (Marshmello song)|Happier]]" (2)
+|-
+| [[Anne-Marie (singer)|Anne-Marie]]
+| "[[Friends (Marshmello and Anne-Marie song)|Friends]]" (3), "[[2002 (song)|2002]]" (2)
+|-
+| [[Clean Bandit]]
+| "[[I Miss You (Clean Bandit song)|I Miss You]]" (3), "[[Solo (Clean Bandit song)|Solo]]" (1)
+|-
+| [[George Ezra]]
+| "[[Paradise (George Ezra song)|Paradise]]" (5), "[[Shotgun (George Ezra song)|Shotgun]]" (1)
+|-
+| [[Calvin Harris]]
+| "[[One Kiss (song)|One Kiss]]" (1), "[[Promises (Calvin Harris and Sam Smith song)|Promises]]" (1)
+|-
+| [[Rita Ora]]
+| "[[Anywhere (Rita Ora song)|Anywhere]]" (4), "[[Let You Love Me]]" (4)
+|-
+| [[Bradley Cooper]]
+| "[[Shallow (Lady Gaga and Bradley Cooper song)|Shallow]]" (1), "[[I'll Never Love Again]]" (10)
+|-
+| [[Lil Pump]]
+| "[[I Love It (Kanye West and Lil Pump song)|I Love It]]" (2), "[[Arms Around You]]" (8)
+|-
+| [[Halsey (singer)|Halsey]]
+| "[[Eastside (song)|Eastside]]" (1), "[[Without Me (Halsey song)|Without Me]]" (3)
+|-
+| [[Picture This (band)|Picture This]]
+| "This Morning" (6), "Everything or Nothing" (7)
+|}
+
+==See also==
+*[[2018 in music]]
+*[[List of number-one singles of 2018 (Ireland)]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2018}}
+[[Category:2018 in Irish music]]
+[[Category:Irish music-related lists]]
+[[Category:Irish record charts]]
+[[Category:2018 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2018]]

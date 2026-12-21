@@ -1,0 +1,299 @@
+{
+  "year": 1985,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1985-01",
+      "rank": 1,
+      "title": "Running Up That Hill",
+      "artist": "Kate Bush",
+      "score": 94,
+      "parts": {
+        "charts": 100,
+        "youtube": 88,
+        "deezer": 92
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1985-08-31"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          2022
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 448635089,
+      "deezerRank": 953088
+    },
+    {
+      "id": "1985-02",
+      "rank": 2,
+      "title": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "score": 84,
+      "parts": {
+        "charts": 67,
+        "youtube": 100,
+        "deezer": 88
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "1985-04-06"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1985
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 605399866,
+      "deezerRank": 910449
+    },
+    {
+      "id": "1985-03",
+      "rank": 3,
+      "title": "We Are the World",
+      "artist": "USA for Africa",
+      "score": 81,
+      "parts": {
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 63
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1985-04-13"
+      },
+      "us": {
+        "pos": 20,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 384044454,
+      "deezerRank": 794203
+    },
+    {
+      "id": "1985-04",
+      "rank": 4,
+      "title": "Holding Back the Years",
+      "artist": "Simply Red",
+      "score": 74,
+      "parts": {
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 71
+      },
+      "released": 1985,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1986-05-31"
+      },
+      "us": {
+        "pos": 22,
+        "years": [
+          1986
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 282158797,
+      "deezerRank": 812043
+    },
+    {
+      "id": "1985-05",
+      "rank": 5,
+      "title": "Walk of Life",
+      "artist": "Dire Straits",
+      "score": 68,
+      "parts": {
+        "charts": 33,
+        "youtube": 96,
+        "deezer": 83
+      },
+      "released": 1985,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 4,
+        "firstDate": "1986-01-18"
+      },
+      "us": {
+        "pos": 49,
+        "years": [
+          1986
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 490110522,
+      "deezerRank": 900639
+    },
+    {
+      "id": "1985-06",
+      "rank": 6,
+      "title": "Money For Nothing",
+      "artist": "Dire Straits",
+      "score": 66,
+      "parts": {
+        "charts": 54,
+        "youtube": 58,
+        "deezer": 96
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 6,
+        "firstDate": "1985-08-10"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          1985
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 191408106,
+      "deezerRank": 968490
+    },
+    {
+      "id": "1985-07",
+      "rank": 7,
+      "title": "Into the Groove",
+      "artist": "Madonna",
+      "score": 59,
+      "parts": {
+        "charts": 88,
+        "youtube": 42,
+        "deezer": 38
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1985-07-27"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 113557037,
+      "deezerRank": 732554
+    },
+    {
+      "id": "1985-08",
+      "rank": 8,
+      "title": "Part-Time Lover",
+      "artist": "Stevie Wonder",
+      "score": 54,
+      "parts": {
+        "charts": 71,
+        "youtube": 21,
+        "deezer": 75
+      },
+      "released": 1985,
+      "chartYear": 1985,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1985-09-14"
+      },
+      "us": {
+        "pos": 22,
+        "years": [
+          1985
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 83288656,
+      "deezerRank": 868915
+    },
+    {
+      "id": "1985-09",
+      "rank": 9,
+      "title": "Burning Heart",
+      "artist": "Survivor",
+      "score": 53,
+      "parts": {
+        "charts": 38,
+        "youtube": 79,
+        "deezer": 42
+      },
+      "released": 1985,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 4,
+        "firstDate": "1986-03-01"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          1986
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 300157244,
+      "deezerRank": 759514
+    },
+    {
+      "id": "1985-10",
+      "rank": 10,
+      "title": "Broken Wings",
+      "artist": "Mr. Mister",
+      "score": 53,
+      "parts": {
+        "charts": 50,
+        "youtube": 71,
+        "deezer": 33
+      },
+      "released": 1985,
+      "chartYear": 1986,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 3,
+        "firstDate": "1986-01-25"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1986
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 265810657,
+      "deezerRank": 694136
+    }
+  ]
+}

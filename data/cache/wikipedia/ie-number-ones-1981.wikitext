@@ -1,0 +1,187 @@
+{{short description|None}}
+{{More sources|date=October 2026}}
+
+{{Use Hiberno-English|date=June 2024}}{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1981.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 3 January || align="center" | "[[There's No-one Quite Like Grandma]]" || align="center" | [[St Winifred's School Choir]]
+|
+|-
+| 10 January || rowspan="3" align="center" | "[[(Just Like) Starting Over]]" || rowspan="7" align="center" | [[John Lennon]]
+|
+|-
+| 17 January 
+|
+|-
+| 24 January 
+|
+|-
+| 31 January || align="center" | "[[Imagine (John Lennon song)|Imagine]]"
+|
+|-
+| 7 February || rowspan="3" align="center" | "[[Woman (John Lennon song)|Woman]]" 
+|<ref>{{Cite news |date=8 February 2020 |title=Retro Top Ten: This week in 1981 |url=https://www.independent.ie/regionals/sligo/lifestyle/retro-top-ten-this-week-in-1981/38930080.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 14 February 
+|
+|-
+| 21 February 
+|
+|-
+| 28 February || rowspan="3" align="center" | "[[Shaddap You Face]]" || rowspan="3" align="center" | [[Joe Dolce]]
+|
+|-
+| 7 March 
+|
+|-
+| 14 March 
+|
+|-
+| 21 March || align="center" | "[[Vienna (Ultravox song)|Vienna]]" || align="center" |[[Ultravox]]
+|
+|-
+| 28 March || align="center" | "More and More" || align="center" | [[Joe Dolan]]
+|
+|-
+| 4 April || rowspan="3" align="center" | "[[This Ole House]]" || rowspan="3" align="center" | [[Shakin' Stevens]]
+|
+|-
+| 11 April 
+|
+|-
+| 18 April 
+|
+|-
+| 25 April || rowspan="2" align="center" | "[[Making Your Mind Up]]" || rowspan="2" align="center" | [[Bucks Fizz (band)|Bucks Fizz]]
+|
+|-
+| 2 May  
+|
+|-
+| 9 May || rowspan="2" align="center" | "[[Stars on 45 Medley|Stars on 45]]" || rowspan="2" align="center" | [[Stars on 45 / Starsound|Starsound]]
+|
+|-
+| 16 May 
+|
+|-
+| 23 May || rowspan="6" align="center" | "[[You Drive Me Crazy]]" || rowspan="6" align="center" | Shakin' Stevens
+|
+|-
+| 30 May 
+|
+|-
+| 6 June 
+|
+|-
+| 13 June 
+|
+|-
+| 20 June 
+|
+|-
+| 27 June 
+|
+|-
+| 4 July || rowspan="2" align="center" | "[[One Day in Your Life (Michael Jackson song)|One Day in Your Life]]" || rowspan="2" align="center" | [[Michael Jackson]]
+|
+|-
+| 11 July 
+|
+|-
+| 18 July || align="center" | "[[When You Were Sweet Sixteen]]" || align="center" | [[The Fureys|The Fureys and Davy Arthur]]
+|
+|-
+| 25 July || rowspan="3" align="center" | "[[Streets of New York (Wolfe Tones song)|Streets of New York]]" || rowspan="3" align="center" | [[The Wolfe Tones]]
+|
+|-
+| 1 August 
+|
+|-
+| 8 August 
+|
+|-
+| 15 August || rowspan="4" align="center" | "[[Green Door]]" || rowspan="4" align="center" | Shakin' Stevens
+|
+|-
+| 22 August 
+|
+|-
+| 29 August 
+|
+|-
+| 5 September 
+|
+|-
+| 12 September || align="center" | "[[A Bunch of Thyme]]" || align="center" | [[Foster and Allen]]
+|
+|-
+| 19 September || align="center" | "[[Japanese Boy]]" || align="center" | [[Aneka]]
+|
+|-
+| 26 September || rowspan="2" align="center" | "[[Prince Charming (song)|Prince Charming]]" || rowspan="2" align="center" | [[Adam and the Ants]]
+|
+|-
+| 3 October 
+|
+|-
+| 10 October || rowspan="2" align="center" | "[[Hands Up (Give Me Your Heart)]]" || rowspan="2" align="center" | [[Ottawan]]
+|
+|-
+| 17 October 
+|
+|-
+| 24 October || rowspan="4" align="center" | "[[It's My Party (Lesley Gore song)|It's My Party]]" || rowspan="4" align="center" | [[Dave Stewart (musician, born 1950)|Dave Stewart]] and [[Barbara Gaskin]]
+|
+|-
+| 31 October 
+|
+|-
+| 7 November 
+|
+|-
+| 14 November 
+|
+|-
+| 21 November || align="center" | "[[Every Little Thing She Does Is Magic]]" || align="center" | [[The Police]]
+|
+|-
+| 28 November || rowspan="3" align="center" | "[[Begin the Beguine]]" || rowspan="3" align="center" | [[Julio Iglesias]]
+|
+|-
+| 5 December 
+|
+|-
+| 12 December 
+|
+|-
+| 19 December || align="center" | "[[Don't You Want Me]]" || align="center" | [[The Human League]]
+|
+|-
+| 26 December || align="center" | "[[One of Us (ABBA song)|One of Us]]" || align="center" | [[ABBA]]
+|<ref>{{cite web |title=December 26|url=https://www.irma.ie/birthday-number-ones/?date_day=26&date_month=12&date_year=1981 |website=[[Irish Recorded Music Association|IRMA]] |access-date=31 October 2026}}</ref>
+|-
+|}
+
+* 24 Number Ones
+* Most weeks at No.1 (song): "You Drive Me Crazy" - Shakin' Stevens (6)
+* Most weeks at Number One (artist): Shakin' Stevens (13)
+* Most No.1s: John Lennon, Shakin' Stevens (3)
+
+== See also ==
+* [[1981 in music]]
+* [[Irish Singles Chart]]
+* [[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1981 in Irish music]]
+[[Category:1981 record charts]]
+[[Category:Lists of number-one songs in Ireland|1981]]

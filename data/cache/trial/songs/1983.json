@@ -1,0 +1,309 @@
+{
+  "year": 1983,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1983-01",
+      "rank": 1,
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "score": 99,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 100
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1983-05-28"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1825467260,
+      "deezerRank": 982603
+    },
+    {
+      "id": "1983-02",
+      "rank": 2,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "score": 96,
+      "parts": {
+        "charts": 92,
+        "youtube": 100,
+        "deezer": 96
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1983-02-19"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 2420002601,
+      "deezerRank": 971418
+    },
+    {
+      "id": "1983-03",
+      "rank": 3,
+      "title": "Total Eclipse of the Heart",
+      "artist": "Bonnie Tyler",
+      "score": 84,
+      "parts": {
+        "charts": 88,
+        "youtube": 83,
+        "deezer": 79
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1983-03-05"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1447196770,
+      "deezerRank": 931804
+    },
+    {
+      "id": "1983-04",
+      "rank": 4,
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "score": 82,
+      "parts": {
+        "charts": 71,
+        "youtube": 88,
+        "deezer": 92
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1983-04-16"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1983
+        ]
+      },
+      "ie": {
+        "peak": 5
+      },
+      "youtubeViews": 1564214855,
+      "deezerRank": 970264
+    },
+    {
+      "id": "1983-05",
+      "rank": 5,
+      "title": "Girls Just Want to Have Fun",
+      "artist": "Cyndi Lauper",
+      "score": 80,
+      "parts": {
+        "charts": 67,
+        "youtube": 92,
+        "deezer": 83
+      },
+      "released": 1983,
+      "chartYear": 1984,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1984-02-04"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1786644354,
+      "deezerRank": 945998
+    },
+    {
+      "id": "1983-06",
+      "rank": 6,
+      "title": "Karma Chameleon",
+      "artist": "Culture Club",
+      "score": 77,
+      "parts": {
+        "charts": 96,
+        "youtube": 75,
+        "deezer": 50
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1983-09-17"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 940432220,
+      "deezerRank": 822149
+    },
+    {
+      "id": "1983-07",
+      "rank": 7,
+      "title": "Uptown Girl",
+      "artist": "Billy Joel",
+      "score": 69,
+      "parts": {
+        "charts": 83,
+        "youtube": 58,
+        "deezer": 63
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1983-11-05"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          1984
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 292974920,
+      "deezerRank": 847896
+    },
+    {
+      "id": "1983-08",
+      "rank": 8,
+      "title": "Sweet Dreams (Are Made of This)",
+      "artist": "Eurythmics",
+      "score": 63,
+      "parts": {
+        "charts": 33,
+        "youtube": 79,
+        "deezer": 88
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1983-03-19"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1983
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1254234366,
+      "deezerRank": 965623
+    },
+    {
+      "id": "1983-09",
+      "rank": 9,
+      "title": "Red Red Wine",
+      "artist": "UB40",
+      "score": 63,
+      "parts": {
+        "charts": 75,
+        "youtube": 54,
+        "deezer": 54
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1983-09-03"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          1988
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 260718953,
+      "deezerRank": 824524
+    },
+    {
+      "id": "1983-10",
+      "rank": 10,
+      "title": "Flashdance... What a Feeling",
+      "artist": "Irene Cara",
+      "score": 56,
+      "parts": {
+        "charts": 58,
+        "youtube": 46,
+        "deezer": 67
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "1983-07-09"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1983
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 175646855,
+      "deezerRank": 850884
+    }
+  ]
+}

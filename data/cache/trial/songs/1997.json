@@ -1,0 +1,288 @@
+{
+  "year": 1997,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1997-01",
+      "rank": 1,
+      "title": "My Heart Will Go On",
+      "artist": "Celine Dion",
+      "score": 91,
+      "parts": {
+        "charts": 100,
+        "youtube": 79,
+        "deezer": 92
+      },
+      "released": 1997,
+      "chartYear": 1998,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1998-02-21"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          1998
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 285424861,
+      "deezerRank": 852618
+    },
+    {
+      "id": "1997-02",
+      "rank": 2,
+      "title": "Barbie Girl",
+      "artist": "Aqua",
+      "score": 89,
+      "parts": {
+        "charts": 88,
+        "youtube": 100,
+        "deezer": 75
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1997-10-25"
+      },
+      "us": {
+        "pos": 94,
+        "years": [
+          1997
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1757873140,
+      "deezerRank": 791687
+    },
+    {
+      "id": "1997-03",
+      "rank": 3,
+      "title": "Truly Madly Deeply",
+      "artist": "Savage Garden",
+      "score": 83,
+      "parts": {
+        "charts": 83,
+        "youtube": 92,
+        "deezer": 71
+      },
+      "released": 1997,
+      "chartYear": 1998,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 11,
+        "firstDate": "1998-02-28"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1998
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 606008281,
+      "deezerRank": 747562
+    },
+    {
+      "id": "1997-04",
+      "rank": 4,
+      "title": "MMMBop",
+      "artist": "Hanson",
+      "score": 79,
+      "parts": {
+        "charts": 96,
+        "youtube": 75,
+        "deezer": 58
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1997-06-07"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1997
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 190313345,
+      "deezerRank": 704930
+    },
+    {
+      "id": "1997-05",
+      "rank": 5,
+      "title": "Men in Black",
+      "artist": "Will Smith",
+      "score": 68,
+      "parts": {
+        "charts": 75,
+        "youtube": 71,
+        "deezer": 54
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1997-08-16"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 180988749,
+      "deezerRank": 692393
+    },
+    {
+      "id": "1997-06",
+      "rank": 6,
+      "title": "Everybody (Backstreet's Back)",
+      "artist": "Backstreet Boys",
+      "score": 68,
+      "parts": {
+        "charts": 25,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1997-08-02"
+      },
+      "us": {
+        "pos": 22,
+        "years": [
+          1998
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 688756644,
+      "deezerRank": 852799
+    },
+    {
+      "id": "1997-07",
+      "rank": 7,
+      "title": "Torn",
+      "artist": "Natalie Imbruglia",
+      "score": 56,
+      "parts": {
+        "charts": 2,
+        "youtube": 88,
+        "deezer": 100
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "1997-11-08"
+      },
+      "us": null,
+      "ie": null,
+      "youtubeViews": 381345827,
+      "deezerRank": 863129
+    },
+    {
+      "id": "1997-08",
+      "rank": 8,
+      "title": "You Make Me Wanna...",
+      "artist": "Usher",
+      "score": 55,
+      "parts": {
+        "charts": 58,
+        "youtube": 58,
+        "deezer": 46
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 3,
+        "firstDate": "1998-01-31"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1997,
+          1998
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 136011531,
+      "deezerRank": 648475
+    },
+    {
+      "id": "1997-09",
+      "rank": 9,
+      "title": "Tubthumping",
+      "artist": "Chumbawamba",
+      "score": 53,
+      "parts": {
+        "charts": 79,
+        "youtube": 50,
+        "deezer": 17
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "1997-08-23"
+      },
+      "us": {
+        "pos": 35,
+        "years": [
+          1997,
+          1998
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 131996533,
+      "deezerRank": 570739
+    },
+    {
+      "id": "1997-10",
+      "rank": 10,
+      "title": "Angels",
+      "artist": "Robbie Williams",
+      "score": 52,
+      "parts": {
+        "charts": 2,
+        "youtube": 83,
+        "deezer": 88
+      },
+      "released": 1997,
+      "chartYear": 1998,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 12,
+        "firstDate": "1998-02-21"
+      },
+      "us": null,
+      "ie": null,
+      "youtubeViews": 368662887,
+      "deezerRank": 845995
+    }
+  ]
+}

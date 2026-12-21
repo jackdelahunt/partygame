@@ -1,0 +1,657 @@
+{{Short description|none}}
+{{Use dmy dates|date=November 2020}}
+[[File:Ariana Grande (33269921445).jpg|thumb|right|200px|alt=|[[Ariana Grande]] has charted six singles in top ten, including two number ones, "[[7 Rings]]" and "[[Break Up with Your Girlfriend, I'm Bored]]."]]
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] during 2019, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Post Malone]] and [[Swae Lee]]
+|style="background:#9ff;"|"[[Sunflower (Post Malone and Swae Lee song)|Sunflower]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |4 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190104/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Keala Settle]] and [[The Greatest Showman]] Ensemble
+|"[[This Is Me (Keala Settle song)|This Is Me]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |4 January
+|style="text-align: center;" |-
+|-
+|[[Hugh Jackman]], [[Keala Settle]], [[Zac Efron]], [[Zendaya]]
+|"[[The Greatest Show]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |4 January
+|style="text-align: center;" |-
+|-
+|[[Mark Ronson]] featuring [[Miley Cyrus]]
+|"[[Nothing Breaks Like a Heart]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |11 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190111/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Ellie Goulding]] and [[Diplo]] featuring [[Swae Lee]]
+|"[[Close to Me (Ellie Goulding and Diplo song)|Close to Me]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |11 January
+|style="text-align: center;" |-
+|-
+|[[Westlife]]
+|style="background:#9ff;"|"[[Hello My Love]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |18 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190118/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Khalid (American singer)|Khalid]]
+|"[[Saturday Nights (Khalid song)|Saturday Nights]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |18 January
+|style="text-align: center;" |-
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[7 Rings]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |25 January
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190125/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Post Malone]]
+|"[[Wow (Post Malone song)|Wow.]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |1 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190201/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[J. Cole]]
+|style="background:#9ff;"|"[[Middle Child]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |1 February
+|style="text-align: center;" |-
+|-
+|[[Sam Smith]] and [[Normani]]
+|style="background:#9ff;"|"[[Dancing with a Stranger]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |8 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 6)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190208/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[Bury a Friend]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |8 February
+|style="text-align: center;" |-
+|-
+|rowspan="2"|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Break Up with Your Girlfriend, I'm Bored]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |15 February
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190215/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Needy (song)|Needy]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |15 February
+|style="text-align: center;" |-
+|-
+|[[Calvin Harris]] and [[Rag'n'Bone Man]]
+|"[[Giant (Calvin Harris and Rag'n'Bone Man song)|Giant]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |1 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190301/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|"[[Someone You Loved]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |1 March
+|style="text-align: center;" |6
+|-
+|[[Jonas Brothers]]
+|style="background:#9ff;"|"[[Sucker (song)|Sucker]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |8 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190308/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Hozier]]
+|"[[Wasteland, Baby!|Almost (Sweet Music)]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |22 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190322/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Mabel (singer)|Mabel]]
+|"[[Don't Call Me Up]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |29 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190329/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lauv]] and [[Troye Sivan]]
+|"[[I'm So Tired...]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |29 March
+|style="text-align: center;" |-
+|-
+|[[Pink (singer)|Pink]]
+|"[[Walk Me Home (Pink song)|Walk Me Home]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |29 March
+|style="text-align: center;" |-
+|-
+|[[Tom Walker (singer)|Tom Walker]]
+|"[[Just You and I (Tom Walker song)|Just You and I]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |29 March
+|style="text-align: center;" |-
+|-
+|rowspan="2"|[[Billie Eilish]]
+|style="background:#9ff;"|"[[Bad Guy (Billie Eilish song)|Bad Guy]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |5 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190405/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|"[[Wish You Were Gay]]" 
+|style="text-align: center;" |6
+|style="text-align: center;" |5 April
+|style="text-align: center;" |-
+|-
+|[[Westlife]]
+|style="background:#9ff;"|"[[Better Man (Westlife song)|Better Man]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |5 April
+|style="text-align: center;" |-
+|-
+|[[Lewis Capaldi]]
+|"[[Grace (Lewis Capaldi song)|Grace]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |5 April
+|style="text-align: center;" |-
+|-
+|[[Lil Nas X]]
+|"[[Old Town Road]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |12 April
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190412/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Khalid (American singer)|Khalid]]
+|"[[Talk (Khalid song)|Talk]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |19 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190419/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Avicii]] featuring [[Aloe Blacc]]
+|style="background:#9ff;"|"[[SOS (Avicii song)|SOS]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |19 April
+|style="text-align: center;" |-
+|-
+|[[Marshmello]] featuring [[Chvrches|CHVRCHΞS]]
+|"[[Here with Me (Marshmello song)|Here with Me]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |19 April
+|style="text-align: center;" |-
+|-
+|[[Meduza (producers)|Meduza]] featuring [[Goodboys]]
+|"[[Piece of Your Heart]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |3 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190503/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Stormzy]]
+|style="background:#9ff;"|"[[Vossi Bop]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |3 May
+|style="text-align: center;" |-
+|-
+|[[Taylor Swift]] featuring [[Brendon Urie]]
+|style="background:#9ff;"|"[[Me!]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |3 May
+|style="text-align: center;" |-
+|-
+|[[Lewis Capaldi]]
+|style="background:#9ff;"|"[[Hold Me While You Wait]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |10 May
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 19)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190510/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Shawn Mendes]]
+|style="background:#9ff;"|"[[If I Can't Have You (Shawn Mendes song)|If I Can't Have You]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |10 May
+|style="text-align: center;" |-
+|-
+|[[Ed Sheeran]] and [[Justin Bieber]]
+|style="background:#9ff;"|"[[I Don't Care (Ed Sheeran and Justin Bieber song)|I Don't Care]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |17 May
+|style="text-align: center;" |6
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190517/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|style="background:#9ff;"|"[[One (Lewis Capaldi song)|One]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |24 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190524/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Jax Jones]] and [[Martin Solveig]] featuring [[Madison Beer]]
+|"[[All Day and Night]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |14 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190614/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Dominic Fike]]
+|"[[3 Nights]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |14 June
+|style="text-align: center;" |-
+|-
+|[[Taylor Swift]]
+|style="background:#9ff;"|"[[You Need to Calm Down]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |21 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 25)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190621/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Shawn Mendes]] and [[Camila Cabello]]
+|style="background:#9ff;"|"[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |28 June
+|style="text-align: center;" |9
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190628/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Martin Garrix]] featuring [[Macklemore]] and [[Patrick Stump]]
+|"[[Summer Days (Martin Garrix song)|Summer Days]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |5 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 27)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190705/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Ed Sheeran]] featuring [[Khalid (American singer)|Khalid]]
+|style="background:#9ff;"|"[[Beautiful People (Ed Sheeran song)|Beautiful People]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |5 July
+|style="text-align: center;" |-
+|-
+|[[Ed Sheeran]] featuring [[Chance the Rapper]] and [[PnB Rock]]
+|style="background:#9ff;"|"[[Cross Me]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |19 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190719/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Ed Sheeran]] featuring [[Eminem]] and [[50 Cent]]
+|style="background:#9ff;"|"[[Remember the Name (Ed Sheeran song)|Remember the Name]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |19 July
+|style="text-align: center;" |-
+|-
+|[[Stormzy]]
+|"[[Crown (Stormzy song)|Crown]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |26 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 30)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190726/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Outnumbered (song)|Outnumbered]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |2 August
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190802/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Mabel (singer)|Mabel]]
+|"[[Mad Love (Mabel song)|Mad Love]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |9 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190809/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Sigala]] and [[Becky Hill]]
+|"[[Wish You Well (Sigala and Becky Hill song)|Wish You Well]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |9 August
+|style="text-align: center;" |-
+|-
+|[[Ariana Grande]] and [[Social House]]
+|style="background:#9ff;"|"[[Boyfriend (Ariana Grande and Social House song)|Boyfriend]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |9 August
+|style="text-align: center;" |-
+|-
+|[[Sam Smith]]
+|"[[How Do You Sleep? (Sam Smith song)|How Do You Sleep?]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |23 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 34)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190823/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lil Tecca]]
+|"[[Ransom (Lil Tecca song)|Ransom]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |23 August
+|style="text-align: center;" |-
+|-
+|[[Kygo]] and [[Whitney Houston]]
+|"[[Higher Love#Kygo and Whitney Houston version|Higher Love]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |30 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190830/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Tones and I]]
+|"[[Dance Monkey (song)|Dance Monkey]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |30 August
+|style="text-align: center;" |8
+|-
+|[[Ed Sheeran]] featuring [[Stormzy]]
+|"[[Take Me Back to London]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |30 August
+|style="text-align: center;" |-
+|-
+|[[Taylor Swift]]
+|"[[Lover (Taylor Swift song)|Lover]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |30 August
+|style="text-align: center;" |-
+|-
+|[[Joel Corry]]
+|"[[Sorry (Joel Corry song)|Sorry]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190906/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Post Malone]]
+|style="background:#9ff;"|"[[Circles (Post Malone song)|Circles]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |6 September
+|style="text-align: center;" |-
+|-
+|[[Post Malone]] featuring [[Young Thug]]
+|style="background:#9ff;"|"[[Goodbyes (Post Malone song)|Goodbyes]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |13 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190913/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Post Malone]]
+|style="background:#9ff;"|"[[Hollywood's Bleeding]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |13 September
+|style="text-align: center;" |-
+|-
+|[[Ariana Grande]], [[Miley Cyrus]] and [[Lana Del Rey]]
+|style="background:#9ff;"|"[[Don't Call Me Angel]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |20 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 38)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190920/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Sam Feldt]] featuring [[Rani (Dutch singer)|Rani]]
+|"[[Post Malone (song)|Post Malone]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |27 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20190927/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[AJ Tracey]]
+|"[[Ladbroke Grove (song)|Ladbroke Grove]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |4 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191004/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Travis Scott]]
+|style="background:#9ff;"|"[[Highest in the Room]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |11 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191011/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|rowspan="2"|[[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Without Fear (album)|Rome]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |11 October
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Without Fear (album)|What Have I Done]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |11 October
+|style="text-align: center;" |-
+|-
+|[[Harry Styles]]
+|style="background:#9ff;"|"[[Lights Up]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |18 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191018/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Regard (DJ)|Regard]]
+|"[[Ride It (Jay Sean song)#Regard version|Ride It]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |25 October
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191025/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|"[[Bruises (Lewis Capaldi song)|Bruises]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |25 October
+|style="text-align: center;" |-
+|-
+|[[Ed Sheeran]] featuring [[Camila Cabello]] and [[Cardi B]]
+|"[[South of the Border (Ed Sheeran song)|South of the Border]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |25 October
+|style="text-align: center;" |-
+|-
+|[[Picture This (band)|Picture This]]
+|style="background:#9ff;"|"[[Picture This (band)#Discography|One Night]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |25 October
+|style="text-align: center;" |-
+|-
+|[[Blackbear (musician)|Blackbear]]
+|"[[Hot Girl Bummer]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |1 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191101/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Selena Gomez]]
+|"[[Lose You to Love Me]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |1 November
+|style="text-align: center;" |1
+|-
+|[[Kanye West]]
+|style="background:#9ff;"|"[[Follow God]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |1 November
+|style="text-align: center;" |-
+|-
+|[[Dua Lipa]]
+|style="background:#9ff;"|"[[Don't Start Now]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |8 November
+|style="text-align: center;" |2
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191108/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Niall Horan]]
+|"[[Nice to Meet Ya (Niall Horan song)|Nice to Meet Ya]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |15 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191115/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[Everything I Wanted (Billie Eilish song)|Everything I Wanted]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |22 November
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191122/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|"[[Before You Go (Lewis Capaldi song)|Before You Go]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |29 November
+|style="text-align: center;" |8
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191129/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Meduza (producers)|Meduza]], [[Becky Hill]] and [[Goodboys]]
+|"[[Lose Control (Meduza, Becky Hill and Goodboys song)|Lose Control]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |6 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191206/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Maroon 5]]
+|"[[Memories (Maroon 5 song)|Memories]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |13 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 50)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191213/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Stormzy]] featuring [[Ed Sheeran]] and [[Burna Boy]]
+|style="background:#9ff;"|"[[Own It]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |20 December
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20191220/ie7501/ |publisher=[[Official Charts Company]] |access-date=14 June 2025}}</ref>
+|-
+|[[Harry Styles]]
+|style="background:#9ff;"|"[[Adore You (Harry Styles song)|Adore You]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |20 December
+|style="text-align: center;" |-
+|-
+|[[Stormzy]] featuring [[Headie One]]
+|style="background:#9ff;"|"[[Audacity (Stormzy song)|Audacity]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |20 December
+|style="text-align: center;" |-
+|}
+
+==Entries by artist==
+The following table shows artists who achieved two or more top 10 entries in 2019. The figures include both main artists and featured artists and the peak position in brackets.
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-
+| style="text-align:center" | 7
+| [[Ed Sheeran]]
+| "[[I Don't Care (Ed Sheeran and Justin Bieber song)|I Don't Care]]" (1), "[[Cross Me]]" (6), "[[Beautiful People (Ed Sheeran song)|Beautiful People]]" (2), "[[Remember the Name (Ed Sheeran song)|Remember the Name]]" (4), "[[Take Me Back to London]]" (7), "[[South of the Border (Ed Sheeran song)|South of the Border]]" (6), "[[Heavy Is the Head (album)|Own It]]" (2)
+|-
+| style="text-align:center" | 6
+| [[Lewis Capaldi]]
+| "[[Someone You Loved]]" (1), "[[Grace (Lewis Capaldi song)|Grace]]" (9), "[[Hold Me While You Wait]]" (1), "[[Lewis Capaldi#Other charted songs|One]]" (6), "[[Bruises (Lewis Capaldi song)|Bruises]]" (8), "[[Before You Go (Lewis Capaldi song)|Before You Go]]" (1)
+|-
+| style="text-align:center" rowspan=3 | 5
+| [[Ariana Grande]]
+| "[[7 Rings]]" (1), "[[Break Up with Your Girlfriend, I'm Bored]]" (1), "[[Needy (song)|Needy]]" (5), "[[Boyfriend (Ariana Grande and Social House song)|Boyfriend]]" (3), "[[Don't Call Me Angel]]" (2)
+|-
+| [[Post Malone]]
+| "[[Sunflower (Post Malone and Swae Lee song)|Sunflower]]" (3), "[[Wow (Post Malone song)|Wow.]]" (2), "[[Goodbyes (Post Malone song)|Goodbyes]]" (4), "[[Circles (Post Malone song)|Circles]]" (2), "[[Hollywood's Bleeding]]" (8)
+|-
+| [[Stormzy]]
+| "[[Vossi Bop]]" (4), "[[Crown (Stormzy song)|Crown]]" (6), "[[Take Me Back to London]]" (7), "[[Own It]]" (2), "[[Audacity (Stormzy song)|Audacity]]" (8)
+|-
+| style="text-align:center" | 4
+| [[Billie Eilish]]
+| "[[Bury a Friend]]" (2), "[[Bad Guy (Billie Eilish song)|Bad Guy]]" (2), "[[Wish You Were Gay]]" (6), "[[Everything I Wanted (Billie Eilish song)|Everything I Wanted]]" (1)
+|-
+| style="text-align:center" rowspan=3 | 3
+| [[Khalid (American singer)|Khalid]]
+| "[[Saturday Nights (Khalid song)|Saturday Nights]]" (9), "[[Talk (Khalid song)|Talk]]" (8), "[[Beautiful People (Ed Sheeran song)|Beautiful People]]" (2)
+|-
+| [[Taylor Swift]]
+| "[[Me!]]" (5), "[[You Need to Calm Down]]" (5), "[[Lover (Taylor Swift song)|Lover]]" (9)
+|-
+| [[Dermot Kennedy]]
+| "[[Outnumbered (song)|Outnumbered]]" (2), "Rome" (5), "What Have I Done" (6)
+|-
+| style="text-align:center" rowspan=13 | 2
+|-
+| [[Harry Styles]]
+| "[[Lights Up]]" (4), "[[Adore You (Harry Styles song)|Adore You]]" (4)
+|-
+| [[Camila Cabello]]
+| "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" (1), "[[South of the Border (Ed Sheeran song)|South of the Border]]" (6)
+|-
+| [[Keala Settle]]
+| "[[This Is Me (Keala Settle song)|This Is Me]]" (8), "[[The Greatest Show]]" (9)
+|-
+| [[Swae Lee]]
+| "[[Sunflower (Post Malone and Swae Lee song)|Sunflower]]" (3), "[[Close to Me (Ellie Goulding and Diplo song)|Close to Me]]" (8)
+|-
+| [[Westlife]]
+| "[[Hello My Love]]" (2), "[[Better Man (Westlife song)|Better Man]]" (8)
+|-
+| [[Shawn Mendes]]
+| "[[If I Can't Have You (Shawn Mendes song)|If I Can't Have You]]" (7), "[[Señorita (Shawn Mendes and Camila Cabello song)|Señorita]]" (1)
+|-
+| [[Mabel (singer)|Mabel]]
+| "[[Don't Call Me Up]]" (3), "[[Mad Love (Mabel song)|Mad Love]]" (6)
+|-
+| [[Sam Smith]]
+| "[[Dancing With a Stranger]]" (4), "[[How Do You Sleep? (Sam Smith song)|How Do You Sleep?]]" (4)
+|-
+| [[Miley Cyrus]]
+| "[[Nothing Breaks Like a Heart]]" (2), "[[Don't Call Me Angel]]" (2)
+|-
+| [[Meduza (producers)|Meduza]]
+| rowspan=2| "[[Piece of Your Heart]]" (3), "[[Lose Control (Meduza, Becky Hill and Goodboys song)|Lose Control]]" (7)
+|-
+| [[Goodboys]]
+|-
+| [[Becky Hill]]
+| "[[Wish You Well (Sigala and Becky Hill song)|Wish You Well]]" (8), "[[Lose Control (Meduza, Becky Hill and Goodboys song)|Lose Control]]" (7)
+|}
+
+==See also==
+*[[2019 in music]]
+*[[List of number-one singles of 2019 (Ireland)]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2019}}
+[[Category:2019 in Irish music]]
+[[Category:Irish music-related lists]]
+[[Category:Irish record charts]]
+[[Category:2019 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2019]]

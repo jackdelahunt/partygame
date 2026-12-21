@@ -1,0 +1,308 @@
+{
+  "year": 2025,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2025-01",
+      "rank": 1,
+      "title": "The Fate of Ophelia",
+      "artist": "Taylor Swift",
+      "score": 98,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2025-10-16"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 9
+      },
+      "youtubeViews": 616606909,
+      "deezerRank": 999852
+    },
+    {
+      "id": "2025-02",
+      "rank": 2,
+      "title": "Ordinary",
+      "artist": "Alex Warren",
+      "score": 95,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 26,
+        "firstDate": "2025-03-27"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 528184951,
+      "deezerRank": 990241
+    },
+    {
+      "id": "2025-03",
+      "rank": 3,
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "score": 84,
+      "parts": {
+        "charts": 92,
+        "youtube": 71,
+        "deezer": 92
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 39,
+        "firstDate": "2025-08-28"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 141986980,
+      "deezerRank": 991622
+    },
+    {
+      "id": "2025-04",
+      "rank": 4,
+      "title": "Where Is My Husband!",
+      "artist": "Raye",
+      "score": 75,
+      "parts": {
+        "charts": 63,
+        "youtube": 75,
+        "deezer": 96
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 19,
+        "firstDate": "2025-10-02"
+      },
+      "us": {
+        "pos": 26,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 188505656,
+      "deezerRank": 991846
+    },
+    {
+      "id": "2025-05",
+      "rank": 5,
+      "title": "So Easy (To Fall in Love)",
+      "artist": "Olivia Dean",
+      "score": 73,
+      "parts": {
+        "charts": 79,
+        "youtube": 67,
+        "deezer": 71
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 23,
+        "firstDate": "2025-10-09"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 3
+      },
+      "youtubeViews": 129116109,
+      "deezerRank": 959362
+    },
+    {
+      "id": "2025-06",
+      "rank": 6,
+      "title": "Manchild",
+      "artist": "Sabrina Carpenter",
+      "score": 70,
+      "parts": {
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 29
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2025-06-19"
+      },
+      "us": {
+        "pos": 38,
+        "years": [
+          2025
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 261711378,
+      "deezerRank": 879384
+    },
+    {
+      "id": "2025-07",
+      "rank": 7,
+      "title": "DTMF",
+      "artist": "Bad Bunny",
+      "score": 60,
+      "parts": {
+        "charts": 29,
+        "youtube": 79,
+        "deezer": 83
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 3,
+        "firstDate": "2026-02-19"
+      },
+      "us": {
+        "pos": 51,
+        "years": [
+          2025,
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 252185162,
+      "deezerRank": 981279
+    },
+    {
+      "id": "2025-08",
+      "rank": 8,
+      "title": "Opalite",
+      "artist": "Taylor Swift",
+      "score": 59,
+      "parts": {
+        "charts": 75,
+        "youtube": 38,
+        "deezer": 63
+      },
+      "released": 2026,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2026-02-19"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 63771903,
+      "deezerRank": 936580
+    },
+    {
+      "id": "2025-09",
+      "rank": 9,
+      "title": "Anxiety",
+      "artist": "Doechii",
+      "score": 52,
+      "parts": {
+        "charts": 50,
+        "youtube": 54,
+        "deezer": 54
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2025-03-20"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          2025
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 98355356,
+      "deezerRank": 923326
+    },
+    {
+      "id": "2025-10",
+      "rank": 10,
+      "title": "Raindance",
+      "artist": "Dave and Tems",
+      "score": 52,
+      "parts": {
+        "charts": 0,
+        "youtube": 92,
+        "deezer": 79
+      },
+      "released": 2025,
+      "chartYear": 2025,
+      "uk": null,
+      "us": {
+        "pos": 64,
+        "years": [
+          2026
+        ]
+      },
+      "ie": {
+        "peak": 6
+      },
+      "youtubeViews": 341710898,
+      "deezerRank": 962059
+    }
+  ]
+}

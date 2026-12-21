@@ -1,0 +1,81 @@
+{{Short description|none}}
+{{primary sources|date=February 2026}}
+{{Use dmy dates|date=February 2026}}
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] during 2016, as compiled by [[Chart-Track]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{color box|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[One Direction]]
+|"[[History (One Direction song)|History]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |7 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web|title=Official Irish Singles Chart (Week 1)|url=http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=1|publisher=[[GFK Chart-Track]]|access-date=8 February 2026|archive-date=24 January 2016|archive-url=https://web.archive.org/web/20160124155140/http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=1|url-status=dead}}</ref>
+|-
+|[[Sigala]] featuring [[Bryn Christopher]]
+|"[[Sweet Lovin']]"
+|style="text-align: center;" |6
+|style="text-align: center;" |14 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web|title=Official Irish Singles Chart (Week 2)|url=http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=2|publisher=[[GFK Chart-Track]]|access-date=8 February 2026|archive-date=26 January 2016|archive-url=https://web.archive.org/web/20160126074819/http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=2|url-status=dead}}</ref>
+|-
+|[[99 Souls]] featuring [[Destiny's Child]] and [[Brandy Norwood|Brandy]]
+|"[[The Girl Is Mine (99 Souls song)|The Girl Is Mine]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |21 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web|title=Official Irish Singles Chart (Week 3)|url=http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=3|publisher=[[GFK Chart-Track]]|access-date=8 February 2026|archive-date=28 January 2016|archive-url=https://web.archive.org/web/20160128020652/http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=3|url-status=dead}}</ref>
+|-
+|[[Shawn Mendes]]
+|"[[Stitches (Shawn Mendes song)|Stitches]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |28 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web|title=Official Irish Singles Chart (Week 4)|url=http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=4|publisher=[[GFK Chart-Track]]|access-date=8 February 2026|archive-date=3 February 2016|archive-url=https://web.archive.org/web/20160203232524/http://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=4|url-status=dead}}</ref>
+|-
+|[[Major Lazer]] featuring [[Nyla]] and [[Fuse ODG]]
+|"[[Light It Up (Major Lazer song)|Light It Up]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |28 January
+|style="text-align: center;" |-
+|-
+|[[Zayn Malik|Zayn]]
+|style="background:#9ff;"|"[[Pillowtalk]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |4 February
+|style="text-align: center;" |2
+|style="text-align: center;" |<ref>{{cite web|title=Official Irish Singles Chart (Week 5)|url=https://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=5|publisher=[[GFK Chart-Track]]|access-date=8 February 2026|archive-date=5 February 2016|archive-url=https://web.archive.org/web/20160205211942/https://www.chart-track.co.uk/index.jsp?c=p%2Fmusicvideo%2Fmusic%2Farchive%2Findex_test.jsp&ct=240001&arch=t&lyr=2016&year=2016&week=5|url-status=dead}}</ref>
+|}
+
+==See also==
+*[[2016 in music]]
+*[[List of number-one singles of 2016 (Ireland)]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2016}}
+[[Category:2016 in Irish music]]
+[[Category:Irish music-related lists]]
+[[Category:Irish record charts]]
+[[Category:2016 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2016]]

@@ -1,0 +1,586 @@
+{{short description|None}}
+
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] in 2022, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|-
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Gayle (singer)|Gayle]]
+|"[[ABCDEFU]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |7 January
+|style="text-align: center;" |3
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220107/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Acraze]] featuring [[Cherish (group)|Cherish]]
+|"[[Do It to It#Acraze featuring Cherish version|Do It to It]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |7 January
+|style="text-align: center;" |-
+|-
+|[[Lauren Spencer-Smith]]
+|style="background:#9ff;"|"[[Fingers Crossed (Lauren Spencer-Smith song)|Fingers Crossed]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |14 January
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220114/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[The Weeknd]]
+|style="background:#9ff;"|"[[Sacrifice (The Weeknd song)|Sacrifice]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |14 January
+|style="text-align: center;" |-
+|-
+|[[Carolina Gaitán]], Mauro Castillo, [[Adassa]], [[Rhenzy Feliz]], [[Diane Guerrero]], [[Stephanie Beatriz]] & cast of ''[[Encanto]]''
+|style="background:#9ff;"|"[[We Don't Talk About Bruno]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |4 February
+|style="text-align: center;" |2
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220204/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Tate McRae]]
+|style="background:#9ff;"|"[[She's All I Wanna Be]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |11 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 6)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220211/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Lost Frequencies]] featuring [[Calum Scott]]
+|"[[Where Are You Now (Lost Frequencies song)|Where Are You Now]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |18 February
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220218/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Sam Fender]]
+|"[[Seventeen Going Under (song)|Seventeen Going Under]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |18 February
+|style="text-align: center;" |-
+|-
+|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[The Joker and the Queen]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |18 February
+|style="text-align: center;" |-
+|-
+|[[Tiësto]] and [[Ava Max]]
+|"[[The Motto (Tiësto and Ava Max song)|The Motto]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |18 February
+|style="text-align: center;" |-
+|-
+|Belters Only featuring [[Jazzy (singer)|Jazzy]]
+|"[[Make Me Feel Good]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |25 February
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220225/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Jessica Darrow]]
+|"[[Surface Pressure]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |25 February
+|style="text-align: center;" |-
+|-
+|[[Mimi Webb]]
+|style="background:#9ff;"|"[[House on Fire (Mimi Webb song)|House on Fire]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |25 February
+|style="text-align: center;" |-
+|-
+|[[Justin Bieber]]
+|"[[Ghost (Justin Bieber song)|Ghost]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |4 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220304/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Fireboy DML]] and [[Ed Sheeran]]
+|"[[Peru (song)|Peru]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |11 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220311/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Dave (rapper)|Dave]]
+|style="background:#9ff;"|"[[Starlight (Dave song)|Starlight]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |11 March
+|style="text-align: center;" |4
+|-
+|[[Aitch (rapper)|Aitch]] featuring [[Ashanti (singer)|Ashanti]]
+|style="background:#9ff;"|"[[Baby (Aitch and Ashanti song)|Baby]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |25 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220325/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Jax Jones]] featuring [[MNEK]]
+|"[[Where Did You Go?]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |1 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220401/ie7501/ |publisher=[[Official Charts Company]] |access-date=17 June 2025}}</ref>
+|-
+|[[Harry Styles]]
+|style="background:#9ff;"|"[[As It Was]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |8 April
+|style="text-align: center;" |10
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220408/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Jack Harlow]]
+|style="background:#9ff;"|"[[First Class (song)|First Class]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |15 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220415/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Camila Cabello]] featuring [[Ed Sheeran]]
+|"[[Bam Bam (Camila Cabello song)|Bam Bam]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |29 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220429/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[2step (song)|2step]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |29 April
+|style="text-align: center;" |-
+|-
+|[[Benson Boone]]
+|style="background:#9ff;"|"[[In the Stars (Benson Boone song)|In the Stars]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |6 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220506/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Dermot Kennedy discography#Singles|Something to Someone]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |13 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 19)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220513/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Lizzo]]
+|"[[About Damn Time]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |20 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220520/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Kendrick Lamar]]
+|style="background:#9ff;"|"[[N95 (song)|N95]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |20 May
+|style="text-align: center;" |-
+|-
+|[[Kendrick Lamar]], [[Blxst]] and [[Cover Drive|Amanda Reifer]]
+|style="background:#9ff;"|"[[Die Hard (song)|Die Hard]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |20 May
+|style="text-align: center;" |-
+|-
+|[[Kendrick Lamar]]
+|style="background:#9ff;"|"[[Mr. Morale & the Big Steppers|United in Grief]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |20 May
+|style="text-align: center;" |-
+|-
+|rowspan=2|[[Harry Styles]]
+|style="background:#9ff;"|"[[Late Night Talking]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |27 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220527/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Matilda (Harry Styles song)|Matilda]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |27 May
+|style="text-align: center;" |-
+|-
+|[[Calvin Harris]], [[Dua Lipa]] and [[Young Thug]]
+|style="background:#9ff;"|"[[Potion (song)|Potion]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |3 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220603/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Tion Wayne]] and [[La Roux]]
+|"[[IFTK]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |10 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 23)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220610/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Cat Burns]]
+|"[[Go (Cat Burns song)|Go]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |17 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220617/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Kate Bush]]
+|"[[Running Up That Hill]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |17 June
+|style="text-align: center;" |7
+|-
+|[[Harry Styles]]
+|style="background:#9ff;"|"[[Music for a Sushi Restaurant]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |24 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 25)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220624/ie7501/ |publisher=[[Official Charts Company]] |access-date=18 June 2025}}</ref>
+|-
+|[[Joji (musician)|Joji]]
+|"[[Glimpse of Us]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |24 June
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]] featuring [[21 Savage]]
+|style="background:#9ff;"|"[[Jimmy Cooks]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |24 June
+|style="text-align: center;" |-
+|-
+|rowspan=2|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Falling Back (song)|Falling Back]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |24 June
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Massive (song)|Massive]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |1 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220701/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[LF System]]
+|"[[Afraid to Feel]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |15 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220715/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[George Ezra]]
+|"[[Green Green Grass (song)|Green Green Grass]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |15 July
+|style="text-align: center;" |-
+|-
+|[[Nathan Dawe]] featuring [[Ella Henderson]]
+|"[[21 Reasons]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |15 July
+|style="text-align: center;" |-
+|-
+|[[David Guetta]], [[Becky Hill]] and [[Ella Henderson]]
+|"[[Crazy What Love Can Do]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |22 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220722/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Rosa Linn]]
+|"[[Snap (song)|Snap]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |29 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 30)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220729/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Central Cee]]
+|style="background:#9ff;"|"[[Doja (Central Cee song)|Doja]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |29 July
+|style="text-align: center;" |-
+|-
+|[[Beyoncé]]
+|"[[Break My Soul]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |5 August
+|style="text-align: center;" |2
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220805/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[OneRepublic]]
+|"[[I Ain't Worried]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |12 August
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220812/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Steve Lacy]]
+|"[[Bad Habit (Steve Lacy song)|Bad Habit]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |19 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 33)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220819/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Eliza Rose]] and [[Interplanetary Criminal]]
+|"[[B.O.T.A. (Baddest of Them All)]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |19 August
+|style="text-align: center;" |6
+|-
+|[[Elton John]] and [[Britney Spears]]
+|style="background:#9ff;"|"[[Hold Me Closer (Elton John and Britney Spears song)|Hold Me Closer]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |2 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220902/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[David Guetta]] featuring [[Bebe Rexha]]
+|style="background:#9ff;"|"[[I'm Good (Blue)]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |9 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220909/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Sonder (Dermot Kennedy album)|Kiss Me]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |9 September
+|style="text-align: center;" |-
+|-
+|[[Nicki Minaj]]
+|"[[Super Freaky Girl]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |16 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220916/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|style="background:#9ff;"|"[[Forget Me]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |16 September
+|style="text-align: center;" |-
+|-
+|[[James Hype]] and Miggy Dela Rosa
+|"[[Ferrari (James Hype and Miggy Dela Rosa song)|Ferrari]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |16 September
+|style="text-align: center;" |-
+|-
+|[[Sam Smith]] and [[Kim Petras]]
+|style="background:#9ff;"|"[[Unholy (Sam Smith and Kim Petras song)|Unholy]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |30 September
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20220930/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Cian Ducrot]]
+|"[[All for You (Cian Ducrot song)|All for You]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |7 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221007/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Beyoncé]]
+|"[[Cuff It]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |14 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221014/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Oliver Tree]] and [[Robin Schulz]]
+|"[[Jerk (Oliver Tree song) #Robin Schulz and Oliver Tree remix|Miss You]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |21 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221021/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|rowspan=2|[[Taylor Swift]]
+|style="background:#9ff;"|"[[Anti-Hero (song)|Anti-Hero]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |28 October
+|style="text-align: center;" |6
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221028/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Lavender Haze]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |28 October
+|style="text-align: center;" |-
+|-
+|[[Taylor Swift]] featuring [[Lana Del Rey]]
+|style="background:#9ff;"|"[[Snow on the Beach]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |28 October
+|style="text-align: center;" |-
+|-
+|[[Rihanna]]
+|style="background:#9ff;"|"[[Lift Me Up (Rihanna song)|Lift Me Up]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |4 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221104/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Taylor Swift]]
+|style="background:#9ff;"|"[[You're on Your Own, Kid]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |4 November
+|style="text-align: center;" |-
+|-
+|rowspan=3|[[Drake (musician)|Drake]] and [[21 Savage]]
+|style="background:#9ff;"|"[[Rich Flex]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |11 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221111/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Major Distribution (Drake and 21 Savage song)|Major Distribution]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |11 November
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Circo Loco]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |11 November
+|style="text-align: center;" |-
+|-
+|[[Tom Odell]]
+|"[[Another Love (Tom Odell song)|Another Love]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |25 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="5"|<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221125/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Meghan Trainor]]
+|"[[Made You Look (Meghan Trainor song)|Made You Look]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |25 November
+|style="text-align: center;" |-
+|-
+|[[Anne-Marie]] and [[Aitch (rapper)|Aitch]]
+|"[[Psycho (Anne-Marie and Aitch song)|Psycho]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |25 November
+|style="text-align: center;" |-
+|-
+|[[Venbee]] and [[Goddard.]]
+|"[[Messy in Heaven]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |25 November
+|style="text-align: center;" |-
+|-
+|[[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Sonder (Dermot Kennedy album)|One Life]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |25 November
+|style="text-align: center;" |-
+|-
+|[[Raye]] featuring [[070 Shake]]
+|"[[Escapism (song)|Escapism]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |9 December
+|style="text-align: center;" |5
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221209/ie7501/ |publisher=[[Official Charts Company]] |access-date=19 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|style="background:#9ff;"|"[[Pointless (song)|Pointless]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |9 December
+|style="text-align: center;" |-
+|-
+|[[Mariah Carey]]
+|"[[All I Want for Christmas Is You]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |16 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 50)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221216/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Wham!]]
+|"[[Last Christmas]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |30 December
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 52)|url=https://www.officialcharts.com/charts/irish-singles-chart/20221230/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Andy Williams]]
+|"[[It's the Most Wonderful Time of the Year]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |30 December
+|style="text-align: center;" |-
+|}
+
+==Entries by artist==
+The following table shows artists who achieved two or more top 10 entries in 2022. The figures include both main artists and featured artists and the peak position in brackets.
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-
+|style="text-align: center" | 6
+| [[Drake (musician)|Drake]]
+| "[[Massive (song)|Massive]]" (5), "[[Jimmy Cooks]]" (9), "[[Falling Back (song)|Falling Back]]" (10), "[[Rich Flex]]" (3), [[Major Distribution (Drake and 21 Savage song)|Major Distribution]]" (5), "[[Circo Loco]]" (7)
+|-
+|style="text-align: center" rowspan=4 | 4
+| [[Ed Sheeran]]
+| "[[Peru (song)|Peru]]" (7), "[[The Joker and the Queen]]" (5), "[[Bam Bam (Camila Cabello song)|Bam Bam]]" (4), "[[2step (song)|2step]]" (9)
+|-
+| [[Harry Styles]]
+| "[[As It Was]]" (1), "[[Late Night Talking]]" (2), "[[Matilda (Harry Styles song)|Matilda]]" (3), "[[Music for a Sushi Restaurant]]" (8)
+|-
+| [[21 Savage]]
+| "[[Jimmy Cooks]]" (9), "[[Rich Flex]]" (3), [[Major Distribution (Drake and 21 Savage song)|Major Distribution]]" (5), "[[Circo Loco]]" (7)
+|-
+| [[Taylor Swift]]
+| "[[Anti-Hero (song)|Anti-Hero]]" (1), "[[Lavender Haze]]" (2), [[Snow on the Beach]]" (3), "[[You're on Your Own, Kid]]" (6)
+|-
+|style="text-align: center" rowspan=2 | 3
+| [[Dermot Kennedy]]
+| "[[Sonder (Dermot Kennedy album)|Something to Someone]]" (2), "[[Sonder (Dermot Kennedy album)|Kiss Me]]" (4), "[[Sonder (Dermot Kennedy album)|One Life]]" (10)
+|-
+| [[Kendrick Lamar]]
+ | "[[N95 (song)|N95]]" (4), "[[Die Hard (song)|Die Hard]]" (6), "[[Mr. Morale & the Big Steppers|United in Grief]]" (7)
+|-
+|style="text-align: center" rowspan=5 | 2
+| [[David Guetta]]
+| "[[Crazy What Love Can Do]]" (5), "[[I'm Good (Blue)]]" (2)
+|-
+| [[Beyoncé]]
+| "[[Break My Soul]]" (1), "[[Cuff It]]" (6)
+|-
+| [[Lewis Capaldi]]
+| "[[Forget Me]]" (2), "[[Pointless (song)|Pointless]]" (7)
+|-
+| [[Ella Henderson]]
+| "[[Crazy What Love Can Do]]" (5), "[[21 Reasons]]" (8)
+|-
+| [[Aitch (rapper)|Aitch]]
+| "[[Baby (Aitch and Ashanti song)|Baby]]" (5), "[[Psycho (Anne-Marie and Aitch song)|Psycho]]" (8)
+|}
+
+==See also==
+*[[2022 in music]]
+*[[List of number-one singles of 2022 (Ireland)]]
+
+==References==
+{{reflist}}
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2022}}
+[[Category:2022 in Irish music]]
+[[Category:Irish record charts]]
+[[Category:2022 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2022]]

@@ -1,0 +1,304 @@
+{
+  "year": 2017,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2017-01",
+      "rank": 1,
+      "title": "Perfect",
+      "artist": "Ed Sheeran",
+      "score": 93,
+      "parts": {
+        "charts": 92,
+        "youtube": 92,
+        "deezer": 96
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2017-11-02"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 4289200895,
+      "deezerRank": 930170
+    },
+    {
+      "id": "2017-02",
+      "rank": 2,
+      "title": "Despacito",
+      "artist": "Luis Fonsi & Daddy Yankee",
+      "score": 84,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 42
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 18,
+        "firstDate": "2017-05-18"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 15
+      },
+      "youtubeViews": 9212925198,
+      "deezerRank": 843059
+    },
+    {
+      "id": "2017-03",
+      "rank": 3,
+      "title": "Havana",
+      "artist": "Camila Cabello",
+      "score": 81,
+      "parts": {
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 92
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2017-09-21"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 2091368803,
+      "deezerRank": 916460
+    },
+    {
+      "id": "2017-04",
+      "rank": 4,
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "score": 76,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 8
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2017-01-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 14
+      },
+      "youtubeViews": 6867520246,
+      "deezerRank": 732817
+    },
+    {
+      "id": "2017-05",
+      "rank": 5,
+      "title": "Something Just Like This",
+      "artist": "The Chainsmokers & Coldplay",
+      "score": 75,
+      "parts": {
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 75
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "2017-03-09"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 3
+      },
+      "youtubeViews": 2581127181,
+      "deezerRank": 896671
+    },
+    {
+      "id": "2017-06",
+      "rank": 6,
+      "title": "Believer",
+      "artist": "Imagine Dragons",
+      "score": 69,
+      "parts": {
+        "charts": 38,
+        "youtube": 83,
+        "deezer": 100
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": null,
+      "us": {
+        "pos": 9,
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 3096557978,
+      "deezerRank": 946141
+    },
+    {
+      "id": "2017-07",
+      "rank": 7,
+      "title": "Unforgettable",
+      "artist": "French Montana",
+      "score": 69,
+      "parts": {
+        "charts": 63,
+        "youtube": 63,
+        "deezer": 88
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 15,
+        "firstDate": "2017-05-18"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          2017
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 1998402161,
+      "deezerRank": 915710
+    },
+    {
+      "id": "2017-08",
+      "rank": 8,
+      "title": "That's What I Like",
+      "artist": "Bruno Mars",
+      "score": 65,
+      "parts": {
+        "charts": 54,
+        "youtube": 79,
+        "deezer": 63
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          2017
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2583733107,
+      "deezerRank": 878756
+    },
+    {
+      "id": "2017-09",
+      "rank": 9,
+      "title": "New Rules",
+      "artist": "Dua Lipa",
+      "score": 64,
+      "parts": {
+        "charts": 83,
+        "youtube": 88,
+        "deezer": 0
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2017-08-10"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 8
+      },
+      "youtubeViews": 3364350423,
+      "deezerRank": 703042
+    },
+    {
+      "id": "2017-10",
+      "rank": 10,
+      "title": "Rockstar",
+      "artist": "Post Malone",
+      "score": 55,
+      "parts": {
+        "charts": 79,
+        "youtube": 33,
+        "deezer": 46
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2017-09-28"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 1372032723,
+      "deezerRank": 844530
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+The following is a list of the ''[[Irish Recorded Music Association|IRMA]]'''s number-one singles of 1995.
+
+Dates given are the Saturday of publication.
+
+{|  class="wikitable"
+! Issue date !! Song !! Artist
+!Ref.
+|-
+| 6 January || rowspan=2| "[[Love Me for a Reason]]" || rowspan=2| [[Boyzone]]
+|
+|-
+| 13 January
+|
+|-
+| 20 January || rowspan=9| "[[Think Twice (Celine Dion song)|Think Twice]]"  || rowspan=9| [[Celine Dion]]
+|
+|-
+| 27 January
+|
+|-
+| 3 February
+|
+|-
+| 10 February
+|
+|-
+| 17 February
+|
+|-
+| 24 February
+|
+|-
+| 3 March
+|
+|-
+| 10 March
+|
+|-
+| 17 March
+|
+|-
+| 24 March || "[[Don't Stop (Wiggle Wiggle)]]" || [[The Outhere Brothers]]
+|
+|-
+| 31 March || rowspan=3| "[[Back for Good (song)|Back for Good]]" || rowspan=3| [[Take That]]
+|
+|-
+| 7 April
+|<ref>{{Cite news |date=7 April 2015 |title=The top ten chart this week in 1995 |url=https://www.independent.ie/regionals/wexford/lifestyle/the-top-ten-chart-this-week-in-1995/31123776.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 14 April
+|
+|-
+| 21 April || rowspan=5| "[[Key to My Life]]" || rowspan=5| Boyzone
+|
+|-
+| 28 April
+|
+|-
+| 5 May
+|
+|-
+| 12 May
+|
+|-
+| 19 May
+|
+|-
+| 26 May || rowspan=2| "[[Scatman (song)|Scatman]]" || rowspan=2| [[Scatman John]]
+|
+|-
+| 2 June
+|
+|-
+| 9 June || rowspan=3| "[[Hold Me, Thrill Me, Kiss Me, Kill Me]]" || rowspan=3| [[U2]]
+|
+|-
+| 16 June
+|
+|-
+| 23 June
+|
+|-
+| 30 June || rowspan=4| "[[Boom Boom Boom (Outhere Brothers song)|Boom Boom Boom]]" || rowspan=4| The Outhere Brothers
+|
+|-
+| 7 July
+|
+|-
+| 14 July
+|
+|-
+| 21 July
+|
+|-
+| 28 July || "[[Never Forget (Take That song)|Never Forget]]" || Take That
+|
+|-
+| 4 August || rowspan=2| "[[So Good (Boyzone song)|So Good]]" || rowspan=2| Boyzone
+|
+|-
+| 11 August
+|
+|-
+| 18 August || rowspan=5| "[[Country House (Blur song)|Country House]]" || rowspan=5| [[Blur (band)|Blur]]
+|
+|-
+| 25 August
+|
+|-
+| 1 September 
+|
+|-
+| 8 September 
+|
+|-
+| 15 September
+|
+|-
+| 22 September || "[[You Are Not Alone]]" || [[Michael Jackson]]
+|
+|-
+| 29 September || "[[Boombastic (song)|Boombastic]]" || [[Shaggy (artist)|Shaggy]]
+|
+|-
+| 6 October || "[[Fairground (song)|Fairground]]" || [[Simply Red]]
+|
+|-
+| 13 October || rowspan=2| "Boombastic" || rowspan=2| Shaggy
+|
+|-
+| 20 October
+|
+|-
+| 27 October || "[[When Love & Hate Collide]]" || [[Def Leppard]]
+|
+|-
+| 3 November || rowspan=4| "[[Gangsta's Paradise]]" || rowspan=4| [[Coolio]]
+|
+|-
+| 10 November 
+|
+|-
+| 17 November 
+|
+|-
+| 24 November
+|
+|-
+| 1 December || rowspan=5| "[[Father and Son (song)|Father and Son]]" || rowspan=5| Boyzone
+|
+|-
+| 8 December 
+|
+|-
+| 15 December 
+|
+|-
+| 22 December 
+|
+|-
+| 29 December 
+|
+|}
+
+==See also==
+*[[1995 in music]]
+*[[List of artists who reached number one in Ireland]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1995 in Irish music]]
+[[Category:1995 record charts]]
+[[Category:Lists of number-one songs in Ireland|1995]]

@@ -1,0 +1,186 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1972.  The chart issue date changed from Saturday to Friday effective in late June.{{Citation needed|date=January 2024}}
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!References
+|-
+| 1 January ||align=center| "[[Slaney Valley]]" ||align=center| [[Larry Cunningham]]
+|<ref>{{Cite web|url=https://irishnumberones.com/2025/10/20/larry-cunningham-slaney-valley/|title=Larry Cunningham – "Slaney Valley"|website=irishnumberones.com|publisher=Aidan Curran|accessdate=3 July 2026}}</ref>
+|-
+| 8 January ||rowspan=2 align=center| "[[I'd Like To Teach The World To Sing (In Perfect Harmony)]]" ||rowspan=2 align=center| [[The New Seekers]]
+|
+|-
+| 15 January
+|
+|-
+| 22 January ||rowspan=3 align=center| "[[The Men Behind the Wire]]" ||rowspan=3 align=center| [[The Barleycorn]]
+|
+|-
+| 29 January
+|
+|-
+| 5 February
+|
+|-
+| 12 February ||rowspan=3 align=center| "[[Telegram Sam]]" ||rowspan=3 align=center| [[T.Rex (band)|T. Rex]]
+|
+|-
+| 19 February
+|
+|-
+| 26 February
+|
+|-
+| 4 March ||align=center|"[[Give Ireland Back to the Irish]]" ||align=center| [[Paul McCartney]]
+|
+|-
+| 11 March ||align=center| "[[Without You (Badfinger song)#Harry Nilsson version|Without You]]" ||align=center| [[Harry Nilsson|Nilsson]]
+|
+|-
+| 18 March ||align=center| "[[Ceol an Ghrá]]" ||align=center| [[Sandie Jones]]
+|
+|-
+| 25 March ||align=center| "Without You" ||align=center| Nilsson
+|
+|-
+| 1 April ||align=center| "[[Three Leafed Shamrock]]" ||align=center| [[John Kerr (singer)|John Kerr]]
+|
+|-
+| 8 April ||rowspan=2 align=center| "[[Broken Marriage Vows]]" ||rowspan=2 align=center| [[Big Tom And The Mainliners]]
+|
+|-
+| 15 April
+|
+|-
+| 22 April ||align=center| "[[Amazing Grace#Recorded versions|Amazing Grace]]" ||align=center| [[Royal Scots Dragoon Guards]]
+|
+|-
+| 29 April ||align=center| "[[Sunday Bloody Sunday (Paddywagon song)|Sunday Bloody Sunday]]" ||align=center| [[Paddywagon (band)|Paddywagon]]
+|
+|-
+| 6 May ||align=center| "What Do I Do" ||align=center| [[Sandie, Joe and Dixies]]
+|
+|-
+| 13 May ||rowspan=4 align=center| "[[A Thing Called Love (song)|A Thing Called Love]]" ||rowspan=4 align=center| [[Johnny Cash]]
+|
+|-
+| 20 May
+|
+|-
+| 27 May
+|
+|-
+| 3 June
+|
+|-
+| 10 June ||align=center| "[[Metal Guru]]" ||align=center| T. Rex
+|
+|-
+| 16 June ||rowspan=2 align=center| "[[Vincent (Don McLean song)|Vincent]]" ||rowspan=2 align=center| [[Don McLean]]
+|
+|-
+| 22 June
+|
+|-
+| 29 June || rowspan="4" align="center" | "[[Ooh-Wakka-Doo-Wakka-Day]]" || rowspan="4" align="center" | [[Gilbert O'Sullivan]]
+|
+|-
+| 6 July
+|
+|-
+| 13 July
+|
+|-
+|20 July
+|<ref>{{Cite news |date=19 July 2023 |title=Retro Irish Top Ten 1972: Waterford's Gilbert O'Sullivan scores first of his three number ones |url=https://www.proquest.com/docview/2840071398 |access-date=2024-06-16 |work=The Sligo Champion6 |id={{ProQuest|2840071398}} }}</ref>
+|-
+| 20 July ||rowspan=7 align=center| "[[Sylvia's Mother]]" ||rowspan=7 align=center| [[Dr. Hook & The Medicine Show]]
+|
+|-
+| 27 July
+|
+|-
+| 3 August
+|
+|-
+| 10 August
+|
+|-
+| 17 August
+|
+|-
+| 24 August
+|
+|-
+| 31 August
+|
+|-
+| 7 September ||rowspan=2 align=center| "[[The Gypsy (Dermot Henry song)|The Gypsy]]" ||rowspan=2 align=center| [[Dermot Henry]]
+|
+|-
+| 14 September
+|
+|-
+| 21 September ||rowspan=2 align=center| "[[Mama Weer All Crazee Now]]" ||rowspan=2 align=center| [[Slade]]
+|
+|-
+| 28 September
+|
+|-
+| 5 October ||rowspan=2 align=center| "[[Children of the Revolution (song)|Children of the Revolution]]" ||rowspan=2 align=center| T. Rex
+|
+|-
+| 12 October
+|
+|-
+| 19 October ||align=center| "[[How Can I Be Sure?]]" ||align=center| [[David Cassidy]]
+|
+|-
+| 26 October ||align=center| "[[Clair (song)|Clair]]" ||align=center| Gilbert O'Sullivan
+|
+|-
+| 2 November ||align=center| "[[Mouldy Old Dough]]" ||align=center| [[Lieutenant Pigeon]]
+|
+|-
+| 9 November ||rowspan=4 align=center| "Clair" ||rowspan=4 align=center| Gilbert O'Sullivan
+|
+|-
+| 16 November
+|
+|-
+| 23 November
+|
+|-
+| 30 November
+|
+|-
+| 7 December ||rowspan=2 align=center| "[[My Ding-A-Ling]]" ||rowspan=2 align=center| [[Chuck Berry]]
+|
+|-
+| 14 December
+|
+|-
+| 21 December ||rowspan=2 align=center| "[[Whiskey in the Jar#Variations|Whiskey in the Jar]]" ||rowspan=2 align=center| [[Thin Lizzy]]
+|
+|-
+| 28 December
+|
+|}
+
+==See also==
+* [[1972 in music]]
+* [[List of artists who reached number one in Ireland]]
+
+==References==
+{{Reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1972 in Irish music]]
+[[Category:1972 record charts]]
+[[Category:Lists of number-one songs in Ireland|1972]]

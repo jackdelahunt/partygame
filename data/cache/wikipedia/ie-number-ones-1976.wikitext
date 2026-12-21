@@ -1,0 +1,187 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1976.
+
+{| class="wikitable"
+! Week ending || Song || Artist
+!Ref.
+|-
+| 3 January ||rowspan=4 align=center| "[[Bohemian Rhapsody]]" ||rowspan=4 align=center| [[Queen (band)|Queen]]
+|
+|-
+| 10 January 
+|
+|-
+| 17 January 
+|
+|-
+| 24 January 
+|
+|-
+| 31 January ||rowspan=5 align=center| "[[Mamma Mia (ABBA song)|Mamma Mia]]" ||rowspan=5 align=center| [[ABBA]]
+|
+|-
+| 7 February 
+|
+|-
+| 14 February 
+|
+|-
+| 21 February 
+|
+|-
+| 28 February 
+|
+|-
+| 6 March ||align=center| "[[Broken Promises (Red Hurley song)|Broken Promises]]" ||align=center| [[Red Hurley]]
+|
+|-
+| 13 March ||align=center| "[[A Glass of Champagne]]" ||align=center| [[Sailor (band)|Sailor]]
+|
+|-
+| 20 March ||align=center| "[[Dreaming My Dreams with You|Dreamin' My Dreams]]" ||align=center| [[Marianne Faithfull]]
+|
+|-
+| 27 March ||rowspan=2 align=center| "[[I Love to Love (But My Baby Loves to Dance)]]" ||rowspan=2 align=center| [[Tina Charles (singer)|Tina Charles]]
+|
+|-
+| 3 April 
+|
+|-
+| 10 April ||align=center| "[[You Don't Have to Say You Love Me]]" ||align=center| [[Guys 'n' Dolls]]
+|
+|-
+| 17 April ||align=center| "[[Save Your Kisses for Me]]" ||align=center| [[Brotherhood of Man]]
+|
+|-
+| 24 April ||rowspan=6 align=center| "[[Fernando (song)|Fernando]]" ||rowspan=6 align=center| ABBA
+|
+|-
+| 1 May 
+|
+|-
+| 8 May 
+|
+|-
+| 15 May 
+|
+|-
+| 22 May 
+|
+|-
+| 29 May 
+|
+|-
+| 5 June ||rowspan=4 align=center| "[[Arms of Mary]]" ||rowspan=4 align=center| [[Sutherland Brothers|Sutherland Brothers and Quiver]]
+|
+|-
+| 12 June 
+|
+|-
+| 19 June 
+|
+|-
+| 26 June 
+|
+|-
+| 3 July ||rowspan=2 align=center| "[[Silly Love Songs]]" ||rowspan=2 align=center| [[Wings (band)|Wings]]
+|
+|-
+| 10 July 
+|
+|-
+| 17 July ||rowspan=3 align=center| "[[The Boys Are Back in Town]]"  ||rowspan=3 align=center| [[Thin Lizzy]]
+|
+|-
+| 24 July 
+|
+|-
+| 31 July 
+|
+|-
+| 7 August ||align=center| "[[All My Roads Lead Back to You]]"||align=center| [[Brendan Shine]]<ref>{{Cite web|url=https://www.irma.ie/search/%2A|title=The Irish Charts - All there is to know}}</ref>{{failed verification|REASON=CITATION DOES NOT VERIFY SONG REACHED NO. 1 **ON 7 AUGUST 1976 **|date=June 2024}}
+|
+|-
+| 14 August ||rowspan=4 align=center| "[[Don't Go Breaking My Heart]]" ||rowspan=4 align=center| [[Elton John]] and [[Kiki Dee]]
+|
+|-
+| 21 August 
+|
+|-
+| 28 August 
+|
+|-
+| 4 September 
+|
+|-
+| 11 September ||rowspan=6 align=center|"[[Dancing Queen]]" ||rowspan=6 align=center| ABBA
+|<ref>{{Cite news |date=5 September 2015 |title=The top ten chart this week in 1976 |url=https://www.independent.ie/regionals/wicklow/lifestyle/the-top-ten-chart-this-week-in-1976/31494625.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 18 September 
+|
+|-
+| 25 September 
+|
+|-
+| 2 October 
+|
+|-
+| 9 October 
+|
+|-
+| 16 October 
+|
+|-
+| 23 October ||rowspan=3 align=center| "[[Mississippi (Pussycat song)|Mississippi]]" ||rowspan=3 align=center| [[Pussycat (Dutch band)|Pussycat]]
+|
+|-
+| 30 October 
+|
+|-
+| 6 November 
+|
+|-
+| 13 November ||align=center| "[[I'll Meet You at Midnight]]" ||align=center| [[Smokie (band)|Smokie]]
+|
+|-
+| 20 November ||rowspan=2 align=center| "[[Without You (Badfinger song)#Harry Nilsson version|Without You]]" ||rowspan=2 align=center| [[Harry Nilsson|Nilsson]]
+|
+|-
+| 27 November 
+|
+|-
+| 4 December ||rowspan=4 align=center| "[[If You Leave Me Now]]" ||rowspan=4 align=center| [[Chicago (band)|Chicago]]
+|
+|-
+| 11 December 
+|
+|-
+| 18 December 
+|
+|-
+| 25 December 
+|
+|-
+|}
+
+*18 Number Ones
+*Most weeks at No. 1 (artist): ABBA (17)
+*Most weeks at No. 1 (song): "Fernando" - ABBA, "Dancing Queen" - ABBA (6)
+*Most No. 1s: ABBA (3)
+
+== References ==
+{{reflist}}
+
+==See also==
+*[[1976 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+{{Irish Music Charts}}
+
+[[Category:1976 in Irish music]]
+[[Category:1976 record charts|Ireland Singles]]
+[[Category:Lists of number-one songs in Ireland|1976]]

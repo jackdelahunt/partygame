@@ -1,0 +1,185 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which topped the [[Irish Singles Chart]] in 1970.
+
+Note that prior to 1992, the Irish singles chart was compiled from trade shipments from the labels to record stores, rather than on consumer sales.
+
+[[File:Dana Rosemary Scallon, May 2004 (cropped).jpg|thumb|[[Dana Rosemary Scallon|Dana]] spent Nine weeks at number one with her first number one [[All Kinds of Everything]].<ref name="Most Weeks at Number One">{{Cite web |title=Facts and Figures – Most weeks at No. 1|url=http://www.irishcharts.ie/facts/most_weeks_at_no1.htm |archive-url=https://web.archive.org/web/20120907023415/http://www.irishcharts.ie/facts/most_weeks_at_no1.htm |archive-date=2012-09-07 |access-date=2024-05-28 |website=The Irish Charts – All there is to know}}</ref>]]
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!Ref.
+|-
+| 2 January ||rowspan=5 align=center| "[[Two Little Boys]]" ||rowspan=5 align=center| [[Rolf Harris]]
+|
+|-
+| 9 January 
+|
+|-
+| 16 January
+|
+|-
+| 23 January 
+|
+|-
+| 30 January 
+|
+|-
+| 6 February ||rowspan=4 align=center| "[[Love Grows (Where My Rosemary Goes)]]" ||rowspan=4 align=center| [[Edison Lighthouse]]
+|
+|-
+| 13 February 
+|
+|-
+| 20 February 
+|
+|-
+| 27 February 
+|
+|-
+| 6 March ||rowspan=2 align=center| "[[Wand'rin' Star]]" ||rowspan=2 align=center| [[Lee Marvin]]
+|
+|-
+| 13 March 
+|
+|-
+| 20 March ||rowspan=9 align=center| "[[All Kinds of Everything]]" ||rowspan=9 align=center| [[Dana Rosemary Scallon|Dana]] 
+|
+|-
+| 27 March 
+|
+|-
+| 3 April 
+|
+|-
+| 10 April 
+|
+|-
+| 17 April 
+|
+|-
+| 24 April 
+|
+|-
+| 1 May 
+|
+|-
+| 8 May 
+|
+|-
+| 15 May 
+|<ref name="Most Weeks at Number One"/>
+|-
+| 22 May ||align=center| "[[Spirit in the Sky]]" ||align=center| [[Norman Greenbaum]]
+|
+|-
+| 29 May ||align=center| "[[Question (The Moody Blues song)|Question]]" ||align=center| [[The Moody Blues]]
+|
+|-
+| 5 June ||rowspan=2 align=center| "[[Yellow River (song)|Yellow River]]" ||rowspan=2 align=center| [[Christie (band)|Christie]]
+|
+|-
+| 12 June
+|
+|-
+| 19 June ||rowspan=2 align=center| "[[Twenty One Years]]" || rowspan="2" align="center" | Dermot Hegarty and the Plainsmen
+|
+|-
+| 26 June 
+|
+|-
+| 3 July ||align=center| "[[In the Summertime]]" ||align=center| [[Mungo Jerry]]
+|<ref>{{Cite news |date=30 June 2018 |title=Top Tens - This Week in 1970 |url=https://www.independent.ie/regionals/sligo/lifestyle/top-tens-this-week-in-1970/37047971.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 10 July ||align=center| "[[Goodbye Sam, Hello Samantha]]" ||align=center| [[Cliff Richard]]
+|
+|-
+| 17 July ||rowspan=2 align=center| "In the Summertime" ||rowspan=2 align=center| Mungo Jerry
+|
+|-
+| 24 July 
+|
+|-
+| 31 July ||align=center| "[[The Wonder of You]]" ||align=center| [[Elvis Presley]]
+|
+|-
+| 7 August ||align=center| "[[Lola (song)|Lola]]" ||align=center| [[The Kinks]]
+|
+|-
+| 14 August ||rowspan=3 align=center| "The Wonder of You" ||rowspan=3 align=center| Elvis Presley
+|
+|-
+| 21 August 
+|
+|-
+| 28 August 
+|
+|-
+| 4 September ||rowspan=3 align=center| "Twenty One Years" ||rowspan=3 align=center| Dermot Hegarty and the Plainsmen
+|
+|-
+| 11 September
+|
+|-
+| 18 September 
+|
+|-
+| 25 September ||align=center| "[[Which Way You Goin' Billy? (song)|Which Way You Goin' Billy?]]" || align="center" | [[The Poppy Family]]
+|
+|-
+| 2 October ||rowspan=6 align=center| "[[Band of Gold (Freda Payne song)|Band of Gold]]" ||rowspan=6 align=center| [[Freda Payne]]
+|
+|-
+| 9 October 
+|
+|-
+| 16 October 
+|
+|-
+| 23 October 
+|
+|-
+| 30 October 
+|
+|-
+| 6 November 
+|
+|-
+| 13 November ||rowspan=2 align=center| "New World in the Morning" || rowspan="2" align="center" | [[Roger Whittaker]]
+|
+|-
+| 20 November 
+|
+|-
+| 27 November ||align=center| "[[I'll Forgive and I'll Try to Forget]]" || align="center" | [[Margo (singer)|Margo]]
+|
+|-
+| 4 December ||rowspan=2 align=center| "New World in the Morning" ||rowspan=2 align=center| Roger Whittaker
+|
+|-
+| 11 December 
+|
+|-
+| 18 December ||align=center| "[[If Those Lips Could Only Speak]]" ||align=center| [[Dermot Henry]]
+|
+|-
+| 25 December ||align=center| "[[I Hear You Knocking]]" ||align=center| [[Dave Edmunds]]
+|
+|}
+
+==See also==
+*[[1970 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+== References ==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1970 in Irish music]]
+[[Category:1970 record charts]]
+[[Category:Lists of number-one songs in Ireland|1970]]

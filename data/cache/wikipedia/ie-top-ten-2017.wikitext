@@ -1,0 +1,466 @@
+{{Short description|none}}
+{{primary sources|date=June 2025}}
+{{Use dmy dates|date=June 2025}}
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] during 2017, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{color box|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Neiked]] featuring [[Dyo (singer)|Dyo]]
+|"[[Sexual (song)|Sexual]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |6 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170106/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[The Vamps (British band)|The Vamps]] featuring [[Matoma]]
+|"[[All Night (The Vamps and Matoma song)|All Night]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |6 January
+|style="text-align: center;" |-
+|-
+|[[Zara Larsson]]
+|"[[I Would Like]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |6 January
+|style="text-align: center;" |-
+|-
+|[[Little Mix]]
+|"[[Touch (Little Mix song)|Touch]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |13 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170113/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Starley (singer)|Starley]]
+|"[[Call on Me (Starley song)|Call on Me]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |13 January
+|style="text-align: center;" |-
+|-
+|rowspan=2|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[Shape of You]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |13 January
+|style="text-align: center;" |14
+|-
+|style="background:#9ff;"|"[[Castle on the Hill (Ed Sheeran song)|Castle on the Hill]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |13 January
+|style="text-align: center;" |-
+|-
+|[[The Chainsmokers]]
+|style="background:#9ff;"|"[[Paris (The Chainsmokers song)|Paris]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |27 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170127/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Jax Jones]] featuring [[Raye]]
+|"[[You Don't Know Me (Jax Jones song)|You Don't Know Me]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |3 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170203/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Zayn Malik|Zayn]] and [[Taylor Swift]]
+|"[[I Don't Wanna Live Forever]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |17 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170217/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[JP Cooper]]
+|"[[September Song (JP Cooper song)|September Song]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |17 February
+|style="text-align: center;" |-
+|-
+|[[Rag'n'Bone Man]]
+|"[[Human (Rag'n'Bone Man song)|Human]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |17 February
+|style="text-align: center;" |-
+|-
+|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[How Would You Feel (Paean)]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |24 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170224/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Katy Perry]] featuring [[Skip Marley]]
+|style="background:#9ff;"|"[[Chained to the Rhythm]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |3 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170303/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Kygo]] and [[Selena Gomez]]
+|style="background:#9ff;"|"[[It Ain't Me]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |3 March
+|style="text-align: center;" |-
+|-
+|[[The Chainsmokers]] and [[Coldplay]]
+|style="background:#9ff;"|"[[Something Just Like This]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |3 March
+|style="text-align: center;" |-
+|-
+|rowspan=7|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[Galway Girl (Ed Sheeran song)|Galway Girl]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |10 March
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="6"|<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170310/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Nancy Mulligan]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Happier (Ed Sheeran song)|Happier]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[What Do I Know?]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Supermarket Flowers]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Barcelona (Ed Sheeran song)|Barcelona]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[New Man (Ed Sheeran song)|New Man]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |17 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 11)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170317/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Martin Jensen (DJ)|Martin Jensen]]
+|"[[Solo Dance (song)|Solo Dance]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |24 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170324/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Passionfruit (Drake song)|Passionfruit]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |31 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170331/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Harry Styles]]
+|style="background:#9ff;"|"[[Sign of the Times (Harry Styles song)|Sign of the Times]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |14 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170414/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Zedd]] and [[Alessia Cara]]
+|"[[Stay (Zedd and Alessia Cara song)|Stay]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |21 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170421/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Kendrick Lamar]]
+|"[[Humble (song)|Humble]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |21 April
+|style="text-align: center;" |-
+|-
+|[[Clean Bandit]] featuring [[Zara Larsson]]
+|"[[Symphony (Clean Bandit song)|Symphony]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |28 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170428/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Luis Fonsi]] and [[Daddy Yankee]] featuring [[Justin Bieber]]
+|"[[Despacito]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |5 May
+|style="text-align: center;" |15
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170505/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[DJ Khaled]] featuring [[Justin Bieber]], [[Quavo]], [[Chance the Rapper]] and [[Lil Wayne]]
+|style="background:#9ff;"|"[[I'm the One (DJ Khaled song)|I'm the One]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |12 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 19)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170512/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Shawn Mendes]]
+|"[[There's Nothing Holdin' Me Back]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |26 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170526/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Jason Derulo]] featuring [[Nicki Minaj]] and [[Ty Dolla Sign]]
+|"[[Swalla]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |26 May
+|style="text-align: center;" |-
+|-
+|[[Miley Cyrus]]
+|style="background:#9ff;"|"[[Malibu (Miley Cyrus song)|Malibu]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |26 May
+|style="text-align: center;" |-
+|-
+|[[Niall Horan]]
+|style="background:#9ff;"|"[[Slow Hands (Niall Horan song)|Slow Hands]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |16 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170616/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Liam Payne]] featuring [[Quavo]]
+|"[[Strip That Down]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |16 June
+|style="text-align: center;" |-
+|-
+|[[David Guetta]] featuring [[Justin Bieber]]
+|style="background:#9ff;"|"[[2U (David Guetta song)|2U]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |16 June
+|style="text-align: center;" |-
+|-
+|[[Jonas Blue]] featuring [[William Singe]]
+|"[[Mama (Jonas Blue song)|Mama]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |23 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 25)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170623/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[French Montana]] featuring [[Swae Lee]]
+|"[[Unforgettable (French Montana song)|Unforgettable]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |30 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170630/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[DJ Khaled]] featuring [[Rihanna]] and [[Bryson Tiller]]
+|"[[Wild Thoughts]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |30 June
+|style="text-align: center;" |-
+|-
+|[[Maggie Lindemann]]
+|"[[Pretty Girl (Maggie Lindemann song)|Pretty Girl]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |7 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 27)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170707/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Calvin Harris]] featuring [[Pharrell Williams]], [[Katy Perry]] and [[Big Sean]]
+|"[[Feels (song)|Feels]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |14 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170714/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Sigala]] featuring [[Ella Eyre]]
+|"[[Came Here for Love]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |11 August
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170811/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Rita Ora]]
+|"[[Your Song (Rita Ora song)|Your Song]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |18 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 33)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170818/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Dua Lipa]]
+|"[[New Rules (song)|New Rules]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |18 August
+|style="text-align: center;" |8
+|-
+|[[Justin Bieber]] and [[BloodPop]]
+|style="background:#9ff;"|"[[Friends (Justin Bieber and BloodPop song)|Friends]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |25 August
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 34)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170825/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Demi Lovato]]
+|"[[Sorry Not Sorry (Demi Lovato song)|Sorry Not Sorry]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |1 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170901/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Taylor Swift]]
+|style="background:#9ff;"|"[[Look What You Made Me Do]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |1 September
+|style="text-align: center;" |1
+|-
+|[[Axwell and Ingrosso]]
+|"[[More Than You Know (Axwell and Ingrosso song)|More Than You Know]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |1 September
+|style="text-align: center;" |-
+|-
+|[[Sam Smith]]
+|style="background:#9ff;"|"[[Too Good At Goodbyes]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |15 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170915/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Macklemore]] featuring [[Skylar Grey]]
+|"[[Glorious (Macklemore song)|Glorious]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |29 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20170929/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[J Balvin]] and [[Willy William]] featuring [[Beyoncé]]
+|"[[Mi Gente (J Balvin and Willy William song)|Mi Gente]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |6 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171006/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Logic (musician)|Logic]] featuring [[Alessia Cara]] and [[Khalid (American singer)|Khalid]]
+|"[[1-800-273-8255 (song)|1-800-273-8255]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |6 October
+|style="text-align: center;" |-
+|-
+|[[Zayn Malik|Zayn]] featuring [[Sia]]
+|style="background:#9ff;"|"[[Dusk Till Dawn (Zayn song)|Dusk Till Dawn]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |13 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171013/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Pink (singer)|Pink]]
+|"[[What About Us (Pink song)|What About Us]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171020/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Post Malone]] featuring [[21 Savage]]
+|style="background:#9ff;"|"[[Rockstar (Post Malone song)|Rockstar]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |20 October
+|style="text-align: center;" |2
+|-
+|[[Avicii]] featuring [[Rita Ora]]
+|"[[Lonely Together (Avicii song)|Lonely Together]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |27 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171027/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Niall Horan]]
+|"[[Too Much to Ask]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |27 October
+|style="text-align: center;" |-
+|-
+|[[Camila Cabello]] featuring [[Young Thug]]
+|"[[Havana (Camila Cabello song)|Havana]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |3 November
+|style="text-align: center;" |5
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171103/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Maroon 5]] featuring [[SZA]]
+|"[[What Lovers Do]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |3 November
+|style="text-align: center;" |-
+|-
+|[[Eminem]] featuring [[Beyoncé]]
+|style="background:#9ff;"|"[[Walk on Water (Eminem song)|Walk on Water]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |17 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171117/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Marshmello]] featuring [[Khalid (American singer)|Khalid]]
+|"[[Silence (Marshmello song)|Silence]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |24 November
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171124/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[Perfect (Ed Sheeran song)|Perfect]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |8 December
+|style="text-align: center;" |7
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171208/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[NF (rapper)|NF]]
+|"[[Let You Down (NF song)|Let You Down]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |8 December
+|style="text-align: center;" |-
+|-
+|[[Selena Gomez]] and [[Marshmello]]
+|"[[Wolves (Selena Gomez and Marshmello song)|Wolves]]
+|style="text-align: center;" |5
+|style="text-align: center;" |8 December
+|style="text-align: center;" |-
+|-
+|[[Eminem]] featuring [[Ed Sheeran]]
+|style="background:#9ff;"|"[[River (Eminem song)|River]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |22 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20171222/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|}
+
+==See also==
+*[[2017 in music]]
+*[[List of number-one singles of 2017 (Ireland)]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2017}}
+[[Category:2017 in Irish music]]
+[[Category:Irish music-related lists]]
+[[Category:Irish record charts]]
+[[Category:2017 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2017]]

@@ -1,0 +1,306 @@
+{
+  "year": 2001,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2001-01",
+      "rank": 1,
+      "title": "How You Remind Me",
+      "artist": "Nickelback",
+      "score": 89,
+      "parts": {
+        "charts": 100,
+        "youtube": 71,
+        "deezer": 96
+      },
+      "released": 2001,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 11,
+        "firstDate": "2002-03-16"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 614725395,
+      "deezerRank": 924419
+    },
+    {
+      "id": "2001-02",
+      "rank": 2,
+      "title": "Can't Get You Out of My Head",
+      "artist": "Kylie Minogue",
+      "score": 86,
+      "parts": {
+        "charts": 88,
+        "youtube": 88,
+        "deezer": 83
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2001-09-29"
+      },
+      "us": {
+        "pos": 45,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 823432390,
+      "deezerRank": 860867
+    },
+    {
+      "id": "2001-03",
+      "rank": 3,
+      "title": "Whenever, Wherever",
+      "artist": "Shakira",
+      "score": 84,
+      "parts": {
+        "charts": 79,
+        "youtube": 92,
+        "deezer": 79
+      },
+      "released": 2001,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 10,
+        "firstDate": "2002-03-09"
+      },
+      "us": {
+        "pos": 28,
+        "years": [
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 932851561,
+      "deezerRank": 857423
+    },
+    {
+      "id": "2001-04",
+      "rank": 4,
+      "title": "In the End",
+      "artist": "Linkin Park",
+      "score": 77,
+      "parts": {
+        "charts": 42,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 1,
+        "firstDate": "2001-10-20"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2002
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2410141100,
+      "deezerRank": 982895
+    },
+    {
+      "id": "2001-05",
+      "rank": 5,
+      "title": "Angel",
+      "artist": "Shaggy featuring Rayvon",
+      "score": 74,
+      "parts": {
+        "charts": 92,
+        "youtube": 79,
+        "deezer": 38
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2001-06-09"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2001
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 738790039,
+      "deezerRank": 732086
+    },
+    {
+      "id": "2001-06",
+      "rank": 6,
+      "title": "Fallin'",
+      "artist": "Alicia Keys",
+      "score": 72,
+      "parts": {
+        "charts": 71,
+        "youtube": 63,
+        "deezer": 88
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2001-11-10"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2001
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 405635067,
+      "deezerRank": 919463
+    },
+    {
+      "id": "2001-07",
+      "rank": 7,
+      "title": "Wherever You Will Go",
+      "artist": "The Calling",
+      "score": 71,
+      "parts": {
+        "charts": 58,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 2001,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 3,
+        "firstDate": "2002-07-06"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2002
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 765027385,
+      "deezerRank": 846284
+    },
+    {
+      "id": "2001-08",
+      "rank": 8,
+      "title": "Hero",
+      "artist": "Enrique Iglesias",
+      "score": 67,
+      "parts": {
+        "charts": 96,
+        "youtube": 75,
+        "deezer": 8
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2002-02-02"
+      },
+      "us": {
+        "pos": 22,
+        "years": [
+          2001,
+          2002
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 651258179,
+      "deezerRank": 649706
+    },
+    {
+      "id": "2001-09",
+      "rank": 9,
+      "title": "Family Affair",
+      "artist": "Mary J. Blige",
+      "score": 61,
+      "parts": {
+        "charts": 13,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 3,
+        "firstDate": "2001-10-06"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2001,
+          2002
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1133805191,
+      "deezerRank": 922017
+    },
+    {
+      "id": "2001-10",
+      "rank": 10,
+      "title": "Survivor",
+      "artist": "Destiny's Child",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 38,
+        "deezer": 71
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 4,
+        "firstDate": "2001-04-28"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          2001
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 240582919,
+      "deezerRank": 845994
+    }
+  ]
+}

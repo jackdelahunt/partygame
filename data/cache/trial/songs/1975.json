@@ -1,0 +1,281 @@
+{
+  "year": 1975,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1975-01",
+      "rank": 1,
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "score": 100,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1975-11-29"
+      },
+      "us": {
+        "pos": 18,
+        "years": [
+          1976,
+          1992
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 11
+      },
+      "youtubeViews": 2127098631,
+      "deezerRank": 958949
+    },
+    {
+      "id": "1975-02",
+      "rank": 2,
+      "title": "I'm Not in Love",
+      "artist": "10cc",
+      "score": 89,
+      "parts": {
+        "charts": 83,
+        "youtube": 92,
+        "deezer": 96
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1975-06-28"
+      },
+      "us": {
+        "pos": 43,
+        "years": [
+          1975
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 87628001,
+      "deezerRank": 868985
+    },
+    {
+      "id": "1975-03",
+      "rank": 3,
+      "title": "Mamma Mia",
+      "artist": "ABBA",
+      "score": 88,
+      "parts": {
+        "charts": 79,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 1975,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1976-01-17"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 383334454,
+      "deezerRank": 840813
+    },
+    {
+      "id": "1975-04",
+      "rank": 4,
+      "title": "Rhinestone Cowboy",
+      "artist": "Glen Campbell",
+      "score": 79,
+      "parts": {
+        "charts": 96,
+        "youtube": 75,
+        "deezer": 58
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1975-11-08"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1975
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 66888490,
+      "deezerRank": 568005
+    },
+    {
+      "id": "1975-05",
+      "rank": 5,
+      "title": "December, 1963 (Oh, What a Night)",
+      "artist": "The Four Seasons",
+      "score": 69,
+      "parts": {
+        "charts": 88,
+        "youtube": 71,
+        "deezer": 38
+      },
+      "released": 1975,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1976-02-07"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1976,
+          1994
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 63291142,
+      "deezerRank": 522086
+    },
+    {
+      "id": "1975-06",
+      "rank": 6,
+      "title": "Mississippi",
+      "artist": "Pussycat",
+      "score": 64,
+      "parts": {
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 13
+      },
+      "released": 1975,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1976-09-25"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 82305650,
+      "deezerRank": 480911
+    },
+    {
+      "id": "1975-07",
+      "rank": 7,
+      "title": "Sailing",
+      "artist": "Rod Stewart",
+      "score": 60,
+      "parts": {
+        "charts": 25,
+        "youtube": 79,
+        "deezer": 88
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1975-08-23"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 74499478,
+      "deezerRank": 758502
+    },
+    {
+      "id": "1975-08",
+      "rank": 8,
+      "title": "50 Ways to Leave Your Lover",
+      "artist": "Paul Simon",
+      "score": 59,
+      "parts": {
+        "charts": 48,
+        "youtube": 58,
+        "deezer": 79
+      },
+      "released": 1975,
+      "chartYear": 1976,
+      "uk": null,
+      "us": {
+        "pos": 8,
+        "years": [
+          1976
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 26541061,
+      "deezerRank": 706620
+    },
+    {
+      "id": "1975-09",
+      "rank": 9,
+      "title": "Bye Bye Baby",
+      "artist": "Bay City Rollers",
+      "score": 57,
+      "parts": {
+        "charts": 92,
+        "youtube": 25,
+        "deezer": 46
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1975-03-08"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 10928409,
+      "deezerRank": 529664
+    },
+    {
+      "id": "1975-10",
+      "rank": 10,
+      "title": "Love Hurts",
+      "artist": "Nazareth",
+      "score": 51,
+      "parts": {
+        "charts": 8,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 1975,
+      "chartYear": 1976,
+      "uk": null,
+      "us": {
+        "pos": 23,
+        "years": [
+          1976
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 77154232,
+      "deezerRank": 688977
+    }
+  ]
+}

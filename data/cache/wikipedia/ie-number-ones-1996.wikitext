@@ -1,0 +1,187 @@
+{{short description|None}}
+
+{{More citations needed|date=June 2024}}
+
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+The following is a list of the ''[[Irish Recorded Music Association|IRMA]]'''s number-one singles of 1996.
+
+Dates given are the Saturday of publication.
+
+{| class="wikitable"
+! Issue date !! Song !! Artist
+!Ref.
+|-
+| 5 January || "[[Father and Son (song)#Boyzone version|Father and Son]]" || [[Boyzone]]
+|
+|-
+| 12 January || "[[Jesus to a Child]]"|| [[George Michael]]
+|
+|-
+| 19 January || rowspan=5| "[[Spaceman (Babylon Zoo song)|Spaceman]]" || rowspan=5| [[Babylon Zoo]]
+|
+|-
+| 26 January
+|
+|-
+| 2 February
+|
+|-
+| 9 February
+|
+|-
+| 16 February
+|
+|-
+| 23 February || "[[Don't Look Back in Anger]]" || [[Oasis (band)|Oasis]]
+|
+|-
+| 1 March || rowspan=3| "[[How Deep Is Your Love (Bee Gees song)|How Deep Is Your Love]]" || rowspan=3| [[Take That]]
+|
+|-
+| 8 March
+|
+|-
+| 15 March
+|<ref>{{Cite news |date=15 March 2015 |title=Top ten chart this week in 1996 |url=https://www.independent.ie/regionals/wexford/lifestyle/top-ten-chart-this-week-in-1996/31055807.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 22 March || rowspan=7| "Aon Focal Eile" || rowspan=7| [[Richie Kavanagh]]
+|
+|-
+| 29 March
+|
+|-
+| 5 April
+|
+|-
+| 12 April
+|
+|-
+| 19 April
+|
+|-
+| 26 April
+|
+|-
+| 3 May
+|
+|-
+| 10 May || rowspan=4| "Man Utd Man" || rowspan=4| Men Utd
+|
+|-
+| 17 May 
+|
+|-
+| 24 May 
+|
+|-
+| 31 May
+|
+|-
+| 7 June || "[[Nobody Knows (Tony Rich song)|Nobody Knows]]" || [[Tony Rich|The Tony Rich Project]]
+|
+|-
+| 14 June  || rowspan=7| "[[Killing Me Softly with His Song|Killing Me Softly]]" || rowspan=7| [[The Fugees]]
+|
+|-
+| 21 June
+|
+|-
+| 28 June
+|
+|-
+| 5 July
+|
+|-
+| 12 July
+|
+|-
+| 19 July
+|
+|-
+| 26 July
+|
+|-
+| 2 August || "[[Lemon Tree (Fool's Garden song)|Lemon Tree]]" || [[Fool's Garden]]
+|
+|-
+| 9 August || rowspan=4| "[[Wannabe]]" || rowspan=4| [[Spice Girls]]
+|
+|-
+| 16 August
+|
+|-
+| 23 August
+|
+|-
+| 30 August
+|
+|-
+| 6 September || rowspan=2| ''The Hurling Songs'' (EP) || rowspan=2| The Wild Swans
+|
+|-
+| 13 September
+|
+|-
+| 20 September || rowspan=3| "[[How Bizarre]]" || rowspan=3| [[OMC (band)|OMC]]
+|
+|-
+| 27 September
+|
+|-
+| 4 October
+|
+|-
+| 11 October || rowspan=5| "[[Words (Bee Gees song)|Words]]" || rowspan=5| [[Boyzone]]
+|
+|-
+| 18 October
+|
+|-
+| 25 October 
+|
+|-
+| 1 November 
+|
+|-
+| 8 November  
+|
+|-
+| 15 November  || rowspan=3| "[[Rat Trap]]" || rowspan=3| [[Dustin the Turkey|Dustin]] & [[Bob Geldof]] 
+|
+|- 
+| 22 November  
+|
+|-
+| 29 November
+|
+|-
+| 6 December  || rowspan=2| "[[Breathe (The Prodigy song)|Breathe]]" || rowspan=2| [[The Prodigy]]
+|
+|-
+| 13 December
+|
+|-
+| 20 December  || rowspan=2| "[[2 Become 1]]" || rowspan=2| Spice Girls
+|
+|-
+| 27 December 
+|
+|}
+
+==See also==
+*[[1996 in music]]
+*[[List of artists who reached number one in Ireland]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1996 in Irish music]]
+[[Category:1996 record charts]]
+[[Category:Lists of number-one songs in Ireland|1996]]

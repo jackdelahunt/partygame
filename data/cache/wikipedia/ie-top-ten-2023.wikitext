@@ -1,0 +1,660 @@
+{{short description|None}}
+
+This is a list of singles that have peaked in the top 10 of the [[Irish Singles Chart]] in 2023, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|-
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[SZA]]
+|style="background:#9ff;"|"[[Kill Bill (SZA song)|Kill Bill]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |6 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230106/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Central Cee]]
+|style="background:#9ff;"|"[[Let Go (Central Cee song)|Let Go]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |6 January
+|style="text-align: center;" |-
+|-
+|[[Cian Ducrot]]
+|"[[I'll Be Waiting (Cian Ducrot song)|I'll Be Waiting]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |13 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230113/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Miley Cyrus]]
+|style="background:#9ff;"|"[[Flowers (Miley Cyrus song)|Flowers]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |20 January
+|style="text-align: center;" |10
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230120/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Metro Boomin]], [[The Weeknd]] and [[21 Savage]]
+|"[[Creepin' (Metro Boomin, the Weeknd and 21 Savage song)|Creepin']]"
+|style="text-align: center;" |8
+|style="text-align: center;" |20 January
+|style="text-align: center;" |-
+|-
+|[[Rema (musician)|Rema]]
+|"[[Calm Down (Rema song)|Calm Down]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |27 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230127/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Tiësto]] and [[Tate McRae]]
+|"[[10:35]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |10 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 6)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230210/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Miguel (singer)|Miguel]]
+|"[[Sure Thing (Miguel song)|Sure Thing]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |17 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 7)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230217/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Coi Leray]]
+|"[[Players (Coi Leray song)|Players]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |17 February
+|style="text-align: center;" |-
+|-
+|[[PinkPantheress]]
+|"[[Boy's a Liar]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |24 February
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230224/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Niall Horan]]
+|style="background:#9ff;"|"[[Heaven (Niall Horan song)|Heaven]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |24 February
+|style="text-align: center;" |-
+|-
+|[[The Weeknd]]
+|"[[Die for You (The Weeknd song)|Die for You]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |10 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230310/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Hozier]]
+|style="background:#9ff;"|"[[Eat Your Young]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |24 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230324/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Taylor Swift]]
+|style="background:#9ff;"|"[[All of the Girls You Loved Before]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |24 March
+|style="text-align: center;" |-
+|-
+|[[Lizzy McAlpine]]
+|"[[Ceilings (song)|Ceilings]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |31 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230331/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Calvin Harris]] and [[Ellie Goulding]]
+|style="background:#9ff;"|"[[Miracle (Calvin Harris and Ellie Goulding song)|Miracle]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |31 March
+|style="text-align: center;" |7
+|-
+|[[Ed Sheeran]]
+|style="background:#9ff;"|"[[Eyes Closed (Ed Sheeran song)|Eyes Closed]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |31 March
+|style="text-align: center;" |-
+|-
+|[[Mae Stephens]]
+|"[[If We Ever Broke Up]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |7 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230407/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Libianca]]
+|"[[People (Libianca song)|People]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |14 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 15)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230414/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Search & Rescue (song)|Search & Rescue]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |14 April
+|style="text-align: center;" |-
+|-
+|[[David Kushner (singer-songwriter)|David Kushner]]
+|style="background:#9ff;"|"[[Daylight (David Kushner song)|Daylight]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |21 April
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230421/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Morgan Wallen]]
+|"[[Last Night (Morgan Wallen song)|Last Night]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |28 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230428/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Lewis Capaldi]]
+|style="background:#9ff;"|"[[Wish You the Best (song)|Wish You the Best]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |28 April
+|style="text-align: center;" |-
+|-
+|[[Jazzy (singer)|Jazzy]]
+|"[[Giving Me]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |19 May
+|style="text-align: center;" |3
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230519/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Loreen]]
+|"[[Tattoo (Loreen song)|Tattoo]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |19 May
+|style="text-align: center;" |-
+|-
+|[[Käärijä]]
+|style="background:#9ff;"|"[[Cha Cha Cha (Käärijä song)|Cha Cha Cha]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |19 May
+|style="text-align: center;" |-
+|-
+|[[Lana Del Rey]]
+|style="background:#9ff;"|"[[Say Yes to Heaven]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |26 May
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 21)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230526/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Taylor Swift]]
+|"[[Karma (Taylor Swift song)|Karma]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |2 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230602/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Switch Disco]] and [[Ella Henderson]]
+|"[[React (Switch Disco and Ella Henderson song)|React]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |9 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 23)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230609/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Dave (rapper)|Dave]] and [[Central Cee]]
+|style="background:#9ff;"|"[[Sprinter (song)|Sprinter]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |9 June
+|style="text-align: center;" |7
+|-
+|[[David Guetta]], [[Anne-Marie]] and [[Coi Leray]]
+|"[[Baby Don't Hurt Me]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |9 June
+|style="text-align: center;" |-
+|-
+|[[Harry Styles]]
+|"[[Satellite (Harry Styles song)|Satellite]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |16 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230616/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[J Hus]] featuring [[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Who Told You]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |23 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 25)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230623/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Peggy Gou]]
+|style="background:#9ff;"|"[[(It Goes Like) Nanana]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |30 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230630/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Dermot Kennedy]]
+|"[[Sonder (Dermot Kennedy album)|Don't Forget Me]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |30 June
+|style="text-align: center;" |-
+|-
+|[[Kylie Minogue]]
+|"[[Padam Padam (song)|Padam Padam]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |7 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 27)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230707/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Olivia Rodrigo]]
+|style="background:#9ff;"|"[[Vampire (Olivia Rodrigo song)|Vampire]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |7 July
+|style="text-align: center;" |1
+|-
+|[[Anne-Marie]] and [[Shania Twain]]
+|"[[Unhealthy (song)|Unhealthy]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |7 July
+|style="text-align: center;" |-
+|-
+|rowspan=3|[[Taylor Swift]]
+|style="background:#9ff;"|"[[I Can See You (song)|I Can See You]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |14 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230714/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Enchanted (Taylor Swift song)|Enchanted (Taylor's Version)]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |14 July
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Mine (Taylor Swift song)|Mine (Taylor's Version)]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |14 July
+|style="text-align: center;" |-
+|-
+|[[Hannah Laing]] and [[RoRo (singer)|RoRo]]
+|"Good Love"
+|style="text-align: center;" |4
+|style="text-align: center;" |21 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230721/ie7501/ |publisher=[[Official Charts Company]] |access-date=20 June 2025}}</ref>
+|-
+|[[Jung Kook]] featuring [[Latto]]
+|style="background:#9ff;"|"[[Seven (Jung Kook song)|Seven]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |21 July
+|style="text-align: center;" |-
+|-
+|[[Troye Sivan]]
+|style="background:#9ff;"|"[[Rush (Troye Sivan song)|Rush]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |21 July
+|style="text-align: center;" |-
+|-
+|[[Gunna (rapper)|Gunna]]
+|"[[FukUMean]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |21 July
+|style="text-align: center;" |-
+|-
+|[[Nicki Minaj]], [[Ice Spice]] and [[Aqua (band)|Aqua]]
+|"[[Barbie World]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |28 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 30)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230728/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[What Was I Made For?]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |4 August
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230804/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Sinéad O'Connor]]
+|"[[Nothing Compares 2 U]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |4 August
+|style="text-align: center;" |-
+|-
+|[[Travis Scott]] featuring [[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Meltdown (Travis Scott song)|Meltdown]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |4 August
+|style="text-align: center;" |-
+|-
+|[[Charli XCX]]
+|"[[Speed Drive]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |11 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230811/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Ryan Gosling]]
+|"[[I'm Just Ken]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |11 August
+|style="text-align: center;" |-
+|-
+|[[Dua Lipa]]
+|"[[Dance the Night]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |18 August
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 33)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230818/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Olivia Rodrigo]]
+|style="background:#9ff;"|"[[Bad Idea Right?]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |18 August
+|style="text-align: center;" |-
+|-
+|[[Doja Cat]]
+|"[[Paint the Town Red (Doja Cat song)|Paint the Town Red]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |1 September
+|style="text-align: center;" |3
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230901/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Miley Cyrus]]
+|style="background:#9ff;"|"[[Used to Be Young]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |1 September
+|style="text-align: center;" |-
+|-
+|[[Oliver Anthony|Oliver Anthony Music]]
+|"[[Rich Men North of Richmond]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |1 September
+|style="text-align: center;" |-
+|-
+|[[Calvin Harris]] and [[Sam Smith]]
+|"[[Desire (Calvin Harris and Sam Smith song)|Desire]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |8 September
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230908/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|rowspan=2|[[Fred Again]]
+|"[[Actual Life 3 (January 1 - September 9 2022)|Delilah (Pull Me Out of This)]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |8 September
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Adore U]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |15 September
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 37)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230915/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|rowspan=2|[[Olivia Rodrigo]]
+|style="background:#9ff;"|"[[Get Him Back!]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |15 September
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[The Grudge (song)|The Grudge]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |15 September
+|style="text-align: center;" |-
+|-
+|Cassö, [[Raye]] and [[D-Block Europe]]
+|"[[Prada (Cassö, Raye and D-Block Europe song)|Prada]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |29 September
+|style="text-align: center;" |6
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 39)|url=https://www.officialcharts.com/charts/irish-singles-chart/20230929/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Tom Odell]]
+|style="background:#9ff;"|"[[Black Friday (Tom Odell song)|Black Friday]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |29 September
+|style="text-align: center;" |-
+|-
+|[[Tate McRae]]
+|style="background:#9ff;"|"[[Greedy (Tate McRae song)|Greedy]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |6 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231006/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Kenya Grace]]
+|"[[Strangers (Kenya Grace song)|Strangers]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |6 October
+|style="text-align: center;" |-
+|-
+|[[Chasing Abbey]]
+|"Oh My Johnny (Banks of the Roses)"
+|style="text-align: center;" |6
+|style="text-align: center;" |6 October
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]] featuring [[J. Cole]]
+|style="background:#9ff;"|"[[First Person Shooter (song)|First Person Shooter]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |13 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 41)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231013/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]] featuring [[Yeat]]
+|style="background:#9ff;"|"[[IDGAF (Drake song)|IDGAF]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |13 October
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Virginia Beach (song)|Virginia Beach]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |13 October
+|style="text-align: center;" |-
+|-
+|[[Zach Bryan]] featuring [[Kacey Musgraves]]
+|"[[I Remember Everything]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="5"|<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231020/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Tyla]]
+|"[[Water (Tyla song)|Water]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|-
+|[[Zach Bryan]]
+|"[[Something in the Orange]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|-
+|[[Mitski]]
+|"[[My Love Mine All Mine]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|-
+|[[Sonny Fodera]] and [[MK (DJ)|MK]] featuring [[Clementine Douglas]]
+|"[[Asking (song)|Asking]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |20 October
+|style="text-align: center;" |-
+|-
+|[[Billy Gillies]] featuring [[Hannah Boleyn]]
+|"[[DNA (Loving You)]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |27 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 43)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231027/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Taylor Swift]]
+|"[[Cruel Summer (Taylor Swift song)|Cruel Summer]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |27 October
+|style="text-align: center;" |-
+|-
+|[[Troye Sivan]]
+|"[[One of Your Girls]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |27 October
+|style="text-align: center;" |-
+|-
+|rowspan=3|[[Taylor Swift]]
+|style="background:#9ff;"|"[[Is It Over Now?]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |3 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231103/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Now That We Don't Talk]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |3 November
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[Slut!]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |3 November
+|style="text-align: center;" |-
+|-
+|[[Noah Kahan]]
+|"[[Stick Season (song)|Stick Season]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |10 November
+|style="text-align: center;" |14
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231110/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[The Beatles]]
+|style="background:#9ff;"|"[[Now and Then (Beatles song)|Now and Then]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |10 November
+|style="text-align: center;" |-
+|-
+|[[Noah Kahan]] featuring [[Hozier]]
+|style="background:#9ff;"|"[[Northern Attitude]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |17 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231117/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Dua Lipa]]
+|style="background:#9ff;"|"[[Houdini (Dua Lipa song)|Houdini]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |17 November
+|style="text-align: center;" |-
+|-
+|[[Jack Harlow]]
+|style="background:#9ff;"|"[[Lovin on Me]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |1 December
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231201/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Olivia Rodrigo]]
+|"[[Can't Catch Me Now]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |1 December
+|style="text-align: center;" |-
+|-
+|[[The Pogues]] featuring [[Kirsty MacColl]]
+|"[[Fairytale of New York]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |8 December
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231208/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|-
+|[[Dean Martin]]
+|"[[Let It Snow! Let It Snow! Let It Snow! #Dean Martin version|Let It Snow! Let It Snow! Let It Snow!]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |29 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 52)|url=https://www.officialcharts.com/charts/irish-singles-chart/20231229/ie7501/ |publisher=[[Official Charts Company]] |access-date=21 June 2025}}</ref>
+|}
+
+==Entries by artist==
+The following table shows artists who achieved two or more top 10 entries in 2023. The figures include both main artists and featured artists and the peak position in brackets.
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-
+|style="text-align: center;" |9
+|[[Taylor Swift]]
+|"[[All of the Girls You Loved Before]]" (9), "[[Karma (Taylor Swift song)|Karma]]" (8), "[[I Can See You (song)|I Can See You]]" (4), [[Enchanted (Taylor Swift song)|Enchanted (Taylor's Version)]]" (8), "[[Mine (Taylor Swift song)|Mine (Taylor's Version)]]" (9), "[[Cruel Summer (Taylor Swift song)|Cruel Summer]]" (4), "[[Is It Over Now?]]" (2), "[[Now That We Don't Talk]]" (4), "[[Slut!]]" (6)
+|-
+|style="text-align: center;" |6
+|[[Drake (musician)|Drake]]
+|"[[Search & Rescue (song)|Search & Rescue]]" (6), "[[Who Told You]]" (4), "[[Meltdown (Travis Scott song)|Meltdown]]" (10), "[[First Person Shooter (song)|First Person Shooter]]" (7), [[IDGAF (Drake song)|IDGAF]]" (9), "[[Virginia Beach (song)|Virginia Beach]]" (10)
+|-
+|style="text-align: center;" |5
+|[[Olivia Rodrigo]]
+|"[[Vampire (Olivia Rodrigo song)|Vampire]]" (1), "[[Bad Idea Right?]]" (4), "[[Get Him Back!]]" (5), [[The Grudge (song)|The Grudge]]" (6), "[[Can't Catch Me Now]]" (5)
+|-
+|style="text-align: center;" rowspan="12"|2
+|[[Miley Cyrus]]
+|"[[Flowers (Miley Cyrus song)|Flowers]]" (1), "[[Used to Be Young]]" (7)
+|-
+|[[The Weeknd]]
+|"[[Creepin' (Metro Boomin, The Weeknd and 21 Savage song)|Creepin']]" (8), "[[Die for You (The Weeknd song)|Die for You]]" (3)
+|-
+|[[Tate McRae]]
+|"[[10:35]]" (5), "[[Greedy (Tate McRae song)|Greedy]]" (2)
+|-
+|[[Coi Leray]]
+|"[[Players (Coi Leray song)|Players]]" (7), "[[Baby Don't Hurt Me]]" (10)
+|-
+|[[Calvin Harris]]
+|"[[Miracle (Calvin Harris and Ellie Goulding song)|Miracle]]" (1), "[[Desire (Calvin Harris and Sam Smith song)|Desire]]" (7)
+|-
+|[[Hozier]]
+|"[[Eat Your Young]]" (7), "[[Northern Attitude]]" (5)
+|-
+|[[Anne-Marie]]
+|"[[Baby Don't Hurt Me]]" (10), "[[Unhealthy (song)|Unhealthy]]" (10)
+|-
+|[[Dua Lipa]]
+|"[[Dance the Night]]" (1), "[[Houdini (Dua Lipa song)|Houdini]]" (6)
+|-
+|[[Troye Sivan]]
+|"[[Rush (Troye Sivan song)|Rush]]" (8), "[[One of Your Girls]]" (9)
+|-
+|[[Fred Again]]
+|"[[Adore U]]" (1), "[[Actual Life 3 (January 1 - September 9 2022)|Delilah (Pull Me Out of This)]]" (8)
+|-
+|[[Zach Bryan]]
+|"[[I Remember Everything]]" (5), "[[Something in the Orange]]" (7)
+|-
+|[[Noah Kahan]]
+|"[[Stick Season (song)|Stick Season]]" (1), "[[Northern Attitude]]" (5)
+|}
+
+==See also==
+*[[2023 in music]]
+*[[List of number-one singles of 2023 (Ireland)]]
+
+==References==
+{{reflist}}
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2023}}
+[[Category:2023 in Irish music]]
+[[Category:Irish record charts]]
+[[Category:2023 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2023]]

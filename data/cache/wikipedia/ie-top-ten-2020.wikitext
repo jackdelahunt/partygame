@@ -1,0 +1,588 @@
+{{short description|None}}
+
+[[File:Justin Bieber in 2015.jpg|thumb|right|200px|alt=|[[Justin Bieber]] was the artist with the most top ten entries in 2020. He earned 6 top ten hits this year with  "[[Yummy (Justin Bieber song)|Yummy]]", "[[Intentions (Justin Bieber song)|Intentions]]" (featuring [[Quavo]]), "[[Stuck with U]]" (a duet with [[Ariana Grande]]), "[[Holy (Justin Bieber song)|Holy]]" (featuring [[Chance the Rapper]]), "[[Lonely (Justin Bieber and Benny Blanco song)|Lonely]]" (a duet with [[Benny Blanco]]) and "[[Monster (Shawn Mendes and Justin Bieber song)|Monster]]" (a duet with [[Shawn Mendes]]).]]
+
+This is a list of singles that peaked in the top 10 of the [[Irish Singles Chart]] in 2020, as compiled by the [[Official Charts Company]] on behalf of the [[Irish Recorded Music Association]].<ref>{{cite web|title=IRMA|url=http://www.irma.ie/#chartTab1|website=www.irma.ie}}</ref>
+
+==Top-ten singles==
+
+'''Key'''
+{| class="wikitable"
+!Symbol
+!Meaning
+|-
+|{{colorbox|#99FFFF|◁|border=darkgray}}
+|Indicates single's top 10 entry was also its [[Irish Singles Chart]] top 100 debut
+|}
+
+{| class="wikitable sortable"
+!Artist(s)
+!Single
+!Peak
+!width="100"|Peak date
+!Weeks<br />at #1
+!Ref.
+|-
+|[[Arizona Zervas]]
+|"[[Roxanne (Arizona Zervas song)|Roxanne]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |3 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 1)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200103/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Camila Cabello]] featuring [[DaBaby]]
+|"[[My Oh My (Camila Cabello song)|My Oh My]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |10 January
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 2)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200110/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Justin Bieber]]
+|style="background:#9ff;"|"[[Yummy (Justin Bieber song)|Yummy]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |10 January
+|style="text-align: center;" |-
+|-
+|[[Future (rapper)|Future]] featuring [[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Life Is Good (song)|Life Is Good]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |17 January
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 3)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200117/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Eminem]] featuring [[Juice Wrld]]
+|style="background:#9ff;"|"[[Godzilla (Eminem song)|Godzilla]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |24 January
+|style="text-align: center;" |1
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 4)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200124/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Roddy Ricch]]
+|"[[The Box (Roddy Ricch song)|The Box]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |24 January
+|style="text-align: center;" |-
+|-
+|[[The Weeknd]]
+|"[[Blinding Lights]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |31 January
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 5)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200131/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[No Time to Die (song)|No Time to Die]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |21 February
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 8)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200221/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Justin Bieber]] featuring [[Quavo]]
+|"[[Intentions (Justin Bieber song)|Intentions]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |28 February
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 9)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200228/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Saint Jhn]]
+|"[[Roses (Saint Jhn song)|Roses]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |6 March
+|style="text-align: center;" |8
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 10)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200306/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Lady Gaga]]
+|style="background:#9ff;"|"[[Stupid Love (Lady Gaga song)|Stupid Love]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |6 March
+|style="text-align: center;" |-
+|-
+|[[Halsey (singer)|Halsey]]
+|"[[You Should Be Sad]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |13 March
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 11)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200313/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Doja Cat]]
+|"[[Say So]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |13 March
+|style="text-align: center;" |-
+|-
+|[[Aitch (rapper)|Aitch]] and [[AJ Tracey]] featuring [[Tay Keith]]
+|style="background:#9ff;"|"[[Rain (Aitch and AJ Tracey song)|Rain]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |13 March
+|style="text-align: center;" |-
+|-
+|[[Niall Horan]]
+|"[[No Judgement]]"
+|style="text-align: center;" |6
+|style="text-align: center;" |20 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 12)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200320/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Joel Corry]]
+|"[[Lonely (Joel Corry song)|Lonely]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |27 March
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 13)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200327/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|rowspan="2"|[[Dua Lipa]]
+|style="background:#9ff;"|"[[Physical (Dua Lipa song)|Physical]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |3 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 14)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200403/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Break My Heart (Dua Lipa song)|Break My Heart]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |3 April
+|style="text-align: center;" |-
+|-
+|[[Powfu]] featuring [[beabadoobee]]
+|"[[Death Bed (Coffee for Your Head)]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |17 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 16)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200417/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Doja Cat]]
+|"[[Boss Bitch (Doja Cat song)|Boss Bitch]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |17 April
+|style="text-align: center;" |-
+|-
+|[[Mabel (singer)|Mabel]]
+|"[[Boyfriend (Mabel song)|Boyfriend]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |17 April
+|style="text-align: center;" |-
+|-
+|[[Lil Mosey]]
+|"[[Blueberry Faygo]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |24 April
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 17)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200424/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|[[Benee]] featuring [[Gus Dapperton]]
+|"[[Supalonely]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |24 April
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]]
+|style="background:#9ff;"|"[[Toosie Slide]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |1 May
+|style="text-align: center;" |2
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 18)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200501/ie7501/ |publisher=[[Official Charts Company]] |access-date=7 June 2025}}</ref>
+|-
+|The Scotts ([[Travis Scott]] and [[Kid Cudi]])
+|style="background:#9ff;"|"[[The Scotts]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |1 May
+|style="text-align: center;" |-
+|-
+|[[Juice Wrld]]
+|style="background:#9ff;"|"[[Righteous (song)|Righteous]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |1 May
+|style="text-align: center;" |-
+|-
+|[[Megan Thee Stallion]]
+|"[[Savage (Megan Thee Stallion song)|Savage]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |8 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 19)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200508/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Drake (musician)|Drake]] featuring [[Giveon]]
+|style="background:#9ff;"|"[[Chicago Freestyle]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |8 May
+|style="text-align: center;" |-
+|-
+|[[DaBaby]] featuring [[Roddy Ricch]]
+|style="background:#9ff;"|"[[Rockstar (DaBaby song)|Rockstar]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |15 May
+|style="text-align: center;" |8
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 20)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200515/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Ariana Grande]] and [[Justin Bieber]]
+|style="background:#9ff;"|"[[Stuck with U]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |15 May
+|style="text-align: center;" |-
+|-
+|[[6ix9ine]]
+|style="background:#9ff;"|"[[Gooba]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |15 May
+|style="text-align: center;" |-
+|-
+|[[Daði Freyr]]
+|"[[Think About Things]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |29 May
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 22)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200529/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Lady Gaga]] and [[Ariana Grande]]
+|style="background:#9ff;"|"[[Rain on Me (Lady Gaga and Ariana Grande song)|Rain on Me]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |29 May
+|style="text-align: center;" |1
+|-
+|[[S1mba]] featuring [[DTG (rapper)|DTG]]
+|"[[Rover (S1mba song)|Rover]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |12 June
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 24)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200612/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Topic (DJ)|Topic]] and [[A7S]]
+|"[[Breaking Me]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |26 June
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 26)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200612/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[StaySolidRocky]]
+|"[[Party Girl (StaySolidRocky song)|Party Girl]]"
+|style="text-align: center;" |10
+|style="text-align: center;" |26 June
+|style="text-align: center;" |-
+|-
+|[[220 Kid]] and [[Gracey (singer)|Gracey]]
+|"[[Don't Need Love (220 Kid and Gracey song)|Don't Need Love]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |10 July
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 28)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200710/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Harry Styles]]
+|"[[Watermelon Sugar]]"
+|style="text-align: center;" |2
+|style="text-align: center;" |17 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="4"|<ref>{{cite web |title=Official Irish Singles Chart (Week 29)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200717/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Jawsh 685]] and [[Jason Derulo]]
+|"[[Savage Love (Laxed – Siren Beat)]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |17 July
+|style="text-align: center;" |1
+|-
+|[[Juice Wrld]] and [[Marshmello]]
+|style="background:#9ff;"|"[[Come & Go (Juice Wrld and Marshmello song)|Come & Go]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |17 July
+|style="text-align: center;" |-
+|-
+|[[Juice Wrld]]
+|style="background:#9ff;"|"[[Wishing Well (Juice Wrld song)|Wishing Well]]" ◁
+|style="text-align: center;" |9
+|style="text-align: center;" |17 July
+|style="text-align: center;" |-
+|-
+|[[Joel Corry]] and [[MNEK]]
+|"[[Head & Heart]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |24 July
+|style="text-align: center;" |5
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 30)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200724/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Taylor Swift]] featuring [[Bon Iver]]
+|style="background:#9ff;"|"[[Exile (Taylor Swift song)|Exile]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |31 July
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 31)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200731/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|rowspan="2"|[[Taylor Swift]]
+|style="background:#9ff;"|"[[Cardigan (song)|Cardigan]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |31 July
+|style="text-align: center;" |-
+|-
+|style="background:#9ff;"|"[[The 1]]" ◁
+|style="text-align: center;" |7
+|style="text-align: center;" |31 July
+|style="text-align: center;" |-
+|-
+|[[Regard (DJ)|Regard]] and [[Raye]]
+|"[[Secrets (Regard and Raye song)|Secrets]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |7 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 32)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200807/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[My Future]]" ◁
+|style="text-align: center;" |8
+|style="text-align: center;" |7 August
+|style="text-align: center;" |-
+|-
+|[[Drake (musician)|Drake]] featuring [[Lil Durk]]
+|style="background:#9ff;"|"[[Laugh Now Cry Later]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |21 August
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 34)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200821/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Pop Smoke]] featuring [[Lil Tjay]]
+|"[[Mood Swings (Pop Smoke song)|Mood Swings]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |21 August
+|style="text-align: center;" |-
+|-
+|[[Cardi B]] featuring [[Megan Thee Stallion]]
+|style="background:#9ff;"|"[[WAP (song)|WAP]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |28 August
+|style="text-align: center;" |3
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 35)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200828/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Headie One]] featuring [[AJ Tracey]] and [[Stormzy]]
+|style="background:#9ff;"|"[[Ain't It Different]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |28 August
+|style="text-align: center;" |-
+|-
+|[[BTS]]
+|style="background:#9ff;"|"[[Dynamite (BTS song)|Dynamite]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |28 August
+|style="text-align: center;" |-
+|-
+|[[Nathan Dawe]] featuring [[KSI (entertainer)|KSI]]
+|"[[Lighter (Nathan Dawe song)|Lighter]]"
+|style="text-align: center;" |8
+|style="text-align: center;" |4 September
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 36)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200904/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[24kGoldn]] featuring [[Iann Dior]]
+|"[[Mood (24kGoldn song)|Mood]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |18 September
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 38)|url=https://www.officialcharts.com/charts/irish-singles-chart/20200918/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Jason Derulo]]
+|"[[Take You Dancing]]"
+|style="text-align: center;" |7
+|style="text-align: center;" |2 October
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 40)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201002/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Internet Money]] and [[Gunna (rapper)|Gunna]] featuring [[Don Toliver]] and [[Nav (rapper)|Nav]]
+|"[[Lemonade (Internet Money and Gunna song)|Lemonade]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |16 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="3"|<ref>{{cite web |title=Official Irish Singles Chart (Week 42)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201016/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Paul Woolford (DJ)|Paul Woolford]] and [[Diplo]] featuring Kareen Lomax
+|"[[Looking for Me]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |16 October
+|style="text-align: center;" |2
+|-
+|[[Pop Smoke]]
+|"[[What You Know Bout Love]]"
+|style="text-align: center;" |5
+|style="text-align: center;" |16 October
+|style="text-align: center;" |-
+|-
+|[[Justin Bieber]] featuring [[Chance the Rapper]]
+|style="background:#9ff;"|"[[Holy (Justin Bieber song)|Holy]]" ◁
+|style="text-align: center;" |2
+|style="text-align: center;" |30 October
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 44)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201030/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[Positions (song)|Positions]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |30 October
+|style="text-align: center;" |3
+|-
+|[[Justin Bieber]] and [[Benny Blanco]]
+|"[[Lonely (Justin Bieber and Benny Blanco song)|Lonely]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |6 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 45)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201106/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Ariana Grande]]
+|style="background:#9ff;"|"[[34+35]]" ◁
+|style="text-align: center;" |4
+|style="text-align: center;" |6 November
+|style="text-align: center;" |-
+|-
+|[[Tate McRae]]
+|"[[You Broke Me First]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |13 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 46)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201113/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Miley Cyrus]]
+|"[[Midnight Sky]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |13 November
+|style="text-align: center;" |-
+|-
+|[[Billie Eilish]]
+|style="background:#9ff;"|"[[Therefore I Am (song)|Therefore I Am]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |20 November
+|style="text-align: center;" |1
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 47)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201120/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Dua Lipa]]
+|"[[Levitating (song)|Levitating]]"
+|style="text-align: center;" |4
+|style="text-align: center;" |27 November
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="5"|<ref>{{cite web |title=Official Irish Singles Chart (Week 48)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201127/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[Meduza (producers)|Meduza]] featuring [[Dermot Kennedy]]
+|style="background:#9ff;"|"[[Paradise (Meduza song)|Paradise]]" ◁
+|style="text-align: center;" |1
+|style="text-align: center;" |27 November
+|style="text-align: center;" |3
+|-
+|[[Miley Cyrus]] featuring [[Dua Lipa]]
+|style="background:#9ff;"|"[[Prisoner (Miley Cyrus song)|Prisoner]]" ◁
+|style="text-align: center;" |5
+|style="text-align: center;" |27 November
+|style="text-align: center;" |-
+|-
+|[[Wes Nelson]] and [[Hardy Caprio]]
+|"[[See Nobody]]"
+|style="text-align: center;" |9
+|style="text-align: center;" |27 November
+|style="text-align: center;" |-
+|-
+|[[Shawn Mendes]] and [[Justin Bieber]]
+|style="background:#9ff;"|"[[Monster (Shawn Mendes and Justin Bieber song)|Monster]]" ◁
+|style="text-align: center;" |10
+|style="text-align: center;" |27 November
+|style="text-align: center;" |-
+|-
+|[[Dermot Kennedy]]
+|"[[Giants (Dermot Kennedy song)|Giants]]"
+|style="text-align: center;" |1
+|style="text-align: center;" |4 December
+|style="text-align: center;" |4
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 49)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201204/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|[[The Kid Laroi]]
+|"[[Without You (The Kid Laroi song)|Without You]]"
+|style="text-align: center;" |3
+|style="text-align: center;" |11 December
+|style="text-align: center;" |-
+|style="text-align: center;" |<ref>{{cite web |title=Official Irish Singles Chart (Week 50)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201211/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|rowspan="2"|[[Taylor Swift]]
+|style="background:#9ff;"|"[[Willow (song)|Willow]]" ◁
+|style="text-align: center;" |3
+|style="text-align: center;" |18 December
+|style="text-align: center;" |-
+|style="text-align: center;" rowspan="2"|<ref>{{cite web |title=Official Irish Singles Chart (Week 51)|url=https://www.officialcharts.com/charts/irish-singles-chart/20201218/ie7501/ |publisher=[[Official Charts Company]] |access-date=13 June 2025}}</ref>
+|-
+|style="background:#9ff;"|"[[Champagne Problems (Taylor Swift song)|Champagne Problems]]" ◁
+|style="text-align: center;" |6
+|style="text-align: center;" |18 December
+|style="text-align: center;" |-
+|}
+
+==Entries by artist==
+The following table shows artists who achieved two or more top 10 entries in 2020. The figures include both main artists and featured artists and the peak position in brackets.
+
+{| class="wikitable sortable"
+!Entries
+!Artist
+!Songs
+|-
+|style="text-align: center" | 6
+| [[Justin Bieber]]
+| "[[Yummy (Justin Bieber song)|Yummy]]" (8), "[[Intentions (Justin Bieber song)|Intentions]]" (7), "[[Stuck with U]]" (2), "[[Holy (Justin Bieber song)|Holy]]" (2), "[[Lonely (Justin Bieber and Benny Blanco song)|Lonely]]" (9), "[[Monster (Shawn Mendes and Justin Bieber song)|Monster]]" (10)
+|-
+|style="text-align: center" | 5
+| [[Taylor Swift]]
+| "[[Exile (Taylor Swift song)|Exile]]" (3), "[[Cardigan (song)|Cardigan]]" (4), "[[The 1]]" (7), "[[Willow (song)|Willow]]" (3), "[[Champagne Problems (Taylor Swift song)|Champagne Problems]]" (6)
+|-
+| style="text-align:center" rowspan=3 | 4
+| [[Dua Lipa]]
+| "[[Physical (Dua Lipa song)|Physical]]" (2), "[[Break My Heart (Dua Lipa song)|Break My Heart]]" (3), "[[Levitating (song)|Levitating]]" (4), "[[Prisoner (Miley Cyrus song)|Prisoner]]" (5)
+|-
+| [[Juice Wrld]]
+| "[[Godzilla (Eminem song)|Godzilla]]" (1), "[[Righteous (song)|Righteous]]" (7), "[[Come & Go (Juice Wrld and Marshmello song)|Come & Go]]" (6), "[[Wishing Well (Juice Wrld song)|Wishing Well]]" (9)
+|-
+| [[Ariana Grande]]
+| "[[Stuck with U]]" (2), "[[Rain on Me (Lady Gaga and Ariana Grande song)|Rain on Me]]" (1), "[[Positions (song)|Positions]]" (1), "[[34+35]]" (4)
+|-
+| style="text-align:center" rowspan=2 | 3
+| [[Billie Eilish]]
+| "[[No Time to Die (song)|No Time to Die]]" (1), "[[My Future]]" (8), "[[Therefore I Am (song)|Therefore I Am]]" (1)
+|-
+| [[Drake (musician)|Drake]]
+| "[[Toosie Slide]]" (1), "[[Chicago Freestyle]]" (9), "[[Laugh Now Cry Later]]" (5)
+|-
+| style="text-align:center" rowspan=11 | 2
+| [[Doja Cat]]
+| "[[Say So]]" (4), "[[Boss Bitch (Doja Cat song)|Boss Bitch]]" (8)
+|-
+| [[DaBaby]]
+| "[[My Oh My (Camila Cabello song)|My Oh My]]" (6), "[[Rockstar (DaBaby song)|Rockstar]]" (1)
+|-
+| [[Roddy Ricch]]
+| "[[The Box (Roddy Ricch song)|The Box]]" (2), "[[Rockstar (DaBaby song)|Rockstar]]" (1)
+|-
+| [[Lady Gaga]]
+| "[[Stupid Love (Lady Gaga song)|Stupid Love]]" (6), "[[Rain on Me (Lady Gaga and Ariana Grande song)|Rain on Me]]" (1)
+|-
+| [[Joel Corry]]
+| "[[Lonely (Joel Corry song)|Lonely]]" (3), "[[Head & Heart]]" (1)
+|-
+| [[Megan Thee Stallion]]
+| "[[Savage (Megan Thee Stallion song)|Savage]]" (3), "[[WAP (song)|WAP]]" (1)
+|-
+| [[AJ Tracey]]
+| "[[Rain (Aitch and AJ Tracey song)|Rain]]" (10), "[[Ain't It Different]]" (5)
+|-
+| [[Jason Derulo]]
+| "[[Savage Love (Laxed – Siren Beat)]]" (1), "[[Take You Dancing]]" (7)
+|-
+| [[Pop Smoke]]
+| "[[Mood Swings (Pop Smoke song)|Mood Swings]]" (9), "[[What You Know Bout Love]]" (5)
+|-
+| [[Dermot Kennedy]]
+| "[[Giants (Dermot Kennedy song)|Giants]]" (1), "[[Paradise (Meduza song)|Paradise]]" (1)
+|-
+| [[Miley Cyrus]]
+| "[[Midnight Sky]]" (4), "[[Prisoner (Miley Cyrus song)|Prisoner]]" (5)
+|}
+
+==See also==
+*[[2020 in music]]
+*[[List of number-one singles of 2020 (Ireland)]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+{{DEFAULTSORT:Top 10 singles in 2020}}
+[[Category:2020 in Irish music]]
+[[Category:Irish record charts]]
+[[Category:2020 record charts|Ireland Singles]]
+[[Category:Lists of top 10 songs|Ireland 2020]]

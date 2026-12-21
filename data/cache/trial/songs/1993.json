@@ -1,0 +1,304 @@
+{
+  "year": 1993,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1993-01",
+      "rank": 1,
+      "title": "What's Up?",
+      "artist": "4 Non Blondes",
+      "score": 97,
+      "parts": {
+        "charts": 92,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "1993-07-10"
+      },
+      "us": {
+        "pos": 50,
+        "years": [
+          1993
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 2335350213,
+      "deezerRank": 969168
+    },
+    {
+      "id": "1993-02",
+      "rank": 2,
+      "title": "What Is Love",
+      "artist": "Haddaway",
+      "score": 78,
+      "parts": {
+        "charts": 58,
+        "youtube": 88,
+        "deezer": 96
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "1993-06-12"
+      },
+      "us": {
+        "pos": 82,
+        "years": [
+          1993,
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 517155594,
+      "deezerRank": 907443
+    },
+    {
+      "id": "1993-03",
+      "rank": 3,
+      "title": "I'd Do Anything for Love (But I Won't Do That)",
+      "artist": "Meat Loaf",
+      "score": 76,
+      "parts": {
+        "charts": 100,
+        "youtube": 79,
+        "deezer": 33
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "1993-10-09"
+      },
+      "us": {
+        "pos": 36,
+        "years": [
+          1993,
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 350395265,
+      "deezerRank": 632087
+    },
+    {
+      "id": "1993-04",
+      "rank": 4,
+      "title": "No Limit",
+      "artist": "2 Unlimited",
+      "score": 76,
+      "parts": {
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 75
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1993-01-30"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 178279599,
+      "deezerRank": 788301
+    },
+    {
+      "id": "1993-05",
+      "rank": 5,
+      "title": "The Power of Love",
+      "artist": "Celine Dion",
+      "score": 76,
+      "parts": {
+        "charts": 67,
+        "youtube": 83,
+        "deezer": 79
+      },
+      "released": 1993,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1994-02-05"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1994
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 378616511,
+      "deezerRank": 808526
+    },
+    {
+      "id": "1993-06",
+      "rank": 6,
+      "title": "Mr. Vain",
+      "artist": "Culture Beat",
+      "score": 71,
+      "parts": {
+        "charts": 96,
+        "youtube": 42,
+        "deezer": 71
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1993-08-21"
+      },
+      "us": {
+        "pos": 76,
+        "years": [
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 108107031,
+      "deezerRank": 783450
+    },
+    {
+      "id": "1993-07",
+      "rank": 7,
+      "title": "The Sign",
+      "artist": "Ace of Base",
+      "score": 70,
+      "parts": {
+        "charts": 83,
+        "youtube": 58,
+        "deezer": 67
+      },
+      "released": 1993,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 9,
+        "firstDate": "1994-03-05"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1994
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 166742671,
+      "deezerRank": 768803
+    },
+    {
+      "id": "1993-08",
+      "rank": 8,
+      "title": "Please Forgive Me",
+      "artist": "Bryan Adams",
+      "score": 69,
+      "parts": {
+        "charts": 71,
+        "youtube": 96,
+        "deezer": 29
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "1993-10-30"
+      },
+      "us": {
+        "pos": 27,
+        "years": [
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 1109923718,
+      "deezerRank": 610242
+    },
+    {
+      "id": "1993-09",
+      "rank": 9,
+      "title": "Return to Innocence",
+      "artist": "Enigma",
+      "score": 58,
+      "parts": {
+        "charts": 63,
+        "youtube": 67,
+        "deezer": 38
+      },
+      "released": 1993,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1994-02-12"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          1994
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 220439823,
+      "deezerRank": 632489
+    },
+    {
+      "id": "1993-10",
+      "rank": 10,
+      "title": "I Have Nothing",
+      "artist": "Whitney Houston",
+      "score": 57,
+      "parts": {
+        "charts": 4,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1993-05-01"
+      },
+      "us": {
+        "pos": 30,
+        "years": [
+          1993
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1075663635,
+      "deezerRank": 827825
+    }
+  ]
+}

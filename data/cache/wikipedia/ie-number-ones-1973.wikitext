@@ -1,0 +1,184 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1973.
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!Ref.
+|-
+| 4 January || align="center" | "[[Happy Xmas (War Is Over)]]" || align="center" | [[John Lennon]] and [[Yoko Ono]] and the [[Plastic Ono Band]] with the [[Harlem]] Community Choir || |<ref>{{cite web |title=January 4
+|url=https://www.irma.ie/birthday-number-ones/?date_day=04&date_month=01&date_year=1973 |website=[[Irish Recorded Music Association|IRMA]] |access-date=18 December 2026}}</ref>
+|-
+| 11 January || align="center" | "[[Whiskey In The Jar]]" || align="center" | [[Thin Lizzy]]
+|
+|-
+| 18 January || rowspan="4" align="center" | "[[Long Haired Lover from Liverpool]]" || rowspan="4" align="center" | [[Jimmy Osmond|Little Jimmy Osmond]]
+|
+|-
+| 25 January 
+|
+|-
+| 1 February 
+|
+|-
+| 8 February 
+|
+|-
+| 15 February || rowspan="2" align="center" | "[[Block Buster!]]" || rowspan="2" align="center" | [[The Sweet|Sweet]]
+|
+|-
+| 22 February
+|
+|-
+| 1 March || rowspan="2" align="center" | "[[I Love You Still]]" || rowspan="2" align="center" | [[Big Tom]]
+|
+|-
+| 8 March 
+|
+|-
+| 15 March || rowspan="2" align="center" | "[[Cum On Feel the Noize]]" || rowspan="2" align="center" | [[Slade]]
+|
+|-
+| 22 March 
+|
+|-
+| 29 March || rowspan="3" align="center" | "[[Get Down (Gilbert O'Sullivan song)|Get Down]]" || rowspan="3" align="center" | [[Gilbert O'Sullivan]] {{refn|group=nb|Two records were listed as number one this week the other being "20th Century Boy"}}
+|
+|-
+| 5 April 
+|
+|-
+| 12 April 
+|
+|-
+| 19 April || rowspan="6" align="center" | "[[Tie a Yellow Ribbon Round the Ole Oak Tree]]" || rowspan="6" align="center" | [[Tony Orlando and Dawn|Dawn]] featuring [[Tony Orlando]]
+|
+|-
+| 26 April 
+|
+|-
+| 3 May 
+|
+|-
+| 10 May 
+|
+|-
+| 17 May 
+|
+|-
+| 24 May 
+|
+|-
+| 31 May || align="center" | "[[See My Baby Jive]]" || align="center" | [[Wizzard]]
+|
+|-
+| 7 June || rowspan="3" align="center" |"[[Daisy a Day]]" || rowspan="3" align="center" | [[Danny Doyle (singer)|Danny Doyle]]
+|
+|-
+| 14 June 
+|
+|-
+| 21 June 
+|
+|-
+| 28 June || rowspan="2" align="center" | "[[Rubber Bullets]]" || rowspan="2" align="center" | [[10cc]]
+|
+|-
+| 5 July 
+|
+|-
+| 12 July || align="center" | "[[Skweeze Me, Pleeze Me]]" || align="center" | Slade
+|
+|-
+| 19 July || rowspan="5" align="center" | "[[Welcome Home (Peters and Lee song)|Welcome Home]]" || rowspan="5" align="center" | [[Peters and Lee]]
+|
+|-
+| 26 July 
+|
+|-
+| 2 August 
+|
+|-
+| 9 August 
+|
+|-
+| 16 August 
+|
+|-
+| 23 August || rowspan="2" align="center" | "[[Where the 3 Counties Meet]]" || rowspan="2" align="center" | [[Brendan Shine]]
+|
+|-
+| 30 August 
+|
+|-
+| 6 September || rowspan="2" align="center" | "[[Young Love (1956 song)|Young Love]]" || rowspan="2" align="center" | [[Donny Osmond]]
+|
+|-
+| 13 September 
+|
+|-
+| 20 September || align="center" | "[[The Dean and I]]"|| align="center" | [[10cc]]
+|
+|-
+| 27 September || rowspan="3" align="center" | "[[The Ballroom Blitz]]" || rowspan="3" align="center" | Sweet
+|
+|-
+| 4 October 
+|
+|-
+| 11 October 
+|
+|-
+| 18 October || rowspan="3" align="center" | "[[My Friend Stan]]" || rowspan="3" align="center" | Slade
+|
+|-
+| 25 October 
+|
+|-
+| 1 November 
+|
+|-
+| 8 November || rowspan="2" align="center" | "[[For the Good Times (song)|For The Good Times]]" || rowspan="2" align="center" | [[Perry Como]]
+|
+|-
+| 15 November 
+|
+|-
+| 22 November || rowspan="4" align="center" | "[[The Helicopter Song|Up and Away (The Helicopter Song)]]" || rowspan="4" align="center" | [[The Wolfe Tones]]
+|
+|-
+| 29 November 
+|
+|-
+| 6 December 
+|
+|-
+| 13 December 
+|
+|-
+| 20 December || rowspan="2" align="center" | "[[Merry Xmas Everybody]]" || rowspan="2" align="center" | Slade
+|<ref name=":0">{{Cite news |date=19 December 2020 |title=The top 10 this week in 1973: Battle of the giants in a classic Christmas chart |url=https://www.independent.ie/regionals/sligo/lifestyle/the-top-10-this-week-in-1973-battle-of-the-giants-in-a-classic-christmas-chart/39877574.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 27 December 
+|<ref name=":0" />
+|}
+
+== See also ==
+* [[1973 in music]]
+* [[Irish Singles Chart]]
+* [[List of artists who reached number one in Ireland]]
+
+==Notes==
+{{Reflist|group=nb}}
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1973 in Irish music]]
+[[Category:1973 record charts]]
+[[Category:Lists of number-one songs in Ireland|1973]]

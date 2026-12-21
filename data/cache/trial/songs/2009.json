@@ -1,0 +1,294 @@
+{
+  "year": 2009,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2009-01",
+      "rank": 1,
+      "title": "Bad Romance",
+      "artist": "Lady Gaga",
+      "score": 95,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 88
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2009-11-14"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2010
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 2105521356,
+      "deezerRank": 935033
+    },
+    {
+      "id": "2009-02",
+      "rank": 2,
+      "title": "I Gotta Feeling",
+      "artist": "Black Eyed Peas",
+      "score": 90,
+      "parts": {
+        "charts": 100,
+        "youtube": 83,
+        "deezer": 83
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 17,
+        "firstDate": "2009-08-08"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2009,
+          2010
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 12
+      },
+      "youtubeViews": 1029297644,
+      "deezerRank": 931246
+    },
+    {
+      "id": "2009-03",
+      "rank": 3,
+      "title": "Fireflies",
+      "artist": "Owl City",
+      "score": 70,
+      "parts": {
+        "charts": 79,
+        "youtube": 67,
+        "deezer": 58
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2010-01-23"
+      },
+      "us": {
+        "pos": 30,
+        "years": [
+          2009,
+          2010
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 650079276,
+      "deezerRank": 838834
+    },
+    {
+      "id": "2009-04",
+      "rank": 4,
+      "title": "Boom Boom Pow",
+      "artist": "Black Eyed Peas",
+      "score": 68,
+      "parts": {
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 46
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2009-05-23"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2009
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 563656167,
+      "deezerRank": 817297
+    },
+    {
+      "id": "2009-05",
+      "rank": 5,
+      "title": "Right Round",
+      "artist": "Flo Rida featuring Kesha",
+      "score": 68,
+      "parts": {
+        "charts": 92,
+        "youtube": 33,
+        "deezer": 79
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "2009-03-14"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2009
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 363796139,
+      "deezerRank": 899527
+    },
+    {
+      "id": "2009-06",
+      "rank": 6,
+      "title": "Halo",
+      "artist": "Beyoncé",
+      "score": 68,
+      "parts": {
+        "charts": 29,
+        "youtube": 96,
+        "deezer": 92
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 8,
+        "firstDate": "2009-03-28"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2009
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1886231594,
+      "deezerRank": 944434
+    },
+    {
+      "id": "2009-07",
+      "rank": 7,
+      "title": "Hey, Soul Sister",
+      "artist": "Train",
+      "score": 65,
+      "parts": {
+        "charts": 83,
+        "youtube": 42,
+        "deezer": 67
+      },
+      "released": 2009,
+      "chartYear": 2010,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          2010
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 446702938,
+      "deezerRank": 864767
+    },
+    {
+      "id": "2009-08",
+      "rank": 8,
+      "title": "Stereo Love",
+      "artist": "Edward Maya & Vika Jigulina",
+      "score": 59,
+      "parts": {
+        "charts": 54,
+        "youtube": 79,
+        "deezer": 38
+      },
+      "released": 2009,
+      "chartYear": 2010,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "2010-05-22"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 793844782,
+      "deezerRank": 798682
+    },
+    {
+      "id": "2009-09",
+      "rank": 9,
+      "title": "Empire State of Mind",
+      "artist": "Jay-Z featuring Alicia Keys",
+      "score": 58,
+      "parts": {
+        "charts": 33,
+        "youtube": 58,
+        "deezer": 96
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "2009-10-03"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          2009,
+          2010
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 562567211,
+      "deezerRank": 947001
+    },
+    {
+      "id": "2009-10",
+      "rank": 10,
+      "title": "Need You Now",
+      "artist": "Lady Antebellum",
+      "score": 56,
+      "parts": {
+        "charts": 63,
+        "youtube": 75,
+        "deezer": 21
+      },
+      "released": 2009,
+      "chartYear": 2010,
+      "uk": null,
+      "us": {
+        "pos": 2,
+        "years": [
+          2010
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 762529774,
+      "deezerRank": 746301
+    }
+  ]
+}

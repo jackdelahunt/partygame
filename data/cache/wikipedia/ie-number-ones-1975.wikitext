@@ -1,0 +1,184 @@
+{{short description|None}}
+{{More citations needed|date=June 2024}}
+{{Use Hiberno-English|date=June 2024}}
+{{Use dmy dates|date=June 2024}}
+
+This is a list of singles which have reached number one on the [[Irish Singles Chart]] in 1975.
+
+{| class="wikitable"
+! Issue date || Song || Artist
+!Ref.
+|-
+| 2 January || rowspan="2" align="center" | "[[Lonely This Christmas]]" || rowspan="2" align="center" | [[Mud (band)|Mud]]
+|
+|-
+| 9 January 
+|
+|-
+| 16 January || rowspan="2" align="center" | "[[Streets of London (song)|Streets Of London]]" || rowspan="2" align="center" | [[Ralph McTell]]
+|
+|-
+| 23 January 
+|
+|-
+| 30 January || align="center" | "[[Ms Grace]]" || align="center" | [[The Tymes]]
+|
+|-
+| 6 February || rowspan="4" align="center" | "[[January (Pilot song)|January]]" || rowspan="4" align="center" | [[Pilot (Scottish band)|Pilot]]
+|
+|-
+| 13 February 
+|
+|-
+| 20 February 
+|
+|- d
+| 27 February 
+|
+|-
+| 6 March || rowspan="2" align="center" | "[[Make Me Smile (Come Up and See Me)]]" || rowspan="2" align="center" | [[Steve Harley & Cockney Rebel]]
+|
+|-
+| 13 March 
+|
+|-
+| 20 March || align="center" | "[[If (Bread song)|If]]" || align="center" | [[Telly Savalas]]
+|
+|-
+| 27 March || rowspan="4" align="center" | "[[Bye, Bye, Baby (Baby, Goodbye)|Bye Bye Baby]]" || rowspan="4" align="center" | [[Bay City Rollers]]
+|
+|-
+| 3 April 
+|
+|-
+| 10 April 
+|
+|-
+| 17 April 
+|
+|-
+| 24 April || rowspan="2" align="center" | "Love Is All" || rowspan="2" align="center" | [[Red Hurley]]
+|
+|-
+| 1 May 
+|
+|-
+| 8 May || rowspan="3" align="center" | "[[Oh Boy (Mud song)|Oh Boy]]" || rowspan="3" align="center" | Mud
+|
+|-
+| 15 May 
+|
+|-
+| 22 May 
+|
+|-
+| 29 May || rowspan="3" align="center" | "[[Stand by Your Man]]" || rowspan="3" align="center" | [[Tammy Wynette]]
+|
+|-
+| 5 June 
+|
+|-
+| 12 June 
+|
+|-
+| 19 June || align="center" | "[[Three Steps to Heaven (song)|Three Steps To Heaven]]" || align="center" | [[Showaddywaddy]]
+|
+|-
+| 26 June || align="center" | "[[The Proud One (song)|The Proud One]]" || align="center" | [[The Osmonds]]
+|
+|-
+| 3 July || rowspan="2" align="center" | "[[I'm Not in Love]]" || rowspan="2" align="center" | [[10cc]]
+|
+|-
+| 10 July 
+|
+|-
+| 17 July || rowspan="2" align="center" | "[[Tears on My Pillow (Johnny Nash song)|Tears on My Pillow]]" || rowspan="2" align="center" | [[Johnny Nash]]
+|
+|-
+| 24 July 
+|
+|-
+| 31 July || rowspan="2" align="center" | "[[Give a Little Love (Bay City Rollers song)|Give a Little Love]]" || rowspan="2" align="center" | Bay City Rollers
+|
+|-
+| 7 August 
+|
+|-
+| 14 August || rowspan="2" align="center" | "[[Barbados (Typically Tropical song)|Barbados]]" || rowspan="2" align="center" | [[Typically Tropical]]
+|
+|-
+| 21 August 
+|
+|-
+| 28 August || rowspan="4" align="center" | "[[Can't Give You Anything (But My Love)]]" || rowspan="4" align="center" | [[The Stylistics]]
+|
+|-
+| 4 September 
+|
+|-
+| 11 September 
+|
+|-
+|18 September
+|
+|-
+| 25 September || align="center" | "[[Sailing (Rod Stewart song)|Sailing]]" || align="center" | [[Rod Stewart]]
+|<ref>{{Cite news |date=6 September 2023 |title=Retro Top Ten Chart 1975: The huge hit Rod Stewart did not want released as a single |url=https://www.independent.ie/regionals/wexford/lifestyle/retro-top-ten-chart-1975-the-huge-hit-rod-stewart-did-not-want-released-as-a-single/a1725986403.html |access-date=2024-06-16 |work=Irish Independent}}</ref>
+|-
+| 2 October 
+| align="center"|"[[Moonlighting (Leo Sayer song)|Moonlighting]]"
+| align="center"|[[Leo Sayer]]
+|
+|-
+| 9 October || rowspan="2" align="center" | "[[Hold Me Close]]" || rowspan="2" align="center" | [[David Essex]]
+|
+|-
+| 16 October 
+|
+|-
+| 23 October || rowspan="6" align="center" | "[[Rhinestone Cowboy]]" || rowspan="6" align="center" | [[Glen Campbell]]
+|
+|-
+| 30 October 
+|
+|-
+| 6 November 
+|
+|-
+| 13 November 
+|
+|-
+| 20 November 
+|
+|-
+| 27 November 
+|
+|-
+| 4 December || align="center" |"[[Brand New Key|The Combine Harvester]]" || align="center" | [[Brendan Grace]]
+|
+|-
+| 11 December || align="center" | "[[Imagine (song)|Imagine]]" || align="center" | [[John Lennon]]
+|
+|-
+| 18 December || rowspan="2" align="center" | "[[Bohemian Rhapsody]]" || rowspan="2" align="center" | [[Queen (band)|Queen]]
+|
+|-
+| 25 December 
+|
+|-
+|}
+
+==See also==
+*[[1975 in music]]
+*[[Irish Singles Chart]]
+*[[List of artists who reached number one in Ireland]]
+
+==References==
+{{reflist}}
+
+{{Irish Music Charts}}
+
+[[Category:1975 in Irish music]]
+[[Category:1975 record charts]]
+[[Category:Lists of number-one songs in Ireland|1975]]

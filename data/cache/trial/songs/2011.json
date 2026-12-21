@@ -1,0 +1,316 @@
+{
+  "year": 2011,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2011-01",
+      "rank": 1,
+      "title": "Somebody That I Used to Know",
+      "artist": "Gotye featuring Kimbra",
+      "score": 92,
+      "parts": {
+        "charts": 100,
+        "youtube": 92,
+        "deezer": 79
+      },
+      "released": 2011,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 18,
+        "firstDate": "2012-02-18"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 2758758230,
+      "deezerRank": 948994
+    },
+    {
+      "id": "2011-02",
+      "rank": 2,
+      "title": "Someone Like You",
+      "artist": "Adele",
+      "score": 89,
+      "parts": {
+        "charts": 88,
+        "youtube": 88,
+        "deezer": 92
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2011-02-26"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2011,
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 2629039060,
+      "deezerRank": 954878
+    },
+    {
+      "id": "2011-03",
+      "rank": 3,
+      "title": "Call Me Maybe",
+      "artist": "Carly Rae Jepsen",
+      "score": 83,
+      "parts": {
+        "charts": 92,
+        "youtube": 79,
+        "deezer": 75
+      },
+      "released": 2011,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2012-04-14"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1901473193,
+      "deezerRank": 947822
+    },
+    {
+      "id": "2011-04",
+      "rank": 4,
+      "title": "We Found Love",
+      "artist": "Rihanna featuring Calvin Harris",
+      "score": 81,
+      "parts": {
+        "charts": 96,
+        "youtube": 58,
+        "deezer": 88
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2011-10-15"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2011,
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 1210624726,
+      "deezerRank": 953437
+    },
+    {
+      "id": "2011-05",
+      "rank": 5,
+      "title": "On the Floor",
+      "artist": "Jennifer Lopez featuring Pitbull",
+      "score": 76,
+      "parts": {
+        "charts": 63,
+        "youtube": 96,
+        "deezer": 71
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2011-04-09"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2011
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 3007881780,
+      "deezerRank": 931346
+    },
+    {
+      "id": "2011-06",
+      "rank": 6,
+      "title": "Give Me Everything",
+      "artist": "Pitbull featuring Ne-Yo, Afrojack & Nayer",
+      "score": 71,
+      "parts": {
+        "charts": 83,
+        "youtube": 67,
+        "deezer": 58
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2011-05-21"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2011
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 1422304696,
+      "deezerRank": 910489
+    },
+    {
+      "id": "2011-07",
+      "rank": 7,
+      "title": "We Are Young",
+      "artist": "Fun featuring Janelle Monáe",
+      "score": 67,
+      "parts": {
+        "charts": 79,
+        "youtube": 63,
+        "deezer": 54
+      },
+      "released": 2011,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2012-06-02"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1384804412,
+      "deezerRank": 897622
+    },
+    {
+      "id": "2011-08",
+      "rank": 8,
+      "title": "What Makes You Beautiful",
+      "artist": "One Direction",
+      "score": 62,
+      "parts": {
+        "charts": 67,
+        "youtube": 75,
+        "deezer": 38
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2011-09-24"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 1757112567,
+      "deezerRank": 850146
+    },
+    {
+      "id": "2011-09",
+      "rank": 9,
+      "title": "Moves Like Jagger",
+      "artist": "Maroon 5 featuring Christina Aguilera",
+      "score": 60,
+      "parts": {
+        "charts": 71,
+        "youtube": 46,
+        "deezer": 63
+      },
+      "released": 2011,
+      "chartYear": 2011,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 16,
+        "firstDate": "2011-09-10"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2011,
+          2012
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 863366236,
+      "deezerRank": 916231
+    },
+    {
+      "id": "2011-10",
+      "rank": 10,
+      "title": "Titanium",
+      "artist": "David Guetta featuring Sia",
+      "score": 60,
+      "parts": {
+        "charts": 17,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 2011,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2012-01-21"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2012
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2236404812,
+      "deezerRank": 956365
+    }
+  ]
+}

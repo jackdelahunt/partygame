@@ -1,0 +1,290 @@
+{
+  "year": 1999,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1999-01",
+      "rank": 1,
+      "title": "No Scrubs",
+      "artist": "TLC",
+      "score": 88,
+      "parts": {
+        "charts": 96,
+        "youtube": 71,
+        "deezer": 100
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1999-05-08"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1999
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 550624723,
+      "deezerRank": 968382
+    },
+    {
+      "id": "1999-02",
+      "rank": 2,
+      "title": "I Want It That Way",
+      "artist": "Backstreet Boys",
+      "score": 85,
+      "parts": {
+        "charts": 71,
+        "youtube": 100,
+        "deezer": 88
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1999-05-15"
+      },
+      "us": {
+        "pos": 15,
+        "years": [
+          1999
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1857371786,
+      "deezerRank": 899965
+    },
+    {
+      "id": "1999-03",
+      "rank": 3,
+      "title": "Mambo No. 5 (A Little Bit of...)",
+      "artist": "Lou Bega",
+      "score": 85,
+      "parts": {
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1999-09-04"
+      },
+      "us": {
+        "pos": 42,
+        "years": [
+          1999
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 631165168,
+      "deezerRank": 832595
+    },
+    {
+      "id": "1999-04",
+      "rank": 4,
+      "title": "Maria Maria",
+      "artist": "Santana featuring The Product G&B",
+      "score": 76,
+      "parts": {
+        "charts": 63,
+        "youtube": 96,
+        "deezer": 71
+      },
+      "released": 1999,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 1,
+        "firstDate": "2000-08-05"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2000
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 716121268,
+      "deezerRank": 821892
+    },
+    {
+      "id": "1999-05",
+      "rank": 5,
+      "title": "Livin' la Vida Loca",
+      "artist": "Ricky Martin",
+      "score": 76,
+      "parts": {
+        "charts": 100,
+        "youtube": 88,
+        "deezer": 21
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1999-07-17"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1999
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 646900983,
+      "deezerRank": 713429
+    },
+    {
+      "id": "1999-06",
+      "rank": 6,
+      "title": "Say My Name",
+      "artist": "Destiny's Child",
+      "score": 74,
+      "parts": {
+        "charts": 67,
+        "youtube": 67,
+        "deezer": 96
+      },
+      "released": 1999,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 2,
+        "firstDate": "2000-04-08"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2000
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 492580898,
+      "deezerRank": 960587
+    },
+    {
+      "id": "1999-07",
+      "rank": 7,
+      "title": "Genie in a Bottle",
+      "artist": "Christina Aguilera",
+      "score": 72,
+      "parts": {
+        "charts": 88,
+        "youtube": 50,
+        "deezer": 79
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1999-10-16"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1999
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 403235295,
+      "deezerRank": 839115
+    },
+    {
+      "id": "1999-08",
+      "rank": 8,
+      "title": "Smooth",
+      "artist": "Santana featuring Rob Thomas",
+      "score": 64,
+      "parts": {
+        "charts": 79,
+        "youtube": 63,
+        "deezer": 42
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 2,
+        "firstDate": "2000-04-01"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1999,
+          2000
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 461297726,
+      "deezerRank": 740526
+    },
+    {
+      "id": "1999-09",
+      "rank": 9,
+      "title": "The Bad Touch",
+      "artist": "Bloodhound Gang",
+      "score": 63,
+      "parts": {
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 25
+      },
+      "released": 1999,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 8,
+        "firstDate": "2000-05-06"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 558994166,
+      "deezerRank": 715625
+    },
+    {
+      "id": "1999-10",
+      "rank": 10,
+      "title": "Scar Tissue",
+      "artist": "Red Hot Chili Peppers",
+      "score": 55,
+      "parts": {
+        "charts": 0,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": null,
+      "us": {
+        "pos": 34,
+        "years": [
+          1999
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 660565860,
+      "deezerRank": 914445
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "year": 1979,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1979-01",
+      "rank": 1,
+      "title": "Another Brick in the Wall (Part 2)",
+      "artist": "Pink Floyd",
+      "score": 85,
+      "parts": {
+        "charts": 83,
+        "youtube": 79,
+        "deezer": 96
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1979-12-08"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 146890001,
+      "deezerRank": 887839
+    },
+    {
+      "id": "1979-02",
+      "rank": 2,
+      "title": "Rock with You",
+      "artist": "Michael Jackson",
+      "score": 74,
+      "parts": {
+        "charts": 50,
+        "youtube": 96,
+        "deezer": 83
+      },
+      "released": 1979,
+      "chartYear": 1980,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1980-03-01"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1980
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 553658280,
+      "deezerRank": 842468
+    },
+    {
+      "id": "1979-03",
+      "rank": 3,
+      "title": "Crazy Little Thing Called Love",
+      "artist": "Queen",
+      "score": 73,
+      "parts": {
+        "charts": 63,
+        "youtube": 88,
+        "deezer": 71
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1979-11-24"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1980
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 227827935,
+      "deezerRank": 769459
+    },
+    {
+      "id": "1979-04",
+      "rank": 4,
+      "title": "Chiquitita",
+      "artist": "ABBA",
+      "score": 69,
+      "parts": {
+        "charts": 42,
+        "youtube": 92,
+        "deezer": 79
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1979-02-03"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 345905427,
+      "deezerRank": 809137
+    },
+    {
+      "id": "1979-05",
+      "rank": 5,
+      "title": "Tragedy",
+      "artist": "Bee Gees",
+      "score": 65,
+      "parts": {
+        "charts": 88,
+        "youtube": 46,
+        "deezer": 54
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1979-03-03"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          1979
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 37903876,
+      "deezerRank": 740148
+    },
+    {
+      "id": "1979-06",
+      "rank": 6,
+      "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+      "artist": "ABBA",
+      "score": 63,
+      "parts": {
+        "charts": 8,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1979-10-27"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 778275106,
+      "deezerRank": 935426
+    },
+    {
+      "id": "1979-07",
+      "rank": 7,
+      "title": "Message in a Bottle",
+      "artist": "The Police",
+      "score": 63,
+      "parts": {
+        "charts": 29,
+        "youtube": 83,
+        "deezer": 88
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1979-09-22"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 161254128,
+      "deezerRank": 878671
+    },
+    {
+      "id": "1979-08",
+      "rank": 8,
+      "title": "My Sharona",
+      "artist": "The Knack",
+      "score": 59,
+      "parts": {
+        "charts": 58,
+        "youtube": 58,
+        "deezer": 63
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 2,
+        "firstDate": "1979-07-28"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1979
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 48521356,
+      "deezerRank": 756545
+    },
+    {
+      "id": "1979-09",
+      "rank": 9,
+      "title": "When You're in Love with a Beautiful Woman",
+      "artist": "Dr. Hook",
+      "score": 55,
+      "parts": {
+        "charts": 100,
+        "youtube": 38,
+        "deezer": 8
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1979-11-17"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          1979
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 33235523,
+      "deezerRank": 489034
+    },
+    {
+      "id": "1979-10",
+      "rank": 10,
+      "title": "Video Killed the Radio Star",
+      "artist": "The Buggles",
+      "score": 55,
+      "parts": {
+        "charts": 33,
+        "youtube": 71,
+        "deezer": 67
+      },
+      "released": 1979,
+      "chartYear": 1979,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1979-10-20"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 108386790,
+      "deezerRank": 769448
+    }
+  ]
+}

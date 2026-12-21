@@ -1,0 +1,294 @@
+{
+  "year": 1988,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1988-01",
+      "rank": 1,
+      "title": "Sweet Child o' Mine",
+      "artist": "Guns N' Roses",
+      "score": 82,
+      "parts": {
+        "charts": 54,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1989-06-17"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1988
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2053438902,
+      "deezerRank": 934281
+    },
+    {
+      "id": "1988-02",
+      "rank": 2,
+      "title": "One More Try",
+      "artist": "George Michael",
+      "score": 78,
+      "parts": {
+        "charts": 79,
+        "youtube": 83,
+        "deezer": 67
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 8,
+        "weeksInTop10": 2,
+        "firstDate": "1988-04-30"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1988
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 262119514,
+      "deezerRank": 741021
+    },
+    {
+      "id": "1988-03",
+      "rank": 3,
+      "title": "Girl You Know It's True",
+      "artist": "Milli Vanilli",
+      "score": 63,
+      "parts": {
+        "charts": 58,
+        "youtube": 79,
+        "deezer": 46
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1988-11-05"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          1989
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 259942967,
+      "deezerRank": 639172
+    },
+    {
+      "id": "1988-04",
+      "rank": 4,
+      "title": "A Groovy Kind of Love",
+      "artist": "Phil Collins",
+      "score": 62,
+      "parts": {
+        "charts": 96,
+        "youtube": 29,
+        "deezer": 54
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1988-09-10"
+      },
+      "us": {
+        "pos": 29,
+        "years": [
+          1988
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 38965928,
+      "deezerRank": 681099
+    },
+    {
+      "id": "1988-05",
+      "rank": 5,
+      "title": "Orinoco Flow",
+      "artist": "Enya",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 54,
+        "deezer": 50
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1988-10-29"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 109460156,
+      "deezerRank": 664065
+    },
+    {
+      "id": "1988-06",
+      "rank": 6,
+      "title": "Fast Car",
+      "artist": "Tracy Chapman",
+      "score": 59,
+      "parts": {
+        "charts": 29,
+        "youtube": 67,
+        "deezer": 96
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1988-07-16"
+      },
+      "us": {
+        "pos": 76,
+        "years": [
+          1988
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 189307185,
+      "deezerRank": 875423
+    },
+    {
+      "id": "1988-07",
+      "rank": 7,
+      "title": "Paradise City",
+      "artist": "Guns N' Roses",
+      "score": 59,
+      "parts": {
+        "charts": 8,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 1988,
+      "chartYear": 1989,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1989-04-01"
+      },
+      "us": {
+        "pos": 86,
+        "years": [
+          1989
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 949671134,
+      "deezerRank": 839016
+    },
+    {
+      "id": "1988-08",
+      "rank": 8,
+      "title": "Man in the Mirror",
+      "artist": "Michael Jackson",
+      "score": 57,
+      "parts": {
+        "charts": 21,
+        "youtube": 75,
+        "deezer": 92
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 3,
+        "firstDate": "2009-07-11"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          1988
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 223227887,
+      "deezerRank": 842795
+    },
+    {
+      "id": "1988-09",
+      "rank": 9,
+      "title": "Listen to Your Heart",
+      "artist": "Roxette",
+      "score": 57,
+      "parts": {
+        "charts": 13,
+        "youtube": 92,
+        "deezer": 79
+      },
+      "released": 1988,
+      "chartYear": 1989,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 3,
+        "firstDate": "1990-08-25"
+      },
+      "us": {
+        "pos": 22,
+        "years": [
+          1989
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 495113792,
+      "deezerRank": 787885
+    },
+    {
+      "id": "1988-10",
+      "rank": 10,
+      "title": "Mistletoe and Wine",
+      "artist": "Cliff Richard",
+      "score": 57,
+      "parts": {
+        "charts": 92,
+        "youtube": 13,
+        "deezer": 63
+      },
+      "released": 1988,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1988-12-10"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 25733667,
+      "deezerRank": 688845
+    }
+  ]
+}

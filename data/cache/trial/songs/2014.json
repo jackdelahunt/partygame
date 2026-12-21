@@ -1,0 +1,311 @@
+{
+  "year": 2014,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2014-01",
+      "rank": 1,
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson",
+      "score": 100,
+      "parts": {
+        "charts": 100,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 18,
+        "firstDate": "2014-12-20"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2015
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 7
+      },
+      "youtubeViews": 5966622836,
+      "deezerRank": 951385
+    },
+    {
+      "id": "2014-02",
+      "rank": 2,
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran",
+      "score": 88,
+      "parts": {
+        "charts": 96,
+        "youtube": 96,
+        "deezer": 63
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 20,
+        "firstDate": "2014-10-18"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2015
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 4076356228,
+      "deezerRank": 878396
+    },
+    {
+      "id": "2014-03",
+      "rank": 3,
+      "title": "Stay with Me",
+      "artist": "Sam Smith",
+      "score": 69,
+      "parts": {
+        "charts": 88,
+        "youtube": 58,
+        "deezer": 54
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2014-05-31"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1300745005,
+      "deezerRank": 865987
+    },
+    {
+      "id": "2014-04",
+      "rank": 4,
+      "title": "Shake It Off",
+      "artist": "Taylor Swift",
+      "score": 68,
+      "parts": {
+        "charts": 50,
+        "youtube": 83,
+        "deezer": 75
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 12,
+        "firstDate": "2014-10-25"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 3765951814,
+      "deezerRank": 892566
+    },
+    {
+      "id": "2014-05",
+      "rank": 5,
+      "title": "Blank Space",
+      "artist": "Taylor Swift",
+      "score": 68,
+      "parts": {
+        "charts": 67,
+        "youtube": 88,
+        "deezer": 42
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 10,
+        "firstDate": "2014-12-13"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2015
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 3900816937,
+      "deezerRank": 856483
+    },
+    {
+      "id": "2014-06",
+      "rank": 6,
+      "title": "Summer",
+      "artist": "Calvin Harris",
+      "score": 66,
+      "parts": {
+        "charts": 54,
+        "youtube": 71,
+        "deezer": 79
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "2014-05-10"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          2014
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 1815640420,
+      "deezerRank": 901999
+    },
+    {
+      "id": "2014-07",
+      "rank": 7,
+      "title": "All About That Bass",
+      "artist": "Meghan Trainor",
+      "score": 65,
+      "parts": {
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 8
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2014-10-11"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 2722540919,
+      "deezerRank": 745479
+    },
+    {
+      "id": "2014-08",
+      "rank": 8,
+      "title": "Problem",
+      "artist": "Ariana Grande",
+      "score": 64,
+      "parts": {
+        "charts": 83,
+        "youtube": 63,
+        "deezer": 33
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2014-07-12"
+      },
+      "us": {
+        "pos": 9,
+        "years": [
+          2014
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 1508400816,
+      "deezerRank": 831920
+    },
+    {
+      "id": "2014-09",
+      "rank": 9,
+      "title": "Chandelier",
+      "artist": "Sia",
+      "score": 62,
+      "parts": {
+        "charts": 25,
+        "youtube": 79,
+        "deezer": 96
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 2,
+        "firstDate": "2014-07-12"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          2014,
+          2015
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 2969868496,
+      "deezerRank": 937345
+    },
+    {
+      "id": "2014-10",
+      "rank": 10,
+      "title": "Rather Be",
+      "artist": "Clean Bandit",
+      "score": 60,
+      "parts": {
+        "charts": 75,
+        "youtube": 38,
+        "deezer": 67
+      },
+      "released": 2014,
+      "chartYear": 2014,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2014-02-01"
+      },
+      "us": {
+        "pos": 41,
+        "years": [
+          2014
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 847769734,
+      "deezerRank": 888061
+    }
+  ]
+}

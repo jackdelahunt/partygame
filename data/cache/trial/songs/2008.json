@@ -1,0 +1,306 @@
+{
+  "year": 2008,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "2008-01",
+      "rank": 1,
+      "title": "Poker Face",
+      "artist": "Lady Gaga",
+      "score": 96,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 2008,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 13,
+        "firstDate": "2009-03-28"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          2009
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 1861382047,
+      "deezerRank": 919170
+    },
+    {
+      "id": "2008-02",
+      "rank": 2,
+      "title": "I Kissed a Girl",
+      "artist": "Katy Perry",
+      "score": 80,
+      "parts": {
+        "charts": 100,
+        "youtube": 46,
+        "deezer": 96
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2008-08-16"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2008
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 344233937,
+      "deezerRank": 936962
+    },
+    {
+      "id": "2008-03",
+      "rank": 3,
+      "title": "Take a Bow",
+      "artist": "Rihanna",
+      "score": 69,
+      "parts": {
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 25
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2008-05-31"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          2008
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 907997114,
+      "deezerRank": 756194
+    },
+    {
+      "id": "2008-04",
+      "rank": 4,
+      "title": "Hot n Cold",
+      "artist": "Katy Perry",
+      "score": 65,
+      "parts": {
+        "charts": 38,
+        "youtube": 96,
+        "deezer": 67
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 11,
+        "firstDate": "2008-11-01"
+      },
+      "us": {
+        "pos": 25,
+        "years": [
+          2008,
+          2009
+        ]
+      },
+      "ie": {
+        "peak": 3
+      },
+      "youtubeViews": 1381862128,
+      "deezerRank": 861841
+    },
+    {
+      "id": "2008-05",
+      "rank": 5,
+      "title": "4 Minutes",
+      "artist": "Madonna featuring Justin Timberlake & Timbaland",
+      "score": 65,
+      "parts": {
+        "charts": 88,
+        "youtube": 29,
+        "deezer": 79
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "2008-04-26"
+      },
+      "us": {
+        "pos": 23,
+        "years": [
+          2008
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 268510403,
+      "deezerRank": 868397
+    },
+    {
+      "id": "2008-06",
+      "rank": 6,
+      "title": "American Boy",
+      "artist": "Estelle featuring Kanye West",
+      "score": 62,
+      "parts": {
+        "charts": 67,
+        "youtube": 42,
+        "deezer": 83
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "2008-03-29"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          2008
+        ]
+      },
+      "ie": {
+        "peak": 2
+      },
+      "youtubeViews": 332072008,
+      "deezerRank": 894969
+    },
+    {
+      "id": "2008-07",
+      "rank": 7,
+      "title": "Just Dance",
+      "artist": "Lady Gaga featuring Colby O'Donis",
+      "score": 62,
+      "parts": {
+        "charts": 92,
+        "youtube": 67,
+        "deezer": 8
+      },
+      "released": 2008,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2009-01-10"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2009
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 5
+      },
+      "youtubeViews": 559165780,
+      "deezerRank": 692347
+    },
+    {
+      "id": "2008-08",
+      "rank": 8,
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "score": 61,
+      "parts": {
+        "charts": 63,
+        "youtube": 79,
+        "deezer": 33
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "2009-03-07"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2008,
+          2009
+        ]
+      },
+      "ie": {
+        "peak": 7
+      },
+      "youtubeViews": 840565929,
+      "deezerRank": 776570
+    },
+    {
+      "id": "2008-09",
+      "rank": 9,
+      "title": "Single Ladies (Put a Ring on It)",
+      "artist": "Beyoncé",
+      "score": 60,
+      "parts": {
+        "charts": 33,
+        "youtube": 92,
+        "deezer": 58
+      },
+      "released": 2008,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 7,
+        "firstDate": "2009-01-24"
+      },
+      "us": {
+        "pos": 8,
+        "years": [
+          2009
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 1081019509,
+      "deezerRank": 831698
+    },
+    {
+      "id": "2008-10",
+      "rank": 10,
+      "title": "I'm Yours",
+      "artist": "Jason Mraz",
+      "score": 59,
+      "parts": {
+        "charts": 25,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": null,
+      "us": {
+        "pos": 7,
+        "years": [
+          2008,
+          2009
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 943836080,
+      "deezerRank": 866022
+    }
+  ]
+}

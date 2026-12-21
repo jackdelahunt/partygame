@@ -1,0 +1,292 @@
+{
+  "year": 1976,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1976-01",
+      "rank": 1,
+      "title": "Dancing Queen",
+      "artist": "ABBA",
+      "score": 98,
+      "parts": {
+        "charts": 96,
+        "youtube": 100,
+        "deezer": 100
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1976-09-04"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1977
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 1174694376,
+      "deezerRank": 908295
+    },
+    {
+      "id": "1976-02",
+      "rank": 2,
+      "title": "Don't Go Breaking My Heart",
+      "artist": "Elton John & Kiki Dee",
+      "score": 93,
+      "parts": {
+        "charts": 100,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1976-07-24"
+      },
+      "us": {
+        "pos": 2,
+        "years": [
+          1976
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 146349557,
+      "deezerRank": 847148
+    },
+    {
+      "id": "1976-03",
+      "rank": 3,
+      "title": "Fernando",
+      "artist": "ABBA",
+      "score": 86,
+      "parts": {
+        "charts": 83,
+        "youtube": 88,
+        "deezer": 88
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1976-04-10"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 203859542,
+      "deezerRank": 760540
+    },
+    {
+      "id": "1976-04",
+      "rank": 4,
+      "title": "If You Leave Me Now",
+      "artist": "Chicago",
+      "score": 86,
+      "parts": {
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 92
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1976-10-23"
+      },
+      "us": {
+        "pos": 48,
+        "years": [
+          1976
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 6
+      },
+      "youtubeViews": 28788831,
+      "deezerRank": 778268
+    },
+    {
+      "id": "1976-05",
+      "rank": 5,
+      "title": "Kiss and Say Goodbye",
+      "artist": "The Manhattans",
+      "score": 70,
+      "parts": {
+        "charts": 67,
+        "youtube": 96,
+        "deezer": 38
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 5,
+        "firstDate": "1976-07-31"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1976
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 377950713,
+      "deezerRank": 583038
+    },
+    {
+      "id": "1976-06",
+      "rank": 6,
+      "title": "Play That Funky Music",
+      "artist": "Wild Cherry",
+      "score": 62,
+      "parts": {
+        "charts": 63,
+        "youtube": 71,
+        "deezer": 50
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 4,
+        "firstDate": "1976-11-06"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1976
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 27979936,
+      "deezerRank": 640439
+    },
+    {
+      "id": "1976-07",
+      "rank": 7,
+      "title": "Silly Love Songs",
+      "artist": "Wings",
+      "score": 58,
+      "parts": {
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 0
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1976-06-12"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1976
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 25948210,
+      "deezerRank": 327389
+    },
+    {
+      "id": "1976-08",
+      "rank": 8,
+      "title": "I Love to Love",
+      "artist": "Tina Charles",
+      "score": 57,
+      "parts": {
+        "charts": 50,
+        "youtube": 63,
+        "deezer": 63
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1976-02-21"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 24528125,
+      "deezerRank": 671237
+    },
+    {
+      "id": "1976-09",
+      "rank": 9,
+      "title": "You Should Be Dancing",
+      "artist": "Bee Gees",
+      "score": 55,
+      "parts": {
+        "charts": 17,
+        "youtube": 79,
+        "deezer": 83
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 4,
+        "firstDate": "1976-09-11"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          1976
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 90225667,
+      "deezerRank": 743320
+    },
+    {
+      "id": "1976-10",
+      "rank": 10,
+      "title": "Living Next Door to Alice",
+      "artist": "Smokie",
+      "score": 54,
+      "parts": {
+        "charts": 38,
+        "youtube": 92,
+        "deezer": 29
+      },
+      "released": 1976,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1977-01-08"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 2
+      },
+      "youtubeViews": 243004570,
+      "deezerRank": 517464
+    }
+  ]
+}

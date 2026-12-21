@@ -1,0 +1,291 @@
+{
+  "year": 1981,
+  "scoredOn": "charts, YouTube and Deezer",
+  "songs": [
+    {
+      "id": "1981-01",
+      "rank": 1,
+      "title": "Woman",
+      "artist": "John Lennon",
+      "score": 84,
+      "parts": {
+        "charts": 96,
+        "youtube": 79,
+        "deezer": 71
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "1981-01-24"
+      },
+      "us": {
+        "pos": 21,
+        "years": [
+          1981
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 3
+      },
+      "youtubeViews": 169765905,
+      "deezerRank": 714709
+    },
+    {
+      "id": "1981-02",
+      "rank": 2,
+      "title": "Bette Davis Eyes",
+      "artist": "Kim Carnes",
+      "score": 82,
+      "parts": {
+        "charts": 67,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 10,
+        "weeksInTop10": 2,
+        "firstDate": "1981-05-23"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1981
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 380881288,
+      "deezerRank": 897454
+    },
+    {
+      "id": "1981-03",
+      "rank": 3,
+      "title": "Tainted Love",
+      "artist": "Soft Cell",
+      "score": 80,
+      "parts": {
+        "charts": 88,
+        "youtube": 58,
+        "deezer": 100
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1981-09-05"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1982
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 71416628,
+      "deezerRank": 931433
+    },
+    {
+      "id": "1981-04",
+      "rank": 4,
+      "title": "Don't You Want Me",
+      "artist": "The Human League",
+      "score": 80,
+      "parts": {
+        "charts": 100,
+        "youtube": 83,
+        "deezer": 42
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1981-12-12"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1982
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 266072342,
+      "deezerRank": 627363
+    },
+    {
+      "id": "1981-05",
+      "rank": 5,
+      "title": "Let's Groove",
+      "artist": "Earth, Wind & Fire",
+      "score": 60,
+      "parts": {
+        "charts": 13,
+        "youtube": 96,
+        "deezer": 88
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1981-11-28"
+      },
+      "us": {
+        "pos": 33,
+        "years": [
+          1982
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 396017655,
+      "deezerRank": 848455
+    },
+    {
+      "id": "1981-06",
+      "rank": 6,
+      "title": "Don't Stop Believin'",
+      "artist": "Journey",
+      "score": 59,
+      "parts": {
+        "charts": 0,
+        "youtube": 100,
+        "deezer": 96
+      },
+      "released": 1981,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 8,
+        "firstDate": "2010-01-16"
+      },
+      "us": {
+        "pos": 73,
+        "years": [
+          1982
+        ]
+      },
+      "ie": {
+        "peak": 4
+      },
+      "youtubeViews": 397887381,
+      "deezerRank": 909861
+    },
+    {
+      "id": "1981-07",
+      "rank": 7,
+      "title": "Every Little Thing She Does Is Magic",
+      "artist": "The Police",
+      "score": 58,
+      "parts": {
+        "charts": 54,
+        "youtube": 50,
+        "deezer": 75
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1981-10-31"
+      },
+      "us": {
+        "pos": 79,
+        "years": [
+          1982
+        ]
+      },
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 1
+      },
+      "youtubeViews": 62942737,
+      "deezerRank": 716366
+    },
+    {
+      "id": "1981-08",
+      "rank": 8,
+      "title": "One of Us",
+      "artist": "ABBA",
+      "score": 57,
+      "parts": {
+        "charts": 63,
+        "youtube": 54,
+        "deezer": 54
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1981-12-19"
+      },
+      "us": null,
+      "ie": {
+        "peak": 1,
+        "weeksAtNumberOne": 4
+      },
+      "youtubeViews": 70545219,
+      "deezerRank": 666031
+    },
+    {
+      "id": "1981-09",
+      "rank": 9,
+      "title": "Physical",
+      "artist": "Olivia Newton-John",
+      "score": 55,
+      "parts": {
+        "charts": 71,
+        "youtube": 42,
+        "deezer": 50
+      },
+      "released": 1981,
+      "chartYear": 1981,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 2,
+        "firstDate": "1981-11-21"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1982
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 46547539,
+      "deezerRank": 660698
+    },
+    {
+      "id": "1981-10",
+      "rank": 10,
+      "title": "Who Can It Be Now?",
+      "artist": "Men at Work",
+      "score": 52,
+      "parts": {
+        "charts": 4,
+        "youtube": 88,
+        "deezer": 79
+      },
+      "released": 1981,
+      "chartYear": 1982,
+      "uk": null,
+      "us": {
+        "pos": 30,
+        "years": [
+          1982
+        ]
+      },
+      "ie": null,
+      "youtubeViews": 276659308,
+      "deezerRank": 792100
+    }
+  ]
+}

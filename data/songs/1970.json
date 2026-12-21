@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "In the Summertime",
       "artist": "Mungo Jerry",
-      "score": 78,
+      "score": 86,
       "parts": {
-        "charts": 86,
-        "youtube": 93,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 63
       },
       "released": 1970,
       "chartYear": 1970,
@@ -32,65 +32,11 @@
     {
       "id": "1970-02",
       "rank": 2,
-      "title": "Bridge over Troubled Water",
-      "artist": "Simon & Garfunkel",
-      "score": 76,
-      "parts": {
-        "charts": 100,
-        "youtube": 57,
-        "deezer": 64
-      },
-      "released": 1970,
-      "chartYear": 1970,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "1970-03-07"
-      },
-      "us": {
-        "pos": 1,
-        "years": [
-          1970
-        ]
-      },
-      "youtubeViews": 51567249,
-      "deezerRank": 701697
-    },
-    {
-      "id": "1970-03",
-      "rank": 3,
-      "title": "My Sweet Lord",
-      "artist": "George Harrison",
-      "score": 76,
-      "parts": {
-        "charts": 57,
-        "youtube": 86,
-        "deezer": 93
-      },
-      "released": 1970,
-      "chartYear": 1971,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "1971-01-30"
-      },
-      "us": {
-        "pos": 31,
-        "years": [
-          1971
-        ]
-      },
-      "youtubeViews": 77780219,
-      "deezerRank": 835547
-    },
-    {
-      "id": "1970-04",
-      "rank": 4,
       "title": "Let It Be",
       "artist": "The Beatles",
-      "score": 74,
+      "score": 85,
       "parts": {
-        "charts": 36,
+        "charts": 63,
         "youtube": 100,
         "deezer": 100
       },
@@ -111,15 +57,69 @@
       "deezerRank": 892844
     },
     {
+      "id": "1970-03",
+      "rank": 3,
+      "title": "Bridge over Troubled Water",
+      "artist": "Simon & Garfunkel",
+      "score": 85,
+      "parts": {
+        "charts": 100,
+        "youtube": 71,
+        "deezer": 79
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1970-03-07"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1970
+        ]
+      },
+      "youtubeViews": 51567249,
+      "deezerRank": 701697
+    },
+    {
+      "id": "1970-04",
+      "rank": 4,
+      "title": "My Sweet Lord",
+      "artist": "George Harrison",
+      "score": 85,
+      "parts": {
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 96
+      },
+      "released": 1970,
+      "chartYear": 1971,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1971-01-30"
+      },
+      "us": {
+        "pos": 31,
+        "years": [
+          1971
+        ]
+      },
+      "youtubeViews": 77780219,
+      "deezerRank": 835547
+    },
+    {
       "id": "1970-05",
       "rank": 5,
       "title": "(They Long to Be) Close to You",
       "artist": "The Carpenters",
-      "score": 70,
+      "score": 80,
       "parts": {
-        "charts": 71,
-        "youtube": 79,
-        "deezer": 57
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 71
       },
       "released": 1970,
       "chartYear": 1970,
@@ -142,11 +142,11 @@
       "rank": 6,
       "title": "I'll Be There",
       "artist": "The Jackson 5",
-      "score": 66,
+      "score": 77,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 79
+        "charts": 88,
+        "youtube": 58,
+        "deezer": 88
       },
       "released": 1970,
       "chartYear": 1970,
@@ -169,11 +169,11 @@
       "rank": 7,
       "title": "ABC",
       "artist": "The Jackson 5",
-      "score": 52,
+      "score": 64,
       "parts": {
-        "charts": 14,
-        "youtube": 71,
-        "deezer": 86
+        "charts": 33,
+        "youtube": 79,
+        "deezer": 92
       },
       "released": 1970,
       "chartYear": 1970,
@@ -194,13 +194,40 @@
     {
       "id": "1970-08",
       "rank": 8,
+      "title": "The Wonder of You",
+      "artist": "Elvis Presley",
+      "score": 52,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 25
+      },
+      "released": 1970,
+      "chartYear": 1970,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1970-07-25"
+      },
+      "us": {
+        "pos": 72,
+        "years": [
+          1970
+        ]
+      },
+      "youtubeViews": 26560055,
+      "deezerRank": 530740
+    },
+    {
+      "id": "1970-09",
+      "rank": 9,
       "title": "War",
       "artist": "Edwin Starr",
-      "score": 38,
+      "score": 52,
       "parts": {
-        "charts": 64,
-        "youtube": 14,
-        "deezer": 29
+        "charts": 79,
+        "youtube": 25,
+        "deezer": 46
       },
       "released": 1970,
       "chartYear": 1970,
@@ -219,58 +246,31 @@
       "deezerRank": 603799
     },
     {
-      "id": "1970-09",
-      "rank": 9,
-      "title": "Band of Gold",
-      "artist": "Freda Payne",
-      "score": 37,
+      "id": "1970-10",
+      "rank": 10,
+      "title": "Love Grows (Where My Rosemary Goes)",
+      "artist": "Edison Lighthouse",
+      "score": 52,
       "parts": {
-        "charts": 93,
-        "youtube": 0,
-        "deezer": 0
+        "charts": 29,
+        "youtube": 67,
+        "deezer": 67
       },
       "released": 1970,
       "chartYear": 1970,
       "uk": {
         "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "1970-09-12"
+        "weeksInTop10": 7,
+        "firstDate": "1970-01-31"
       },
       "us": {
-        "pos": 10,
+        "pos": 40,
         "years": [
           1970
         ]
       },
-      "youtubeViews": 6936940,
-      "deezerRank": 374773
-    },
-    {
-      "id": "1970-10",
-      "rank": 10,
-      "title": "Make It with You",
-      "artist": "Bread",
-      "score": 36,
-      "parts": {
-        "charts": 21,
-        "youtube": 64,
-        "deezer": 21
-      },
-      "released": 1970,
-      "chartYear": 1970,
-      "uk": {
-        "peak": 5,
-        "weeksInTop10": 4,
-        "firstDate": "1970-09-12"
-      },
-      "us": {
-        "pos": 13,
-        "years": [
-          1970
-        ]
-      },
-      "youtubeViews": 53078928,
-      "deezerRank": 551776
+      "youtubeViews": 49893695,
+      "deezerRank": 666186
     }
   ]
 }

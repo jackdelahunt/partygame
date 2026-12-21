@@ -7,10 +7,10 @@
       "rank": 1,
       "title": "Another Day in Paradise",
       "artist": "Phil Collins",
-      "score": 95,
+      "score": 97,
       "parts": {
         "charts": 100,
-        "youtube": 86,
+        "youtube": 92,
         "deezer": 100
       },
       "released": 1989,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Right Here Waiting",
       "artist": "Richard Marx",
-      "score": 81,
+      "score": 89,
       "parts": {
-        "charts": 71,
-        "youtube": 93,
-        "deezer": 79
+        "charts": 83,
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 1989,
       "chartYear": 1989,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Pump Up the Jam",
       "artist": "Technotronic featuring Felly",
-      "score": 67,
+      "score": 81,
       "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 64
+        "charts": 79,
+        "youtube": 83,
+        "deezer": 79
       },
       "released": 1989,
       "chartYear": 1989,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Like a Prayer",
       "artist": "Madonna",
-      "score": 65,
+      "score": 78,
       "parts": {
-        "charts": 36,
-        "youtube": 79,
-        "deezer": 93
+        "charts": 58,
+        "youtube": 88,
+        "deezer": 96
       },
       "released": 1989,
       "chartYear": 1989,
@@ -115,11 +115,11 @@
       "rank": 5,
       "title": "Sacrifice / Healing Hands",
       "artist": "Elton John",
-      "score": 56,
+      "score": 69,
       "parts": {
-        "charts": 7,
+        "charts": 33,
         "youtube": 100,
-        "deezer": 71
+        "deezer": 83
       },
       "released": 1989,
       "chartYear": 1990,
@@ -135,40 +135,13 @@
     {
       "id": "1989-06",
       "rank": 6,
-      "title": "How Am I Supposed to Live Without You",
-      "artist": "Michael Bolton",
-      "score": 53,
-      "parts": {
-        "charts": 79,
-        "youtube": 57,
-        "deezer": 7
-      },
-      "released": 1989,
-      "chartYear": 1990,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 6,
-        "firstDate": "1990-02-24"
-      },
-      "us": {
-        "pos": 12,
-        "years": [
-          1990
-        ]
-      },
-      "youtubeViews": 265022308,
-      "deezerRank": 574705
-    },
-    {
-      "id": "1989-07",
-      "rank": 7,
       "title": "Girl I'm Gonna Miss You",
       "artist": "Milli Vanilli",
-      "score": 53,
+      "score": 69,
       "parts": {
-        "charts": 57,
-        "youtube": 64,
-        "deezer": 29
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 50
       },
       "released": 1989,
       "chartYear": 1989,
@@ -187,37 +160,15 @@
       "deezerRank": 659097
     },
     {
-      "id": "1989-08",
-      "rank": 8,
-      "title": "Ride on Time",
-      "artist": "Black Box",
-      "score": 50,
-      "parts": {
-        "charts": 93,
-        "youtube": 7,
-        "deezer": 43
-      },
-      "released": 1989,
-      "chartYear": 1989,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 11,
-        "firstDate": "1989-08-26"
-      },
-      "us": null,
-      "youtubeViews": 50146574,
-      "deezerRank": 761067
-    },
-    {
-      "id": "1989-09",
-      "rank": 9,
+      "id": "1989-07",
+      "rank": 7,
       "title": "Eternal Flame",
       "artist": "The Bangles",
-      "score": 50,
+      "score": 66,
       "parts": {
-        "charts": 29,
-        "youtube": 50,
-        "deezer": 86
+        "charts": 54,
+        "youtube": 63,
+        "deezer": 92
       },
       "released": 1989,
       "chartYear": 1989,
@@ -236,15 +187,42 @@
       "deezerRank": 850570
     },
     {
-      "id": "1989-10",
-      "rank": 10,
+      "id": "1989-08",
+      "rank": 8,
+      "title": "How Am I Supposed to Live Without You",
+      "artist": "Michael Bolton",
+      "score": 64,
+      "parts": {
+        "charts": 88,
+        "youtube": 71,
+        "deezer": 17
+      },
+      "released": 1989,
+      "chartYear": 1990,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1990-02-24"
+      },
+      "us": {
+        "pos": 12,
+        "years": [
+          1990
+        ]
+      },
+      "youtubeViews": 265022308,
+      "deezerRank": 574705
+    },
+    {
+      "id": "1989-09",
+      "rank": 9,
       "title": "Black Velvet",
       "artist": "Alannah Myles",
-      "score": 41,
+      "score": 61,
       "parts": {
-        "charts": 43,
-        "youtube": 43,
-        "deezer": 36
+        "charts": 63,
+        "youtube": 58,
+        "deezer": 63
       },
       "released": 1989,
       "chartYear": 1990,
@@ -261,6 +239,28 @@
       },
       "youtubeViews": 192884570,
       "deezerRank": 760067
+    },
+    {
+      "id": "1989-10",
+      "rank": 10,
+      "title": "Ride on Time",
+      "artist": "Black Box",
+      "score": 61,
+      "parts": {
+        "charts": 96,
+        "youtube": 17,
+        "deezer": 67
+      },
+      "released": 1989,
+      "chartYear": 1989,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1989-08-26"
+      },
+      "us": null,
+      "youtubeViews": 50146574,
+      "deezerRank": 761067
     }
   ]
 }

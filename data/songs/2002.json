@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Dilemma",
       "artist": "Nelly featuring Kelly Rowland",
-      "score": 91,
+      "score": 94,
       "parts": {
-        "charts": 93,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 96,
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 2002,
       "chartYear": 2002,
@@ -34,10 +34,10 @@
       "rank": 2,
       "title": "Lose Yourself",
       "artist": "Eminem",
-      "score": 84,
+      "score": 90,
       "parts": {
-        "charts": 71,
-        "youtube": 86,
+        "charts": 83,
+        "youtube": 92,
         "deezer": 100
       },
       "released": 2002,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "Without Me",
       "artist": "Eminem",
-      "score": 73,
+      "score": 81,
       "parts": {
-        "charts": 36,
+        "charts": 54,
         "youtube": 100,
-        "deezer": 93
+        "deezer": 96
       },
       "released": 2002,
       "chartYear": 2002,
@@ -89,11 +89,11 @@
       "rank": 4,
       "title": "Complicated",
       "artist": "Avril Lavigne",
-      "score": 68,
+      "score": 80,
       "parts": {
-        "charts": 57,
-        "youtube": 79,
-        "deezer": 71
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 79
       },
       "released": 2002,
       "chartYear": 2002,
@@ -116,11 +116,11 @@
       "rank": 5,
       "title": "What's Luv?",
       "artist": "Fat Joe featuring Ashanti",
-      "score": 60,
+      "score": 73,
       "parts": {
-        "charts": 64,
-        "youtube": 57,
-        "deezer": 57
+        "charts": 79,
+        "youtube": 67,
+        "deezer": 71
       },
       "released": 2002,
       "chartYear": 2002,
@@ -143,11 +143,11 @@
       "rank": 6,
       "title": "Hot in Herre",
       "artist": "Nelly",
-      "score": 52,
+      "score": 63,
       "parts": {
-        "charts": 86,
-        "youtube": 36,
-        "deezer": 21
+        "charts": 92,
+        "youtube": 42,
+        "deezer": 46
       },
       "released": 2002,
       "chartYear": 2002,
@@ -170,11 +170,11 @@
       "rank": 7,
       "title": "Foolish",
       "artist": "Ashanti",
-      "score": 50,
+      "score": 62,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 14
+        "charts": 88,
+        "youtube": 50,
+        "deezer": 38
       },
       "released": 2002,
       "chartYear": 2002,
@@ -197,11 +197,11 @@
       "rank": 8,
       "title": "I'm with You",
       "artist": "Avril Lavigne",
-      "score": 49,
+      "score": 58,
       "parts": {
-        "charts": 29,
-        "youtube": 50,
-        "deezer": 79
+        "charts": 42,
+        "youtube": 58,
+        "deezer": 83
       },
       "released": 2002,
       "chartYear": 2003,
@@ -222,40 +222,13 @@
     {
       "id": "2002-09",
       "rank": 9,
-      "title": "Ignition (Remix)",
-      "artist": "R. Kelly",
-      "score": 43,
-      "parts": {
-        "charts": 100,
-        "youtube": 7,
-        "deezer": 0
-      },
-      "released": 2002,
-      "chartYear": 2003,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "2003-05-17"
-      },
-      "us": {
-        "pos": 2,
-        "years": [
-          2003
-        ]
-      },
-      "youtubeViews": 65089880,
-      "deezerRank": 609317
-    },
-    {
-      "id": "2002-10",
-      "rank": 10,
       "title": "Cry Me a River",
       "artist": "Justin Timberlake",
-      "score": 41,
+      "score": 56,
       "parts": {
-        "charts": 0,
-        "youtube": 71,
-        "deezer": 64
+        "charts": 21,
+        "youtube": 83,
+        "deezer": 75
       },
       "released": 2002,
       "chartYear": 2003,
@@ -272,6 +245,33 @@
       },
       "youtubeViews": 626724674,
       "deezerRank": 866866
+    },
+    {
+      "id": "2002-10",
+      "rank": 10,
+      "title": "A Thousand Miles",
+      "artist": "Vanessa Carlton",
+      "score": 55,
+      "parts": {
+        "charts": 71,
+        "youtube": 75,
+        "deezer": 0
+      },
+      "released": 2002,
+      "chartYear": 2002,
+      "uk": {
+        "peak": 6,
+        "weeksInTop10": 2,
+        "firstDate": "2002-08-03"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          2002
+        ]
+      },
+      "youtubeViews": 522010148,
+      "deezerRank": 541383
     }
   ]
 }

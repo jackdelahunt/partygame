@@ -7,10 +7,10 @@
       "rank": 1,
       "title": "Umbrella",
       "artist": "Rihanna featuring Jay-Z",
-      "score": 100,
+      "score": 99,
       "parts": {
         "charts": 100,
-        "youtube": 100,
+        "youtube": 96,
         "deezer": 100
       },
       "released": 2007,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "No One",
       "artist": "Alicia Keys",
-      "score": 81,
+      "score": 87,
       "parts": {
-        "charts": 71,
-        "youtube": 93,
-        "deezer": 79
+        "charts": 83,
+        "youtube": 92,
+        "deezer": 88
       },
       "released": 2007,
       "chartYear": 2007,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "The Way I Are",
       "artist": "Timbaland featuring Keri Hilson & D.O.E.",
-      "score": 71,
+      "score": 82,
       "parts": {
-        "charts": 50,
-        "youtube": 86,
-        "deezer": 86
+        "charts": 71,
+        "youtube": 88,
+        "deezer": 92
       },
       "released": 2007,
       "chartYear": 2007,
@@ -90,11 +90,11 @@
       "rank": 4,
       "title": "Low",
       "artist": "Flo Rida featuring T-Pain",
-      "score": 68,
+      "score": 80,
       "parts": {
-        "charts": 86,
-        "youtube": 50,
-        "deezer": 64
+        "charts": 92,
+        "youtube": 67,
+        "deezer": 79
       },
       "released": 2007,
       "chartYear": 2008,
@@ -117,11 +117,11 @@
       "rank": 5,
       "title": "Bleeding Love",
       "artist": "Leona Lewis",
-      "score": 59,
+      "score": 72,
       "parts": {
-        "charts": 93,
-        "youtube": 21,
-        "deezer": 57
+        "charts": 96,
+        "youtube": 42,
+        "deezer": 75
       },
       "released": 2007,
       "chartYear": 2007,
@@ -144,11 +144,11 @@
       "rank": 6,
       "title": "Girlfriend",
       "artist": "Avril Lavigne",
-      "score": 52,
+      "score": 68,
       "parts": {
-        "charts": 57,
-        "youtube": 57,
-        "deezer": 36
+        "charts": 75,
+        "youtube": 71,
+        "deezer": 54
       },
       "released": 2007,
       "chartYear": 2007,
@@ -169,40 +169,40 @@
     {
       "id": "2007-07",
       "rank": 7,
-      "title": "What I've Done",
-      "artist": "Linkin Park",
-      "score": 46,
+      "title": "Beautiful Girls",
+      "artist": "Sean Kingston",
+      "score": 60,
       "parts": {
-        "charts": 0,
-        "youtube": 64,
-        "deezer": 93
+        "charts": 33,
+        "youtube": 100,
+        "deezer": 46
       },
       "released": 2007,
       "chartYear": 2007,
       "uk": {
-        "peak": 6,
-        "weeksInTop10": 1,
-        "firstDate": "2007-05-19"
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "2007-09-01"
       },
       "us": {
-        "pos": 38,
+        "pos": 31,
         "years": [
           2007
         ]
       },
-      "youtubeViews": 851281861,
-      "deezerRank": 923059
+      "youtubeViews": 1639060606,
+      "deezerRank": 773918
     },
     {
       "id": "2007-08",
       "rank": 8,
       "title": "Big Girls Don't Cry",
       "artist": "Fergie",
-      "score": 45,
+      "score": 59,
       "parts": {
-        "charts": 79,
-        "youtube": 29,
-        "deezer": 14
+        "charts": 88,
+        "youtube": 50,
+        "deezer": 25
       },
       "released": 2007,
       "chartYear": 2007,
@@ -224,40 +224,13 @@
     {
       "id": "2007-09",
       "rank": 9,
-      "title": "Don't Matter",
-      "artist": "Akon",
-      "score": 45,
-      "parts": {
-        "charts": 39,
-        "youtube": 79,
-        "deezer": 7
-      },
-      "released": 2007,
-      "chartYear": 2007,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 4,
-        "firstDate": "2007-05-19"
-      },
-      "us": {
-        "pos": 11,
-        "years": [
-          2007
-        ]
-      },
-      "youtubeViews": 904629027,
-      "deezerRank": 742034
-    },
-    {
-      "id": "2007-10",
-      "rank": 10,
       "title": "With You",
       "artist": "Chris Brown",
-      "score": 44,
+      "score": 59,
       "parts": {
-        "charts": 29,
-        "youtube": 71,
-        "deezer": 29
+        "charts": 54,
+        "youtube": 79,
+        "deezer": 38
       },
       "released": 2007,
       "chartYear": 2008,
@@ -274,6 +247,33 @@
       },
       "youtubeViews": 888844316,
       "deezerRank": 763454
+    },
+    {
+      "id": "2007-10",
+      "rank": 10,
+      "title": "Don't Matter",
+      "artist": "Akon",
+      "score": 59,
+      "parts": {
+        "charts": 60,
+        "youtube": 83,
+        "deezer": 21
+      },
+      "released": 2007,
+      "chartYear": 2007,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2007-05-19"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          2007
+        ]
+      },
+      "youtubeViews": 904629027,
+      "deezerRank": 742034
     }
   ]
 }

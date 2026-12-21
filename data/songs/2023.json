@@ -35,11 +35,11 @@
       "rank": 2,
       "title": "Lose Control",
       "artist": "Teddy Swims",
-      "score": 91,
+      "score": 90,
       "parts": {
-        "charts": 93,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 96,
+        "youtube": 83,
+        "deezer": 92
       },
       "released": 2023,
       "chartYear": 2024,
@@ -63,11 +63,11 @@
       "rank": 3,
       "title": "Greedy",
       "artist": "Tate McRae",
-      "score": 69,
+      "score": 76,
       "parts": {
-        "charts": 64,
-        "youtube": 57,
-        "deezer": 93
+        "charts": 79,
+        "youtube": 58,
+        "deezer": 96
       },
       "released": 2023,
       "chartYear": 2023,
@@ -90,11 +90,11 @@
       "rank": 4,
       "title": "Cruel Summer",
       "artist": "Taylor Swift",
-      "score": 68,
+      "score": 74,
       "parts": {
-        "charts": 79,
-        "youtube": 64,
-        "deezer": 57
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 67
       },
       "released": 2023,
       "chartYear": 2023,
@@ -118,11 +118,11 @@
       "rank": 5,
       "title": "Paint the Town Red",
       "artist": "Doja Cat",
-      "score": 66,
+      "score": 72,
       "parts": {
-        "charts": 50,
-        "youtube": 86,
-        "deezer": 64
+        "charts": 67,
+        "youtube": 79,
+        "deezer": 71
       },
       "released": 2023,
       "chartYear": 2023,
@@ -144,40 +144,13 @@
     {
       "id": "2023-06",
       "rank": 6,
-      "title": "Lovin on Me",
-      "artist": "Jack Harlow",
-      "score": 49,
-      "parts": {
-        "charts": 86,
-        "youtube": 43,
-        "deezer": 0
-      },
-      "released": 2023,
-      "chartYear": 2023,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 12,
-        "firstDate": "2023-11-23"
-      },
-      "us": {
-        "pos": 5,
-        "years": [
-          2024
-        ]
-      },
-      "youtubeViews": 240475231,
-      "deezerRank": 688149
-    },
-    {
-      "id": "2023-07",
-      "rank": 7,
       "title": "Snooze",
       "artist": "SZA",
-      "score": 49,
+      "score": 61,
       "parts": {
-        "charts": 32,
+        "charts": 56,
         "youtube": 71,
-        "deezer": 43
+        "deezer": 54
       },
       "released": 2023,
       "chartYear": 2023,
@@ -192,15 +165,42 @@
       "deezerRank": 813390
     },
     {
+      "id": "2023-07",
+      "rank": 7,
+      "title": "Water",
+      "artist": "Tyla",
+      "score": 59,
+      "parts": {
+        "charts": 46,
+        "youtube": 75,
+        "deezer": 58
+      },
+      "released": 2023,
+      "chartYear": 2023,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 12,
+        "firstDate": "2023-10-12"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2024
+        ]
+      },
+      "youtubeViews": 428292606,
+      "deezerRank": 840708
+    },
+    {
       "id": "2023-08",
       "rank": 8,
       "title": "Kill Bill",
       "artist": "SZA",
-      "score": 48,
+      "score": 56,
       "parts": {
-        "charts": 71,
+        "charts": 83,
         "youtube": 29,
-        "deezer": 36
+        "deezer": 50
       },
       "released": 2023,
       "chartYear": 2023,
@@ -221,56 +221,56 @@
     {
       "id": "2023-09",
       "rank": 9,
-      "title": "Water",
-      "artist": "Tyla",
-      "score": 46,
+      "title": "Lovin on Me",
+      "artist": "Jack Harlow",
+      "score": 52,
       "parts": {
-        "charts": 14,
-        "youtube": 79,
-        "deezer": 50
+        "charts": 92,
+        "youtube": 42,
+        "deezer": 4
       },
       "released": 2023,
       "chartYear": 2023,
       "uk": {
-        "peak": 4,
+        "peak": 1,
         "weeksInTop10": 12,
-        "firstDate": "2023-10-12"
+        "firstDate": "2023-11-23"
       },
       "us": {
-        "pos": 24,
+        "pos": 5,
         "years": [
           2024
         ]
       },
-      "youtubeViews": 428292606,
-      "deezerRank": 840708
+      "youtubeViews": 240475231,
+      "deezerRank": 688149
     },
     {
       "id": "2023-10",
       "rank": 10,
-      "title": "Houdini",
-      "artist": "Dua Lipa",
-      "score": 35,
+      "title": "Daylight",
+      "artist": "David Kushner",
+      "score": 49,
       "parts": {
         "charts": 0,
-        "youtube": 50,
-        "deezer": 71
+        "youtube": 88,
+        "deezer": 75
       },
       "released": 2023,
       "chartYear": 2023,
       "uk": {
         "peak": 2,
-        "weeksInTop10": 7,
-        "firstDate": "2023-11-23"
+        "weeksInTop10": 9,
+        "firstDate": "2023-05-04"
       },
       "us": {
-        "pos": 43,
+        "pos": 62,
         "years": [
-          2024
+          2023
         ]
       },
-      "youtubeViews": 274143250,
-      "deezerRank": 910185
+      "youtubeViews": 691473986,
+      "deezerRank": 893918
     }
   ]
 }

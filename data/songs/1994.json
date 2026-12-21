@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Always",
       "artist": "Bon Jovi",
-      "score": 75,
+      "score": 83,
       "parts": {
-        "charts": 43,
+        "charts": 63,
         "youtube": 100,
-        "deezer": 93
+        "deezer": 92
       },
       "released": 1994,
       "chartYear": 1994,
@@ -33,40 +33,13 @@
     {
       "id": "1994-02",
       "rank": 2,
-      "title": "Kiss from a Rose / I'm Alive",
-      "artist": "Seal",
-      "score": 66,
-      "parts": {
-        "charts": 86,
-        "youtube": 29,
-        "deezer": 86
-      },
-      "released": 1994,
-      "chartYear": 1995,
-      "uk": {
-        "peak": 4,
-        "weeksInTop10": 6,
-        "firstDate": "1995-07-22"
-      },
-      "us": {
-        "pos": 4,
-        "years": [
-          1995
-        ]
-      },
-      "youtubeViews": 53778396,
-      "deezerRank": 815689
-    },
-    {
-      "id": "1994-03",
-      "rank": 3,
       "title": "Without You",
       "artist": "Mariah Carey",
-      "score": 65,
+      "score": 77,
       "parts": {
-        "charts": 57,
-        "youtube": 86,
-        "deezer": 50
+        "charts": 75,
+        "youtube": 92,
+        "deezer": 58
       },
       "released": 1994,
       "chartYear": 1994,
@@ -85,37 +58,42 @@
       "deezerRank": 745389
     },
     {
-      "id": "1994-04",
-      "rank": 4,
-      "title": "Love Is All Around",
-      "artist": "Wet Wet Wet",
-      "score": 65,
+      "id": "1994-03",
+      "rank": 3,
+      "title": "Kiss from a Rose / I'm Alive",
+      "artist": "Seal",
+      "score": 75,
       "parts": {
-        "charts": 79,
-        "youtube": 64,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 46,
+        "deezer": 88
       },
       "released": 1994,
-      "chartYear": 1994,
+      "chartYear": 1995,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 20,
-        "firstDate": "1994-05-21"
+        "peak": 4,
+        "weeksInTop10": 6,
+        "firstDate": "1995-07-22"
       },
-      "us": null,
-      "youtubeViews": 103562176,
-      "deezerRank": 742607
+      "us": {
+        "pos": 4,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 53778396,
+      "deezerRank": 815689
     },
     {
-      "id": "1994-05",
-      "rank": 5,
+      "id": "1994-04",
+      "rank": 4,
       "title": "I'll Make Love to You",
       "artist": "Boyz II Men",
-      "score": 65,
+      "score": 73,
       "parts": {
-        "charts": 93,
-        "youtube": 79,
-        "deezer": 0
+        "charts": 96,
+        "youtube": 83,
+        "deezer": 21
       },
       "released": 1994,
       "chartYear": 1994,
@@ -135,14 +113,36 @@
       "deezerRank": 578748
     },
     {
+      "id": "1994-05",
+      "rank": 5,
+      "title": "Love Is All Around",
+      "artist": "Wet Wet Wet",
+      "score": 72,
+      "parts": {
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 54
+      },
+      "released": 1994,
+      "chartYear": 1994,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 20,
+        "firstDate": "1994-05-21"
+      },
+      "us": null,
+      "youtubeViews": 103562176,
+      "deezerRank": 742607
+    },
+    {
       "id": "1994-06",
       "rank": 6,
       "title": "Missing (Todd Terry Remix)",
       "artist": "Everything but the Girl",
-      "score": 61,
+      "score": 70,
       "parts": {
-        "charts": 71,
-        "youtube": 43,
+        "charts": 83,
+        "youtube": 54,
         "deezer": 71
       },
       "released": 1994,
@@ -164,12 +164,35 @@
     {
       "id": "1994-07",
       "rank": 7,
+      "title": "On Bended Knee",
+      "artist": "Boyz II Men",
+      "score": 67,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 29
+      },
+      "released": 1994,
+      "chartYear": 1995,
+      "uk": null,
+      "us": {
+        "pos": 5,
+        "years": [
+          1995
+        ]
+      },
+      "youtubeViews": 230373370,
+      "deezerRank": 607639
+    },
+    {
+      "id": "1994-08",
+      "rank": 8,
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
-      "score": 57,
+      "score": 65,
       "parts": {
-        "charts": 0,
-        "youtube": 93,
+        "charts": 17,
+        "youtube": 96,
         "deezer": 100
       },
       "released": 1994,
@@ -195,38 +218,15 @@
       "deezerRank": 986710
     },
     {
-      "id": "1994-08",
-      "rank": 8,
-      "title": "On Bended Knee",
-      "artist": "Boyz II Men",
-      "score": 54,
-      "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 14
-      },
-      "released": 1994,
-      "chartYear": 1995,
-      "uk": null,
-      "us": {
-        "pos": 5,
-        "years": [
-          1995
-        ]
-      },
-      "youtubeViews": 230373370,
-      "deezerRank": 607639
-    },
-    {
       "id": "1994-09",
       "rank": 9,
       "title": "I Swear",
       "artist": "All-4-One",
-      "score": 50,
+      "score": 62,
       "parts": {
         "charts": 100,
-        "youtube": 14,
-        "deezer": 21
+        "youtube": 33,
+        "deezer": 42
       },
       "released": 1994,
       "chartYear": 1994,
@@ -247,25 +247,25 @@
     {
       "id": "1994-10",
       "rank": 10,
-      "title": "Can You Feel the Love Tonight",
-      "artist": "Elton John",
-      "score": 43,
+      "title": "Take a Bow",
+      "artist": "Madonna",
+      "score": 56,
       "parts": {
-        "charts": 29,
-        "youtube": 50,
-        "deezer": 57
+        "charts": 71,
+        "youtube": 63,
+        "deezer": 25
       },
       "released": 1994,
-      "chartYear": 1994,
+      "chartYear": 1995,
       "uk": null,
       "us": {
-        "pos": 18,
+        "pos": 8,
         "years": [
-          1994
+          1995
         ]
       },
-      "youtubeViews": 67614192,
-      "deezerRank": 754169
+      "youtubeViews": 70046479,
+      "deezerRank": 588687
     }
   ]
 }

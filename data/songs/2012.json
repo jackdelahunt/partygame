@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Diamonds",
       "artist": "Rihanna",
-      "score": 83,
+      "score": 87,
       "parts": {
-        "charts": 71,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 83,
+        "youtube": 92,
+        "deezer": 88
       },
       "released": 2012,
       "chartYear": 2012,
@@ -35,11 +35,11 @@
       "rank": 2,
       "title": "Thrift Shop",
       "artist": "Macklemore & Ryan Lewis featuring Wanz",
-      "score": 77,
+      "score": 82,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 29
+        "youtube": 88,
+        "deezer": 46
       },
       "released": 2012,
       "chartYear": 2013,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "Locked Out of Heaven",
       "artist": "Bruno Mars",
-      "score": 76,
+      "score": 82,
       "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 100
+        "charts": 79,
+        "youtube": 75,
+        "deezer": 96
       },
       "released": 2012,
       "chartYear": 2012,
@@ -87,13 +87,40 @@
     {
       "id": "2012-04",
       "rank": 4,
+      "title": "Stay",
+      "artist": "Rihanna featuring Mikky Ekko",
+      "score": 76,
+      "parts": {
+        "charts": 75,
+        "youtube": 67,
+        "deezer": 92
+      },
+      "released": 2012,
+      "chartYear": 2012,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 10,
+        "firstDate": "2012-12-29"
+      },
+      "us": {
+        "pos": 13,
+        "years": [
+          2013
+        ]
+      },
+      "youtubeViews": 1250609434,
+      "deezerRank": 957868
+    },
+    {
+      "id": "2012-05",
+      "rank": 5,
       "title": "Gangnam Style",
       "artist": "Psy",
-      "score": 69,
+      "score": 74,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
-        "deezer": 0
+        "deezer": 8
       },
       "released": 2012,
       "chartYear": 2012,
@@ -113,42 +140,15 @@
       "deezerRank": 776573
     },
     {
-      "id": "2012-05",
-      "rank": 5,
-      "title": "Stay",
-      "artist": "Rihanna featuring Mikky Ekko",
-      "score": 66,
-      "parts": {
-        "charts": 57,
-        "youtube": 57,
-        "deezer": 93
-      },
-      "released": 2012,
-      "chartYear": 2012,
-      "uk": {
-        "peak": 4,
-        "weeksInTop10": 10,
-        "firstDate": "2012-12-29"
-      },
-      "us": {
-        "pos": 13,
-        "years": [
-          2013
-        ]
-      },
-      "youtubeViews": 1250609434,
-      "deezerRank": 957868
-    },
-    {
       "id": "2012-06",
       "rank": 6,
       "title": "Payphone",
       "artist": "Maroon 5 featuring Wiz Khalifa",
-      "score": 65,
+      "score": 69,
       "parts": {
-        "charts": 93,
-        "youtube": 43,
-        "deezer": 50
+        "charts": 96,
+        "youtube": 46,
+        "deezer": 58
       },
       "released": 2012,
       "chartYear": 2012,
@@ -169,13 +169,37 @@
     {
       "id": "2012-07",
       "rank": 7,
+      "title": "Radioactive",
+      "artist": "Imagine Dragons",
+      "score": 66,
+      "parts": {
+        "charts": 58,
+        "youtube": 83,
+        "deezer": 54
+      },
+      "released": 2012,
+      "chartYear": 2013,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          2013,
+          2014
+        ]
+      },
+      "youtubeViews": 1579481898,
+      "deezerRank": 876598
+    },
+    {
+      "id": "2012-08",
+      "rank": 8,
       "title": "Starships",
       "artist": "Nicki Minaj",
-      "score": 59,
+      "score": 65,
       "parts": {
-        "charts": 79,
-        "youtube": 21,
-        "deezer": 79
+        "charts": 88,
+        "youtube": 25,
+        "deezer": 83
       },
       "released": 2012,
       "chartYear": 2012,
@@ -194,83 +218,59 @@
       "deezerRank": 942452
     },
     {
-      "id": "2012-08",
-      "rank": 8,
-      "title": "Radioactive",
-      "artist": "Imagine Dragons",
-      "score": 55,
+      "id": "2012-09",
+      "rank": 9,
+      "title": "Let Her Go",
+      "artist": "Passenger",
+      "score": 62,
       "parts": {
-        "charts": 43,
-        "youtube": 79,
-        "deezer": 43
+        "charts": 71,
+        "youtube": 96,
+        "deezer": 0
       },
       "released": 2012,
       "chartYear": 2013,
-      "uk": null,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 14,
+        "firstDate": "2013-05-11"
+      },
       "us": {
-        "pos": 3,
+        "pos": 19,
         "years": [
           2013,
           2014
         ]
       },
-      "youtubeViews": 1579481898,
-      "deezerRank": 876598
-    },
-    {
-      "id": "2012-09",
-      "rank": 9,
-      "title": "Where Have You Been",
-      "artist": "Rihanna",
-      "score": 39,
-      "parts": {
-        "charts": 21,
-        "youtube": 36,
-        "deezer": 71
-      },
-      "released": 2012,
-      "chartYear": 2012,
-      "uk": {
-        "peak": 6,
-        "weeksInTop10": 5,
-        "firstDate": "2012-05-26"
-      },
-      "us": {
-        "pos": 21,
-        "years": [
-          2012
-        ]
-      },
-      "youtubeViews": 905251548,
-      "deezerRank": 935123
+      "youtubeViews": 4204900501,
+      "deezerRank": 656398
     },
     {
       "id": "2012-10",
       "rank": 10,
-      "title": "One More Night",
-      "artist": "Maroon 5",
-      "score": 34,
+      "title": "Beauty and a Beat",
+      "artist": "Justin Bieber featuring Nicki Minaj",
+      "score": 53,
       "parts": {
-        "charts": 7,
-        "youtube": 64,
-        "deezer": 36
+        "charts": 0,
+        "youtube": 79,
+        "deezer": 100
       },
       "released": 2012,
-      "chartYear": 2012,
+      "chartYear": 2013,
       "uk": {
-        "peak": 8,
-        "weeksInTop10": 3,
-        "firstDate": "2012-10-27"
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "2026-04-30"
       },
       "us": {
-        "pos": 18,
+        "pos": 42,
         "years": [
-          2012,
           2013
         ]
       },
-      "youtubeViews": 1288255804,
-      "deezerRank": 876459
+      "youtubeViews": 1402001293,
+      "deezerRank": 979804
     }
   ]
 }

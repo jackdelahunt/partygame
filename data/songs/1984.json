@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Careless Whisper",
       "artist": "George Michael",
-      "score": 95,
+      "score": 94,
       "parts": {
-        "charts": 93,
-        "youtube": 100,
-        "deezer": 93
+        "charts": 96,
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 1984,
       "chartYear": 1984,
@@ -34,10 +34,10 @@
       "rank": 2,
       "title": "Last Christmas / Everything She Wants",
       "artist": "Wham!",
-      "score": 89,
+      "score": 92,
       "parts": {
-        "charts": 79,
-        "youtube": 93,
+        "charts": 88,
+        "youtube": 92,
         "deezer": 100
       },
       "released": 1984,
@@ -64,11 +64,11 @@
       "rank": 3,
       "title": "I Want to Know What Love Is",
       "artist": "Foreigner",
-      "score": 71,
+      "score": 80,
       "parts": {
-        "charts": 71,
-        "youtube": 86,
-        "deezer": 50
+        "charts": 83,
+        "youtube": 88,
+        "deezer": 63
       },
       "released": 1984,
       "chartYear": 1985,
@@ -91,11 +91,11 @@
       "rank": 4,
       "title": "Wake Me Up Before You Go-Go",
       "artist": "Wham!",
-      "score": 61,
+      "score": 74,
       "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 43
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 58
       },
       "released": 1984,
       "chartYear": 1984,
@@ -118,11 +118,11 @@
       "rank": 5,
       "title": "I Just Called to Say I Love You",
       "artist": "Stevie Wonder",
-      "score": 54,
+      "score": 63,
       "parts": {
-        "charts": 86,
-        "youtube": 36,
-        "deezer": 29
+        "charts": 92,
+        "youtube": 46,
+        "deezer": 42
       },
       "released": 1984,
       "chartYear": 1984,
@@ -145,11 +145,11 @@
       "rank": 6,
       "title": "Hello",
       "artist": "Lionel Richie",
-      "score": 51,
+      "score": 60,
       "parts": {
         "charts": 100,
-        "youtube": 21,
-        "deezer": 14
+        "youtube": 38,
+        "deezer": 29
       },
       "released": 1984,
       "chartYear": 1984,
@@ -172,11 +172,11 @@
       "rank": 7,
       "title": "Time After Time",
       "artist": "Cyndi Lauper",
-      "score": 48,
+      "score": 58,
       "parts": {
-        "charts": 7,
-        "youtube": 79,
-        "deezer": 71
+        "charts": 25,
+        "youtube": 83,
+        "deezer": 75
       },
       "released": 1984,
       "chartYear": 1984,
@@ -199,11 +199,11 @@
       "rank": 8,
       "title": "What's Love Got to Do with It",
       "artist": "Tina Turner",
-      "score": 43,
+      "score": 57,
       "parts": {
-        "charts": 50,
-        "youtube": 50,
-        "deezer": 21
+        "charts": 67,
+        "youtube": 63,
+        "deezer": 33
       },
       "released": 1984,
       "chartYear": 1984,
@@ -224,56 +224,56 @@
     {
       "id": "1984-09",
       "rank": 9,
-      "title": "Footloose",
-      "artist": "Kenny Loggins",
-      "score": 38,
+      "title": "Take On Me",
+      "artist": "A-ha",
+      "score": 53,
       "parts": {
-        "charts": 21,
-        "youtube": 43,
-        "deezer": 57
+        "charts": 38,
+        "youtube": 100,
+        "deezer": 13
       },
       "released": 1984,
-      "chartYear": 1984,
+      "chartYear": 1985,
       "uk": {
-        "peak": 6,
-        "weeksInTop10": 3,
-        "firstDate": "1984-05-12"
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1985-10-19"
       },
       "us": {
-        "pos": 4,
+        "pos": 10,
         "years": [
-          1984
+          1985
         ]
       },
-      "youtubeViews": 193575101,
-      "deezerRank": 868809
+      "youtubeViews": 2559260096,
+      "deezerRank": 694634
     },
     {
       "id": "1984-10",
       "rank": 10,
-      "title": "Dancing in the Dark",
-      "artist": "Bruce Springsteen",
-      "score": 37,
+      "title": "Easy Lover",
+      "artist": "Philip Bailey & Phil Collins",
+      "score": 53,
       "parts": {
-        "charts": 14,
-        "youtube": 64,
-        "deezer": 36
+        "charts": 54,
+        "youtube": 29,
+        "deezer": 83
       },
       "released": 1984,
-      "chartYear": 1984,
+      "chartYear": 1985,
       "uk": {
-        "peak": 4,
+        "peak": 1,
         "weeksInTop10": 6,
-        "firstDate": "1985-02-16"
+        "firstDate": "1985-03-16"
       },
       "us": {
-        "pos": 14,
+        "pos": 12,
         "years": [
-          1984
+          1985
         ]
       },
-      "youtubeViews": 522321219,
-      "deezerRank": 835123
+      "youtubeViews": 133624725,
+      "deezerRank": 911123
     }
   ]
 }

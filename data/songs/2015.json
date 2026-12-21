@@ -5,41 +5,13 @@
     {
       "id": "2015-01",
       "rank": 1,
-      "title": "Hello",
-      "artist": "Adele",
-      "score": 75,
-      "parts": {
-        "charts": 86,
-        "youtube": 71,
-        "deezer": 64
-      },
-      "released": 2015,
-      "chartYear": 2015,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 14,
-        "firstDate": "2015-11-05"
-      },
-      "us": {
-        "pos": 7,
-        "years": [
-          2015,
-          2016
-        ]
-      },
-      "youtubeViews": 3293812554,
-      "deezerRank": 896464
-    },
-    {
-      "id": "2015-02",
-      "rank": 2,
       "title": "See You Again",
       "artist": "Wiz Khalifa",
-      "score": 75,
+      "score": 85,
       "parts": {
-        "charts": 79,
+        "charts": 88,
         "youtube": 100,
-        "deezer": 36
+        "deezer": 58
       },
       "released": 2015,
       "chartYear": 2015,
@@ -59,15 +31,43 @@
       "deezerRank": 862019
     },
     {
+      "id": "2015-02",
+      "rank": 2,
+      "title": "Hello",
+      "artist": "Adele",
+      "score": 84,
+      "parts": {
+        "charts": 92,
+        "youtube": 79,
+        "deezer": 79
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 14,
+        "firstDate": "2015-11-05"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 3293812554,
+      "deezerRank": 896464
+    },
+    {
       "id": "2015-03",
       "rank": 3,
       "title": "What Do You Mean?",
       "artist": "Justin Bieber",
-      "score": 65,
+      "score": 76,
       "parts": {
-        "charts": 93,
-        "youtube": 50,
-        "deezer": 43
+        "charts": 96,
+        "youtube": 63,
+        "deezer": 63
       },
       "released": 2015,
       "chartYear": 2015,
@@ -89,36 +89,13 @@
     {
       "id": "2015-04",
       "rank": 4,
-      "title": "Stressed Out",
-      "artist": "Twenty One Pilots",
-      "score": 65,
-      "parts": {
-        "charts": 36,
-        "youtube": 79,
-        "deezer": 93
-      },
-      "released": 2015,
-      "chartYear": 2016,
-      "uk": null,
-      "us": {
-        "pos": 5,
-        "years": [
-          2016
-        ]
-      },
-      "youtubeViews": 3304664729,
-      "deezerRank": 945468
-    },
-    {
-      "id": "2015-05",
-      "rank": 5,
       "title": "Love Yourself",
       "artist": "Justin Bieber",
-      "score": 64,
+      "score": 73,
       "parts": {
         "charts": 100,
-        "youtube": 29,
-        "deezer": 57
+        "youtube": 42,
+        "deezer": 75
       },
       "released": 2015,
       "chartYear": 2015,
@@ -137,15 +114,65 @@
       "deezerRank": 888127
     },
     {
+      "id": "2015-05",
+      "rank": 5,
+      "title": "Stressed Out",
+      "artist": "Twenty One Pilots",
+      "score": 73,
+      "parts": {
+        "charts": 50,
+        "youtube": 83,
+        "deezer": 96
+      },
+      "released": 2015,
+      "chartYear": 2016,
+      "uk": null,
+      "us": {
+        "pos": 5,
+        "years": [
+          2016
+        ]
+      },
+      "youtubeViews": 3304664729,
+      "deezerRank": 945468
+    },
+    {
       "id": "2015-06",
       "rank": 6,
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "score": 70,
+      "parts": {
+        "charts": 75,
+        "youtube": 96,
+        "deezer": 25
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 11,
+        "firstDate": "2015-02-28"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          2015
+        ]
+      },
+      "youtubeViews": 4464336455,
+      "deezerRank": 820349
+    },
+    {
+      "id": "2015-07",
+      "rank": 7,
       "title": "Lean On",
       "artist": "Major Lazer & DJ Snake",
-      "score": 59,
+      "score": 70,
       "parts": {
-        "charts": 29,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 46,
+        "youtube": 88,
+        "deezer": 83
       },
       "released": 2015,
       "chartYear": 2015,
@@ -165,42 +192,15 @@
       "deezerRank": 907141
     },
     {
-      "id": "2015-07",
-      "rank": 7,
-      "title": "Sugar",
-      "artist": "Maroon 5",
-      "score": 58,
-      "parts": {
-        "charts": 64,
-        "youtube": 93,
-        "deezer": 0
-      },
-      "released": 2015,
-      "chartYear": 2015,
-      "uk": {
-        "peak": 7,
-        "weeksInTop10": 11,
-        "firstDate": "2015-02-28"
-      },
-      "us": {
-        "pos": 5,
-        "years": [
-          2015
-        ]
-      },
-      "youtubeViews": 4464336455,
-      "deezerRank": 820349
-    },
-    {
       "id": "2015-08",
       "rank": 8,
       "title": "Love Me like You Do",
       "artist": "Ellie Goulding",
-      "score": 48,
+      "score": 63,
       "parts": {
-        "charts": 50,
-        "youtube": 64,
-        "deezer": 21
+        "charts": 67,
+        "youtube": 71,
+        "deezer": 46
       },
       "released": 2015,
       "chartYear": 2015,
@@ -221,40 +221,13 @@
     {
       "id": "2015-09",
       "rank": 9,
-      "title": "The Hills",
-      "artist": "The Weeknd",
-      "score": 43,
-      "parts": {
-        "charts": 7,
-        "youtube": 57,
-        "deezer": 79
-      },
-      "released": 2015,
-      "chartYear": 2015,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 7,
-        "firstDate": "2015-10-22"
-      },
-      "us": {
-        "pos": 32,
-        "years": [
-          2016
-        ]
-      },
-      "youtubeViews": 2346115297,
-      "deezerRank": 925884
-    },
-    {
-      "id": "2015-10",
-      "rank": 10,
       "title": "Cheap Thrills",
       "artist": "Sia",
-      "score": 42,
+      "score": 58,
       "parts": {
-        "charts": 57,
-        "youtube": 36,
-        "deezer": 29
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 50
       },
       "released": 2015,
       "chartYear": 2016,
@@ -271,6 +244,34 @@
       },
       "youtubeViews": 1993694417,
       "deezerRank": 859579
+    },
+    {
+      "id": "2015-10",
+      "rank": 10,
+      "title": "Hotline Bling",
+      "artist": "Drake",
+      "score": 53,
+      "parts": {
+        "charts": 25,
+        "youtube": 58,
+        "deezer": 92
+      },
+      "released": 2015,
+      "chartYear": 2015,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "2015-10-22"
+      },
+      "us": {
+        "pos": 24,
+        "years": [
+          2015,
+          2016
+        ]
+      },
+      "youtubeViews": 2173098151,
+      "deezerRank": 930526
     }
   ]
 }

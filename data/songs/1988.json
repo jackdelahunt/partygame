@@ -7,9 +7,9 @@
       "rank": 1,
       "title": "Sweet Child o' Mine",
       "artist": "Guns N' Roses",
-      "score": 91,
+      "score": 95,
       "parts": {
-        "charts": 79,
+        "charts": 88,
         "youtube": 100,
         "deezer": 100
       },
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Girl You Know It's True",
       "artist": "Milli Vanilli",
-      "score": 66,
+      "score": 77,
       "parts": {
-        "charts": 86,
-        "youtube": 71,
-        "deezer": 29
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 46
       },
       "released": 1988,
       "chartYear": 1988,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "One More Try",
       "artist": "George Michael",
-      "score": 62,
+      "score": 74,
       "parts": {
-        "charts": 50,
-        "youtube": 79,
-        "deezer": 57
+        "charts": 63,
+        "youtube": 88,
+        "deezer": 75
       },
       "released": 1988,
       "chartYear": 1988,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Listen to Your Heart",
       "artist": "Roxette",
-      "score": 58,
+      "score": 67,
       "parts": {
-        "charts": 14,
-        "youtube": 93,
-        "deezer": 79
+        "charts": 29,
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 1988,
       "chartYear": 1989,
@@ -113,40 +113,40 @@
     {
       "id": "1988-05",
       "rank": 5,
-      "title": "Straight Up",
-      "artist": "Paula Abdul",
-      "score": 55,
+      "title": "She Drives Me Crazy",
+      "artist": "Fine Young Cannibals",
+      "score": 67,
       "parts": {
-        "charts": 100,
-        "youtube": 29,
-        "deezer": 21
+        "charts": 58,
+        "youtube": 58,
+        "deezer": 92
       },
       "released": 1988,
       "chartYear": 1989,
       "uk": {
-        "peak": 3,
-        "weeksInTop10": 6,
-        "firstDate": "1989-04-08"
+        "peak": 5,
+        "weeksInTop10": 5,
+        "firstDate": "1989-01-14"
       },
       "us": {
-        "pos": 4,
+        "pos": 18,
         "years": [
           1989
         ]
       },
-      "youtubeViews": 75356719,
-      "deezerRank": 624767
+      "youtubeViews": 101068358,
+      "deezerRank": 802472
     },
     {
       "id": "1988-06",
       "rank": 6,
       "title": "Man in the Mirror",
       "artist": "Michael Jackson",
-      "score": 54,
+      "score": 67,
       "parts": {
-        "charts": 21,
-        "youtube": 64,
-        "deezer": 93
+        "charts": 38,
+        "youtube": 79,
+        "deezer": 96
       },
       "released": 1988,
       "chartYear": 1988,
@@ -167,40 +167,63 @@
     {
       "id": "1988-07",
       "rank": 7,
-      "title": "She Drives Me Crazy",
-      "artist": "Fine Young Cannibals",
-      "score": 54,
+      "title": "Straight Up",
+      "artist": "Paula Abdul",
+      "score": 65,
       "parts": {
-        "charts": 43,
-        "youtube": 43,
-        "deezer": 86
+        "charts": 100,
+        "youtube": 42,
+        "deezer": 42
       },
       "released": 1988,
       "chartYear": 1989,
       "uk": {
-        "peak": 5,
-        "weeksInTop10": 5,
-        "firstDate": "1989-01-14"
+        "peak": 3,
+        "weeksInTop10": 6,
+        "firstDate": "1989-04-08"
       },
       "us": {
-        "pos": 18,
+        "pos": 4,
         "years": [
           1989
         ]
       },
-      "youtubeViews": 101068358,
-      "deezerRank": 802472
+      "youtubeViews": 75356719,
+      "deezerRank": 624767
     },
     {
       "id": "1988-08",
       "rank": 8,
+      "title": "Every Rose Has Its Thorn",
+      "artist": "Poison",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 67,
+        "deezer": 29
+      },
+      "released": 1988,
+      "chartYear": 1989,
+      "uk": null,
+      "us": {
+        "pos": 3,
+        "years": [
+          1989
+        ]
+      },
+      "youtubeViews": 124049454,
+      "deezerRank": 573754
+    },
+    {
+      "id": "1988-09",
+      "rank": 9,
       "title": "Don't Worry, Be Happy",
       "artist": "Bobby McFerrin",
-      "score": 51,
+      "score": 58,
       "parts": {
-        "charts": 7,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 13,
+        "youtube": 92,
+        "deezer": 83
       },
       "released": 1988,
       "chartYear": 1988,
@@ -219,15 +242,15 @@
       "deezerRank": 781926
     },
     {
-      "id": "1988-09",
-      "rank": 9,
+      "id": "1988-10",
+      "rank": 10,
       "title": "My Prerogative",
       "artist": "Bobby Brown",
-      "score": 50,
+      "score": 57,
       "parts": {
-        "charts": 93,
-        "youtube": 36,
-        "deezer": 0
+        "charts": 96,
+        "youtube": 46,
+        "deezer": 13
       },
       "released": 1988,
       "chartYear": 1989,
@@ -244,33 +267,6 @@
       },
       "youtubeViews": 78400786,
       "deezerRank": 540355
-    },
-    {
-      "id": "1988-10",
-      "rank": 10,
-      "title": "A Groovy Kind of Love",
-      "artist": "Phil Collins",
-      "score": 45,
-      "parts": {
-        "charts": 71,
-        "youtube": 21,
-        "deezer": 36
-      },
-      "released": 1988,
-      "chartYear": 1988,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 7,
-        "firstDate": "1988-09-10"
-      },
-      "us": {
-        "pos": 29,
-        "years": [
-          1988
-        ]
-      },
-      "youtubeViews": 38965928,
-      "deezerRank": 681099
     }
   ]
 }

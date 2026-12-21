@@ -254,6 +254,16 @@ async function isEmbeddable(id) {
   return embedStore.get(id);
 }
 
+const YT_FILTERED_WORDS = /\b(sex|sexy|cum|porn|nude|naked)\b/gi;
+
+/** Other wordings to try when YouTube returns an empty page for a query. */
+function fallbackQueries(query) {
+  const out = [`${query} official`];
+  const cleaned = query.replace(YT_FILTERED_WORDS, '').replace(/\s+/g, ' ').trim();
+  if (cleaned !== query) out.push(cleaned);
+  return out;
+}
+
 /** Searches YouTube for each song not searched yet. Pauses at a bot check, gives up if it keeps blocking. */
 async function fetchYoutube(songs) {
   const todo = songs.filter((s) => !ytLookup(s));
@@ -265,6 +275,13 @@ async function fetchYoutube(songs) {
     let results;
     try {
       results = await search(searchQuery(s));
+      // Logged-out YouTube returns an empty page for some words, such as "sex". Try other wordings.
+      for (const q of fallbackQueries(searchQuery(s))) {
+        if (results.length) break;
+        await sleep(YT_GAP_MS);
+        results = await search(q);
+        if (results.length) log(`youtube: "${searchQuery(s)}" was empty, used "${q}"`);
+      }
     } catch (e) {
       if (!(e instanceof Blocked) && !/fetch failed/i.test(e.message)) throw e;
       await saveAll();

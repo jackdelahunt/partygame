@@ -7,9 +7,9 @@
       "rank": 1,
       "title": "The Real Slim Shady",
       "artist": "Eminem",
-      "score": 94,
+      "score": 97,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
         "deezer": 100
       },
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "It Wasn't Me",
       "artist": "Shaggy featuring Rikrok",
-      "score": 86,
+      "score": 89,
       "parts": {
         "charts": 100,
-        "youtube": 64,
-        "deezer": 93
+        "youtube": 75,
+        "deezer": 92
       },
       "released": 2000,
       "chartYear": 2001,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Thank You",
       "artist": "Dido",
-      "score": 78,
+      "score": 85,
       "parts": {
-        "charts": 93,
-        "youtube": 71,
-        "deezer": 64
+        "charts": 96,
+        "youtube": 79,
+        "deezer": 75
       },
       "released": 2000,
       "chartYear": 2001,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Bye Bye Bye",
       "artist": "NSYNC",
-      "score": 61,
+      "score": 68,
       "parts": {
-        "charts": 36,
-        "youtube": 93,
-        "deezer": 57
+        "charts": 46,
+        "youtube": 92,
+        "deezer": 71
       },
       "released": 2000,
       "chartYear": 2000,
@@ -115,11 +115,11 @@
       "rank": 5,
       "title": "Ms. Jackson",
       "artist": "Outkast",
-      "score": 49,
+      "score": 61,
       "parts": {
-        "charts": 29,
-        "youtube": 57,
-        "deezer": 71
+        "charts": 42,
+        "youtube": 71,
+        "deezer": 79
       },
       "released": 2000,
       "chartYear": 2001,
@@ -140,13 +140,59 @@
     {
       "id": "2000-06",
       "rank": 6,
+      "title": "Kryptonite",
+      "artist": "3 Doors Down",
+      "score": 58,
+      "parts": {
+        "charts": 38,
+        "youtube": 88,
+        "deezer": 50
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": null,
+      "us": {
+        "pos": 15,
+        "years": [
+          2000,
+          2001
+        ]
+      },
+      "youtubeViews": 595809706,
+      "deezerRank": 781080
+    },
+    {
+      "id": "2000-07",
+      "rank": 7,
+      "title": "Stan",
+      "artist": "Eminem featuring Dido",
+      "score": 57,
+      "parts": {
+        "charts": 0,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 2000,
+      "chartYear": 2000,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 6,
+        "firstDate": "2000-12-16"
+      },
+      "us": null,
+      "youtubeViews": 887822418,
+      "deezerRank": 908779
+    },
+    {
+      "id": "2000-08",
+      "rank": 8,
       "title": "Thong Song",
       "artist": "Sisqó",
-      "score": 49,
+      "score": 57,
       "parts": {
-        "charts": 64,
-        "youtube": 36,
-        "deezer": 43
+        "charts": 75,
+        "youtube": 38,
+        "deezer": 54
       },
       "released": 2000,
       "chartYear": 2000,
@@ -165,39 +211,15 @@
       "deezerRank": 798203
     },
     {
-      "id": "2000-07",
-      "rank": 7,
-      "title": "Kryptonite",
-      "artist": "3 Doors Down",
-      "score": 48,
-      "parts": {
-        "charts": 21,
-        "youtube": 86,
-        "deezer": 36
-      },
-      "released": 2000,
-      "chartYear": 2000,
-      "uk": null,
-      "us": {
-        "pos": 15,
-        "years": [
-          2000,
-          2001
-        ]
-      },
-      "youtubeViews": 595809706,
-      "deezerRank": 781080
-    },
-    {
-      "id": "2000-08",
-      "rank": 8,
+      "id": "2000-09",
+      "rank": 9,
       "title": "Oops!... I Did It Again",
       "artist": "Britney Spears",
-      "score": 47,
+      "score": 55,
       "parts": {
-        "charts": 0,
-        "youtube": 79,
-        "deezer": 79
+        "charts": 13,
+        "youtube": 83,
+        "deezer": 83
       },
       "released": 2000,
       "chartYear": 2000,
@@ -216,42 +238,15 @@
       "deezerRank": 889615
     },
     {
-      "id": "2000-09",
-      "rank": 9,
-      "title": "He Wasn't Man Enough",
-      "artist": "Toni Braxton",
-      "score": 43,
-      "parts": {
-        "charts": 79,
-        "youtube": 29,
-        "deezer": 7
-      },
-      "released": 2000,
-      "chartYear": 2000,
-      "uk": {
-        "peak": 5,
-        "weeksInTop10": 3,
-        "firstDate": "2000-04-29"
-      },
-      "us": {
-        "pos": 10,
-        "years": [
-          2000
-        ]
-      },
-      "youtubeViews": 162579089,
-      "deezerRank": 709883
-    },
-    {
       "id": "2000-10",
       "rank": 10,
       "title": "Lady (Hear Me Tonight)",
       "artist": "Modjo",
-      "score": 42,
+      "score": 52,
       "parts": {
-        "charts": 7,
-        "youtube": 50,
-        "deezer": 86
+        "charts": 21,
+        "youtube": 63,
+        "deezer": 88
       },
       "released": 2000,
       "chartYear": 2000,

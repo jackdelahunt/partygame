@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "I Want It That Way",
       "artist": "Backstreet Boys",
-      "score": 85,
+      "score": 90,
       "parts": {
-        "charts": 71,
+        "charts": 83,
         "youtube": 100,
-        "deezer": 86
+        "deezer": 88
       },
       "released": 1999,
       "chartYear": 1999,
@@ -34,10 +34,10 @@
       "rank": 2,
       "title": "No Scrubs",
       "artist": "TLC",
-      "score": 85,
+      "score": 90,
       "parts": {
-        "charts": 93,
-        "youtube": 64,
+        "charts": 96,
+        "youtube": 75,
         "deezer": 100
       },
       "released": 1999,
@@ -59,40 +59,13 @@
     {
       "id": "1999-03",
       "rank": 3,
-      "title": "Livin' la Vida Loca",
-      "artist": "Ricky Martin",
-      "score": 70,
-      "parts": {
-        "charts": 100,
-        "youtube": 86,
-        "deezer": 0
-      },
-      "released": 1999,
-      "chartYear": 1999,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 8,
-        "firstDate": "1999-07-17"
-      },
-      "us": {
-        "pos": 10,
-        "years": [
-          1999
-        ]
-      },
-      "youtubeViews": 646900983,
-      "deezerRank": 713429
-    },
-    {
-      "id": "1999-04",
-      "rank": 4,
       "title": "Maria Maria",
       "artist": "Santana featuring The Product G&B",
-      "score": 70,
+      "score": 81,
       "parts": {
-        "charts": 57,
-        "youtube": 93,
-        "deezer": 57
+        "charts": 75,
+        "youtube": 96,
+        "deezer": 71
       },
       "released": 1999,
       "chartYear": 2000,
@@ -111,15 +84,15 @@
       "deezerRank": 821892
     },
     {
-      "id": "1999-05",
-      "rank": 5,
+      "id": "1999-04",
+      "rank": 4,
       "title": "Say My Name",
       "artist": "Destiny's Child",
-      "score": 69,
+      "score": 80,
       "parts": {
-        "charts": 64,
-        "youtube": 57,
-        "deezer": 93
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 96
       },
       "released": 1999,
       "chartYear": 2000,
@@ -138,15 +111,42 @@
       "deezerRank": 960587
     },
     {
+      "id": "1999-05",
+      "rank": 5,
+      "title": "Livin' la Vida Loca",
+      "artist": "Ricky Martin",
+      "score": 77,
+      "parts": {
+        "charts": 100,
+        "youtube": 88,
+        "deezer": 25
+      },
+      "released": 1999,
+      "chartYear": 1999,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 8,
+        "firstDate": "1999-07-17"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          1999
+        ]
+      },
+      "youtubeViews": 646900983,
+      "deezerRank": 713429
+    },
+    {
       "id": "1999-06",
       "rank": 6,
       "title": "Genie in a Bottle",
       "artist": "Christina Aguilera",
-      "score": 65,
+      "score": 75,
       "parts": {
-        "charts": 86,
-        "youtube": 36,
-        "deezer": 71
+        "charts": 92,
+        "youtube": 54,
+        "deezer": 79
       },
       "released": 1999,
       "chartYear": 1999,
@@ -169,11 +169,11 @@
       "rank": 7,
       "title": "Mambo No. 5 (A Little Bit of...)",
       "artist": "Lou Bega",
-      "score": 64,
+      "score": 75,
       "parts": {
-        "charts": 50,
-        "youtube": 79,
-        "deezer": 64
+        "charts": 67,
+        "youtube": 83,
+        "deezer": 75
       },
       "released": 1999,
       "chartYear": 1999,
@@ -196,11 +196,11 @@
       "rank": 8,
       "title": "Smooth",
       "artist": "Santana featuring Rob Thomas",
-      "score": 56,
+      "score": 69,
       "parts": {
-        "charts": 79,
-        "youtube": 50,
-        "deezer": 29
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 42
       },
       "released": 1999,
       "chartYear": 1999,
@@ -224,11 +224,11 @@
       "rank": 9,
       "title": "All Star",
       "artist": "Smash Mouth",
-      "score": 43,
+      "score": 58,
       "parts": {
-        "charts": 14,
-        "youtube": 71,
-        "deezer": 50
+        "charts": 33,
+        "youtube": 79,
+        "deezer": 67
       },
       "released": 1999,
       "chartYear": 1999,
@@ -245,29 +245,25 @@
     {
       "id": "1999-10",
       "rank": 10,
-      "title": "All the Small Things",
-      "artist": "Blink-182",
-      "score": 35,
+      "title": "Scar Tissue",
+      "artist": "Red Hot Chili Peppers",
+      "score": 55,
       "parts": {
         "charts": 0,
-        "youtube": 43,
-        "deezer": 79
+        "youtube": 92,
+        "deezer": 92
       },
       "released": 1999,
-      "chartYear": 2000,
-      "uk": {
-        "peak": 2,
-        "weeksInTop10": 3,
-        "firstDate": "2000-03-25"
-      },
+      "chartYear": 1999,
+      "uk": null,
       "us": {
-        "pos": 40,
+        "pos": 34,
         "years": [
-          2000
+          1999
         ]
       },
-      "youtubeViews": 442579117,
-      "deezerRank": 845983
+      "youtubeViews": 660565860,
+      "deezerRank": 914445
     }
   ]
 }

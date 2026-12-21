@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "My Heart Will Go On",
       "artist": "Celine Dion",
-      "score": 88,
+      "score": 89,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 79,
-        "deezer": 93
+        "deezer": 92
       },
       "released": 1997,
       "chartYear": 1998,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Truly Madly Deeply",
       "artist": "Savage Garden",
-      "score": 86,
+      "score": 89,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 64
+        "youtube": 92,
+        "deezer": 67
       },
       "released": 1997,
       "chartYear": 1998,
@@ -59,40 +59,40 @@
     {
       "id": "1997-03",
       "rank": 3,
-      "title": "Barbie Girl",
-      "artist": "Aqua",
-      "score": 81,
+      "title": "Everybody (Backstreet's Back)",
+      "artist": "Backstreet Boys",
+      "score": 78,
       "parts": {
-        "charts": 71,
-        "youtube": 100,
-        "deezer": 71
+        "charts": 50,
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 1997,
       "chartYear": 1997,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 12,
-        "firstDate": "1997-10-25"
+        "peak": 3,
+        "weeksInTop10": 5,
+        "firstDate": "1997-08-02"
       },
       "us": {
-        "pos": 94,
+        "pos": 22,
         "years": [
-          1997
+          1998
         ]
       },
-      "youtubeViews": 1757873140,
-      "deezerRank": 791687
+      "youtubeViews": 688756644,
+      "deezerRank": 852799
     },
     {
       "id": "1997-04",
       "rank": 4,
       "title": "MMMBop",
       "artist": "Hanson",
-      "score": 70,
+      "score": 76,
       "parts": {
-        "charts": 86,
-        "youtube": 71,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 54
       },
       "released": 1997,
       "chartYear": 1997,
@@ -113,67 +113,68 @@
     {
       "id": "1997-05",
       "rank": 5,
-      "title": "Everybody (Backstreet's Back)",
-      "artist": "Backstreet Boys",
-      "score": 66,
+      "title": "Barbie Girl",
+      "artist": "Aqua",
+      "score": 75,
       "parts": {
-        "charts": 21,
-        "youtube": 93,
-        "deezer": 100
-      },
-      "released": 1997,
-      "chartYear": 1997,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 5,
-        "firstDate": "1997-08-02"
-      },
-      "us": {
-        "pos": 22,
-        "years": [
-          1998
-        ]
-      },
-      "youtubeViews": 688756644,
-      "deezerRank": 852799
-    },
-    {
-      "id": "1997-06",
-      "rank": 6,
-      "title": "Never Ever",
-      "artist": "All Saints",
-      "score": 51,
-      "parts": {
-        "charts": 79,
-        "youtube": 14,
-        "deezer": 57
+        "charts": 54,
+        "youtube": 100,
+        "deezer": 75
       },
       "released": 1997,
       "chartYear": 1997,
       "uk": {
         "peak": 1,
-        "weeksInTop10": 15,
-        "firstDate": "1997-11-22"
+        "weeksInTop10": 12,
+        "firstDate": "1997-10-25"
       },
       "us": {
-        "pos": 42,
+        "pos": 94,
         "years": [
+          1997
+        ]
+      },
+      "youtubeViews": 1757873140,
+      "deezerRank": 791687
+    },
+    {
+      "id": "1997-06",
+      "rank": 6,
+      "title": "You Make Me Wanna...",
+      "artist": "Usher",
+      "score": 61,
+      "parts": {
+        "charts": 75,
+        "youtube": 58,
+        "deezer": 42
+      },
+      "released": 1997,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 3,
+        "firstDate": "1998-01-31"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1997,
           1998
         ]
       },
-      "youtubeViews": 28068842,
-      "deezerRank": 729328
+      "youtubeViews": 136011531,
+      "deezerRank": 648475
     },
     {
       "id": "1997-07",
       "rank": 7,
       "title": "Save Tonight",
       "artist": "Eagle-Eye Cherry",
-      "score": 45,
+      "score": 59,
       "parts": {
-        "charts": 14,
-        "youtube": 50,
-        "deezer": 86
+        "charts": 42,
+        "youtube": 63,
+        "deezer": 83
       },
       "released": 1997,
       "chartYear": 1998,
@@ -194,63 +195,35 @@
     {
       "id": "1997-08",
       "rank": 8,
-      "title": "You Make Me Wanna...",
-      "artist": "Usher",
-      "score": 43,
+      "title": "Torn",
+      "artist": "Natalie Imbruglia",
+      "score": 58,
       "parts": {
-        "charts": 57,
-        "youtube": 43,
-        "deezer": 21
+        "charts": 6,
+        "youtube": 88,
+        "deezer": 100
       },
       "released": 1997,
       "chartYear": 1997,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 3,
-        "firstDate": "1998-01-31"
+        "peak": 2,
+        "weeksInTop10": 11,
+        "firstDate": "1997-11-08"
       },
-      "us": {
-        "pos": 14,
-        "years": [
-          1997,
-          1998
-        ]
-      },
-      "youtubeViews": 136011531,
-      "deezerRank": 648475
+      "us": null,
+      "youtubeViews": 381345827,
+      "deezerRank": 863129
     },
     {
       "id": "1997-09",
       "rank": 9,
-      "title": "Men in Black",
-      "artist": "Will Smith",
-      "score": 43,
-      "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 36
-      },
-      "released": 1997,
-      "chartYear": 1997,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 9,
-        "firstDate": "1997-08-16"
-      },
-      "us": null,
-      "youtubeViews": 180988749,
-      "deezerRank": 692393
-    },
-    {
-      "id": "1997-10",
-      "rank": 10,
       "title": "Bitch",
       "artist": "Meredith Brooks",
-      "score": 40,
+      "score": 56,
       "parts": {
-        "charts": 43,
-        "youtube": 29,
-        "deezer": 50
+        "charts": 63,
+        "youtube": 46,
+        "deezer": 58
       },
       "released": 1997,
       "chartYear": 1997,
@@ -267,6 +240,28 @@
       },
       "youtubeViews": 62272670,
       "deezerRank": 725986
+    },
+    {
+      "id": "1997-10",
+      "rank": 10,
+      "title": "Angels",
+      "artist": "Robbie Williams",
+      "score": 54,
+      "parts": {
+        "charts": 6,
+        "youtube": 83,
+        "deezer": 88
+      },
+      "released": 1997,
+      "chartYear": 1998,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 12,
+        "firstDate": "1998-02-21"
+      },
+      "us": null,
+      "youtubeViews": 368662887,
+      "deezerRank": 845995
     }
   ]
 }

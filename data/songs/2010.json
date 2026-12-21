@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Rolling in the Deep",
       "artist": "Adele",
-      "score": 96,
+      "score": 98,
       "parts": {
         "charts": 100,
-        "youtube": 93,
-        "deezer": 93
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 2010,
       "chartYear": 2011,
@@ -35,11 +35,11 @@
       "rank": 2,
       "title": "Love the Way You Lie",
       "artist": "Eminem featuring Rihanna",
-      "score": 91,
+      "score": 95,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
-        "deezer": 86
+        "deezer": 92
       },
       "released": 2010,
       "chartYear": 2010,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "Grenade",
       "artist": "Bruno Mars",
-      "score": 76,
+      "score": 84,
       "parts": {
-        "charts": 93,
-        "youtube": 64,
-        "deezer": 64
+        "charts": 96,
+        "youtube": 75,
+        "deezer": 79
       },
       "released": 2010,
       "chartYear": 2011,
@@ -89,10 +89,10 @@
       "rank": 4,
       "title": "Only Girl (In the World)",
       "artist": "Rihanna",
-      "score": 68,
+      "score": 80,
       "parts": {
-        "charts": 64,
-        "youtube": 50,
+        "charts": 79,
+        "youtube": 67,
         "deezer": 100
       },
       "released": 2010,
@@ -117,11 +117,11 @@
       "rank": 5,
       "title": "Just the Way You Are",
       "artist": "Bruno Mars",
-      "score": 65,
+      "score": 80,
       "parts": {
-        "charts": 43,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 67,
+        "youtube": 92,
+        "deezer": 83
       },
       "released": 2010,
       "chartYear": 2010,
@@ -145,11 +145,11 @@
       "rank": 6,
       "title": "California Gurls",
       "artist": "Katy Perry featuring Snoop Dogg",
-      "score": 61,
+      "score": 76,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 57
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 75
       },
       "released": 2010,
       "chartYear": 2010,
@@ -172,11 +172,11 @@
       "rank": 7,
       "title": "Firework",
       "artist": "Katy Perry",
-      "score": 52,
+      "score": 68,
       "parts": {
-        "charts": 57,
-        "youtube": 79,
-        "deezer": 7
+        "charts": 75,
+        "youtube": 83,
+        "deezer": 33
       },
       "released": 2010,
       "chartYear": 2010,
@@ -199,11 +199,11 @@
       "rank": 8,
       "title": "What's My Name?",
       "artist": "Rihanna featuring Drake",
-      "score": 45,
+      "score": 63,
       "parts": {
-        "charts": 36,
-        "youtube": 57,
-        "deezer": 43
+        "charts": 63,
+        "youtube": 71,
+        "deezer": 54
       },
       "released": 2010,
       "chartYear": 2011,
@@ -226,11 +226,11 @@
       "rank": 9,
       "title": "Pumped Up Kicks",
       "artist": "Foster the People",
-      "score": 45,
+      "score": 56,
       "parts": {
-        "charts": 0,
-        "youtube": 71,
-        "deezer": 79
+        "charts": 17,
+        "youtube": 79,
+        "deezer": 88
       },
       "released": 2010,
       "chartYear": 2011,
@@ -247,29 +247,29 @@
     {
       "id": "2010-10",
       "rank": 10,
-      "title": "OMG",
-      "artist": "Usher featuring will.i.am",
-      "score": 34,
+      "title": "Not Afraid",
+      "artist": "Eminem",
+      "score": 50,
       "parts": {
-        "charts": 71,
-        "youtube": 14,
-        "deezer": 0
+        "charts": 13,
+        "youtube": 88,
+        "deezer": 58
       },
       "released": 2010,
       "chartYear": 2010,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 9,
-        "firstDate": "2010-04-24"
+        "peak": 5,
+        "weeksInTop10": 6,
+        "firstDate": "2010-06-05"
       },
       "us": {
-        "pos": 5,
+        "pos": 24,
         "years": [
           2010
         ]
       },
-      "youtubeViews": 239569237,
-      "deezerRank": 761959
+      "youtubeViews": 2151292338,
+      "deezerRank": 867317
     }
   ]
 }

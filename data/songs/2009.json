@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Bad Romance",
       "artist": "Lady Gaga",
-      "score": 89,
+      "score": 94,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
-        "deezer": 79
+        "deezer": 88
       },
       "released": 2009,
       "chartYear": 2009,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "I Gotta Feeling",
       "artist": "Black Eyed Peas",
-      "score": 88,
+      "score": 90,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 71
+        "youtube": 83,
+        "deezer": 83
       },
       "released": 2009,
       "chartYear": 2009,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "Boom Boom Pow",
       "artist": "Black Eyed Peas",
-      "score": 63,
+      "score": 72,
       "parts": {
-        "charts": 93,
-        "youtube": 57,
-        "deezer": 21
+        "charts": 96,
+        "youtube": 67,
+        "deezer": 42
       },
       "released": 2009,
       "chartYear": 2009,
@@ -89,11 +89,11 @@
       "rank": 4,
       "title": "Halo",
       "artist": "Beyoncé",
-      "score": 63,
+      "score": 71,
       "parts": {
-        "charts": 21,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 38,
+        "youtube": 96,
+        "deezer": 92
       },
       "released": 2009,
       "chartYear": 2009,
@@ -116,11 +116,11 @@
       "rank": 5,
       "title": "Right Round",
       "artist": "Flo Rida featuring Kesha",
-      "score": 57,
+      "score": 66,
       "parts": {
-        "charts": 79,
-        "youtube": 29,
-        "deezer": 64
+        "charts": 88,
+        "youtube": 33,
+        "deezer": 79
       },
       "released": 2009,
       "chartYear": 2009,
@@ -141,13 +141,36 @@
     {
       "id": "2009-06",
       "rank": 6,
+      "title": "Need You Now",
+      "artist": "Lady Antebellum",
+      "score": 65,
+      "parts": {
+        "charts": 79,
+        "youtube": 79,
+        "deezer": 21
+      },
+      "released": 2009,
+      "chartYear": 2010,
+      "uk": null,
+      "us": {
+        "pos": 2,
+        "years": [
+          2010
+        ]
+      },
+      "youtubeViews": 762529774,
+      "deezerRank": 746301
+    },
+    {
+      "id": "2009-07",
+      "rank": 7,
       "title": "Empire State of Mind",
       "artist": "Jay-Z featuring Alicia Keys",
-      "score": 55,
+      "score": 64,
       "parts": {
-        "charts": 36,
-        "youtube": 50,
-        "deezer": 93
+        "charts": 46,
+        "youtube": 63,
+        "deezer": 96
       },
       "released": 2009,
       "chartYear": 2009,
@@ -167,38 +190,15 @@
       "deezerRank": 947001
     },
     {
-      "id": "2009-07",
-      "rank": 7,
-      "title": "Need You Now",
-      "artist": "Lady Antebellum",
-      "score": 53,
-      "parts": {
-        "charts": 64,
-        "youtube": 79,
-        "deezer": 0
-      },
-      "released": 2009,
-      "chartYear": 2010,
-      "uk": null,
-      "us": {
-        "pos": 2,
-        "years": [
-          2010
-        ]
-      },
-      "youtubeViews": 762529774,
-      "deezerRank": 746301
-    },
-    {
       "id": "2009-08",
       "rank": 8,
       "title": "Hey, Soul Sister",
       "artist": "Train",
-      "score": 46,
+      "score": 61,
       "parts": {
-        "charts": 57,
-        "youtube": 36,
-        "deezer": 43
+        "charts": 71,
+        "youtube": 46,
+        "deezer": 67
       },
       "released": 2009,
       "chartYear": 2010,
@@ -215,13 +215,37 @@
     {
       "id": "2009-09",
       "rank": 9,
+      "title": "You Belong with Me",
+      "artist": "Taylor Swift",
+      "score": 58,
+      "parts": {
+        "charts": 54,
+        "youtube": 92,
+        "deezer": 17
+      },
+      "released": 2009,
+      "chartYear": 2009,
+      "uk": null,
+      "us": {
+        "pos": 11,
+        "years": [
+          2009,
+          2010
+        ]
+      },
+      "youtubeViews": 1771793691,
+      "deezerRank": 736982
+    },
+    {
+      "id": "2009-10",
+      "rank": 10,
       "title": "Fireflies",
       "artist": "Owl City",
-      "score": 43,
+      "score": 56,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 36
+        "charts": 42,
+        "youtube": 71,
+        "deezer": 58
       },
       "released": 2009,
       "chartYear": 2009,
@@ -239,33 +263,6 @@
       },
       "youtubeViews": 650079276,
       "deezerRank": 838834
-    },
-    {
-      "id": "2009-10",
-      "rank": 10,
-      "title": "Meet Me Halfway",
-      "artist": "Black Eyed Peas",
-      "score": 42,
-      "parts": {
-        "charts": 7,
-        "youtube": 71,
-        "deezer": 57
-      },
-      "released": 2009,
-      "chartYear": 2009,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 11,
-        "firstDate": "2009-11-07"
-      },
-      "us": {
-        "pos": 58,
-        "years": [
-          2010
-        ]
-      },
-      "youtubeViews": 750633948,
-      "deezerRank": 871412
     }
   ]
 }

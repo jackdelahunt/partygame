@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Dance Monkey",
       "artist": "Tones and I",
-      "score": 94,
+      "score": 96,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 100,
-        "deezer": 86
+        "deezer": 92
       },
       "released": 2019,
       "chartYear": 2019,
@@ -34,10 +34,10 @@
       "rank": 2,
       "title": "Blinding Lights",
       "artist": "The Weeknd",
-      "score": 88,
+      "score": 93,
       "parts": {
         "charts": 100,
-        "youtube": 64,
+        "youtube": 79,
         "deezer": 100
       },
       "released": 2019,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "7 Rings",
       "artist": "Ariana Grande",
-      "score": 79,
+      "score": 88,
       "parts": {
-        "charts": 64,
-        "youtube": 86,
-        "deezer": 93
+        "charts": 79,
+        "youtube": 92,
+        "deezer": 96
       },
       "released": 2019,
       "chartYear": 2019,
@@ -89,11 +89,11 @@
       "rank": 4,
       "title": "Bad Guy",
       "artist": "Billie Eilish",
-      "score": 77,
+      "score": 86,
       "parts": {
-        "charts": 79,
-        "youtube": 79,
-        "deezer": 71
+        "charts": 88,
+        "youtube": 88,
+        "deezer": 83
       },
       "released": 2019,
       "chartYear": 2019,
@@ -117,11 +117,11 @@
       "rank": 5,
       "title": "Señorita",
       "artist": "Shawn Mendes & Camila Cabello",
-      "score": 63,
+      "score": 79,
       "parts": {
-        "charts": 50,
-        "youtube": 93,
-        "deezer": 43
+        "charts": 71,
+        "youtube": 96,
+        "deezer": 67
       },
       "released": 2019,
       "chartYear": 2019,
@@ -145,11 +145,11 @@
       "rank": 6,
       "title": "Memories",
       "artist": "Maroon 5",
-      "score": 56,
+      "score": 75,
       "parts": {
-        "charts": 43,
-        "youtube": 71,
-        "deezer": 57
+        "charts": 67,
+        "youtube": 83,
+        "deezer": 75
       },
       "released": 2019,
       "chartYear": 2019,
@@ -172,11 +172,11 @@
       "rank": 7,
       "title": "Don't Start Now",
       "artist": "Dua Lipa",
-      "score": 53,
+      "score": 70,
       "parts": {
-        "charts": 86,
-        "youtube": 43,
-        "deezer": 14
+        "charts": 92,
+        "youtube": 63,
+        "deezer": 46
       },
       "released": 2019,
       "chartYear": 2019,
@@ -199,11 +199,11 @@
       "rank": 8,
       "title": "Circles",
       "artist": "Post Malone",
-      "score": 46,
+      "score": 66,
       "parts": {
-        "charts": 71,
-        "youtube": 50,
-        "deezer": 0
+        "charts": 83,
+        "youtube": 67,
+        "deezer": 38
       },
       "released": 2019,
       "chartYear": 2019,
@@ -227,11 +227,11 @@
       "rank": 9,
       "title": "I Don't Care",
       "artist": "Ed Sheeran & Justin Bieber",
-      "score": 41,
+      "score": 63,
       "parts": {
-        "charts": 57,
-        "youtube": 36,
-        "deezer": 21
+        "charts": 75,
+        "youtube": 58,
+        "deezer": 50
       },
       "released": 2019,
       "chartYear": 2019,
@@ -254,11 +254,11 @@
       "rank": 10,
       "title": "Dancing with a Stranger",
       "artist": "Sam Smith & Normani",
-      "score": 33,
+      "score": 58,
       "parts": {
-        "charts": 29,
-        "youtube": 57,
-        "deezer": 7
+        "charts": 54,
+        "youtube": 75,
+        "deezer": 42
       },
       "released": 2019,
       "chartYear": 2019,

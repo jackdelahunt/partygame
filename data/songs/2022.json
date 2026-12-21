@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "As It Was",
       "artist": "Harry Styles",
-      "score": 93,
+      "score": 95,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 93
+        "youtube": 88,
+        "deezer": 96
       },
       "released": 2022,
       "chartYear": 2022,
@@ -35,10 +35,10 @@
       "rank": 2,
       "title": "Tití Me Preguntó",
       "artist": "Bad Bunny",
-      "score": 66,
+      "score": 77,
       "parts": {
-        "charts": 21,
-        "youtube": 93,
+        "charts": 50,
+        "youtube": 92,
         "deezer": 100
       },
       "released": 2022,
@@ -58,11 +58,11 @@
       "rank": 3,
       "title": "I'm Good (Blue)",
       "artist": "David Guetta & Bebe Rexha",
-      "score": 64,
+      "score": 74,
       "parts": {
-        "charts": 64,
-        "youtube": 64,
-        "deezer": 64
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 71
       },
       "released": 2022,
       "chartYear": 2022,
@@ -83,40 +83,13 @@
     {
       "id": "2022-04",
       "rank": 4,
-      "title": "Anti-Hero",
-      "artist": "Taylor Swift",
-      "score": 64,
-      "parts": {
-        "charts": 93,
-        "youtube": 50,
-        "deezer": 36
-      },
-      "released": 2022,
-      "chartYear": 2022,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 15,
-        "firstDate": "2022-11-03"
-      },
-      "us": {
-        "pos": 4,
-        "years": [
-          2023
-        ]
-      },
-      "youtubeViews": 250314861,
-      "deezerRank": 806376
-    },
-    {
-      "id": "2022-05",
-      "rank": 5,
       "title": "Unholy",
       "artist": "Sam Smith & Kim Petras",
-      "score": 63,
+      "score": 72,
       "parts": {
-        "charts": 71,
-        "youtube": 57,
-        "deezer": 57
+        "charts": 83,
+        "youtube": 63,
+        "deezer": 67
       },
       "released": 2022,
       "chartYear": 2022,
@@ -136,15 +109,15 @@
       "deezerRank": 836026
     },
     {
-      "id": "2022-06",
-      "rank": 6,
+      "id": "2022-05",
+      "rank": 5,
       "title": "Under the Influence",
       "artist": "Chris Brown",
-      "score": 63,
+      "score": 71,
       "parts": {
-        "charts": 43,
+        "charts": 63,
         "youtube": 79,
-        "deezer": 71
+        "deezer": 75
       },
       "released": 2022,
       "chartYear": 2022,
@@ -163,15 +136,15 @@
       "deezerRank": 850269
     },
     {
-      "id": "2022-07",
-      "rank": 7,
+      "id": "2022-06",
+      "rank": 6,
       "title": "Me Porto Bonito",
       "artist": "Bad Bunny and Chencho Corleone",
-      "score": 60,
+      "score": 69,
       "parts": {
-        "charts": 36,
-        "youtube": 100,
-        "deezer": 43
+        "charts": 58,
+        "youtube": 96,
+        "deezer": 50
       },
       "released": 2022,
       "chartYear": 2022,
@@ -186,14 +159,41 @@
       "deezerRank": 813534
     },
     {
+      "id": "2022-07",
+      "rank": 7,
+      "title": "Anti-Hero",
+      "artist": "Taylor Swift",
+      "score": 69,
+      "parts": {
+        "charts": 96,
+        "youtube": 54,
+        "deezer": 46
+      },
+      "released": 2022,
+      "chartYear": 2022,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2022-11-03"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          2023
+        ]
+      },
+      "youtubeViews": 250314861,
+      "deezerRank": 806376
+    },
+    {
       "id": "2022-08",
       "rank": 8,
       "title": "Stick Season",
       "artist": "Noah Kahan",
-      "score": 56,
+      "score": 59,
       "parts": {
-        "charts": 86,
-        "youtube": 7,
+        "charts": 92,
+        "youtube": 8,
         "deezer": 79
       },
       "released": 2022,
@@ -217,11 +217,11 @@
       "rank": 9,
       "title": "I Ain't Worried",
       "artist": "OneRepublic",
-      "score": 46,
+      "score": 57,
       "parts": {
-        "charts": 0,
-        "youtube": 71,
-        "deezer": 86
+        "charts": 25,
+        "youtube": 75,
+        "deezer": 83
       },
       "released": 2022,
       "chartYear": 2022,
@@ -242,29 +242,24 @@
     {
       "id": "2022-10",
       "rank": 10,
-      "title": "First Class",
-      "artist": "Jack Harlow",
-      "score": 39,
+      "title": "Calm Down",
+      "artist": "Rema",
+      "score": 57,
       "parts": {
-        "charts": 79,
-        "youtube": 21,
-        "deezer": 0
+        "charts": 0,
+        "youtube": 100,
+        "deezer": 88
       },
       "released": 2022,
       "chartYear": 2022,
       "uk": {
-        "peak": 2,
-        "weeksInTop10": 9,
-        "firstDate": "2022-04-21"
+        "peak": 3,
+        "weeksInTop10": 27,
+        "firstDate": "2022-11-24"
       },
-      "us": {
-        "pos": 6,
-        "years": [
-          2022
-        ]
-      },
-      "youtubeViews": 148095822,
-      "deezerRank": 696820
+      "us": null,
+      "youtubeViews": 1563586340,
+      "deezerRank": 895818
     }
   ]
 }

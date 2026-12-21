@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "(Everything I Do) I Do It for You",
       "artist": "Bryan Adams",
-      "score": 91,
+      "score": 95,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 86
+        "youtube": 92,
+        "deezer": 92
       },
       "released": 1991,
       "chartYear": 1991,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "More Than Words",
       "artist": "Extreme",
-      "score": 75,
+      "score": 84,
       "parts": {
-        "charts": 79,
-        "youtube": 79,
-        "deezer": 64
+        "charts": 88,
+        "youtube": 88,
+        "deezer": 75
       },
       "released": 1991,
       "chartYear": 1991,
@@ -59,11 +59,65 @@
     {
       "id": "1991-03",
       "rank": 3,
+      "title": "Tears in Heaven",
+      "artist": "Eric Clapton",
+      "score": 77,
+      "parts": {
+        "charts": 83,
+        "youtube": 75,
+        "deezer": 71
+      },
+      "released": 1991,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 3,
+        "firstDate": "1992-03-21"
+      },
+      "us": {
+        "pos": 6,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 128543892,
+      "deezerRank": 762286
+    },
+    {
+      "id": "1991-04",
+      "rank": 4,
+      "title": "Black or White",
+      "artist": "Michael Jackson",
+      "score": 73,
+      "parts": {
+        "charts": 54,
+        "youtube": 83,
+        "deezer": 88
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 5,
+        "firstDate": "1991-11-23"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 596656986,
+      "deezerRank": 891451
+    },
+    {
+      "id": "1991-05",
+      "rank": 5,
       "title": "Smells Like Teen Spirit",
       "artist": "Nirvana",
-      "score": 66,
+      "score": 70,
       "parts": {
-        "charts": 14,
+        "charts": 25,
         "youtube": 100,
         "deezer": 100
       },
@@ -84,96 +138,15 @@
       "deezerRank": 985641
     },
     {
-      "id": "1991-04",
-      "rank": 4,
-      "title": "Tears in Heaven",
-      "artist": "Eric Clapton",
-      "score": 63,
-      "parts": {
-        "charts": 71,
-        "youtube": 57,
-        "deezer": 57
-      },
-      "released": 1991,
-      "chartYear": 1992,
-      "uk": {
-        "peak": 5,
-        "weeksInTop10": 3,
-        "firstDate": "1992-03-21"
-      },
-      "us": {
-        "pos": 6,
-        "years": [
-          1992
-        ]
-      },
-      "youtubeViews": 128543892,
-      "deezerRank": 762286
-    },
-    {
-      "id": "1991-05",
-      "rank": 5,
-      "title": "Black or White",
-      "artist": "Michael Jackson",
-      "score": 62,
-      "parts": {
-        "charts": 43,
-        "youtube": 71,
-        "deezer": 79
-      },
-      "released": 1991,
-      "chartYear": 1991,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 5,
-        "firstDate": "1991-11-23"
-      },
-      "us": {
-        "pos": 14,
-        "years": [
-          1992
-        ]
-      },
-      "youtubeViews": 596656986,
-      "deezerRank": 891451
-    },
-    {
       "id": "1991-06",
       "rank": 6,
-      "title": "Wind of Change",
-      "artist": "Scorpions",
-      "score": 59,
-      "parts": {
-        "charts": 7,
-        "youtube": 93,
-        "deezer": 93
-      },
-      "released": 1991,
-      "chartYear": 1991,
-      "uk": {
-        "peak": 2,
-        "weeksInTop10": 6,
-        "firstDate": "1991-10-05"
-      },
-      "us": {
-        "pos": 39,
-        "years": [
-          1991
-        ]
-      },
-      "youtubeViews": 1287129020,
-      "deezerRank": 916862
-    },
-    {
-      "id": "1991-07",
-      "rank": 7,
       "title": "To Be with You",
       "artist": "Mr. Big",
-      "score": 55,
+      "score": 69,
       "parts": {
-        "charts": 50,
-        "youtube": 64,
-        "deezer": 50
+        "charts": 63,
+        "youtube": 79,
+        "deezer": 67
       },
       "released": 1991,
       "chartYear": 1992,
@@ -192,15 +165,42 @@
       "deezerRank": 706436
     },
     {
+      "id": "1991-07",
+      "rank": 7,
+      "title": "Wind of Change",
+      "artist": "Scorpions",
+      "score": 66,
+      "parts": {
+        "charts": 21,
+        "youtube": 96,
+        "deezer": 96
+      },
+      "released": 1991,
+      "chartYear": 1991,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1991-10-05"
+      },
+      "us": {
+        "pos": 39,
+        "years": [
+          1991
+        ]
+      },
+      "youtubeViews": 1287129020,
+      "deezerRank": 916862
+    },
+    {
       "id": "1991-08",
       "rank": 8,
       "title": "Rush Rush",
       "artist": "Paula Abdul",
-      "score": 49,
+      "score": 64,
       "parts": {
-        "charts": 86,
-        "youtube": 43,
-        "deezer": 0
+        "charts": 92,
+        "youtube": 63,
+        "deezer": 21
       },
       "released": 1991,
       "chartYear": 1991,
@@ -223,11 +223,11 @@
       "rank": 9,
       "title": "I Wanna Sex You Up",
       "artist": "Color Me Badd",
-      "score": 43,
+      "score": 54,
       "parts": {
-        "charts": 93,
-        "youtube": 0,
-        "deezer": 21
+        "charts": 96,
+        "youtube": 21,
+        "deezer": 33
       },
       "released": 1991,
       "chartYear": 1991,
@@ -242,31 +242,35 @@
           1991
         ]
       },
-      "youtubeViews": 0,
+      "youtubeViews": 22290415,
       "deezerRank": 561408
     },
     {
       "id": "1991-10",
       "rank": 10,
-      "title": "It Ain't Over 'til It's Over",
-      "artist": "Lenny Kravitz",
-      "score": 35,
+      "title": "Finally",
+      "artist": "CeCe Peniston",
+      "score": 51,
       "parts": {
-        "charts": 0,
+        "charts": 46,
         "youtube": 50,
-        "deezer": 71
+        "deezer": 63
       },
       "released": 1991,
-      "chartYear": 1991,
-      "uk": null,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 5,
+        "firstDate": "1992-03-28"
+      },
       "us": {
-        "pos": 35,
+        "pos": 20,
         "years": [
-          1991
+          1992
         ]
       },
-      "youtubeViews": 126232343,
-      "deezerRank": 817667
+      "youtubeViews": 61584427,
+      "deezerRank": 629018
     }
   ]
 }

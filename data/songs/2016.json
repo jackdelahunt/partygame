@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Closer",
       "artist": "The Chainsmokers",
-      "score": 74,
+      "score": 83,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 100,
-        "deezer": 7
+        "deezer": 38
       },
       "released": 2016,
       "chartYear": 2016,
@@ -35,10 +35,10 @@
       "rank": 2,
       "title": "Starboy",
       "artist": "The Weeknd",
-      "score": 67,
+      "score": 79,
       "parts": {
-        "charts": 43,
-        "youtube": 71,
+        "charts": 63,
+        "youtube": 83,
         "deezer": 100
       },
       "released": 2016,
@@ -63,11 +63,11 @@
       "rank": 3,
       "title": "This Is What You Came For",
       "artist": "Calvin Harris",
-      "score": 67,
+      "score": 78,
       "parts": {
-        "charts": 57,
-        "youtube": 86,
-        "deezer": 57
+        "charts": 71,
+        "youtube": 92,
+        "deezer": 71
       },
       "released": 2016,
       "chartYear": 2016,
@@ -88,40 +88,13 @@
     {
       "id": "2016-04",
       "rank": 4,
-      "title": "One Dance",
-      "artist": "Drake",
-      "score": 66,
-      "parts": {
-        "charts": 100,
-        "youtube": 7,
-        "deezer": 93
-      },
-      "released": 2016,
-      "chartYear": 2016,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 23,
-        "firstDate": "2016-04-21"
-      },
-      "us": {
-        "pos": 3,
-        "years": [
-          2016
-        ]
-      },
-      "youtubeViews": 452336714,
-      "deezerRank": 956192
-    },
-    {
-      "id": "2016-05",
-      "rank": 5,
       "title": "Don't Let Me Down",
       "artist": "The Chainsmokers",
-      "score": 60,
+      "score": 75,
       "parts": {
-        "charts": 71,
-        "youtube": 64,
-        "deezer": 36
+        "charts": 83,
+        "youtube": 79,
+        "deezer": 54
       },
       "released": 2016,
       "chartYear": 2016,
@@ -140,15 +113,15 @@
       "deezerRank": 882700
     },
     {
-      "id": "2016-06",
-      "rank": 6,
+      "id": "2016-05",
+      "rank": 5,
       "title": "Say You Won't Let Go",
       "artist": "James Arthur",
-      "score": 56,
+      "score": 71,
       "parts": {
-        "charts": 79,
-        "youtube": 50,
-        "deezer": 29
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 50
       },
       "released": 2016,
       "chartYear": 2016,
@@ -167,42 +140,42 @@
       "deezerRank": 859877
     },
     {
-      "id": "2016-07",
-      "rank": 7,
-      "title": "Rockabye",
-      "artist": "Clean Bandit",
-      "score": 52,
+      "id": "2016-06",
+      "rank": 6,
+      "title": "One Dance",
+      "artist": "Drake",
+      "score": 68,
       "parts": {
-        "charts": 21,
-        "youtube": 93,
-        "deezer": 43
+        "charts": 100,
+        "youtube": 13,
+        "deezer": 96
       },
       "released": 2016,
       "chartYear": 2016,
       "uk": {
         "peak": 1,
-        "weeksInTop10": 15,
-        "firstDate": "2016-11-17"
+        "weeksInTop10": 23,
+        "firstDate": "2016-04-21"
       },
       "us": {
-        "pos": 44,
+        "pos": 3,
         "years": [
-          2017
+          2016
         ]
       },
-      "youtubeViews": 3244677031,
-      "deezerRank": 884936
+      "youtubeViews": 452336714,
+      "deezerRank": 956192
     },
     {
-      "id": "2016-08",
-      "rank": 8,
+      "id": "2016-07",
+      "rank": 7,
       "title": "Can't Stop the Feeling!",
       "artist": "Justin Timberlake",
-      "score": 51,
+      "score": 68,
       "parts": {
-        "charts": 64,
-        "youtube": 57,
-        "deezer": 21
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 46
       },
       "released": 2016,
       "chartYear": 2016,
@@ -222,43 +195,15 @@
       "deezerRank": 859374
     },
     {
-      "id": "2016-09",
-      "rank": 9,
-      "title": "Treat You Better",
-      "artist": "Shawn Mendes",
-      "score": 49,
-      "parts": {
-        "charts": 14,
-        "youtube": 79,
-        "deezer": 64
-      },
-      "released": 2016,
-      "chartYear": 2016,
-      "uk": {
-        "peak": 6,
-        "weeksInTop10": 8,
-        "firstDate": "2016-07-28"
-      },
-      "us": {
-        "pos": 28,
-        "years": [
-          2016,
-          2017
-        ]
-      },
-      "youtubeViews": 2892383930,
-      "deezerRank": 914610
-    },
-    {
-      "id": "2016-10",
-      "rank": 10,
+      "id": "2016-08",
+      "rank": 8,
       "title": "Work",
       "artist": "Rihanna",
-      "score": 48,
+      "score": 66,
       "parts": {
-        "charts": 86,
-        "youtube": 29,
-        "deezer": 14
+        "charts": 92,
+        "youtube": 54,
+        "deezer": 42
       },
       "released": 2016,
       "chartYear": 2016,
@@ -275,6 +220,60 @@
       },
       "youtubeViews": 1549071724,
       "deezerRank": 848062
+    },
+    {
+      "id": "2016-09",
+      "rank": 9,
+      "title": "24K Magic",
+      "artist": "Bruno Mars",
+      "score": 65,
+      "parts": {
+        "charts": 67,
+        "youtube": 63,
+        "deezer": 67
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 9,
+        "firstDate": "2016-10-20"
+      },
+      "us": {
+        "pos": 16,
+        "years": [
+          2017
+        ]
+      },
+      "youtubeViews": 1827931843,
+      "deezerRank": 897807
+    },
+    {
+      "id": "2016-10",
+      "rank": 10,
+      "title": "Rockabye",
+      "artist": "Clean Bandit",
+      "score": 63,
+      "parts": {
+        "charts": 38,
+        "youtube": 96,
+        "deezer": 58
+      },
+      "released": 2016,
+      "chartYear": 2016,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 15,
+        "firstDate": "2016-11-17"
+      },
+      "us": {
+        "pos": 44,
+        "years": [
+          2017
+        ]
+      },
+      "youtubeViews": 3244677031,
+      "deezerRank": 884936
     }
   ]
 }

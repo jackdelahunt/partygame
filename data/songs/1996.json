@@ -7,10 +7,10 @@
       "rank": 1,
       "title": "Wannabe",
       "artist": "Spice Girls",
-      "score": 95,
+      "score": 96,
       "parts": {
         "charts": 100,
-        "youtube": 86,
+        "youtube": 88,
         "deezer": 100
       },
       "released": 1996,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Un-Break My Heart",
       "artist": "Toni Braxton",
-      "score": 80,
+      "score": 85,
       "parts": {
-        "charts": 86,
-        "youtube": 100,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 58
       },
       "released": 1996,
       "chartYear": 1996,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "Return of the Mack",
       "artist": "Mark Morrison",
-      "score": 66,
+      "score": 77,
       "parts": {
-        "charts": 79,
-        "youtube": 64,
-        "deezer": 50
+        "charts": 88,
+        "youtube": 75,
+        "deezer": 63
       },
       "released": 1996,
       "chartYear": 1996,
@@ -87,35 +87,13 @@
     {
       "id": "1996-04",
       "rank": 4,
-      "title": "Killing Me Softly",
-      "artist": "Fugees",
-      "score": 61,
-      "parts": {
-        "charts": 14,
-        "youtube": 93,
-        "deezer": 93
-      },
-      "released": 1996,
-      "chartYear": 1996,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 11,
-        "firstDate": "1996-06-08"
-      },
-      "us": null,
-      "youtubeViews": 879329195,
-      "deezerRank": 933513
-    },
-    {
-      "id": "1996-05",
-      "rank": 5,
       "title": "Always Be My Baby",
       "artist": "Mariah Carey",
-      "score": 56,
+      "score": 71,
       "parts": {
-        "charts": 57,
-        "youtube": 79,
-        "deezer": 21
+        "charts": 75,
+        "youtube": 83,
+        "deezer": 46
       },
       "released": 1996,
       "chartYear": 1996,
@@ -134,14 +112,36 @@
       "deezerRank": 664275
     },
     {
+      "id": "1996-05",
+      "rank": 5,
+      "title": "Killing Me Softly",
+      "artist": "Fugees",
+      "score": 66,
+      "parts": {
+        "charts": 25,
+        "youtube": 92,
+        "deezer": 96
+      },
+      "released": 1996,
+      "chartYear": 1996,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "1996-06-08"
+      },
+      "us": null,
+      "youtubeViews": 879329195,
+      "deezerRank": 933513
+    },
+    {
       "id": "1996-06",
       "rank": 6,
       "title": "Ironic",
       "artist": "Alanis Morissette",
-      "score": 48,
+      "score": 63,
       "parts": {
-        "charts": 21,
-        "youtube": 57,
+        "charts": 46,
+        "youtube": 71,
         "deezer": 79
       },
       "released": 1996,
@@ -159,40 +159,63 @@
     {
       "id": "1996-07",
       "rank": 7,
-      "title": "Because You Loved Me",
-      "artist": "Celine Dion",
-      "score": 45,
+      "title": "Quit Playing Games (with My Heart)",
+      "artist": "Backstreet Boys",
+      "score": 61,
       "parts": {
-        "charts": 71,
-        "youtube": 7,
-        "deezer": 57
+        "charts": 63,
+        "youtube": 67,
+        "deezer": 50
       },
       "released": 1996,
-      "chartYear": 1996,
+      "chartYear": 1997,
       "uk": {
-        "peak": 5,
-        "weeksInTop10": 8,
-        "firstDate": "1996-06-22"
+        "peak": 2,
+        "weeksInTop10": 2,
+        "firstDate": "1997-01-18"
       },
       "us": {
-        "pos": 3,
+        "pos": 11,
         "years": [
-          1996
+          1997,
+          1998
         ]
       },
-      "youtubeViews": 44965347,
-      "deezerRank": 789920
+      "youtubeViews": 308090329,
+      "deezerRank": 683258
     },
     {
       "id": "1996-08",
       "rank": 8,
+      "title": "Don't Speak",
+      "artist": "No Doubt",
+      "score": 60,
+      "parts": {
+        "charts": 4,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1996,
+      "chartYear": 1997,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1997-02-22"
+      },
+      "us": null,
+      "youtubeViews": 1331238695,
+      "deezerRank": 933484
+    },
+    {
+      "id": "1996-09",
+      "rank": 9,
       "title": "Don't Let Go (Love)",
       "artist": "En Vogue",
-      "score": 44,
+      "score": 59,
       "parts": {
-        "charts": 64,
-        "youtube": 43,
-        "deezer": 14
+        "charts": 79,
+        "youtube": 50,
+        "deezer": 38
       },
       "released": 1996,
       "chartYear": 1997,
@@ -211,60 +234,31 @@
       "deezerRank": 652161
     },
     {
-      "id": "1996-09",
-      "rank": 9,
-      "title": "No Diggity",
-      "artist": "Blackstreet featuring Dr. Dre",
-      "score": 44,
+      "id": "1996-10",
+      "rank": 10,
+      "title": "Because You Loved Me",
+      "artist": "Celine Dion",
+      "score": 57,
       "parts": {
-        "charts": 7,
-        "youtube": 71,
-        "deezer": 64
+        "charts": 83,
+        "youtube": 21,
+        "deezer": 67
       },
       "released": 1996,
       "chartYear": 1996,
       "uk": {
-        "peak": 9,
-        "weeksInTop10": 1,
-        "firstDate": "1996-10-19"
+        "peak": 5,
+        "weeksInTop10": 8,
+        "firstDate": "1996-06-22"
       },
       "us": {
-        "pos": 23,
+        "pos": 3,
         "years": [
-          1996,
-          1997
+          1996
         ]
       },
-      "youtubeViews": 463881571,
-      "deezerRank": 800717
-    },
-    {
-      "id": "1996-10",
-      "rank": 10,
-      "title": "Quit Playing Games (with My Heart)",
-      "artist": "Backstreet Boys",
-      "score": 42,
-      "parts": {
-        "charts": 43,
-        "youtube": 50,
-        "deezer": 29
-      },
-      "released": 1996,
-      "chartYear": 1997,
-      "uk": {
-        "peak": 2,
-        "weeksInTop10": 2,
-        "firstDate": "1997-01-18"
-      },
-      "us": {
-        "pos": 11,
-        "years": [
-          1997,
-          1998
-        ]
-      },
-      "youtubeViews": 308090329,
-      "deezerRank": 683258
+      "youtubeViews": 44965347,
+      "deezerRank": 789920
     }
   ]
 }

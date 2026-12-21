@@ -35,11 +35,11 @@
       "rank": 2,
       "title": "Rhinestone Cowboy",
       "artist": "Glen Campbell",
-      "score": 73,
+      "score": 77,
       "parts": {
-        "charts": 86,
-        "youtube": 79,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 83,
+        "deezer": 46
       },
       "released": 1975,
       "chartYear": 1975,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "December, 1963 (Oh, What a Night)",
       "artist": "The Four Seasons",
-      "score": 66,
+      "score": 72,
       "parts": {
-        "charts": 93,
-        "youtube": 71,
-        "deezer": 14
+        "charts": 96,
+        "youtube": 79,
+        "deezer": 25
       },
       "released": 1975,
       "chartYear": 1976,
@@ -90,11 +90,11 @@
       "rank": 4,
       "title": "50 Ways to Leave Your Lover",
       "artist": "Paul Simon",
-      "score": 61,
+      "score": 69,
       "parts": {
-        "charts": 54,
-        "youtube": 57,
-        "deezer": 79
+        "charts": 69,
+        "youtube": 58,
+        "deezer": 83
       },
       "released": 1975,
       "chartYear": 1976,
@@ -113,11 +113,11 @@
       "rank": 5,
       "title": "Love Hurts",
       "artist": "Nazareth",
-      "score": 56,
+      "score": 67,
       "parts": {
-        "charts": 21,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 38,
+        "youtube": 92,
+        "deezer": 79
       },
       "released": 1975,
       "chartYear": 1976,
@@ -136,11 +136,11 @@
       "rank": 6,
       "title": "I'm Not in Love",
       "artist": "10cc",
-      "score": 56,
+      "score": 64,
       "parts": {
-        "charts": 0,
-        "youtube": 93,
-        "deezer": 93
+        "charts": 17,
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 1975,
       "chartYear": 1975,
@@ -161,59 +161,13 @@
     {
       "id": "1975-07",
       "rank": 7,
-      "title": "Shining Star",
-      "artist": "Earth, Wind & Fire",
-      "score": 48,
-      "parts": {
-        "charts": 71,
-        "youtube": 36,
-        "deezer": 29
-      },
-      "released": 1975,
-      "chartYear": 1975,
-      "uk": null,
-      "us": {
-        "pos": 7,
-        "years": [
-          1975
-        ]
-      },
-      "youtubeViews": 15185656,
-      "deezerRank": 530136
-    },
-    {
-      "id": "1975-08",
-      "rank": 8,
-      "title": "Love Will Keep Us Together",
-      "artist": "Captain & Tennille",
-      "score": 48,
-      "parts": {
-        "charts": 79,
-        "youtube": 7,
-        "deezer": 57
-      },
-      "released": 1975,
-      "chartYear": 1975,
-      "uk": null,
-      "us": {
-        "pos": 1,
-        "years": [
-          1975
-        ]
-      },
-      "youtubeViews": 10064786,
-      "deezerRank": 608048
-    },
-    {
-      "id": "1975-09",
-      "rank": 9,
       "title": "You Sexy Thing",
       "artist": "Hot Chocolate",
-      "score": 48,
+      "score": 58,
       "parts": {
-        "charts": 29,
-        "youtube": 43,
-        "deezer": 86
+        "charts": 50,
+        "youtube": 46,
+        "deezer": 88
       },
       "released": 1975,
       "chartYear": 1975,
@@ -232,27 +186,72 @@
       "deezerRank": 713642
     },
     {
-      "id": "1975-10",
-      "rank": 10,
-      "title": "Fame",
-      "artist": "David Bowie",
-      "score": 44,
+      "id": "1975-08",
+      "rank": 8,
+      "title": "Love Will Keep Us Together",
+      "artist": "Captain & Tennille",
+      "score": 56,
       "parts": {
-        "charts": 54,
-        "youtube": 50,
-        "deezer": 21
+        "charts": 88,
+        "youtube": 13,
+        "deezer": 67
       },
       "released": 1975,
       "chartYear": 1975,
       "uk": null,
       "us": {
-        "pos": 8,
+        "pos": 1,
         "years": [
           1975
         ]
       },
-      "youtubeViews": 20535979,
-      "deezerRank": 526005
+      "youtubeViews": 10064786,
+      "deezerRank": 608048
+    },
+    {
+      "id": "1975-09",
+      "rank": 9,
+      "title": "Shining Star",
+      "artist": "Earth, Wind & Fire",
+      "score": 54,
+      "parts": {
+        "charts": 79,
+        "youtube": 38,
+        "deezer": 38
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": null,
+      "us": {
+        "pos": 7,
+        "years": [
+          1975
+        ]
+      },
+      "youtubeViews": 15185656,
+      "deezerRank": 530136
+    },
+    {
+      "id": "1975-10",
+      "rank": 10,
+      "title": "Sailing",
+      "artist": "Rod Stewart",
+      "score": 54,
+      "parts": {
+        "charts": 0,
+        "youtube": 88,
+        "deezer": 92
+      },
+      "released": 1975,
+      "chartYear": 1975,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1975-08-23"
+      },
+      "us": null,
+      "youtubeViews": 74499478,
+      "deezerRank": 758502
     }
   ]
 }

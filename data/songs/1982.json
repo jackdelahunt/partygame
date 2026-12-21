@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Eye of the Tiger",
       "artist": "Survivor",
-      "score": 96,
+      "score": 98,
       "parts": {
         "charts": 100,
-        "youtube": 93,
-        "deezer": 93
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 1982,
       "chartYear": 1982,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Maneater",
       "artist": "Daryl Hall & John Oates",
-      "score": 71,
+      "score": 83,
       "parts": {
-        "charts": 50,
-        "youtube": 86,
-        "deezer": 86
+        "charts": 69,
+        "youtube": 92,
+        "deezer": 92
       },
       "released": 1982,
       "chartYear": 1983,
@@ -57,9 +57,9 @@
       "rank": 3,
       "title": "Africa",
       "artist": "Toto",
-      "score": 69,
+      "score": 77,
       "parts": {
-        "charts": 21,
+        "charts": 42,
         "youtube": 100,
         "deezer": 100
       },
@@ -82,40 +82,13 @@
     {
       "id": "1982-04",
       "rank": 4,
-      "title": "I Love Rock 'n' Roll",
-      "artist": "Joan Jett & the Blackhearts",
-      "score": 64,
-      "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 79
-      },
-      "released": 1982,
-      "chartYear": 1982,
-      "uk": {
-        "peak": 4,
-        "weeksInTop10": 4,
-        "firstDate": "1982-05-08"
-      },
-      "us": {
-        "pos": 3,
-        "years": [
-          1982
-        ]
-      },
-      "youtubeViews": 51106042,
-      "deezerRank": 834141
-    },
-    {
-      "id": "1982-05",
-      "rank": 5,
       "title": "Do You Really Want to Hurt Me",
       "artist": "Culture Club",
-      "score": 61,
+      "score": 75,
       "parts": {
-        "charts": 86,
-        "youtube": 57,
-        "deezer": 29
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 50
       },
       "released": 1982,
       "chartYear": 1982,
@@ -134,15 +107,42 @@
       "deezerRank": 745072
     },
     {
+      "id": "1982-05",
+      "rank": 5,
+      "title": "I Love Rock 'n' Roll",
+      "artist": "Joan Jett & the Blackhearts",
+      "score": 75,
+      "parts": {
+        "charts": 88,
+        "youtube": 54,
+        "deezer": 83
+      },
+      "released": 1982,
+      "chartYear": 1982,
+      "uk": {
+        "peak": 4,
+        "weeksInTop10": 4,
+        "firstDate": "1982-05-08"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1982
+        ]
+      },
+      "youtubeViews": 51106042,
+      "deezerRank": 834141
+    },
+    {
       "id": "1982-06",
       "rank": 6,
       "title": "Hard to Say I'm Sorry",
       "artist": "Chicago",
-      "score": 51,
+      "score": 70,
       "parts": {
-        "charts": 57,
-        "youtube": 71,
-        "deezer": 14
+        "charts": 75,
+        "youtube": 83,
+        "deezer": 42
       },
       "released": 1982,
       "chartYear": 1982,
@@ -165,11 +165,11 @@
       "rank": 7,
       "title": "Come On Eileen",
       "artist": "Dexys Midnight Runners & The Emerald Express",
-      "score": 48,
+      "score": 66,
       "parts": {
-        "charts": 64,
-        "youtube": 25,
-        "deezer": 54
+        "charts": 79,
+        "youtube": 48,
+        "deezer": 69
       },
       "released": 1982,
       "chartYear": 1982,
@@ -187,11 +187,11 @@
       "rank": 8,
       "title": "Abracadabra",
       "artist": "Steve Miller Band",
-      "score": 45,
+      "score": 63,
       "parts": {
-        "charts": 71,
-        "youtube": 43,
-        "deezer": 7
+        "charts": 83,
+        "youtube": 58,
+        "deezer": 38
       },
       "released": 1982,
       "chartYear": 1982,
@@ -214,11 +214,11 @@
       "rank": 9,
       "title": "Rosanna",
       "artist": "Toto",
-      "score": 43,
+      "score": 60,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 36
+        "charts": 46,
+        "youtube": 79,
+        "deezer": 54
       },
       "released": 1982,
       "chartYear": 1982,
@@ -237,11 +237,11 @@
       "rank": 10,
       "title": "Sexual Healing",
       "artist": "Marvin Gaye",
-      "score": 41,
+      "score": 56,
       "parts": {
-        "charts": 7,
-        "youtube": 79,
-        "deezer": 43
+        "charts": 25,
+        "youtube": 88,
+        "deezer": 63
       },
       "released": 1982,
       "chartYear": 1982,

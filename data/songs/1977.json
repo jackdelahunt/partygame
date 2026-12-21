@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Stayin' Alive",
       "artist": "Bee Gees",
-      "score": 93,
+      "score": 96,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
-        "deezer": 93
+        "deezer": 96
       },
       "released": 1977,
       "chartYear": 1978,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "How Deep Is Your Love",
       "artist": "Bee Gees",
-      "score": 92,
+      "score": 95,
       "parts": {
         "charts": 100,
-        "youtube": 93,
-        "deezer": 79
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 1977,
       "chartYear": 1977,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Baby Come Back",
       "artist": "Player",
-      "score": 69,
+      "score": 80,
       "parts": {
-        "charts": 64,
-        "youtube": 79,
-        "deezer": 64
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 79
       },
       "released": 1977,
       "chartYear": 1978,
@@ -84,10 +84,10 @@
       "rank": 4,
       "title": "Hotel California",
       "artist": "Eagles",
-      "score": 64,
+      "score": 68,
       "parts": {
-        "charts": 36,
-        "youtube": 71,
+        "charts": 38,
+        "youtube": 79,
         "deezer": 100
       },
       "released": 1977,
@@ -111,11 +111,11 @@
       "rank": 5,
       "title": "It's a Heartache",
       "artist": "Bonnie Tyler",
-      "score": 59,
+      "score": 66,
       "parts": {
-        "charts": 29,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 33,
+        "youtube": 92,
+        "deezer": 83
       },
       "released": 1977,
       "chartYear": 1978,
@@ -138,11 +138,11 @@
       "rank": 6,
       "title": "I Just Want to Be Your Everything",
       "artist": "Andy Gibb",
-      "score": 50,
+      "score": 65,
       "parts": {
-        "charts": 71,
-        "youtube": 50,
-        "deezer": 14
+        "charts": 83,
+        "youtube": 67,
+        "deezer": 33
       },
       "released": 1977,
       "chartYear": 1977,
@@ -159,13 +159,59 @@
     {
       "id": "1977-07",
       "rank": 7,
+      "title": "I'm Your Boogie Man",
+      "artist": "KC and the Sunshine Band",
+      "score": 55,
+      "parts": {
+        "charts": 71,
+        "youtube": 63,
+        "deezer": 21
+      },
+      "released": 1977,
+      "chartYear": 1977,
+      "uk": null,
+      "us": {
+        "pos": 11,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 42930133,
+      "deezerRank": 490870
+    },
+    {
+      "id": "1977-08",
+      "rank": 8,
+      "title": "Just the Way You Are",
+      "artist": "Billy Joel",
+      "score": 53,
+      "parts": {
+        "charts": 29,
+        "youtube": 71,
+        "deezer": 67
+      },
+      "released": 1977,
+      "chartYear": 1978,
+      "uk": null,
+      "us": {
+        "pos": 17,
+        "years": [
+          1978
+        ]
+      },
+      "youtubeViews": 53356025,
+      "deezerRank": 697978
+    },
+    {
+      "id": "1977-09",
+      "rank": 9,
       "title": "Best of My Love",
       "artist": "The Emotions",
-      "score": 46,
+      "score": 52,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 0,
-        "deezer": 36
+        "deezer": 54
       },
       "released": 1977,
       "chartYear": 1977,
@@ -184,77 +230,26 @@
       "deezerRank": 645929
     },
     {
-      "id": "1977-08",
-      "rank": 8,
-      "title": "Dreams",
-      "artist": "Fleetwood Mac",
-      "score": 44,
-      "parts": {
-        "charts": 0,
-        "youtube": 64,
-        "deezer": 86
-      },
-      "released": 1977,
-      "chartYear": 1977,
-      "uk": null,
-      "us": {
-        "pos": 39,
-        "years": [
-          1977
-        ]
-      },
-      "youtubeViews": 96554876,
-      "deezerRank": 907653
-    },
-    {
-      "id": "1977-09",
-      "rank": 9,
-      "title": "Just the Way You Are",
-      "artist": "Billy Joel",
-      "score": 43,
-      "parts": {
-        "charts": 21,
-        "youtube": 57,
-        "deezer": 57
-      },
-      "released": 1977,
-      "chartYear": 1978,
-      "uk": null,
-      "us": {
-        "pos": 17,
-        "years": [
-          1978
-        ]
-      },
-      "youtubeViews": 53356025,
-      "deezerRank": 697978
-    },
-    {
       "id": "1977-10",
       "rank": 10,
-      "title": "Sir Duke",
-      "artist": "Stevie Wonder",
-      "score": 40,
+      "title": "Mull of Kintyre / Girls' School",
+      "artist": "Wings",
+      "score": 50,
       "parts": {
-        "charts": 50,
+        "charts": 88,
         "youtube": 21,
-        "deezer": 50
+        "deezer": 29
       },
       "released": 1977,
       "chartYear": 1977,
       "uk": {
-        "peak": 2,
-        "weeksInTop10": 5,
-        "firstDate": "1977-05-07"
+        "peak": 1,
+        "weeksInTop10": 12,
+        "firstDate": "1977-11-26"
       },
-      "us": {
-        "pos": 18,
-        "years": [
-          1977
-        ]
-      },
-      "youtubeViews": 18984369,
-      "deezerRank": 655169
+      "us": null,
+      "youtubeViews": 13813615,
+      "deezerRank": 522380
     }
   ]
 }

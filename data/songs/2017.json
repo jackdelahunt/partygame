@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Perfect",
       "artist": "Ed Sheeran",
-      "score": 88,
+      "score": 93,
       "parts": {
-        "charts": 86,
-        "youtube": 86,
-        "deezer": 93
+        "charts": 92,
+        "youtube": 92,
+        "deezer": 96
       },
       "released": 2017,
       "chartYear": 2017,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Despacito",
       "artist": "Luis Fonsi & Daddy Yankee",
-      "score": 78,
+      "score": 84,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 100,
-        "deezer": 21
+        "deezer": 42
       },
       "released": 2017,
       "chartYear": 2017,
@@ -59,41 +59,13 @@
     {
       "id": "2017-03",
       "rank": 3,
-      "title": "Shape of You",
-      "artist": "Ed Sheeran",
-      "score": 73,
-      "parts": {
-        "charts": 100,
-        "youtube": 93,
-        "deezer": 0
-      },
-      "released": 2017,
-      "chartYear": 2017,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 22,
-        "firstDate": "2017-01-19"
-      },
-      "us": {
-        "pos": 1,
-        "years": [
-          2017,
-          2018
-        ]
-      },
-      "youtubeViews": 6867520246,
-      "deezerRank": 732817
-    },
-    {
-      "id": "2017-04",
-      "rank": 4,
       "title": "Havana",
       "artist": "Camila Cabello",
-      "score": 70,
+      "score": 81,
       "parts": {
-        "charts": 79,
-        "youtube": 50,
-        "deezer": 86
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 92
       },
       "released": 2017,
       "chartYear": 2017,
@@ -113,14 +85,14 @@
       "deezerRank": 916460
     },
     {
-      "id": "2017-05",
-      "rank": 5,
+      "id": "2017-04",
+      "rank": 4,
       "title": "Believer",
       "artist": "Imagine Dragons",
-      "score": 67,
+      "score": 76,
       "parts": {
-        "charts": 36,
-        "youtube": 79,
+        "charts": 54,
+        "youtube": 83,
         "deezer": 100
       },
       "released": 2017,
@@ -137,15 +109,15 @@
       "deezerRank": 946141
     },
     {
-      "id": "2017-06",
-      "rank": 6,
+      "id": "2017-05",
+      "rank": 5,
       "title": "Something Just Like This",
       "artist": "The Chainsmokers & Coldplay",
-      "score": 64,
+      "score": 76,
       "parts": {
-        "charts": 64,
-        "youtube": 64,
-        "deezer": 64
+        "charts": 79,
+        "youtube": 75,
+        "deezer": 71
       },
       "released": 2017,
       "chartYear": 2017,
@@ -164,15 +136,43 @@
       "deezerRank": 896671
     },
     {
+      "id": "2017-06",
+      "rank": 6,
+      "title": "Shape of You",
+      "artist": "Ed Sheeran",
+      "score": 76,
+      "parts": {
+        "charts": 100,
+        "youtube": 96,
+        "deezer": 8
+      },
+      "released": 2017,
+      "chartYear": 2017,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 22,
+        "firstDate": "2017-01-19"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          2017,
+          2018
+        ]
+      },
+      "youtubeViews": 6867520246,
+      "deezerRank": 732817
+    },
+    {
       "id": "2017-07",
       "rank": 7,
       "title": "That's What I Like",
       "artist": "Bruno Mars",
-      "score": 57,
+      "score": 71,
       "parts": {
-        "charts": 50,
-        "youtube": 71,
-        "deezer": 50
+        "charts": 71,
+        "youtube": 79,
+        "deezer": 58
       },
       "released": 2017,
       "chartYear": 2017,
@@ -191,11 +191,11 @@
       "rank": 8,
       "title": "Unforgettable",
       "artist": "French Montana",
-      "score": 52,
+      "score": 69,
       "parts": {
-        "charts": 43,
-        "youtube": 43,
-        "deezer": 79
+        "charts": 63,
+        "youtube": 63,
+        "deezer": 88
       },
       "released": 2017,
       "chartYear": 2017,
@@ -218,11 +218,11 @@
       "rank": 9,
       "title": "Rockstar",
       "artist": "Post Malone",
-      "score": 41,
+      "score": 58,
       "parts": {
-        "charts": 71,
-        "youtube": 14,
-        "deezer": 29
+        "charts": 83,
+        "youtube": 38,
+        "deezer": 46
       },
       "released": 2017,
       "chartYear": 2017,
@@ -244,26 +244,29 @@
     {
       "id": "2017-10",
       "rank": 10,
-      "title": "Thunder",
-      "artist": "Imagine Dragons",
-      "score": 34,
+      "title": "New Rules",
+      "artist": "Dua Lipa",
+      "score": 54,
       "parts": {
-        "charts": 0,
-        "youtube": 57,
-        "deezer": 57
+        "charts": 58,
+        "youtube": 88,
+        "deezer": 0
       },
       "released": 2017,
       "chartYear": 2017,
-      "uk": null,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 11,
+        "firstDate": "2017-08-10"
+      },
       "us": {
-        "pos": 22,
+        "pos": 16,
         "years": [
-          2017,
           2018
         ]
       },
-      "youtubeViews": 2471696854,
-      "deezerRank": 885133
+      "youtubeViews": 3364350423,
+      "deezerRank": 703042
     }
   ]
 }

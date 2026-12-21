@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "I Will Always Love You",
       "artist": "Whitney Houston",
-      "score": 96,
+      "score": 98,
       "parts": {
         "charts": 100,
-        "youtube": 93,
-        "deezer": 93
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 1992,
       "chartYear": 1992,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "End of the Road",
       "artist": "Boyz II Men",
-      "score": 77,
+      "score": 86,
       "parts": {
-        "charts": 93,
-        "youtube": 79,
-        "deezer": 50
+        "charts": 96,
+        "youtube": 88,
+        "deezer": 67
       },
       "released": 1992,
       "chartYear": 1992,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "All That She Wants",
       "artist": "Ace of Base",
-      "score": 74,
+      "score": 85,
       "parts": {
-        "charts": 86,
-        "youtube": 57,
-        "deezer": 79
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 88
       },
       "released": 1992,
       "chartYear": 1993,
@@ -89,10 +89,10 @@
       "rank": 4,
       "title": "Under the Bridge",
       "artist": "Red Hot Chili Peppers",
-      "score": 67,
+      "score": 74,
       "parts": {
-        "charts": 43,
-        "youtube": 71,
+        "charts": 50,
+        "youtube": 83,
         "deezer": 100
       },
       "released": 1992,
@@ -112,11 +112,11 @@
       "rank": 5,
       "title": "Rhythm Is a Dancer",
       "artist": "Snap!",
-      "score": 60,
+      "score": 72,
       "parts": {
-        "charts": 50,
-        "youtube": 64,
-        "deezer": 71
+        "charts": 58,
+        "youtube": 79,
+        "deezer": 83
       },
       "released": 1992,
       "chartYear": 1992,
@@ -138,40 +138,13 @@
     {
       "id": "1992-06",
       "rank": 6,
-      "title": "Remember the Time",
-      "artist": "Michael Jackson",
-      "score": 57,
-      "parts": {
-        "charts": 14,
-        "youtube": 86,
-        "deezer": 86
-      },
-      "released": 1992,
-      "chartYear": 1992,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 4,
-        "firstDate": "1992-02-15"
-      },
-      "us": {
-        "pos": 19,
-        "years": [
-          1992
-        ]
-      },
-      "youtubeViews": 739284594,
-      "deezerRank": 850942
-    },
-    {
-      "id": "1992-07",
-      "rank": 7,
       "title": "Jump",
       "artist": "Kris Kross",
-      "score": 54,
+      "score": 72,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 29
+        "charts": 88,
+        "youtube": 67,
+        "deezer": 54
       },
       "released": 1992,
       "chartYear": 1992,
@@ -190,15 +163,42 @@
       "deezerRank": 681814
     },
     {
+      "id": "1992-07",
+      "rank": 7,
+      "title": "Remember the Time",
+      "artist": "Michael Jackson",
+      "score": 63,
+      "parts": {
+        "charts": 21,
+        "youtube": 92,
+        "deezer": 92
+      },
+      "released": 1992,
+      "chartYear": 1992,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1992-02-15"
+      },
+      "us": {
+        "pos": 19,
+        "years": [
+          1992
+        ]
+      },
+      "youtubeViews": 739284594,
+      "deezerRank": 850942
+    },
+    {
       "id": "1992-08",
       "rank": 8,
       "title": "November Rain",
       "artist": "Guns N' Roses",
-      "score": 53,
+      "score": 60,
       "parts": {
-        "charts": 21,
+        "charts": 25,
         "youtube": 100,
-        "deezer": 36
+        "deezer": 58
       },
       "released": 1992,
       "chartYear": 1992,
@@ -221,11 +221,11 @@
       "rank": 9,
       "title": "Just Another Day",
       "artist": "Jon Secada",
-      "score": 36,
+      "score": 56,
       "parts": {
-        "charts": 57,
-        "youtube": 21,
-        "deezer": 21
+        "charts": 63,
+        "youtube": 54,
+        "deezer": 50
       },
       "released": 1992,
       "chartYear": 1992,
@@ -246,29 +246,29 @@
     {
       "id": "1992-10",
       "rank": 10,
-      "title": "Ordinary World",
-      "artist": "Duran Duran",
-      "score": 34,
+      "title": "Save the Best for Last",
+      "artist": "Vanessa Williams",
+      "score": 53,
       "parts": {
-        "charts": 0,
-        "youtube": 50,
-        "deezer": 64
+        "charts": 83,
+        "youtube": 42,
+        "deezer": 21
       },
       "released": 1992,
-      "chartYear": 1993,
+      "chartYear": 1992,
       "uk": {
-        "peak": 6,
-        "weeksInTop10": 3,
-        "firstDate": "1993-02-06"
+        "peak": 3,
+        "weeksInTop10": 4,
+        "firstDate": "1992-04-11"
       },
       "us": {
-        "pos": 34,
+        "pos": 4,
         "years": [
-          1993
+          1992
         ]
       },
-      "youtubeViews": 216433226,
-      "deezerRank": 825395
+      "youtubeViews": 116293051,
+      "deezerRank": 528185
     }
   ]
 }

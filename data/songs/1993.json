@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "The Power of Love",
       "artist": "Celine Dion",
-      "score": 76,
+      "score": 82,
       "parts": {
-        "charts": 71,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 79
       },
       "released": 1993,
       "chartYear": 1994,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "I'd Do Anything for Love (But I Won't Do That)",
       "artist": "Meat Loaf",
-      "score": 71,
+      "score": 77,
       "parts": {
         "charts": 100,
         "youtube": 79,
-        "deezer": 14
+        "deezer": 38
       },
       "released": 1993,
       "chartYear": 1993,
@@ -62,11 +62,11 @@
       "rank": 3,
       "title": "The Sign",
       "artist": "Ace of Base",
-      "score": 67,
+      "score": 75,
       "parts": {
-        "charts": 93,
-        "youtube": 50,
-        "deezer": 50
+        "charts": 96,
+        "youtube": 58,
+        "deezer": 67
       },
       "released": 1993,
       "chartYear": 1994,
@@ -89,11 +89,11 @@
       "rank": 4,
       "title": "I Have Nothing",
       "artist": "Whitney Houston",
-      "score": 64,
+      "score": 65,
       "parts": {
-        "charts": 21,
-        "youtube": 93,
-        "deezer": 93
+        "charts": 25,
+        "youtube": 92,
+        "deezer": 92
       },
       "released": 1993,
       "chartYear": 1993,
@@ -114,11 +114,62 @@
     {
       "id": "1993-05",
       "rank": 5,
+      "title": "Another Night",
+      "artist": "Real McCoy",
+      "score": 63,
+      "parts": {
+        "charts": 60,
+        "youtube": 71,
+        "deezer": 54
+      },
+      "released": 1993,
+      "chartYear": 1994,
+      "uk": null,
+      "us": {
+        "pos": 6,
+        "years": [
+          1994,
+          1995
+        ]
+      },
+      "youtubeViews": 229614503,
+      "deezerRank": 690816
+    },
+    {
+      "id": "1993-06",
+      "rank": 6,
+      "title": "Please Forgive Me",
+      "artist": "Bryan Adams",
+      "score": 62,
+      "parts": {
+        "charts": 50,
+        "youtube": 96,
+        "deezer": 33
+      },
+      "released": 1993,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 8,
+        "firstDate": "1993-10-30"
+      },
+      "us": {
+        "pos": 27,
+        "years": [
+          1994
+        ]
+      },
+      "youtubeViews": 1109923718,
+      "deezerRank": 610242
+    },
+    {
+      "id": "1993-07",
+      "rank": 7,
       "title": "What's Up?",
       "artist": "4 Non Blondes",
-      "score": 60,
+      "score": 62,
       "parts": {
-        "charts": 0,
+        "charts": 4,
         "youtube": 100,
         "deezer": 100
       },
@@ -139,15 +190,15 @@
       "deezerRank": 969168
     },
     {
-      "id": "1993-06",
-      "rank": 6,
+      "id": "1993-08",
+      "rank": 8,
       "title": "Runaway Train",
       "artist": "Soul Asylum",
-      "score": 53,
+      "score": 60,
       "parts": {
-        "charts": 43,
-        "youtube": 71,
-        "deezer": 43
+        "charts": 46,
+        "youtube": 75,
+        "deezer": 63
       },
       "released": 1993,
       "chartYear": 1993,
@@ -166,39 +217,42 @@
       "deezerRank": 761681
     },
     {
-      "id": "1993-07",
-      "rank": 7,
-      "title": "Another Night",
-      "artist": "Real McCoy",
-      "score": 53,
+      "id": "1993-09",
+      "rank": 9,
+      "title": "Hero",
+      "artist": "Mariah Carey",
+      "score": 56,
       "parts": {
-        "charts": 57,
-        "youtube": 64,
-        "deezer": 29
+        "charts": 79,
+        "youtube": 29,
+        "deezer": 58
       },
       "released": 1993,
-      "chartYear": 1994,
-      "uk": null,
+      "chartYear": 1993,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 3,
+        "firstDate": "1993-11-13"
+      },
       "us": {
-        "pos": 6,
+        "pos": 5,
         "years": [
-          1994,
-          1995
+          1994
         ]
       },
-      "youtubeViews": 229614503,
-      "deezerRank": 690816
+      "youtubeViews": 70308151,
+      "deezerRank": 717827
     },
     {
-      "id": "1993-08",
-      "rank": 8,
+      "id": "1993-10",
+      "rank": 10,
       "title": "No Limit",
       "artist": "2 Unlimited",
-      "score": 50,
+      "score": 56,
       "parts": {
-        "charts": 36,
-        "youtube": 57,
-        "deezer": 64
+        "charts": 38,
+        "youtube": 63,
+        "deezer": 75
       },
       "released": 1993,
       "chartYear": 1993,
@@ -210,60 +264,6 @@
       "us": null,
       "youtubeViews": 178279599,
       "deezerRank": 788301
-    },
-    {
-      "id": "1993-09",
-      "rank": 9,
-      "title": "Two Princes",
-      "artist": "Spin Doctors",
-      "score": 48,
-      "parts": {
-        "charts": 29,
-        "youtube": 43,
-        "deezer": 86
-      },
-      "released": 1993,
-      "chartYear": 1993,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 6,
-        "firstDate": "1993-06-05"
-      },
-      "us": {
-        "pos": 28,
-        "years": [
-          1993
-        ]
-      },
-      "youtubeViews": 145292333,
-      "deezerRank": 813515
-    },
-    {
-      "id": "1993-10",
-      "rank": 10,
-      "title": "Breathe Again",
-      "artist": "Toni Braxton",
-      "score": 44,
-      "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 0
-      },
-      "released": 1993,
-      "chartYear": 1994,
-      "uk": {
-        "peak": 2,
-        "weeksInTop10": 8,
-        "firstDate": "1994-01-29"
-      },
-      "us": {
-        "pos": 7,
-        "years": [
-          1994
-        ]
-      },
-      "youtubeViews": 109903387,
-      "deezerRank": 548128
     }
   ]
 }

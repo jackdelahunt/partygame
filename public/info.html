@@ -110,8 +110,8 @@
           <p>Each song is sorted by how high it charted and how much it's still streamed.</p>
         </li>
         <li class="stage">
-          <h3>The best 15</h3>
-          <p>The top 15 of each year go through to the next round.</p>
+          <h3>The best 25</h3>
+          <p>The top 25 of each year go through to the next round.</p>
         </li>
         <li class="stage">
           <h3>Still loved today?</h3>
@@ -125,7 +125,7 @@
 
       <div class="funnel">
         <div class="bar-row"><span class="name">Every hit</span><span class="bar"><i style="width: 100%"></i></span><span class="n">10,911</span></div>
-        <div class="bar-row"><span class="name">The best 15</span><span class="bar"><i style="width: 7.7%"></i></span><span class="n">840</span></div>
+        <div class="bar-row"><span class="name">The best 25</span><span class="bar"><i style="width: 12.8%"></i></span><span class="n">1,400</span></div>
         <div class="bar-row"><span class="name">In your game</span><span class="bar"><i style="width: 2.6%"></i></span><span class="n">280 to 560</span></div>
         <p class="note">Every year from 1970 to 2025, all added up. A game plays 5 to 10 songs a year.</p>
       </div>
@@ -177,8 +177,8 @@
           <p>When you guess the number one, you're guessing which song tops our score for the year. That might not be the song that topped any single chart.</p>
         </div>
         <div class="card">
-          <h2>Every list gets a check by hand</h2>
-          <p>Numbers get things wrong sometimes. Each year's list gets a final look, so a song can be added or taken out if it clearly doesn't belong.</p>
+          <h2>Lists can be fixed by hand</h2>
+          <p>Numbers get things wrong sometimes. If a song clearly doesn't belong in a year, or a big one is missing, it can be taken out or added by hand.</p>
         </div>
       </div>
     </section>
@@ -197,7 +197,7 @@
       el.innerHTML = [
         stat(`${d.from} to ${d.to}`, `${d.years} years to play`),
         stat(d.songs.toLocaleString(), 'songs'),
-        stat(`${Math.round((100 * d.withVideo) / d.songs)}%`, 'have a music video, the rest show a title card'),
+        stat(`${Math.round((100 * d.withVideo) / d.songs)}%`, d.withVideo === d.songs ? 'have a music video' : 'have a music video, the rest show a title card'),
         stat(d.source, 'where the songs come from', 'text'),
       ].join('');
     } catch {

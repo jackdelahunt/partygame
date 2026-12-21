@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Poker Face",
       "artist": "Lady Gaga",
-      "score": 96,
+      "score": 98,
       "parts": {
         "charts": 100,
         "youtube": 100,
-        "deezer": 86
+        "deezer": 92
       },
       "released": 2008,
       "chartYear": 2009,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "I Kissed a Girl",
       "artist": "Katy Perry",
-      "score": 73,
+      "score": 78,
       "parts": {
-        "charts": 93,
-        "youtube": 36,
-        "deezer": 93
+        "charts": 96,
+        "youtube": 46,
+        "deezer": 96
       },
       "released": 2008,
       "chartYear": 2008,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Single Ladies (Put a Ring on It)",
       "artist": "Beyoncé",
-      "score": 60,
+      "score": 71,
       "parts": {
-        "charts": 43,
-        "youtube": 86,
-        "deezer": 50
+        "charts": 63,
+        "youtube": 92,
+        "deezer": 54
       },
       "released": 2008,
       "chartYear": 2009,
@@ -86,40 +86,41 @@
     {
       "id": "2008-04",
       "rank": 4,
-      "title": "Take a Bow",
-      "artist": "Rihanna",
-      "score": 56,
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "score": 66,
       "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 21
+        "charts": 75,
+        "youtube": 79,
+        "deezer": 33
       },
       "released": 2008,
       "chartYear": 2008,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "2008-05-31"
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "2009-03-07"
       },
       "us": {
-        "pos": 12,
+        "pos": 5,
         "years": [
-          2008
+          2008,
+          2009
         ]
       },
-      "youtubeViews": 907997114,
-      "deezerRank": 756194
+      "youtubeViews": 840565929,
+      "deezerRank": 776570
     },
     {
       "id": "2008-05",
       "rank": 5,
       "title": "4 Minutes",
       "artist": "Madonna featuring Justin Timberlake & Timbaland",
-      "score": 54,
+      "score": 65,
       "parts": {
-        "charts": 79,
-        "youtube": 14,
-        "deezer": 71
+        "charts": 88,
+        "youtube": 29,
+        "deezer": 79
       },
       "released": 2008,
       "chartYear": 2008,
@@ -140,95 +141,64 @@
     {
       "id": "2008-06",
       "rank": 6,
-      "title": "Just Dance",
-      "artist": "Lady Gaga featuring Colby O'Donis",
-      "score": 54,
+      "title": "Take a Bow",
+      "artist": "Rihanna",
+      "score": 65,
       "parts": {
-        "charts": 86,
-        "youtube": 57,
-        "deezer": 0
-      },
-      "released": 2008,
-      "chartYear": 2009,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "2009-01-10"
-      },
-      "us": {
-        "pos": 3,
-        "years": [
-          2009
-        ]
-      },
-      "youtubeViews": 559165780,
-      "deezerRank": 692347
-    },
-    {
-      "id": "2008-07",
-      "rank": 7,
-      "title": "Love Story",
-      "artist": "Taylor Swift",
-      "score": 53,
-      "parts": {
-        "charts": 57,
-        "youtube": 64,
-        "deezer": 29
+        "charts": 79,
+        "youtube": 83,
+        "deezer": 17
       },
       "released": 2008,
       "chartYear": 2008,
       "uk": {
-        "peak": 2,
-        "weeksInTop10": 7,
-        "firstDate": "2009-03-07"
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2008-05-31"
       },
       "us": {
-        "pos": 5,
+        "pos": 12,
+        "years": [
+          2008
+        ]
+      },
+      "youtubeViews": 907997114,
+      "deezerRank": 756194
+    },
+    {
+      "id": "2008-07",
+      "rank": 7,
+      "title": "I'm Yours",
+      "artist": "Jason Mraz",
+      "score": 64,
+      "parts": {
+        "charts": 38,
+        "youtube": 88,
+        "deezer": 75
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": null,
+      "us": {
+        "pos": 7,
         "years": [
           2008,
           2009
         ]
       },
-      "youtubeViews": 840565929,
-      "deezerRank": 776570
+      "youtubeViews": 943836080,
+      "deezerRank": 866022
     },
     {
       "id": "2008-08",
       "rank": 8,
-      "title": "No Air",
-      "artist": "Jordin Sparks & Chris Brown",
-      "score": 48,
-      "parts": {
-        "charts": 71,
-        "youtube": 50,
-        "deezer": 7
-      },
-      "released": 2008,
-      "chartYear": 2008,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 10,
-        "firstDate": "2008-07-05"
-      },
-      "us": {
-        "pos": 6,
-        "years": [
-          2008
-        ]
-      },
-      "youtubeViews": 533684880,
-      "deezerRank": 721207
-    },
-    {
-      "id": "2008-09",
-      "rank": 9,
       "title": "Hot n Cold",
       "artist": "Katy Perry",
-      "score": 47,
+      "score": 62,
       "parts": {
-        "charts": 0,
-        "youtube": 93,
-        "deezer": 57
+        "charts": 29,
+        "youtube": 96,
+        "deezer": 67
       },
       "released": 2008,
       "chartYear": 2008,
@@ -248,28 +218,59 @@
       "deezerRank": 861841
     },
     {
-      "id": "2008-10",
-      "rank": 10,
-      "title": "I'm Yours",
-      "artist": "Jason Mraz",
-      "score": 46,
+      "id": "2008-09",
+      "rank": 9,
+      "title": "Just Dance",
+      "artist": "Lady Gaga featuring Colby O'Donis",
+      "score": 60,
       "parts": {
-        "charts": 7,
-        "youtube": 79,
-        "deezer": 64
+        "charts": 92,
+        "youtube": 67,
+        "deezer": 0
       },
       "released": 2008,
-      "chartYear": 2008,
-      "uk": null,
+      "chartYear": 2009,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "2009-01-10"
+      },
       "us": {
-        "pos": 7,
+        "pos": 3,
         "years": [
-          2008,
           2009
         ]
       },
-      "youtubeViews": 943836080,
-      "deezerRank": 866022
+      "youtubeViews": 559165780,
+      "deezerRank": 692347
+    },
+    {
+      "id": "2008-10",
+      "rank": 10,
+      "title": "Use Somebody",
+      "artist": "Kings of Leon",
+      "score": 58,
+      "parts": {
+        "charts": 71,
+        "youtube": 50,
+        "deezer": 50
+      },
+      "released": 2008,
+      "chartYear": 2008,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 13,
+        "firstDate": "2008-12-20"
+      },
+      "us": {
+        "pos": 14,
+        "years": [
+          2009,
+          2010
+        ]
+      },
+      "youtubeViews": 374399358,
+      "deezerRank": 826218
     }
   ]
 }

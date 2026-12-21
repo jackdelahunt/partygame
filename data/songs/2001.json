@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Can't Get You Out of My Head",
       "artist": "Kylie Minogue",
-      "score": 80,
+      "score": 88,
       "parts": {
-        "charts": 86,
-        "youtube": 79,
-        "deezer": 71
+        "charts": 92,
+        "youtube": 88,
+        "deezer": 83
       },
       "released": 2001,
       "chartYear": 2001,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "How You Remind Me",
       "artist": "Nickelback",
-      "score": 78,
+      "score": 87,
       "parts": {
-        "charts": 93,
-        "youtube": 50,
-        "deezer": 93
+        "charts": 96,
+        "youtube": 71,
+        "deezer": 96
       },
       "released": 2001,
       "chartYear": 2002,
@@ -61,9 +61,9 @@
       "rank": 3,
       "title": "In the End",
       "artist": "Linkin Park",
-      "score": 74,
+      "score": 85,
       "parts": {
-        "charts": 36,
+        "charts": 63,
         "youtube": 100,
         "deezer": 100
       },
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Wherever You Will Go",
       "artist": "The Calling",
-      "score": 65,
+      "score": 80,
       "parts": {
-        "charts": 64,
-        "youtube": 71,
-        "deezer": 57
+        "charts": 79,
+        "youtube": 83,
+        "deezer": 75
       },
       "released": 2001,
       "chartYear": 2002,
@@ -115,11 +115,11 @@
       "rank": 5,
       "title": "Fallin'",
       "artist": "Alicia Keys",
-      "score": 64,
+      "score": 79,
       "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 79
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 88
       },
       "released": 2001,
       "chartYear": 2001,
@@ -140,13 +140,40 @@
     {
       "id": "2001-06",
       "rank": 6,
+      "title": "Angel",
+      "artist": "Shaggy featuring Rayvon",
+      "score": 70,
+      "parts": {
+        "charts": 83,
+        "youtube": 79,
+        "deezer": 38
+      },
+      "released": 2001,
+      "chartYear": 2001,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "2001-06-09"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          2001
+        ]
+      },
+      "youtubeViews": 738790039,
+      "deezerRank": 732086
+    },
+    {
+      "id": "2001-07",
+      "rank": 7,
       "title": "Hero",
       "artist": "Enrique Iglesias",
-      "score": 60,
+      "score": 67,
       "parts": {
         "charts": 100,
-        "youtube": 57,
-        "deezer": 0
+        "youtube": 75,
+        "deezer": 4
       },
       "released": 2001,
       "chartYear": 2001,
@@ -166,42 +193,15 @@
       "deezerRank": 649706
     },
     {
-      "id": "2001-07",
-      "rank": 7,
-      "title": "Angel",
-      "artist": "Shaggy featuring Rayvon",
-      "score": 56,
-      "parts": {
-        "charts": 71,
-        "youtube": 64,
-        "deezer": 21
-      },
-      "released": 2001,
-      "chartYear": 2001,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 7,
-        "firstDate": "2001-06-09"
-      },
-      "us": {
-        "pos": 17,
-        "years": [
-          2001
-        ]
-      },
-      "youtubeViews": 738790039,
-      "deezerRank": 732086
-    },
-    {
       "id": "2001-08",
       "rank": 8,
       "title": "Family Affair",
       "artist": "Mary J. Blige",
-      "score": 54,
+      "score": 65,
       "parts": {
-        "charts": 0,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 21,
+        "youtube": 96,
+        "deezer": 92
       },
       "released": 2001,
       "chartYear": 2001,
@@ -225,11 +225,11 @@
       "rank": 9,
       "title": "Whenever, Wherever",
       "artist": "Shakira",
-      "score": 49,
+      "score": 64,
       "parts": {
-        "charts": 7,
-        "youtube": 86,
-        "deezer": 64
+        "charts": 29,
+        "youtube": 92,
+        "deezer": 79
       },
       "released": 2001,
       "chartYear": 2002,
@@ -250,29 +250,29 @@
     {
       "id": "2001-10",
       "rank": 10,
-      "title": "Drops of Jupiter (Tell Me)",
-      "artist": "Train",
-      "score": 37,
+      "title": "Always on Time",
+      "artist": "Ja Rule featuring Ashanti",
+      "score": 62,
       "parts": {
-        "charts": 50,
-        "youtube": 29,
-        "deezer": 29
+        "charts": 58,
+        "youtube": 67,
+        "deezer": 63
       },
       "released": 2001,
-      "chartYear": 2001,
+      "chartYear": 2002,
       "uk": {
-        "peak": 10,
-        "weeksInTop10": 1,
-        "firstDate": "2001-08-11"
+        "peak": 6,
+        "weeksInTop10": 4,
+        "firstDate": "2002-02-02"
       },
       "us": {
-        "pos": 4,
+        "pos": 12,
         "years": [
-          2001
+          2002
         ]
       },
-      "youtubeViews": 398394666,
-      "deezerRank": 739736
+      "youtubeViews": 422238203,
+      "deezerRank": 783727
     }
   ]
 }

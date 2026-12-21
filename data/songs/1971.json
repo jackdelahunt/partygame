@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "American Pie",
       "artist": "Don McLean",
-      "score": 82,
+      "score": 88,
       "parts": {
-        "charts": 86,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 88,
+        "youtube": 92,
+        "deezer": 83
       },
       "released": 1971,
       "chartYear": 1972,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Maggie May / Reason to Believe",
       "artist": "Rod Stewart",
-      "score": 70,
+      "score": 79,
       "parts": {
         "charts": 100,
-        "youtube": 64,
-        "deezer": 29
+        "youtube": 79,
+        "deezer": 46
       },
       "released": 1971,
       "chartYear": 1971,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Take Me Home, Country Roads",
       "artist": "John Denver",
-      "score": 65,
+      "score": 75,
       "parts": {
-        "charts": 21,
+        "charts": 42,
         "youtube": 100,
-        "deezer": 86
+        "deezer": 92
       },
       "released": 1971,
       "chartYear": 1971,
@@ -84,11 +84,11 @@
       "rank": 4,
       "title": "Without You",
       "artist": "Harry Nilsson",
-      "score": 62,
+      "score": 70,
       "parts": {
-        "charts": 93,
-        "youtube": 36,
-        "deezer": 50
+        "charts": 96,
+        "youtube": 50,
+        "deezer": 58
       },
       "released": 1971,
       "chartYear": 1972,
@@ -109,13 +109,40 @@
     {
       "id": "1971-05",
       "rank": 5,
+      "title": "Let's Stay Together",
+      "artist": "Al Green",
+      "score": 67,
+      "parts": {
+        "charts": 50,
+        "youtube": 71,
+        "deezer": 88
+      },
+      "released": 1971,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 4,
+        "firstDate": "1972-02-12"
+      },
+      "us": {
+        "pos": 11,
+        "years": [
+          1972
+        ]
+      },
+      "youtubeViews": 46387089,
+      "deezerRank": 817581
+    },
+    {
+      "id": "1971-06",
+      "rank": 6,
       "title": "It's Too Late / I Feel the Earth Move",
       "artist": "Carole King",
-      "score": 58,
+      "score": 66,
       "parts": {
-        "charts": 79,
-        "youtube": 50,
-        "deezer": 36
+        "charts": 83,
+        "youtube": 58,
+        "deezer": 50
       },
       "released": 1971,
       "chartYear": 1971,
@@ -134,38 +161,15 @@
       "deezerRank": 627847
     },
     {
-      "id": "1971-06",
-      "rank": 6,
-      "title": "Ain't No Sunshine",
-      "artist": "Bill Withers",
-      "score": 57,
-      "parts": {
-        "charts": 0,
-        "youtube": 93,
-        "deezer": 100
-      },
-      "released": 1971,
-      "chartYear": 1971,
-      "uk": null,
-      "us": {
-        "pos": 23,
-        "years": [
-          1971
-        ]
-      },
-      "youtubeViews": 111155771,
-      "deezerRank": 897553
-    },
-    {
       "id": "1971-07",
       "rank": 7,
       "title": "A Horse with No Name",
       "artist": "America",
-      "score": 54,
+      "score": 63,
       "parts": {
-        "charts": 7,
-        "youtube": 79,
-        "deezer": 93
+        "charts": 21,
+        "youtube": 88,
+        "deezer": 96
       },
       "released": 1971,
       "chartYear": 1972,
@@ -186,40 +190,36 @@
     {
       "id": "1971-08",
       "rank": 8,
-      "title": "Let's Stay Together",
-      "artist": "Al Green",
-      "score": 51,
+      "title": "Ain't No Sunshine",
+      "artist": "Bill Withers",
+      "score": 62,
       "parts": {
-        "charts": 29,
-        "youtube": 57,
-        "deezer": 79
+        "charts": 8,
+        "youtube": 96,
+        "deezer": 100
       },
       "released": 1971,
-      "chartYear": 1972,
-      "uk": {
-        "peak": 7,
-        "weeksInTop10": 4,
-        "firstDate": "1972-02-12"
-      },
+      "chartYear": 1971,
+      "uk": null,
       "us": {
-        "pos": 11,
+        "pos": 23,
         "years": [
-          1972
+          1971
         ]
       },
-      "youtubeViews": 46387089,
-      "deezerRank": 817581
+      "youtubeViews": 111155771,
+      "deezerRank": 897553
     },
     {
       "id": "1971-09",
       "rank": 9,
       "title": "Just My Imagination (Running Away with Me)",
       "artist": "The Temptations",
-      "score": 50,
+      "score": 61,
       "parts": {
-        "charts": 50,
-        "youtube": 71,
-        "deezer": 21
+        "charts": 63,
+        "youtube": 83,
+        "deezer": 29
       },
       "released": 1971,
       "chartYear": 1971,
@@ -242,11 +242,11 @@
       "rank": 10,
       "title": "Brown Sugar / Bitch / Let It Rock",
       "artist": "The Rolling Stones",
-      "score": 40,
+      "score": 55,
       "parts": {
-        "charts": 36,
-        "youtube": 29,
-        "deezer": 64
+        "charts": 54,
+        "youtube": 46,
+        "deezer": 71
       },
       "released": 1971,
       "chartYear": 1971,

@@ -7,9 +7,9 @@
       "rank": 1,
       "title": "Dancing Queen",
       "artist": "ABBA",
-      "score": 97,
+      "score": 98,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 100,
         "deezer": 100
       },
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Don't Go Breaking My Heart",
       "artist": "Elton John & Kiki Dee",
-      "score": 91,
+      "score": 95,
       "parts": {
         "charts": 100,
-        "youtube": 79,
-        "deezer": 93
+        "youtube": 88,
+        "deezer": 96
       },
       "released": 1976,
       "chartYear": 1976,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Kiss and Say Goodbye",
       "artist": "The Manhattans",
-      "score": 66,
+      "score": 76,
       "parts": {
-        "charts": 71,
-        "youtube": 93,
-        "deezer": 21
+        "charts": 83,
+        "youtube": 96,
+        "deezer": 38
       },
       "released": 1976,
       "chartYear": 1976,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Fernando",
       "artist": "ABBA",
-      "score": 58,
+      "score": 71,
       "parts": {
-        "charts": 21,
-        "youtube": 86,
-        "deezer": 79
+        "charts": 42,
+        "youtube": 92,
+        "deezer": 88
       },
       "released": 1976,
       "chartYear": 1976,
@@ -110,11 +110,11 @@
       "rank": 5,
       "title": "Play That Funky Music",
       "artist": "Wild Cherry",
-      "score": 56,
+      "score": 70,
       "parts": {
-        "charts": 64,
-        "youtube": 57,
-        "deezer": 43
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 54
       },
       "released": 1976,
       "chartYear": 1976,
@@ -137,11 +137,11 @@
       "rank": 6,
       "title": "If You Leave Me Now",
       "artist": "Chicago",
-      "score": 55,
+      "score": 68,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 86
+        "charts": 46,
+        "youtube": 75,
+        "deezer": 92
       },
       "released": 1976,
       "chartYear": 1976,
@@ -162,67 +162,13 @@
     {
       "id": "1976-07",
       "rank": 7,
-      "title": "Tonight's the Night (Gonna Be Alright)",
-      "artist": "Rod Stewart",
-      "score": 51,
-      "parts": {
-        "charts": 79,
-        "youtube": 50,
-        "deezer": 7
-      },
-      "released": 1976,
-      "chartYear": 1976,
-      "uk": {
-        "peak": 5,
-        "weeksInTop10": 4,
-        "firstDate": "1976-06-26"
-      },
-      "us": {
-        "pos": 1,
-        "years": [
-          1977
-        ]
-      },
-      "youtubeViews": 23240292,
-      "deezerRank": 482367
-    },
-    {
-      "id": "1976-08",
-      "rank": 8,
-      "title": "Evergreen (Love Theme from A Star Is Born)",
-      "artist": "Barbra Streisand",
-      "score": 50,
-      "parts": {
-        "charts": 86,
-        "youtube": 36,
-        "deezer": 14
-      },
-      "released": 1976,
-      "chartYear": 1977,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 8,
-        "firstDate": "1977-05-28"
-      },
-      "us": {
-        "pos": 4,
-        "years": [
-          1977
-        ]
-      },
-      "youtubeViews": 18777272,
-      "deezerRank": 490442
-    },
-    {
-      "id": "1976-09",
-      "rank": 9,
       "title": "You Should Be Dancing",
       "artist": "Bee Gees",
-      "score": 49,
+      "score": 63,
       "parts": {
-        "charts": 14,
-        "youtube": 71,
-        "deezer": 71
+        "charts": 33,
+        "youtube": 83,
+        "deezer": 83
       },
       "released": 1976,
       "chartYear": 1976,
@@ -241,15 +187,69 @@
       "deezerRank": 743320
     },
     {
+      "id": "1976-08",
+      "rank": 8,
+      "title": "Tonight's the Night (Gonna Be Alright)",
+      "artist": "Rod Stewart",
+      "score": 62,
+      "parts": {
+        "charts": 88,
+        "youtube": 63,
+        "deezer": 21
+      },
+      "released": 1976,
+      "chartYear": 1976,
+      "uk": {
+        "peak": 5,
+        "weeksInTop10": 4,
+        "firstDate": "1976-06-26"
+      },
+      "us": {
+        "pos": 1,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 23240292,
+      "deezerRank": 482367
+    },
+    {
+      "id": "1976-09",
+      "rank": 9,
+      "title": "Evergreen (Love Theme from A Star Is Born)",
+      "artist": "Barbra Streisand",
+      "score": 60,
+      "parts": {
+        "charts": 92,
+        "youtube": 50,
+        "deezer": 25
+      },
+      "released": 1976,
+      "chartYear": 1977,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 8,
+        "firstDate": "1977-05-28"
+      },
+      "us": {
+        "pos": 4,
+        "years": [
+          1977
+        ]
+      },
+      "youtubeViews": 18777272,
+      "deezerRank": 490442
+    },
+    {
       "id": "1976-10",
       "rank": 10,
       "title": "You Make Me Feel Like Dancing",
       "artist": "Leo Sayer",
-      "score": 38,
+      "score": 50,
       "parts": {
-        "charts": 50,
-        "youtube": 14,
-        "deezer": 50
+        "charts": 67,
+        "youtube": 21,
+        "deezer": 63
       },
       "released": 1976,
       "chartYear": 1976,

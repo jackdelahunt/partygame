@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Never Gonna Give You Up",
       "artist": "Rick Astley",
-      "score": 86,
+      "score": 89,
       "parts": {
         "charts": 100,
         "youtube": 100,
-        "deezer": 43
+        "deezer": 54
       },
       "released": 1987,
       "chartYear": 1987,
@@ -32,40 +32,13 @@
     {
       "id": "1987-02",
       "rank": 2,
-      "title": "Nothing's Gonna Stop Us Now",
-      "artist": "Starship",
-      "score": 81,
-      "parts": {
-        "charts": 93,
-        "youtube": 86,
-        "deezer": 57
-      },
-      "released": 1987,
-      "chartYear": 1987,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 9,
-        "firstDate": "1987-05-02"
-      },
-      "us": {
-        "pos": 5,
-        "years": [
-          1987
-        ]
-      },
-      "youtubeViews": 777480017,
-      "deezerRank": 796264
-    },
-    {
-      "id": "1987-03",
-      "rank": 3,
       "title": "I Wanna Dance with Somebody (Who Loves Me)",
       "artist": "Whitney Houston",
-      "score": 80,
+      "score": 88,
       "parts": {
-        "charts": 86,
-        "youtube": 79,
-        "deezer": 71
+        "charts": 92,
+        "youtube": 88,
+        "deezer": 83
       },
       "released": 1987,
       "chartYear": 1987,
@@ -84,14 +57,41 @@
       "deezerRank": 841880
     },
     {
+      "id": "1987-03",
+      "rank": 3,
+      "title": "Nothing's Gonna Stop Us Now",
+      "artist": "Starship",
+      "score": 88,
+      "parts": {
+        "charts": 96,
+        "youtube": 92,
+        "deezer": 71
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 9,
+        "firstDate": "1987-05-02"
+      },
+      "us": {
+        "pos": 5,
+        "years": [
+          1987
+        ]
+      },
+      "youtubeViews": 777480017,
+      "deezerRank": 796264
+    },
+    {
       "id": "1987-04",
       "rank": 4,
       "title": "With or Without You",
       "artist": "U2",
-      "score": 59,
+      "score": 71,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
+        "charts": 50,
+        "youtube": 75,
         "deezer": 100
       },
       "released": 1987,
@@ -115,11 +115,11 @@
       "rank": 5,
       "title": "La Isla Bonita",
       "artist": "Madonna",
-      "score": 56,
+      "score": 64,
       "parts": {
-        "charts": 0,
-        "youtube": 93,
-        "deezer": 93
+        "charts": 17,
+        "youtube": 96,
+        "deezer": 96
       },
       "released": 1987,
       "chartYear": 1987,
@@ -140,67 +140,13 @@
     {
       "id": "1987-06",
       "rank": 6,
-      "title": "Got My Mind Set on You",
-      "artist": "George Harrison",
-      "score": 51,
-      "parts": {
-        "charts": 71,
-        "youtube": 29,
-        "deezer": 50
-      },
-      "released": 1987,
-      "chartYear": 1987,
-      "uk": {
-        "peak": 2,
-        "weeksInTop10": 6,
-        "firstDate": "1987-11-14"
-      },
-      "us": {
-        "pos": 3,
-        "years": [
-          1988
-        ]
-      },
-      "youtubeViews": 87536131,
-      "deezerRank": 778053
-    },
-    {
-      "id": "1987-07",
-      "rank": 7,
-      "title": "Heaven Is a Place on Earth",
-      "artist": "Belinda Carlisle",
-      "score": 51,
-      "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 29
-      },
-      "released": 1987,
-      "chartYear": 1988,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 7,
-        "firstDate": "1988-01-16"
-      },
-      "us": {
-        "pos": 7,
-        "years": [
-          1988
-        ]
-      },
-      "youtubeViews": 153250439,
-      "deezerRank": 743792
-    },
-    {
-      "id": "1987-08",
-      "rank": 8,
       "title": "Alone",
       "artist": "Heart",
-      "score": 50,
+      "score": 64,
       "parts": {
-        "charts": 57,
-        "youtube": 71,
-        "deezer": 7
+        "charts": 75,
+        "youtube": 79,
+        "deezer": 25
       },
       "released": 1987,
       "chartYear": 1987,
@@ -219,15 +165,15 @@
       "deezerRank": 692811
     },
     {
-      "id": "1987-09",
-      "rank": 9,
+      "id": "1987-07",
+      "rank": 7,
       "title": "Need You Tonight",
       "artist": "INXS",
-      "score": 47,
+      "score": 62,
       "parts": {
-        "charts": 50,
-        "youtube": 21,
-        "deezer": 79
+        "charts": 71,
+        "youtube": 33,
+        "deezer": 88
       },
       "released": 1987,
       "chartYear": 1988,
@@ -246,15 +192,69 @@
       "deezerRank": 850301
     },
     {
+      "id": "1987-08",
+      "rank": 8,
+      "title": "Got My Mind Set on You",
+      "artist": "George Harrison",
+      "score": 61,
+      "parts": {
+        "charts": 83,
+        "youtube": 38,
+        "deezer": 58
+      },
+      "released": 1987,
+      "chartYear": 1987,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 6,
+        "firstDate": "1987-11-14"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 87536131,
+      "deezerRank": 778053
+    },
+    {
+      "id": "1987-09",
+      "rank": 9,
+      "title": "Heaven Is a Place on Earth",
+      "artist": "Belinda Carlisle",
+      "score": 60,
+      "parts": {
+        "charts": 88,
+        "youtube": 42,
+        "deezer": 42
+      },
+      "released": 1987,
+      "chartYear": 1988,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1988-01-16"
+      },
+      "us": {
+        "pos": 7,
+        "years": [
+          1988
+        ]
+      },
+      "youtubeViews": 153250439,
+      "deezerRank": 743792
+    },
+    {
       "id": "1987-10",
       "rank": 10,
       "title": "Faith",
       "artist": "George Michael",
-      "score": 42,
+      "score": 58,
       "parts": {
-        "charts": 64,
-        "youtube": 0,
-        "deezer": 64
+        "charts": 79,
+        "youtube": 21,
+        "deezer": 75
       },
       "released": 1987,
       "chartYear": 1987,

@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Alone Again (Naturally)",
       "artist": "Gilbert O'Sullivan",
-      "score": 80,
+      "score": 87,
       "parts": {
         "charts": 100,
-        "youtube": 79,
-        "deezer": 50
+        "youtube": 88,
+        "deezer": 67
       },
       "released": 1972,
       "chartYear": 1972,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Crocodile Rock",
       "artist": "Elton John",
-      "score": 74,
+      "score": 82,
       "parts": {
-        "charts": 93,
-        "youtube": 50,
-        "deezer": 79
+        "charts": 96,
+        "youtube": 63,
+        "deezer": 88
       },
       "released": 1972,
       "chartYear": 1972,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "You're So Vain",
       "artist": "Carly Simon",
-      "score": 63,
+      "score": 75,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 64
+        "charts": 88,
+        "youtube": 58,
+        "deezer": 79
       },
       "released": 1972,
       "chartYear": 1973,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Lean on Me",
       "artist": "Bill Withers",
-      "score": 63,
+      "score": 74,
       "parts": {
-        "charts": 64,
-        "youtube": 64,
-        "deezer": 57
+        "charts": 75,
+        "youtube": 75,
+        "deezer": 71
       },
       "released": 1972,
       "chartYear": 1972,
@@ -109,11 +109,65 @@
     {
       "id": "1972-05",
       "rank": 5,
+      "title": "Heart of Gold",
+      "artist": "Neil Young",
+      "score": 73,
+      "parts": {
+        "charts": 54,
+        "youtube": 79,
+        "deezer": 96
+      },
+      "released": 1972,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 10,
+        "weeksInTop10": 1,
+        "firstDate": "1972-04-15"
+      },
+      "us": {
+        "pos": 17,
+        "years": [
+          1972
+        ]
+      },
+      "youtubeViews": 103362155,
+      "deezerRank": 851907
+    },
+    {
+      "id": "1972-06",
+      "rank": 6,
+      "title": "Vincent",
+      "artist": "Don McLean",
+      "score": 69,
+      "parts": {
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 50
+      },
+      "released": 1972,
+      "chartYear": 1972,
+      "uk": {
+        "peak": 1,
+        "weeksInTop10": 7,
+        "firstDate": "1972-06-03"
+      },
+      "us": {
+        "pos": 94,
+        "years": [
+          1972
+        ]
+      },
+      "youtubeViews": 76254543,
+      "deezerRank": 671681
+    },
+    {
+      "id": "1972-07",
+      "rank": 7,
       "title": "Rocket Man",
       "artist": "Elton John",
-      "score": 60,
+      "score": 68,
       "parts": {
-        "charts": 0,
+        "charts": 21,
         "youtube": 100,
         "deezer": 100
       },
@@ -134,42 +188,15 @@
       "deezerRank": 862452
     },
     {
-      "id": "1972-06",
-      "rank": 6,
-      "title": "Heart of Gold",
-      "artist": "Neil Young",
-      "score": 60,
-      "parts": {
-        "charts": 29,
-        "youtube": 71,
-        "deezer": 93
-      },
-      "released": 1972,
-      "chartYear": 1972,
-      "uk": {
-        "peak": 10,
-        "weeksInTop10": 1,
-        "firstDate": "1972-04-15"
-      },
-      "us": {
-        "pos": 17,
-        "years": [
-          1972
-        ]
-      },
-      "youtubeViews": 103362155,
-      "deezerRank": 851907
-    },
-    {
-      "id": "1972-07",
-      "rank": 7,
+      "id": "1972-08",
+      "rank": 8,
       "title": "Superstition",
       "artist": "Stevie Wonder",
-      "score": 57,
+      "score": 67,
       "parts": {
-        "charts": 7,
-        "youtube": 93,
-        "deezer": 86
+        "charts": 27,
+        "youtube": 96,
+        "deezer": 92
       },
       "released": 1972,
       "chartYear": 1973,
@@ -184,15 +211,38 @@
       "deezerRank": 806819
     },
     {
-      "id": "1972-08",
-      "rank": 8,
+      "id": "1972-09",
+      "rank": 9,
+      "title": "Me and Mrs. Jones",
+      "artist": "Billy Paul",
+      "score": 63,
+      "parts": {
+        "charts": 58,
+        "youtube": 54,
+        "deezer": 83
+      },
+      "released": 1972,
+      "chartYear": 1973,
+      "uk": null,
+      "us": {
+        "pos": 15,
+        "years": [
+          1973
+        ]
+      },
+      "youtubeViews": 47059126,
+      "deezerRank": 741621
+    },
+    {
+      "id": "1972-10",
+      "rank": 10,
       "title": "School's Out",
       "artist": "Alice Cooper",
-      "score": 50,
+      "score": 61,
       "parts": {
-        "charts": 86,
-        "youtube": 14,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 29,
+        "deezer": 58
       },
       "released": 1972,
       "chartYear": 1972,
@@ -209,52 +259,6 @@
       },
       "youtubeViews": 14720491,
       "deezerRank": 683131
-    },
-    {
-      "id": "1972-09",
-      "rank": 9,
-      "title": "Brandy (You're a Fine Girl)",
-      "artist": "Looking Glass",
-      "score": 45,
-      "parts": {
-        "charts": 50,
-        "youtube": 57,
-        "deezer": 21
-      },
-      "released": 1972,
-      "chartYear": 1972,
-      "uk": null,
-      "us": {
-        "pos": 12,
-        "years": [
-          1972
-        ]
-      },
-      "youtubeViews": 75162562,
-      "deezerRank": 627511
-    },
-    {
-      "id": "1972-10",
-      "rank": 10,
-      "title": "Me and Mrs. Jones",
-      "artist": "Billy Paul",
-      "score": 45,
-      "parts": {
-        "charts": 36,
-        "youtube": 36,
-        "deezer": 71
-      },
-      "released": 1972,
-      "chartYear": 1973,
-      "uk": null,
-      "us": {
-        "pos": 15,
-        "years": [
-          1973
-        ]
-      },
-      "youtubeViews": 47059126,
-      "deezerRank": 741621
     }
   ]
 }

@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Running Up That Hill",
       "artist": "Kate Bush",
-      "score": 91,
+      "score": 94,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 86
+        "youtube": 88,
+        "deezer": 92
       },
       "released": 1985,
       "chartYear": 1985,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Everybody Wants to Rule the World",
       "artist": "Tears for Fears",
-      "score": 89,
+      "score": 94,
       "parts": {
-        "charts": 86,
+        "charts": 92,
         "youtube": 100,
-        "deezer": 79
+        "deezer": 88
       },
       "released": 1985,
       "chartYear": 1985,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Money For Nothing",
       "artist": "Dire Straits",
-      "score": 70,
+      "score": 78,
       "parts": {
-        "charts": 79,
-        "youtube": 43,
-        "deezer": 93
+        "charts": 83,
+        "youtube": 58,
+        "deezer": 96
       },
       "released": 1985,
       "chartYear": 1985,
@@ -86,40 +86,40 @@
     {
       "id": "1985-04",
       "rank": 4,
-      "title": "Don't You (Forget About Me)",
-      "artist": "Simple Minds",
-      "score": 56,
+      "title": "Burning Heart",
+      "artist": "Survivor",
+      "score": 67,
       "parts": {
-        "charts": 36,
-        "youtube": 93,
-        "deezer": 36
+        "charts": 67,
+        "youtube": 79,
+        "deezer": 50
       },
       "released": 1985,
-      "chartYear": 1985,
+      "chartYear": 1986,
       "uk": {
-        "peak": 7,
+        "peak": 5,
         "weeksInTop10": 4,
-        "firstDate": "1985-05-04"
+        "firstDate": "1986-03-01"
       },
       "us": {
-        "pos": 16,
+        "pos": 8,
         "years": [
-          1985
+          1986
         ]
       },
-      "youtubeViews": 454758708,
-      "deezerRank": 773939
+      "youtubeViews": 300157244,
+      "deezerRank": 759514
     },
     {
       "id": "1985-05",
       "rank": 5,
       "title": "We Are the World",
       "artist": "USA for Africa",
-      "score": 55,
+      "score": 66,
       "parts": {
-        "charts": 43,
-        "youtube": 79,
-        "deezer": 43
+        "charts": 54,
+        "youtube": 83,
+        "deezer": 63
       },
       "released": 1985,
       "chartYear": 1985,
@@ -142,11 +142,11 @@
       "rank": 6,
       "title": "Broken Wings",
       "artist": "Mr. Mister",
-      "score": 52,
+      "score": 65,
       "parts": {
-        "charts": 71,
-        "youtube": 57,
-        "deezer": 14
+        "charts": 79,
+        "youtube": 71,
+        "deezer": 33
       },
       "released": 1985,
       "chartYear": 1986,
@@ -167,40 +167,40 @@
     {
       "id": "1985-07",
       "rank": 7,
-      "title": "Burning Heart",
-      "artist": "Survivor",
-      "score": 50,
+      "title": "Don't You (Forget About Me)",
+      "artist": "Simple Minds",
+      "score": 63,
       "parts": {
-        "charts": 50,
-        "youtube": 71,
-        "deezer": 21
+        "charts": 42,
+        "youtube": 92,
+        "deezer": 58
       },
       "released": 1985,
-      "chartYear": 1986,
+      "chartYear": 1985,
       "uk": {
-        "peak": 5,
+        "peak": 7,
         "weeksInTop10": 4,
-        "firstDate": "1986-03-01"
+        "firstDate": "1985-05-04"
       },
       "us": {
-        "pos": 8,
+        "pos": 16,
         "years": [
-          1986
+          1985
         ]
       },
-      "youtubeViews": 300157244,
-      "deezerRank": 759514
+      "youtubeViews": 454758708,
+      "deezerRank": 773939
     },
     {
       "id": "1985-08",
       "rank": 8,
       "title": "Holding Back the Years",
       "artist": "Simply Red",
-      "score": 48,
+      "score": 59,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 57
+        "charts": 38,
+        "youtube": 75,
+        "deezer": 71
       },
       "released": 1985,
       "chartYear": 1986,
@@ -221,40 +221,40 @@
     {
       "id": "1985-09",
       "rank": 9,
-      "title": "When the Going Gets Tough, the Tough Get Going",
-      "artist": "Billy Ocean",
-      "score": 41,
+      "title": "Walk of Life",
+      "artist": "Dire Straits",
+      "score": 54,
       "parts": {
-        "charts": 93,
-        "youtube": 7,
-        "deezer": 7
+        "charts": 0,
+        "youtube": 96,
+        "deezer": 83
       },
       "released": 1985,
       "chartYear": 1986,
       "uk": {
-        "peak": 1,
-        "weeksInTop10": 7,
-        "firstDate": "1986-02-08"
+        "peak": 2,
+        "weeksInTop10": 4,
+        "firstDate": "1986-01-18"
       },
       "us": {
-        "pos": 31,
+        "pos": 49,
         "years": [
           1986
         ]
       },
-      "youtubeViews": 46596619,
-      "deezerRank": 675901
+      "youtubeViews": 490110522,
+      "deezerRank": 900639
     },
     {
       "id": "1985-10",
       "rank": 10,
       "title": "How Will I Know",
       "artist": "Whitney Houston",
-      "score": 38,
+      "score": 54,
       "parts": {
-        "charts": 64,
-        "youtube": 36,
-        "deezer": 0
+        "charts": 75,
+        "youtube": 54,
+        "deezer": 21
       },
       "released": 1985,
       "chartYear": 1986,

@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Seasons in the Sun",
       "artist": "Terry Jacks",
-      "score": 83,
+      "score": 88,
       "parts": {
         "charts": 100,
-        "youtube": 86,
-        "deezer": 50
+        "youtube": 92,
+        "deezer": 63
       },
       "released": 1973,
       "chartYear": 1974,
@@ -32,12 +32,35 @@
     {
       "id": "1973-02",
       "rank": 2,
+      "title": "Let's Get It On",
+      "artist": "Marvin Gaye",
+      "score": 80,
+      "parts": {
+        "charts": 71,
+        "youtube": 96,
+        "deezer": 71
+      },
+      "released": 1973,
+      "chartYear": 1973,
+      "uk": null,
+      "us": {
+        "pos": 4,
+        "years": [
+          1973
+        ]
+      },
+      "youtubeViews": 147321490,
+      "deezerRank": 666859
+    },
+    {
+      "id": "1973-03",
+      "rank": 3,
       "title": "Killing Me Softly with His Song",
       "artist": "Roberta Flack",
-      "score": 77,
+      "score": 79,
       "parts": {
-        "charts": 93,
-        "youtube": 43,
+        "charts": 96,
+        "youtube": 46,
         "deezer": 100
       },
       "released": 1973,
@@ -57,84 +80,15 @@
       "deezerRank": 790071
     },
     {
-      "id": "1973-03",
-      "rank": 3,
-      "title": "Let's Get It On",
-      "artist": "Marvin Gaye",
-      "score": 67,
-      "parts": {
-        "charts": 50,
-        "youtube": 93,
-        "deezer": 57
-      },
-      "released": 1973,
-      "chartYear": 1973,
-      "uk": null,
-      "us": {
-        "pos": 4,
-        "years": [
-          1973
-        ]
-      },
-      "youtubeViews": 147321490,
-      "deezerRank": 666859
-    },
-    {
       "id": "1973-04",
       "rank": 4,
-      "title": "Hooked on a Feeling",
-      "artist": "Blue Swede",
-      "score": 64,
-      "parts": {
-        "charts": 14,
-        "youtube": 100,
-        "deezer": 93
-      },
-      "released": 1973,
-      "chartYear": 1974,
-      "uk": null,
-      "us": {
-        "pos": 20,
-        "years": [
-          1974
-        ]
-      },
-      "youtubeViews": 212023614,
-      "deezerRank": 754339
-    },
-    {
-      "id": "1973-05",
-      "rank": 5,
-      "title": "The Way We Were",
-      "artist": "Barbra Streisand",
-      "score": 58,
-      "parts": {
-        "charts": 82,
-        "youtube": 57,
-        "deezer": 21
-      },
-      "released": 1973,
-      "chartYear": 1974,
-      "uk": null,
-      "us": {
-        "pos": 1,
-        "years": [
-          1974
-        ]
-      },
-      "youtubeViews": 23827037,
-      "deezerRank": 564343
-    },
-    {
-      "id": "1973-06",
-      "rank": 6,
       "title": "Love's Theme",
       "artist": "The Love Unlimited Orchestra",
-      "score": 58,
+      "score": 72,
       "parts": {
-        "charts": 71,
-        "youtube": 64,
-        "deezer": 29
+        "charts": 83,
+        "youtube": 75,
+        "deezer": 50
       },
       "released": 1973,
       "chartYear": 1974,
@@ -153,15 +107,61 @@
       "deezerRank": 564664
     },
     {
+      "id": "1973-05",
+      "rank": 5,
+      "title": "The Way We Were",
+      "artist": "Barbra Streisand",
+      "score": 69,
+      "parts": {
+        "charts": 90,
+        "youtube": 63,
+        "deezer": 46
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 1,
+        "years": [
+          1974
+        ]
+      },
+      "youtubeViews": 23827037,
+      "deezerRank": 564343
+    },
+    {
+      "id": "1973-06",
+      "rank": 6,
+      "title": "Hooked on a Feeling",
+      "artist": "Blue Swede",
+      "score": 66,
+      "parts": {
+        "charts": 21,
+        "youtube": 100,
+        "deezer": 92
+      },
+      "released": 1973,
+      "chartYear": 1974,
+      "uk": null,
+      "us": {
+        "pos": 20,
+        "years": [
+          1974
+        ]
+      },
+      "youtubeViews": 212023614,
+      "deezerRank": 754339
+    },
+    {
       "id": "1973-07",
       "rank": 7,
       "title": "Merry Xmas Everybody",
       "artist": "Slade",
-      "score": 57,
+      "score": 65,
       "parts": {
-        "charts": 82,
-        "youtube": 7,
-        "deezer": 86
+        "charts": 90,
+        "youtube": 21,
+        "deezer": 88
       },
       "released": 1973,
       "chartYear": 1973,
@@ -179,11 +179,11 @@
       "rank": 8,
       "title": "The Joker",
       "artist": "Steve Miller Band",
-      "score": 51,
+      "score": 57,
       "parts": {
-        "charts": 21,
-        "youtube": 71,
-        "deezer": 71
+        "charts": 25,
+        "youtube": 79,
+        "deezer": 79
       },
       "released": 1973,
       "chartYear": 1974,
@@ -206,11 +206,11 @@
       "rank": 9,
       "title": "Time in a Bottle",
       "artist": "Jim Croce",
-      "score": 50,
+      "score": 56,
       "parts": {
-        "charts": 7,
-        "youtube": 79,
-        "deezer": 79
+        "charts": 15,
+        "youtube": 83,
+        "deezer": 83
       },
       "released": 1973,
       "chartYear": 1974,
@@ -229,11 +229,11 @@
       "rank": 10,
       "title": "Bad, Bad Leroy Brown",
       "artist": "Jim Croce",
-      "score": 40,
+      "score": 55,
       "parts": {
-        "charts": 57,
-        "youtube": 50,
-        "deezer": 0
+        "charts": 75,
+        "youtube": 54,
+        "deezer": 25
       },
       "released": 1973,
       "chartYear": 1973,

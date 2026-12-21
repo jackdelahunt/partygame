@@ -7,10 +7,10 @@
       "rank": 1,
       "title": "Every Breath You Take",
       "artist": "The Police",
-      "score": 98,
+      "score": 99,
       "parts": {
         "charts": 100,
-        "youtube": 93,
+        "youtube": 96,
         "deezer": 100
       },
       "released": 1983,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "Billie Jean",
       "artist": "Michael Jackson",
-      "score": 95,
+      "score": 97,
       "parts": {
-        "charts": 93,
+        "charts": 96,
         "youtube": 100,
-        "deezer": 93
+        "deezer": 96
       },
       "released": 1983,
       "chartYear": 1983,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Beat It",
       "artist": "Michael Jackson",
-      "score": 72,
+      "score": 84,
       "parts": {
-        "charts": 57,
-        "youtube": 79,
-        "deezer": 86
+        "charts": 75,
+        "youtube": 88,
+        "deezer": 92
       },
       "released": 1983,
       "chartYear": 1983,
@@ -88,11 +88,11 @@
       "rank": 4,
       "title": "Total Eclipse of the Heart",
       "artist": "Bonnie Tyler",
-      "score": 70,
+      "score": 82,
       "parts": {
-        "charts": 71,
-        "youtube": 71,
-        "deezer": 64
+        "charts": 83,
+        "youtube": 83,
+        "deezer": 79
       },
       "released": 1983,
       "chartYear": 1983,
@@ -113,40 +113,13 @@
     {
       "id": "1983-05",
       "rank": 5,
-      "title": "Karma Chameleon",
-      "artist": "Culture Club",
-      "score": 61,
-      "parts": {
-        "charts": 86,
-        "youtube": 57,
-        "deezer": 29
-      },
-      "released": 1983,
-      "chartYear": 1983,
-      "uk": {
-        "peak": 1,
-        "weeksInTop10": 10,
-        "firstDate": "1983-09-17"
-      },
-      "us": {
-        "pos": 10,
-        "years": [
-          1984
-        ]
-      },
-      "youtubeViews": 940432220,
-      "deezerRank": 822149
-    },
-    {
-      "id": "1983-06",
-      "rank": 6,
       "title": "Sweet Dreams (Are Made of This)",
       "artist": "Eurythmics",
-      "score": 59,
+      "score": 76,
       "parts": {
-        "charts": 43,
-        "youtube": 64,
-        "deezer": 79
+        "charts": 67,
+        "youtube": 79,
+        "deezer": 88
       },
       "released": 1983,
       "chartYear": 1983,
@@ -165,42 +138,42 @@
       "deezerRank": 965623
     },
     {
-      "id": "1983-07",
-      "rank": 7,
-      "title": "Flashdance... What a Feeling",
-      "artist": "Irene Cara",
-      "score": 55,
+      "id": "1983-06",
+      "rank": 6,
+      "title": "Karma Chameleon",
+      "artist": "Culture Club",
+      "score": 75,
       "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 43
+        "charts": 92,
+        "youtube": 75,
+        "deezer": 50
       },
       "released": 1983,
       "chartYear": 1983,
       "uk": {
-        "peak": 2,
-        "weeksInTop10": 7,
-        "firstDate": "1983-07-09"
+        "peak": 1,
+        "weeksInTop10": 10,
+        "firstDate": "1983-09-17"
       },
       "us": {
-        "pos": 3,
+        "pos": 10,
         "years": [
-          1983
+          1984
         ]
       },
-      "youtubeViews": 175646855,
-      "deezerRank": 850884
+      "youtubeViews": 940432220,
+      "deezerRank": 822149
     },
     {
-      "id": "1983-08",
-      "rank": 8,
+      "id": "1983-07",
+      "rank": 7,
       "title": "Girls Just Want to Have Fun",
       "artist": "Cyndi Lauper",
-      "score": 51,
+      "score": 71,
       "parts": {
-        "charts": 7,
-        "youtube": 86,
-        "deezer": 71
+        "charts": 46,
+        "youtube": 92,
+        "deezer": 83
       },
       "released": 1983,
       "chartYear": 1984,
@@ -219,15 +192,42 @@
       "deezerRank": 945998
     },
     {
+      "id": "1983-08",
+      "rank": 8,
+      "title": "Flashdance... What a Feeling",
+      "artist": "Irene Cara",
+      "score": 68,
+      "parts": {
+        "charts": 88,
+        "youtube": 46,
+        "deezer": 67
+      },
+      "released": 1983,
+      "chartYear": 1983,
+      "uk": {
+        "peak": 2,
+        "weeksInTop10": 7,
+        "firstDate": "1983-07-09"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          1983
+        ]
+      },
+      "youtubeViews": 175646855,
+      "deezerRank": 850884
+    },
+    {
       "id": "1983-09",
       "rank": 9,
       "title": "Jump",
       "artist": "Van Halen",
-      "score": 41,
+      "score": 63,
       "parts": {
-        "charts": 36,
-        "youtube": 50,
-        "deezer": 36
+        "charts": 63,
+        "youtube": 67,
+        "deezer": 58
       },
       "released": 1983,
       "chartYear": 1984,
@@ -250,11 +250,11 @@
       "rank": 10,
       "title": "Say Say Say",
       "artist": "Paul McCartney & Michael Jackson",
-      "score": 36,
+      "score": 54,
       "parts": {
-        "charts": 64,
-        "youtube": 29,
-        "deezer": 0
+        "charts": 79,
+        "youtube": 42,
+        "deezer": 29
       },
       "released": 1983,
       "chartYear": 1983,

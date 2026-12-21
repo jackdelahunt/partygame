@@ -7,11 +7,11 @@
       "rank": 1,
       "title": "Sunflower",
       "artist": "Post Malone & Swae Lee",
-      "score": 86,
+      "score": 92,
       "parts": {
-        "charts": 86,
-        "youtube": 93,
-        "deezer": 79
+        "charts": 92,
+        "youtube": 96,
+        "deezer": 88
       },
       "released": 2018,
       "chartYear": 2018,
@@ -34,11 +34,11 @@
       "rank": 2,
       "title": "God's Plan",
       "artist": "Drake",
-      "score": 86,
+      "score": 90,
       "parts": {
-        "charts": 93,
-        "youtube": 79,
-        "deezer": 86
+        "charts": 96,
+        "youtube": 83,
+        "deezer": 92
       },
       "released": 2018,
       "chartYear": 2018,
@@ -61,11 +61,11 @@
       "rank": 3,
       "title": "Someone You Loved",
       "artist": "Lewis Capaldi",
-      "score": 81,
+      "score": 87,
       "parts": {
         "charts": 100,
-        "youtube": 50,
-        "deezer": 93
+        "youtube": 67,
+        "deezer": 96
       },
       "released": 2018,
       "chartYear": 2019,
@@ -87,40 +87,12 @@
     {
       "id": "2018-04",
       "rank": 4,
-      "title": "Girls Like You",
-      "artist": "Maroon 5",
-      "score": 61,
-      "parts": {
-        "charts": 43,
-        "youtube": 100,
-        "deezer": 36
-      },
-      "released": 2018,
-      "chartYear": 2018,
-      "uk": {
-        "peak": 7,
-        "weeksInTop10": 12,
-        "firstDate": "2018-07-26"
-      },
-      "us": {
-        "pos": 10,
-        "years": [
-          2018,
-          2019
-        ]
-      },
-      "youtubeViews": 4144252421,
-      "deezerRank": 845497
-    },
-    {
-      "id": "2018-05",
-      "rank": 5,
       "title": "Shallow",
       "artist": "Lady Gaga & Bradley Cooper",
-      "score": 61,
+      "score": 70,
       "parts": {
-        "charts": 14,
-        "youtube": 86,
+        "charts": 33,
+        "youtube": 92,
         "deezer": 100
       },
       "released": 2018,
@@ -140,15 +112,70 @@
       "deezerRank": 968235
     },
     {
+      "id": "2018-05",
+      "rank": 5,
+      "title": "Girls Like You",
+      "artist": "Maroon 5",
+      "score": 70,
+      "parts": {
+        "charts": 54,
+        "youtube": 100,
+        "deezer": 54
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 7,
+        "weeksInTop10": 12,
+        "firstDate": "2018-07-26"
+      },
+      "us": {
+        "pos": 10,
+        "years": [
+          2018,
+          2019
+        ]
+      },
+      "youtubeViews": 4144252421,
+      "deezerRank": 845497
+    },
+    {
       "id": "2018-06",
       "rank": 6,
+      "title": "Without Me",
+      "artist": "Halsey",
+      "score": 66,
+      "parts": {
+        "charts": 88,
+        "youtube": 54,
+        "deezer": 50
+      },
+      "released": 2018,
+      "chartYear": 2018,
+      "uk": {
+        "peak": 3,
+        "weeksInTop10": 9,
+        "firstDate": "2018-12-13"
+      },
+      "us": {
+        "pos": 3,
+        "years": [
+          2019
+        ]
+      },
+      "youtubeViews": 1228743494,
+      "deezerRank": 822440
+    },
+    {
+      "id": "2018-07",
+      "rank": 7,
       "title": "Thank U, Next",
       "artist": "Ariana Grande",
-      "score": 52,
+      "score": 64,
       "parts": {
-        "charts": 71,
-        "youtube": 21,
-        "deezer": 64
+        "charts": 83,
+        "youtube": 38,
+        "deezer": 71
       },
       "released": 2018,
       "chartYear": 2018,
@@ -167,15 +194,38 @@
       "deezerRank": 879400
     },
     {
-      "id": "2018-07",
-      "rank": 7,
+      "id": "2018-08",
+      "rank": 8,
+      "title": "Old Town Road",
+      "artist": "Lil Nas X featuring Billy Ray Cyrus",
+      "score": 64,
+      "parts": {
+        "charts": 63,
+        "youtube": 79,
+        "deezer": 46
+      },
+      "released": 2018,
+      "chartYear": 2019,
+      "uk": null,
+      "us": {
+        "pos": 1,
+        "years": [
+          2019
+        ]
+      },
+      "youtubeViews": 1588973071,
+      "deezerRank": 814298
+    },
+    {
+      "id": "2018-09",
+      "rank": 9,
       "title": "Sicko Mode",
       "artist": "Travis Scott",
-      "score": 52,
+      "score": 63,
       "parts": {
-        "charts": 29,
-        "youtube": 64,
-        "deezer": 71
+        "charts": 46,
+        "youtube": 75,
+        "deezer": 75
       },
       "released": 2018,
       "chartYear": 2018,
@@ -195,65 +245,15 @@
       "deezerRank": 885294
     },
     {
-      "id": "2018-08",
-      "rank": 8,
-      "title": "Without Me",
-      "artist": "Halsey",
-      "score": 51,
-      "parts": {
-        "charts": 79,
-        "youtube": 36,
-        "deezer": 29
-      },
-      "released": 2018,
-      "chartYear": 2018,
-      "uk": {
-        "peak": 3,
-        "weeksInTop10": 9,
-        "firstDate": "2018-12-13"
-      },
-      "us": {
-        "pos": 3,
-        "years": [
-          2019
-        ]
-      },
-      "youtubeViews": 1228743494,
-      "deezerRank": 822440
-    },
-    {
-      "id": "2018-09",
-      "rank": 9,
-      "title": "Old Town Road",
-      "artist": "Lil Nas X featuring Billy Ray Cyrus",
-      "score": 50,
-      "parts": {
-        "charts": 50,
-        "youtube": 71,
-        "deezer": 21
-      },
-      "released": 2018,
-      "chartYear": 2019,
-      "uk": null,
-      "us": {
-        "pos": 1,
-        "years": [
-          2019
-        ]
-      },
-      "youtubeViews": 1588973071,
-      "deezerRank": 814298
-    },
-    {
       "id": "2018-10",
       "rank": 10,
       "title": "Happier",
       "artist": "Marshmello & Bastille",
-      "score": 46,
+      "score": 61,
       "parts": {
-        "charts": 57,
-        "youtube": 57,
-        "deezer": 14
+        "charts": 67,
+        "youtube": 71,
+        "deezer": 38
       },
       "released": 2018,
       "chartYear": 2018,

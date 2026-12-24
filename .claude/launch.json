@@ -3,13 +3,13 @@
   "configurations": [
     {
       "name": "game",
-      "runtimeExecutable": "C:\\Users\\jdeal\\AppData\\Roaming\\fnm\\node-versions\\v26.15.1\\installation\\node.exe",
+      "runtimeExecutable": "node",
       "runtimeArgs": ["server/index.js"],
       "port": 3000
     },
     {
       "name": "game-bots",
-      "runtimeExecutable": "C:\\Users\\jdeal\\AppData\\Roaming\\fnm\\node-versions\\v26.15.1\\installation\\node.exe",
+      "runtimeExecutable": "node",
       "runtimeArgs": ["server/index.js", "--bots", "4"],
       "port": 3000
     }

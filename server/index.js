@@ -11,7 +11,9 @@ import QRCode from 'qrcode';
 import { Game, GameError } from './game.js';
 import { loadSongs } from './songs.js';
 import { openStarts } from './starts.js';
+import { parsePhoto, MAX_PHOTO_REQUEST } from './photos.js';
 import { addBots } from './bots.js';
+import { openInBrowser } from './open.js';
 
 const PORT = Number(process.env.PORT) || 3000;
 
@@ -39,7 +41,7 @@ function lanAddress() {
   return (candidates.find((i) => isPrivate(i.address)) ?? candidates[0])?.address ?? 'localhost';
 }
 const joinUrl = `http://${lanAddress()}:${PORT}/`;
-const qrSvg = await QRCode.toString(joinUrl, { type: 'svg', margin: 0, color: { dark: '#f4efe6', light: '#0000' } });
+const qrSvg = await QRCode.toString(joinUrl, { type: 'svg', margin: 0, color: { dark: '#1a1410', light: '#0000' } });
 
 // ---- live connections -----------------------------------------------------------------------
 
@@ -105,11 +107,11 @@ function openEvents(req, res, url) {
 
 // ---- API ------------------------------------------------------------------------------------
 
-async function readJson(req) {
+async function readJson(req, limit = 10_000) {
   let body = '';
   for await (const chunk of req) {
     body += chunk;
-    if (body.length > 10_000) throw new GameError('Request too large');
+    if (body.length > limit) throw new GameError('Request too large');
   }
   return body ? JSON.parse(body) : {};
 }
@@ -122,7 +124,8 @@ function json(res, status, data) {
 const isLocal = (req) => ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
 
 async function handleApi(req, res, path) {
-  const body = await readJson(req);
+  const carriesPhoto = path === '/api/join' || path === '/api/player/photo';
+  const body = await readJson(req, carriesPhoto ? MAX_PHOTO_REQUEST : undefined);
 
   // The review page saves start times to files on the laptop, so only the laptop itself may do it.
   if (path === '/api/review/start') {
@@ -136,7 +139,7 @@ async function handleApi(req, res, path) {
   }
 
   if (path === '/api/join') {
-    const p = game.join(body);
+    const p = game.join({ ...body, photo: parsePhoto(body.photo) });
     return json(res, 200, { id: p.id, token: p.token });
   }
 
@@ -161,7 +164,8 @@ async function handleApi(req, res, path) {
     if (!player) return json(res, 401, { error: 'Unknown player' });
     const [, action] = pl;
     if (action === 'vote') game.vote(player, body.kind, body.songId);
-    else if (action === 'react') game.react(player, body.type);
+    else if (action === 'react') game.react(player, body.type, body.level);
+    else if (action === 'photo') game.setPhoto(player, parsePhoto(body.photo));
     else game.hostAction(player, action, body);
     return json(res, 200, { ok: true });
   }
@@ -209,6 +213,13 @@ const server = http.createServer(async (req, res) => {
         source: game.years.source ?? 'UK best-sellers',
       });
     }
+    const photo = path.match(/^\/photo\/([\w-]+)$/);
+    if (photo) {
+      const bytes = game.players.get(photo[1])?.photo;
+      if (!bytes) return json(res, 404, { error: 'No photo' });
+      res.writeHead(200, { 'Content-Type': 'image/jpeg', 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'private, max-age=86400' });
+      return res.end(bytes);
+    }
     if (path === '/qr.svg') {
       res.writeHead(200, { 'Content-Type': 'image/svg+xml' });
       return res.end(qrSvg);
@@ -226,4 +237,5 @@ server.listen(PORT, () => {
   console.log(`Phones:     ${joinUrl}`);
   console.log(`Clip starts: http://localhost:${PORT}/review`);
   if (BOTS) console.log(`Bots:       ${BOTS} simulated players have joined`);
+  if (process.argv.includes('--open')) openInBrowser(`http://localhost:${PORT}/tv`);
 });

@@ -1,5 +1,5 @@
 // The TV screen: shows the game and plays the music through the YouTube player.
-import { REACTION_EMOJI, SCORE_NAMES, esc, post, avatar, playerById, clipBar, runClipBars } from './common.js';
+import { REACTIONS, SCORE_NAMES, esc, post, playerById, key, keyColour, sticker, picture, odo, setOdo, bulbs, draw, anim } from './common.js';
 
 const stage = document.getElementById('stage');
 let state = null;
@@ -129,262 +129,213 @@ function syncVideo(s) {
 }
 
 // ---- screens --------------------------------------------------------------------------------
+// The TV is a bigger version of the phones' toy. Each screen has a key, and its [data-part]
+// elements are the bits that change while it's up. draw() in common.js replaces only those.
 
-function playerRow(p, extra = '') {
-  return `<li class="player ${p.connected ? '' : 'away'}">${avatar(p)}<span class="name">${esc(p.name)}</span>${extra}</li>`;
-}
+const block = (cls, colour, inner, style = '', attrs = '') => key({ tag: 'div', cls, colour, style, attrs }, inner);
+const header = (s, text, note = '', cls = '') => `<header class="hd ${cls}"><div class="lcd"><h1>${text}</h1>${note ? `<p>${note}</p>` : ''}</div>${s.year ? odo(s.year, 4) : ''}</header>`;
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 const screens = {
-  lobby(s) {
-    const { from, to, songsPerYear, clipSeconds } = s.settings;
-    const span = from === to ? `${from}` : `Every year from ${from} to ${to}`;
-    return `
-      <div class="lobby">
-        <div class="join">
-          <h1 class="label">Scan to join</h1>
-          <img class="qr" src="/qr.svg" alt="QR code for ${esc(s.joinUrl)}">
-          <p class="url">${esc(s.joinUrl.replace(/^http:\/\//, '').replace(/\/$/, ''))}</p>
-        </div>
-        <div class="roster">
-          <h2 class="label">Players</h2>
-          ${s.players.length ? `<ul class="players">${s.players.map((p) => playerRow(p, p.isHost ? '<span class="tag">Host</span>' : p.isBot ? '<span class="tag">Bot</span>' : '')).join('')}</ul>` : '<p class="muted big">Nobody yet</p>'}
-          <p class="plan">${span}, top ${songsPerYear} songs each, ${clipSeconds} second clips</p>
-          <p class="muted">The host starts the game from their phone</p>
-        </div>
-      </div>`;
-  },
-
-  year(s) {
-    return `
-      <div class="year-intro">
-        <p class="label">Year ${s.yearNumber} of ${s.yearCount}</p>
-        <h1 class="year-big">${s.year}</h1>
-      </div>`;
-  },
-
-  song(s) {
-    const song = s.song;
-    const title = song.titleShown
-      ? `<h1 class="song-title">${esc(song.title)}</h1><p class="song-artist">${esc(song.artist)}</p>`
-      : `<h1 class="song-title muted">Name in a moment</h1><p class="song-artist">&nbsp;</p>`;
-    const tally = Object.entries(REACTION_EMOJI)
-      .map(([k, e]) => `<li><span class="emoji">${e}</span><span class="count" data-reaction="${k}">${song.reactions?.[k] ?? 0}</span></li>`)
-      .join('');
-    if (song.status === 'card') {
+  lobby: {
+    key: () => 'lobby',
+    html(s) {
+      const { from, to, songsPerYear, clipSeconds } = s.settings;
+      const span = from === to ? `${from}` : `Every year from ${from} to ${to}`;
+      const tag = (p) => (p.isHost ? '<small>Host</small>' : p.isBot ? '<small>Bot</small>' : '');
       return `
-        <div class="card-song">
-          <p class="label">${s.year} &middot; Song ${s.songNumber} of ${s.songCount}</p>
-          <h1 class="song-title">${esc(song.title)}</h1>
-          <p class="song-artist">${esc(song.artist)}</p>
-          <p class="muted">No video for this one. Vote on it from memory.</p>
-          <ul class="tally">${tally}</ul>
+        <div class="lobby">
+          <div class="well scan"><img class="qr" src="/qr.svg" alt="QR code for ${esc(s.joinUrl)}"><div class="lcd"><h1>Scan to join</h1><p>${esc(s.joinUrl.replace(/^http:\/\//, '').replace(/\/$/, ''))}</p></div></div>
+          <div class="roster">
+            <div data-part="players">${s.players.length ? `<ul class="crew ${s.players.length > 9 ? 'many' : ''}">${s.players.map((p) => `<li class="${p.connected ? '' : 'away'}" data-player="${esc(p.id)}">${sticker(p)}<span>${esc(p.name)}${tag(p)}</span></li>`).join('')}</ul>` : '<p class="nobody">Nobody here yet</p>'}</div>
+            <div class="lcd" data-part="plan"><h2>${span}</h2><p>Top ${songsPerYear} each year, ${clipSeconds} second clips. The host starts from their phone.</p></div>
+          </div>
         </div>`;
-    }
-    return `
-      <div class="side">
-        <p class="year-small">${s.year}</p>
-        <p class="label">Song ${s.songNumber} of ${s.songCount}</p>
-        <div class="title-block">${title}</div>
-        ${clipBar(song.clip)}
-        ${song.paused ? '<p class="paused">Paused</p>' : song.status === 'loading' ? '<p class="muted">Loading</p>' : ''}
-        <ul class="tally">${tally}</ul>
-      </div>`;
+    },
+    /** New players get slapped on like stickers. */
+    after(s, changed) {
+      for (const p of s.players) {
+        if (seenPlayers.has(p.id)) continue;
+        seenPlayers.add(p.id);
+        if (changed) anim(stage.querySelector(`[data-player="${p.id}"] .sticker`), [{ transform: 'scale(2.4) rotate(20deg)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 600 });
+      }
+    },
   },
 
-  vote(s) {
-    const here = s.players.filter((p) => p.connected);
-    const done = here.filter((p) => p.voted).length;
-    const status = (p) => (p.voted ? 'Done' : p.picked ? `${p.picked} of 3` : 'Thinking');
-    return `
-      <div class="vote">
-        <p class="label">${s.year}</p>
-        <h1 class="headline">Make your picks on your phone</h1>
-        <p class="secondary">Your favourite, what the room will pick, and the year's biggest song</p>
-        <ul class="voters">${here
-          .map(
-            (p) => `
-            <li class="voter ${p.voted ? 'done' : ''}">
-              ${avatar(p)}
-              <span class="who"><span class="name">${esc(p.name)}</span><span class="status">${status(p)}</span></span>
-            </li>`,
-          )
-          .join('')}</ul>
-        <p class="muted">${done} of ${here.length} done</p>
-      </div>`;
+  year: {
+    key: (s) => `year:${s.year}`,
+    html: (s) => `<div class="year-intro"><p>Year ${s.yearNumber} of ${s.yearCount}</p>${odo(s.year - 1, 4, 'data-year')}</div>`,
+    after(s, changed) {
+      if (!changed) setTimeout(() => setOdo(stage.querySelector('[data-year]'), s.year), 500);
+    },
+  },
+
+  song: {
+    key: (s) => `song:${s.year}`,
+    html(s) {
+      const song = s.song;
+      const card = song.status === 'card';
+      const text = song.titleShown || card
+        ? `<h1 style="--len:${[...song.title].length}">${esc(song.title)}</h1><p>${esc(song.artist)}</p>`
+        : `<h1>${song.status === 'loading' ? 'Loading' : 'Name in a moment'}</h1><p>Listen</p>`;
+      return `
+        <div class="song">
+          <div class="l">
+            <div class="screen" data-part="screen">${card ? '<span class="note">♪</span><p>No video for this one. Vote on it from memory.</p>' : ''}</div>
+            <div data-part="bulbs">${bulbs(song.clip)}</div>
+            <div class="lcd" data-part="title">${text}</div>
+          </div>
+          <div class="r">
+            <div class="yr"><span data-part="number">${song.paused ? 'Paused' : `Song ${s.songNumber}<br>of ${s.songCount}`}</span>${odo(s.year, 4)}</div>
+            <div class="well">${Object.entries(REACTIONS).map(([k, r]) => block('tally', r.colour, `<span>${r.emoji}</span><b data-count="${k}">0</b>`, '', `data-tally="${k}"`)).join('')}</div>
+          </div>
+        </div>`;
+    },
+    after(s) {
+      setCounts(s.song.reactions);
+    },
+  },
+
+  vote: {
+    key: (s) => `vote:${s.year}`,
+    html(s) {
+      const here = s.players.filter((p) => p.connected);
+      const done = here.filter((p) => p.voted).length;
+      const status = (p) => (p.voted ? 'Done' : p.picked ? `${p.picked} of 3` : 'Thinking');
+      return `
+        <div class="vote">
+          <div data-part="head">${header(s, 'Lock in your picks', `${done} of ${here.length} done`)}</div>
+          <div class="well wall ${s.voteSongs.length > 5 ? 'many' : ''}">${s.voteSongs.map((x, i) => block('', keyColour(i), `${picture(x)}<span class="tl"><b>${x.number}</b><span>${esc(x.title)}<small>${esc(x.artist)}</small></span></span>`)).join('')}</div>
+          <ul class="crew ${here.length > 6 ? 'many' : ''}" data-part="crew">${here.map((p) => `<li class="${p.voted ? 'ok' : ''}">${sticker(p)}<span>${esc(p.name)}<small>${status(p)}</small></span></li>`).join('')}</ul>
+        </div>`;
+    },
   },
 
   /**
-   * The reveal in two acts, drawn from the server's current beat. Act one counts up the room's
-   * votes to the favourite, act two shows the real chart and then the points. Only the parts that
-   * arrive on this beat get the "enter" animation, so earlier parts don't replay.
+   * The reveal in two acts, drawn from the server's current beat. In act one the songs stand up as
+   * blocks, as tall as their votes, with the room favourite last. Act two shows the real chart and
+   * then the points. Only what arrives on this beat gets the "enter" animation.
    */
-  reveal(s) {
-    const r = s.results;
-    const at = r.step;
-    const cur = r.steps[at];
-    const done = r.steps.slice(0, at + 1);
-    const byId = new Map(r.songs.map((x) => [x.id, x]));
-    const faces = (ids, size = 'small') => ids.map((id) => playerById(s, id)).filter(Boolean).map((p) => avatar(p, size)).join('');
-    const votes = (n) => (n === 1 ? '1 vote' : `${n} votes`);
-    const totalVotes = r.songs.reduce((n, x) => n + x.pickers.length, 0);
-
-    if (cur.type === 'intro') {
-      return `
-        <div class="reveal-intro">
-          <p class="label">${s.year}</p>
-          <h1 class="headline-xl enter">The room has voted</h1>
-          <p class="secondary enter" style="--d: 400ms">${totalVotes ? `${votes(totalVotes)} are in` : 'Nobody picked a favourite'}</p>
-        </div>`;
-    }
-
-    if (cur.type === 'tease') {
-      return `
-        <div class="reveal-intro">
-          <p class="label">${s.year} &middot; Charts, YouTube views and streams</p>
-          <h1 class="headline-xl enter">But the year's biggest song was<span class="dots-wait"><i>.</i><i>.</i><i>.</i></span></h1>
-        </div>`;
-    }
-
-    if (cur.type === 'chart' || cur.type === 'points') {
-      const entering = cur.type === 'chart';
-      const n = r.songs.length;
-      const rows = r.songs
-        .map((x) => {
-          // Rows drop in from the bottom of the chart up, with the number one last.
-          const delay = x.numberOne ? (n - 1) * 220 + 700 : (n - x.rank) * 220;
-          return `
-          <li class="result ${x.numberOne ? 'number-one' : ''} ${x.favourite ? 'favourite' : ''} ${entering ? 'enter' : ''}" style="--d: ${delay}ms">
-            <span class="rank">${x.rank}</span>
-            <span class="what"><span class="t">${esc(x.title)}</span><span class="a">${esc(x.artist)}</span></span>
-            ${x.score != null ? `<span class="score" title="Score out of 100">${x.score}</span>` : ''}
-            <span class="pickers">${x.favourite ? '<span class="badge">Room favourite</span>' : ''}${faces(x.pickers)}</span>
-            ${x.numberOne ? `<span class="guessed">${x.guessers.length ? `Called it: ${faces(x.guessers)}` : 'Nobody called it'}</span>` : ''}
-          </li>`;
-        })
-        .join('');
-      const pointsPanel =
-        cur.type === 'points'
-          ? `<div class="round-points">
-              <h2 class="label">Points this year</h2>
-              <ul class="players">${s.players
-                .filter((p) => r.points[p.id])
-                .sort((a, b) => r.points[b.id].total - r.points[a.id].total)
-                .map((p, i) => {
-                  const pt = r.points[p.id];
-                  const chips = Object.entries(SCORE_NAMES).filter(([k]) => pt[k]).map(([k, nm]) => `<span class="chip">${nm.label} +${pt[k]}</span>`).join('');
-                  return `<li class="player enter" style="--d: ${i * 150}ms">${avatar(p, 'small')}<span class="who"><span class="name">${esc(p.name)}</span><span class="chips">${chips}</span></span><span class="plus">+${pt.total}</span></li>`;
-                })
-                .join('') || '<li class="muted">Nobody picked anything</li>'}</ul>
-              <p class="muted">${s.yearNumber < s.yearCount ? 'The host starts the next year from their phone' : 'The host shows the final scores from their phone'}</p>
-            </div>`
-          : '';
-      return `
-        <div class="reveal ${cur.type === 'points' ? 'with-points' : ''}">
-          <div class="chart">
-            <h1 class="label">${s.year} &middot; The year's top ${n}, scored out of 100</h1>
-            <ol class="results">${rows}</ol>
-          </div>
-          ${pointsPanel}
-        </div>`;
-    }
-
-    // Act one: the ladder of songs revealed so far, newest on top, then the favourite.
-    const isNew = (id) => cur.songIds?.includes(id);
-    const ladderIds = done.filter((t) => t.type === 'nobody' || t.type === 'song').flatMap((t) => t.songIds).reverse();
-    const ladder = ladderIds
-      .map((id) => byId.get(id))
-      .map(
-        (x) => `
-        <li class="rung ${x.pickers.length ? '' : 'none'} ${isNew(x.id) ? 'enter' : ''}">
-          <span class="what"><span class="t">${esc(x.title)}</span><span class="a">${esc(x.artist)}</span></span>
-          <span class="pickers">${faces(x.pickers)}</span>
-          <span class="n">${x.pickers.length ? votes(x.pickers.length) : 'No votes'}</span>
-        </li>`,
-      )
-      .join('');
-    const favStep = done.find((t) => t.type === 'favourite');
-    const callout = cur.type === 'callout' ? `<p class="callout enter">${esc(cur.text)}</p>` : '';
-    if (!favStep) {
-      const noFavourite = !r.steps.some((t) => t.type === 'favourite');
-      return `
-        <div class="verdict">
-          <p class="label">${s.year} &middot; The room's verdict</p>
-          <ol class="ladder">${ladder}</ol>
-          ${callout || (noFavourite ? '' : '<p class="muted">The favourite is still to come</p>')}
-        </div>`;
-    }
-    const favs = favStep.songIds.map((id) => byId.get(id));
-    const heroNew = cur.type === 'favourite';
-    return `
-      <div class="verdict with-hero">
-        <div class="hero ${favs.length > 1 ? 'tie' : ''} ${heroNew ? 'enter-big' : ''}">
-          <p class="label">${s.year} &middot; ${favs.length > 1 ? "It's a tie for the room favourite" : 'The room favourite'}</p>
-          ${favs
-            .map(
-              (x) => `
-            <h1 class="hero-title">${esc(x.title)}</h1>
-            <p class="hero-artist">${esc(x.artist)}</p>
-            <div class="hero-pickers">${faces(x.pickers, '')}<span class="n">${votes(x.pickers.length)}</span></div>`,
-            )
-            .join('')}
-          ${callout}
-        </div>
-        <ol class="ladder small">${ladder}</ol>
-      </div>`;
+  reveal: {
+    key: (s) => `reveal:${s.year}:${s.results.step}`,
+    html(s) {
+      const cur = s.results.steps[s.results.step];
+      if (cur.type === 'chart' || cur.type === 'points') return chartScreen(s, cur);
+      return votesScreen(s, cur);
+    },
   },
 
-  final(s) {
-    const f = s.final;
-    const names = (ids) => ids.map((id) => playerById(s, id)).filter(Boolean).map((p) => `<span class="winner-one">${avatar(p, 'small')} ${esc(p.name)}</span>`).join('') || '<span class="muted">Nobody</span>';
-    const rows = f.board
-      .map((e) => {
-        const p = playerById(s, e.id);
-        if (!p) return '';
-        return `<li class="player"><span class="rank">${e.rank}</span>${avatar(p, 'small')}<span class="name">${esc(p.name)}</span>${Object.keys(SCORE_NAMES).map((k) => `<span class="sub">${e[k]}</span>`).join('')}<span class="score">${e.total}</span></li>`;
-      })
-      .join('');
-    return `
-      <div class="final">
-        <h1 class="headline">Final scores</h1>
-        <div class="awards">${Object.entries(SCORE_NAMES)
-          .map(([k, nm]) => `<div class="award"><span class="label">${nm.award}</span><span class="blurb">${nm.blurb}</span><span class="winner">${names(f.awards[k])}</span></div>`)
-          .join('')}</div>
-        <div class="board-wrap">
-          <div class="board-head"><span></span><span></span><span class="name"></span>${Object.values(SCORE_NAMES).map((nm) => `<span class="sub">${nm.label}</span>`).join('')}<span class="score">Total</span></div>
-          <ol class="board">${rows}</ol>
-        </div>
-      </div>`;
+  final: {
+    key: () => 'final',
+    html(s) {
+      const f = s.final;
+      // Names for one or two winners. A bigger tie only has room for faces.
+      const names = (ids) => {
+        if (ids.length > 2) return `<span class="tied">${stickers(s, ids)}</span><small>${ids.length} players tied</small>`;
+        return ids.map((id) => playerById(s, id)).filter(Boolean).map((p) => `<span class="one">${sticker(p)}${esc(p.name)}</span>`).join('') || '<span class="one">Nobody</span>';
+      };
+      const kinds = Object.entries(SCORE_NAMES);
+      const rows = f.board
+        .map((e) => {
+          const p = playerById(s, e.id);
+          return p ? `<li class="line"><b>${e.rank}</b>${sticker(p)}<span class="nm">${esc(p.name)}</span>${kinds.map(([k]) => `<span class="sub">${e[k]}</span>`).join('')}${odo(e.total)}</li>` : '';
+        })
+        .join('');
+      return `
+        <div class="final">
+          <div class="well awards">${kinds.map(([k, n], i) => block('enter', keyColour(i), `<span class="aw"><strong>${n.award}</strong><small>${n.blurb}</small>${names(f.awards[k])}</span>`, `--delay:${i * 180}ms`)).join('')}</div>
+          <div class="well board" style="--rows:${f.board.length}"><div class="line head"><b></b><span></span><span class="nm">Final scores</span>${kinds.map(([, n]) => `<span class="sub">${n.label}</span>`).join('')}<span class="sub">Total</span></div><ol>${rows}</ol></div>
+        </div>`;
+    },
   },
 };
 
-// Each state push redraws the stage. A push that doesn't move the reveal on (someone's phone
-// reconnecting, say) shouldn't replay the beat's animation, so the reveal only redraws on a new beat.
-let lastKey = null;
+const seenPlayers = new Set();
+const stickers = (s, ids) => ids.map((id) => playerById(s, id)).filter(Boolean).map((p) => sticker(p)).join('');
+
+/** Act one: every song has a slot, and its block stands up when the TV reaches its beat. */
+function votesScreen(s, cur) {
+  const r = s.results;
+  const at = r.step;
+  const order = r.steps.flatMap((t, i) => (t.songIds ?? []).map((id) => ({ id, i })));
+  // With no votes at all there are no song beats, so the slots stay empty.
+  const byId = new Map(r.songs.map((x) => [x.id, x]));
+  const most = Math.max(1, ...r.songs.map((x) => x.pickers.length));
+  const total = r.songs.reduce((n, x) => n + x.pickers.length, 0);
+  const columns = order.map(({ id, i }, n) => {
+    const x = byId.get(id);
+    const win = x.favourite ? 'win' : '';
+    if (i > at) return `<div class="slot ${win}"></div>`;
+    const votes = x.pickers.length;
+    const height = votes ? 28 + (22 * (votes - 1)) / Math.max(1, most - 1) : 17;
+    return block(`col ${win} ${i === at ? 'enter' : ''}`, keyColour(n), `${votes ? picture(x) : ''}${votes ? `<span class="fc">${stickers(s, x.pickers)}</span>` : ''}<span class="tt">${esc(x.title)}</span><span class="vt">${votes ? plural(votes, 'vote') : 'No votes'}</span>`, `--h:${height}rem;--delay:${i === at ? order.slice(0, n).filter((o) => o.i === i).length * 140 : 0}ms`);
+  }).join('');
+  const favourites = r.steps.find((t) => t.type === 'favourite')?.songIds ?? [];
+  const shown = at >= r.steps.findIndex((t) => t.type === 'favourite') && favourites.length;
+  const text = {
+    intro: ['The room has voted', total ? `${plural(total, 'vote')} ${total === 1 ? 'is' : 'are'} in` : 'Nobody picked a favourite'],
+    callout: [esc(cur.text ?? '')],
+    tease: ["But the year's biggest song was...", 'By charts, YouTube views and streams'],
+  }[cur.type] ?? (shown
+    ? [favourites.length > 1 ? 'A tie for the room favourite' : 'The room favourite', favourites.length > 2 ? `${favourites.length} songs got ${plural(most, 'vote')} each` : favourites.map((id) => esc(byId.get(id).title)).join(' and ')]
+    : ["The room's verdict", favourites.length ? 'The favourite is still to come' : 'No room favourite this year']);
+  return `<div class="verdict">${header(s, text[0], text[1], ['intro', 'callout', 'tease'].includes(cur.type) ? 'pop' : '')}<div class="well cols ${order.length > 6 ? 'many' : ''}">${columns}</div></div>`;
+}
+
+/** Act two: the real chart, number one landing last, then the year's points beside it. */
+function chartScreen(s, cur) {
+  const r = s.results;
+  const n = r.songs.length;
+  const enter = cur.type === 'chart' ? 'enter' : '';
+  const rows = r.songs
+    .map((x, i) => {
+      const delay = x.numberOne ? (n - 1) * 220 + 700 : (n - x.rank) * 220;
+      const guessed = x.numberOne ? `<small class="guessed">${x.guessers.length ? `Called it ${stickers(s, x.guessers)}` : 'Nobody called it'}</small>` : '';
+      return block(`row ${x.numberOne ? 'one' : ''} ${enter}`, x.numberOne ? '#ffd21c' : keyColour(i + 1), `<b>${x.rank}</b>${x.numberOne ? picture(x) : ''}<span class="tt"><span class="ti">${esc(x.title)}</span><small>${esc(x.artist)}${x.numberOne && x.favourite ? '. The room favourite too' : ''}</small>${guessed}</span>${x.favourite && !x.numberOne ? '<span class="fav">Room favourite</span>' : ''}${x.score != null ? `<span class="sc" title="Score out of 100">${x.score}</span>` : ''}`, `--delay:${delay}ms`);
+    })
+    .join('');
+  const scored = s.players.filter((p) => r.points[p.id]).sort((a, b) => r.points[b.id].total - r.points[a.id].total);
+  const points = cur.type === 'points'
+    ? `<div class="well points" style="--rows:${Math.max(5, scored.length)}"><h2>Points this year</h2><ul>${scored
+        .map((p, i) => {
+          const pt = r.points[p.id];
+          const from = Object.entries(SCORE_NAMES).filter(([k]) => pt[k]).map(([k, nm]) => `${nm.label} ${pt[k]}`).join(', ');
+          return `<li class="line enter" style="--delay:${i * 150}ms">${sticker(p)}<span class="nm">${esc(p.name)}<small>${from}</small></span>${odo(pt.total)}</li>`;
+        })
+        .join('') || '<li class="line">Nobody picked anything</li>'}</ul></div>`
+    : '';
+  const note = cur.type === 'chart' ? 'Scored out of 100' : `The host ${s.yearNumber < s.yearCount ? 'starts the next year' : 'shows the final scores'} from their phone`;
+  return `<div class="chart">${header(s, "The year's biggest songs", note)}<div class="split"><div class="well rows" style="--songs:${n}">${rows}</div>${points}</div></div>`;
+}
+
 function render(s) {
-  const key = s.phase === 'reveal' ? `reveal:${s.year}:${s.results.step}` : null;
-  const same = key && key === lastKey;
-  lastKey = key;
   state = s;
   document.body.dataset.phase = s.phase;
-  if (!same) {
-    stage.innerHTML = screens[s.phase]?.(s) ?? '';
-    runClipBars(stage);
-  }
+  const screen = screens[s.phase];
+  const changed = draw(stage, screen.key(s), screen.html(s));
+  screen.after?.(s, changed);
   syncVideo(s);
 }
 
 // ---- reactions ------------------------------------------------------------------------------
 
-const floats = document.getElementById('floats');
-function showReaction({ type, counts = {} }) {
+function setCounts(counts = {}) {
   for (const [k, n] of Object.entries(counts)) {
-    const el = stage.querySelector(`[data-reaction="${k}"]`);
+    const el = stage.querySelector(`[data-count="${k}"]`);
     if (el) el.textContent = n;
   }
+}
+
+/** The reaction's key goes down on the TV and its emoji floats up, bigger if they held it. */
+const floats = document.getElementById('floats');
+function showReaction({ type, level = 1, counts }) {
+  setCounts(counts);
+  anim(stage.querySelector(`[data-tally="${type}"] .cap`), [{ transform: 'translateY(1.5rem)', filter: 'brightness(1.35)' }, { transform: 'none', filter: 'none' }], { duration: 480 });
   const el = document.createElement('span');
   el.className = 'float';
-  el.textContent = REACTION_EMOJI[type];
-  el.style.left = `${8 + Math.random() * 84}%`;
+  el.textContent = REACTIONS[type].emoji;
+  el.style.left = `${6 + Math.random() * 84}%`;
+  el.style.fontSize = `${[4.5, 8, 13][level - 1]}rem`;
   floats.append(el);
   setTimeout(() => el.remove(), 2600);
 }

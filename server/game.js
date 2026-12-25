@@ -2,7 +2,7 @@
 // The server calls these methods and sends the views from tvView() and playerView() to screens.
 import { randomUUID, randomBytes } from 'node:crypto';
 
-export const REACTIONS = ['fire', 'love', 'laugh', 'cringe', 'nope'];
+export const REACTIONS = ['love', 'cry', 'cringe', 'nope'];
 export const AVATARS = ['🦊', '🐸', '🐼', '🐙', '🦉', '🐢', '🦄', '🐝', '🐧', '🦁', '🐨', '🐳', '🦖', '🐌', '🦩', '🐶'];
 export const COLOURS = ['#e8604c', '#f2a93b', '#e9d45c', '#7cc66a', '#3fb8a3', '#4aa3df', '#7b7fe0', '#c173d6', '#e86fa4', '#b8a48c'];
 export const CLIP_LENGTHS = [15, 20, 30, 45, 60];
@@ -68,7 +68,7 @@ export class Game {
     const all = [...years.keys()].sort((a, b) => a - b);
     this.bounds = { from: all[0], to: all.at(-1) };
     this.maxSongsPerYear = Math.min(...[...years.values()].map((songs) => songs.length));
-    this.settings = { from: 1980, to: 1989, songsPerYear: 5, clipSeconds: 30 };
+    this.settings = { from: 1980, to: 1989, songsPerYear: 5, clipSeconds: 15 };
     this.clampSettings();
     this.timers = new Set();
     this.reset();
@@ -110,8 +110,11 @@ export class Game {
 
   // ---- players --------------------------------------------------------------------------------
 
-  /** `bot` marks a simulated player (see bots.js). Bots never become the host. */
-  join({ name, colour, avatar } = {}, { bot = false } = {}) {
+  /**
+   * `photo` is an optional selfie as JPEG bytes (see photos.js), shown instead of the avatar.
+   * `bot` marks a simulated player (see bots.js). Bots never become the host.
+   */
+  join({ name, colour, avatar, photo = null } = {}, { bot = false } = {}) {
     name = String(name ?? '').trim().slice(0, 16);
     if (!name) throw new GameError('Pick a name');
     const taken = [...this.players.values()];
@@ -125,6 +128,8 @@ export class Game {
       name,
       colour,
       avatar,
+      photo,
+      photoVersion: 1,
       isHost: !bot && !taken.some((p) => p.isHost),
       isBot: bot,
       connections: 0,
@@ -134,6 +139,13 @@ export class Game {
     this.players.set(player.id, player);
     this.changed();
     return player;
+  }
+
+  /** Changes a player's selfie, or with null goes back to their emoji. */
+  setPhoto(player, photo) {
+    player.photo = photo;
+    player.photoVersion++; // a new address, so screens don't show the old one from their cache
+    this.changed();
   }
 
   auth(id, token) {
@@ -211,7 +223,7 @@ export class Game {
     s.from = clamp(s.from, from, to);
     s.to = clamp(s.to, s.from, to);
     s.songsPerYear = clamp(s.songsPerYear, 1, this.maxSongsPerYear);
-    if (!CLIP_LENGTHS.includes(s.clipSeconds)) s.clipSeconds = 30;
+    if (!CLIP_LENGTHS.includes(s.clipSeconds)) s.clipSeconds = 15;
   }
 
   /** Every year in the range is played, oldest first. */
@@ -239,6 +251,7 @@ export class Game {
       pos: -1,
       picks: new Map(), // player id -> { favourite, room, number1 }, each a song id or null
       reactions: {},
+      reactionsBy: new Map(), // player id -> { song id: { reaction: count } }, to jog their memory when voting
       results: null,
       reveal: null, // { steps, step } while the results play out
     };
@@ -338,16 +351,24 @@ export class Game {
 
   // ---- reactions ------------------------------------------------------------------------------
 
-  /** Reactions count towards a song while it plays. During the reveal they just float on the TV. */
-  react(player, type) {
+  /**
+   * Reactions count towards a song while it plays. During the reveal they just float on the TV.
+   * Level 1 to 3 is how long the player held the key. It makes the reaction bigger on the TV, but
+   * it still counts once.
+   */
+  react(player, type, level = 1) {
     if (!['song', 'reveal'].includes(this.phase) || !REACTIONS.includes(type)) return;
+    if (![1, 2, 3].includes(level)) level = 1;
     const now = this.clock.now();
     if (now - player.lastReaction < TIMING.reactionGapMs) return;
     player.lastReaction = now;
-    if (this.phase === 'reveal') return this.onReaction({ type, songId: null });
+    if (this.phase === 'reveal') return this.onReaction({ type, level, songId: null });
     const counts = this.round.reactions[this.song.id];
     counts[type]++;
-    this.onReaction({ type, songId: this.song.id, counts: { ...counts } });
+    if (!this.round.reactionsBy.has(player.id)) this.round.reactionsBy.set(player.id, {});
+    const mine = (this.round.reactionsBy.get(player.id)[this.song.id] ??= {});
+    mine[type] = (mine[type] ?? 0) + 1;
+    this.onReaction({ type, level, songId: this.song.id, counts: { ...counts } });
   }
 
   // ---- voting and points ----------------------------------------------------------------------
@@ -511,7 +532,7 @@ export class Game {
   publicPlayer(p) {
     const picked = this.phase === 'vote' ? this.pickCount(p.id) : undefined;
     const voted = this.phase === 'vote' ? picked === PICKS.length : undefined;
-    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, isHost: p.isHost, isBot: p.isBot, connected: p.connections > 0, picked, voted };
+    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, photo: p.photo ? `/photo/${p.id}?v=${p.photoVersion}` : null, isHost: p.isHost, isBot: p.isBot, connected: p.connections > 0, picked, voted };
   }
 
   songView(s, { withTitle = true } = {}) {
@@ -520,7 +541,14 @@ export class Game {
       rank: s.rank,
       title: withTitle ? s.title : null,
       artist: withTitle ? s.artist : null,
+      // The video's picture often has the title written on it, so it stays hidden along with it.
+      thumb: withTitle && s.videoId ? `https://i.ytimg.com/vi/${s.videoId}/mqdefault.jpg` : null,
     };
+  }
+
+  /** The year's songs in the order they played, numbered to match "Song 3 of 5" while they played. */
+  voteSongs() {
+    return this.round.songs.map((s, i) => ({ ...this.songView(s), number: i + 1 }));
   }
 
   common() {
@@ -630,17 +658,18 @@ export class Game {
     if (!picks) return { step: reveal.step, stepType: reveal.steps[reveal.step].type };
     const byId = new Map(songs.map((s) => [s.id, s]));
     const title = (sid) => byId.get(sid)?.title ?? null;
+    const thumb = (sid) => (byId.has(sid) ? this.songView(byId.get(sid)).thumb : null);
     const at = reveal.step;
     const view = { step: at, stepType: reveal.steps[at].type };
     const favouriteAt = picks.favourite ? Math.min(...['nobody', 'song', 'favourite'].map((t) => this.stepIndex(t, picks.favourite))) : Infinity;
     if (at >= favouriteAt) {
       const others = (results.pickers[picks.favourite]?.length ?? 1) - 1;
-      view.favourite = { title: title(picks.favourite), others, isFavourite: results.favourites.includes(picks.favourite) };
+      view.favourite = { title: title(picks.favourite), thumb: thumb(picks.favourite), others, isFavourite: results.favourites.includes(picks.favourite) };
     }
     if (at >= Math.min(this.stepIndex('favourite'), this.stepIndex('tease'))) {
-      view.room = { title: title(picks.room), correct: results.favourites.includes(picks.room), answer: results.favourites.map(title) };
+      view.room = { title: title(picks.room), thumb: thumb(picks.room), correct: results.favourites.includes(picks.room), answer: results.favourites.map(title) };
     }
-    if (at >= this.stepIndex('chart')) view.number1 = { title: title(picks.number1), correct: picks.number1 === results.numberOne, answer: title(results.numberOne) };
+    if (at >= this.stepIndex('chart')) view.number1 = { title: title(picks.number1), thumb: thumb(picks.number1), correct: picks.number1 === results.numberOne, answer: title(results.numberOne) };
     if (at >= this.stepIndex('points')) view.points = results.points[id];
     return view;
   }
@@ -656,6 +685,7 @@ export class Game {
         reactions: this.round.reactions[s.id],
       });
     }
+    if (this.phase === 'vote') view.voteSongs = this.voteSongs();
     return view;
   }
 
@@ -668,7 +698,8 @@ export class Game {
       reactions: REACTIONS,
     };
     if (this.phase === 'vote') {
-      view.voteOptions = this.round.songs.map((s) => this.songView(s));
+      const mine = this.round.reactionsBy.get(id) ?? {};
+      view.voteOptions = this.voteSongs().map((s) => ({ ...s, myReactions: mine[s.id] ?? {} }));
       view.myPicks = this.round.picks.get(id) ?? { favourite: null, room: null, number1: null };
       view.votedCount = this.connectedPlayers().filter((q) => this.pickCount(q.id) === PICKS.length).length;
       view.voterCount = this.connectedPlayers().length;

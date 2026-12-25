@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Music-through-the-years party game",
   "scripts": {
-    "start": "node server/index.js",
+    "start": "node server/index.js --open",
     "test": "node --test",
     "data:charts": "node scripts/fetch-charts.js",
     "data:youtube": "node scripts/match-youtube.js",

@@ -6,17 +6,19 @@
   <!-- YouTube refuses to play embeds when the page sends no referrer (error 153). -->
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>partygame TV</title>
-  <link rel="stylesheet" href="/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;900&family=Rubik+Mono+One&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/toy.css">
   <link rel="stylesheet" href="/tv.css">
 </head>
-<body data-phase="lobby" data-video="off">
-  <div id="start">
+<body class="plastic" data-phase="lobby" data-video="off">
+  <div id="start" class="plastic">
     <div class="start-actions">
-      <button class="btn primary" id="start-btn">Open the TV screen</button>
-      <a class="btn" href="/info">How songs are picked</a>
-      <a class="btn" href="/review">Check clip starts</a>
+      <button class="key" id="start-btn" type="button" style="--k:#ffd21c"><span class="cap">Open the TV screen</span></button>
+      <a class="side-key" href="/info">How songs are picked</a>
+      <a class="side-key" href="/review">Check clip starts</a>
     </div>
-    <p class="muted">Browsers only play sound after a click, so opening the TV screen needs one click on the laptop.</p>
+    <p>Browsers only play sound after a click, so opening the TV screen needs one click on the laptop.</p>
   </div>
   <main id="tv">
     <div id="video"><div id="yt"></div></div>

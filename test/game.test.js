@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { Game, TIMING } from '../server/game.js';
+import { parsePhoto } from '../server/photos.js';
 
 /** A clock where time only moves when the test says so. */
 function fakeClock() {
@@ -113,7 +114,7 @@ test('settings default to 5 songs per year and are clamped to the data', () => {
   const { game, players } = setup();
   assert.equal(game.settings.songsPerYear, 5);
   game.hostAction(players[0], 'settings', { from: 1900, to: 2100, songsPerYear: 99, clipSeconds: 7 });
-  assert.deepEqual(game.settings, { from: 1980, to: 1989, songsPerYear: 10, clipSeconds: 30 });
+  assert.deepEqual(game.settings, { from: 1980, to: 1989, songsPerYear: 10, clipSeconds: 15 });
 });
 
 test('a song with no video shows a title card and moves on by itself', () => {
@@ -147,6 +148,7 @@ test('a video plays for the clip length, title appears after the delay', () => {
 
 test('pausing stops the clip timer and resuming keeps the time left', () => {
   const { game, clock, players } = setup();
+  game.hostAction(players[0], 'settings', { clipSeconds: 30 });
   game.hostAction(players[0], 'start');
   clock.advance(TIMING.yearIntroMs);
   while (game.song.status !== 'loading') game.nextSong();
@@ -352,13 +354,17 @@ test('reactions are counted per song and rate limited', () => {
   const p = game.join({ name: 'Ana' });
   game.hostAction(p, 'start');
   clock.advance(TIMING.yearIntroMs);
-  game.react(p, 'fire');
-  game.react(p, 'fire'); // too soon, ignored
+  game.react(p, 'cry');
+  game.react(p, 'cry'); // too soon, ignored
   clock.advance(TIMING.reactionGapMs);
-  game.react(p, 'love');
+  game.react(p, 'love', 3);
   game.react(p, 'not-a-reaction');
   assert.equal(seen.length, 2);
-  assert.deepEqual(seen.at(-1).counts, { fire: 1, love: 1, laugh: 0, cringe: 0, nope: 0 });
+  assert.deepEqual(seen.at(-1).counts, { love: 1, cry: 1, cringe: 0, nope: 0 });
+  assert.deepEqual(seen.map((r) => r.level), [1, 3], 'holding a key makes it bigger without counting twice');
+  clock.advance(TIMING.reactionGapMs);
+  game.react(p, 'nope', 99);
+  assert.equal(seen.at(-1).level, 1, 'a made-up level falls back to 1');
 });
 
 test('players only see the title once it is revealed', () => {
@@ -370,4 +376,64 @@ test('players only see the title once it is revealed', () => {
   assert.equal(game.playerView(players[1].id).song.title, null);
   clock.advance(TIMING.titleDelayMs);
   assert.ok(game.playerView(players[1].id).song.title);
+});
+
+test('songs play for 15 seconds unless the host changes it', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  clock.advance(TIMING.yearIntroMs);
+  while (game.song.status !== 'loading') game.nextSong();
+  game.videoPlaying(game.song.id);
+  assert.equal(game.tvView().song.clip.totalMs, 15000);
+});
+
+test('the song picture stays hidden until the title appears', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  clock.advance(TIMING.yearIntroMs);
+  while (game.song.status !== 'loading') game.nextSong();
+  game.videoPlaying(game.song.id);
+  assert.equal(game.playerView(players[1].id).song.thumb, null);
+  clock.advance(TIMING.titleDelayMs);
+  assert.match(game.playerView(players[1].id).song.thumb, /ytimg/);
+});
+
+test('vote options are numbered in play order and show only your own reactions', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  clock.advance(TIMING.yearIntroMs);
+  const first = game.song.id;
+  game.react(players[1], 'love');
+  playThroughYear(game, clock);
+  const options = game.playerView(players[1].id).voteOptions;
+  assert.deepEqual(options.map((o) => o.number), [1, 2, 3, 4, 5]);
+  assert.equal(options[0].id, first);
+  assert.deepEqual(options[0].myReactions, { love: 1 });
+  assert.deepEqual(options[1].myReactions, {});
+  assert.deepEqual(game.playerView(players[0].id).voteOptions[0].myReactions, {});
+  assert.deepEqual(game.tvView().voteSongs.map((x) => x.id), options.map((o) => o.id));
+});
+
+test('a selfie shows as an address that changes when the photo does', () => {
+  const { game, players } = setup();
+  const [ana] = players;
+  const photo = () => game.tvView().players[0].photo;
+  assert.equal(photo(), null);
+  game.setPhoto(ana, Buffer.from([0xff, 0xd8, 0xff]));
+  const first = photo();
+  assert.match(first, new RegExp(`^/photo/${ana.id}\\?v=`));
+  game.setPhoto(ana, Buffer.from([0xff, 0xd8, 0xff]));
+  assert.notEqual(photo(), first);
+  game.setPhoto(ana, null);
+  assert.equal(photo(), null);
+});
+
+test('only small JPEGs are accepted as selfies', () => {
+  const url = (bytes, type = 'image/jpeg') => `data:${type};base64,${Buffer.from(bytes).toString('base64')}`;
+  assert.equal(parsePhoto(null), null);
+  assert.deepEqual([...parsePhoto(url([0xff, 0xd8, 0xff, 1]))], [0xff, 0xd8, 0xff, 1]);
+  assert.throws(() => parsePhoto(url([1, 2, 3])));
+  assert.throws(() => parsePhoto(url([0xff, 0xd8, 0xff], 'image/svg+xml')));
+  assert.throws(() => parsePhoto({ nope: true }));
+  assert.throws(() => parsePhoto(url([0xff, 0xd8, 0xff, ...new Array(200_000).fill(0)])));
 });

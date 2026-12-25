@@ -1,4 +1,4 @@
-/* Shared look for the TV and the phones. One warm dark neutral ramp, one amber accent. */
+/* Look of the info and clip start pages. The TV and phones use toy.css. */
 :root {
   --bg: #151311;
   --surface: #1e1b18;
@@ -31,27 +31,6 @@ h1, h2, h3, p { margin: 0; }
 
 .muted { color: var(--text-3); }
 .secondary { color: var(--text-2); }
-
-.avatar {
-  display: inline-grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--player) 22%, var(--surface));
-  box-shadow: inset 0 0 0 2px var(--player);
-  font-size: 22px;
-  line-height: 1;
-  flex: none;
-}
-.avatar.small { width: 28px; height: 28px; font-size: 15px; box-shadow: inset 0 0 0 1.5px var(--player); }
-.avatar.large { width: 64px; height: 64px; font-size: 34px; box-shadow: inset 0 0 0 3px var(--player); }
-
-/* clip progress bar, shared by the TV and phones */
-.clipbar { height: 6px; border-radius: 3px; background: var(--line); overflow: hidden; }
-.clipbar i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
-.clipbar.waiting i { width: 100%; background: var(--surface-2); }
-.clipbar[data-running='false'] i { background: var(--text-3); }
 
 .btn {
   display: inline-flex;

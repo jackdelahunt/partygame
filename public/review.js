@@ -14,7 +14,7 @@ let local = false; // saving only works on the laptop running the game
 let filter = 'check';
 let current = null; // the song being checked
 let draft = 0; // its start time in seconds, maybe not saved yet
-let clipSeconds = 30;
+let clipSeconds = 15; // the game's default
 let playing = false;
 
 const fmt = (sec) => (sec == null ? '' : `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`);

@@ -7,7 +7,7 @@
 import { REACTIONS } from './game.js';
 
 const NAMES = ['Priya', 'Tom', 'Gemma', 'Dev', 'Sian', 'Marcus', 'Lucy', 'Olly', 'Hannah', 'Raj', 'Ellie', 'Kwame', 'Zoe', 'Finn', 'Aisha', 'Callum'];
-const REACTION_WEIGHTS = { fire: 3, love: 3, laugh: 1, cringe: 1.5, nope: 1 };
+const REACTION_WEIGHTS = { love: 4, cry: 2, cringe: 1.5, nope: 1 };
 const TICK_MS = 700;
 
 function weighted(items, weightOf, random) {
@@ -44,7 +44,9 @@ export function addBots(game, count, { random = Math.random } = {}) {
     if (playing || game.phase === 'reveal') {
       const rate = game.phase === 'reveal' ? 0.3 : 1; // quieter during the reveal
       for (const b of bots) {
-        if (random() < b.chattiness * rate) game.react(b.player, weighted(REACTIONS, (r) => REACTION_WEIGHTS[r], random));
+        if (random() < b.chattiness * rate) {
+          game.react(b.player, weighted(REACTIONS, (r) => REACTION_WEIGHTS[r], random), weighted([1, 2, 3], (l) => 4 - l, random));
+        }
       }
     }
 

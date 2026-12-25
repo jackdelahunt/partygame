@@ -7,8 +7,8 @@ favourite, predict the room's favourite and guess the real number one, then the 
 ## Running a game
 
 1. Install the one npm package with `npm install`, then start the server with `npm start`.
-2. On the laptop, open `http://localhost:3000/tv`, click the button so the browser allows sound,
-   and put that window on the TV.
+2. The TV page opens in your browser by itself. If it doesn't, go to `http://localhost:3000/tv`.
+   Click the button so the browser allows sound, and put that window on the TV.
 3. Phones on the same wifi scan the QR code on the TV. The first player to join is the host and
    gets the settings and the controls on their phone.
 
@@ -31,7 +31,7 @@ Run the tests with `npm test`.
 ## Song data
 
 Scripts build all the song data ahead of time and save it as JSON in `data/`. While the game runs,
-the YouTube player is the only thing that goes online.
+only the YouTube player and the song pictures, which come from YouTube too, go online.
 
 | Step | Command | Output |
 |---|---|---|

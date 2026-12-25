@@ -58,6 +58,13 @@ until everyone is done. The host can close voting early. No timer.
 A phone that drops off, because it locked or lost the wifi, shows as away on the TV. Voting waits 30
 seconds for it to come back before carrying on without that player.
 
+The host is different. Nobody takes over from them. If their phone is away, songs keep playing, but
+voting and the points screen wait until they're back, and the TV says who it's waiting for. Pressing
+Enter on the laptop carries on without them.
+
+Anyone who changes browser or clears it can get back in by joining with the same name while their
+old phone shows as away. They keep their points, picks and host controls.
+
 The room favourite is the song with the most favourite votes, and it needs at least two. When
 everyone picks something different there's no room favourite. A tie gives two or more favourites.
 

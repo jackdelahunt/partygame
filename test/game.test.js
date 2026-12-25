@@ -347,6 +347,60 @@ test('voting waits for a player whose phone drops off for a moment', () => {
   assert.equal(game.phase, 'reveal');
 });
 
+test('the host is never replaced, and the game waits for them to come back', () => {
+  const { game, clock, players } = setup();
+  const [host, ben, cat] = players;
+  game.hostAction(host, 'start');
+  game.disconnect(host.id);
+  playThroughYear(game, clock);
+  const [a] = game.round.songs;
+  pickAll(game, ben, a);
+  pickAll(game, cat, a);
+  clock.advance(10 * 60_000);
+  assert.equal(game.phase, 'vote', 'voting holds however long they are gone');
+  assert.deepEqual(players.map((p) => p.isHost), [true, false, false]);
+  game.connect(host.id);
+  pickAll(game, host, a);
+  assert.equal(game.phase, 'reveal');
+
+  game.disconnect(host.id);
+  clock.advance(10 * 60_000);
+  assert.equal(game.phase, 'reveal', 'the points wait for the host too');
+  game.connect(host.id);
+  game.hostAction(host, 'continue');
+  assert.equal(game.phase, 'year');
+});
+
+test('joining with the name of a player who is away takes their place back', () => {
+  const { game, players } = setup();
+  const [host] = players;
+  assert.throws(() => game.join({ name: 'Ana' }), /already has that name/, 'not while they are here');
+  host.scores.crowd = 4;
+  const { token } = host;
+  game.disconnect(host.id);
+  const back = game.join({ name: ' ana ', colour: '#e86fa4', photo: Buffer.from('new') });
+  assert.equal(back.id, host.id);
+  assert.equal(game.players.size, 3);
+  assert.deepEqual([back.isHost, back.scores.crowd, back.photo.toString()], [true, 4, 'new']);
+  assert.equal(game.auth(host.id, token), null, 'the page they left is signed out');
+  assert.ok(game.auth(back.id, back.token));
+});
+
+test('a player who has not connected yet cannot be replaced', () => {
+  const { game } = setup();
+  game.join({ name: 'Dee' });
+  assert.throws(() => game.join({ name: 'Dee' }), /already has that name/);
+});
+
+test('the laptop can carry on without the host', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  game.disconnect(players[0].id);
+  game.hostAction(null, 'closeVote');
+  assert.equal(game.phase, 'reveal');
+});
+
 test('the game ends after the last year with a total board and an award per score', () => {
   const { game, clock, players } = setup(['Ana', 'Ben']);
   game.hostAction(players[0], 'settings', { from: 1980, to: 1981 });

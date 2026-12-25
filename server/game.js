@@ -114,12 +114,24 @@ export class Game {
   /**
    * `photo` is an optional selfie as JPEG bytes (see photos.js), shown instead of the avatar.
    * `bot` marks a simulated player (see bots.js). Bots never become the host.
+   *
+   * Joining with the name of a player who is away takes their place back, for someone who changed
+   * browser or cleared it. They keep their points, picks, look and host controls. A new selfie
+   * replaces the old one. The token changes, so the page they left can't come back as them too.
    */
   join({ name, colour, avatar, photo = null } = {}, { bot = false } = {}) {
     name = String(name ?? '').trim().slice(0, 16);
     if (!name) throw new GameError('Pick a name');
     const taken = [...this.players.values()];
-    if (taken.some((p) => p.name.toLowerCase() === name.toLowerCase())) throw new GameError('Someone already has that name');
+    const same = taken.find((p) => p.name.toLowerCase() === name.toLowerCase());
+    if (same) {
+      // leftAt is only set once they've been connected, so a player still joining isn't "away".
+      const away = !same.isBot && same.connections === 0 && same.leftAt != null;
+      if (!away || bot) throw new GameError('Someone already has that name');
+      same.token = randomBytes(16).toString('hex');
+      if (photo) this.setPhoto(same, photo);
+      return same;
+    }
     const free = (list, used) => list.find((x) => !used.includes(x)) ?? list[taken.length % list.length];
     if (!COLOURS.includes(colour)) colour = free(COLOURS, taken.map((p) => p.colour));
     if (!AVATARS.includes(avatar)) avatar = free(AVATARS, taken.map((p) => p.avatar));
@@ -166,19 +178,6 @@ export class Game {
     if (!p) return;
     p.connections = Math.max(0, p.connections - 1);
     p.leftAt = this.clock.now();
-    // If the host's phone drops for good, the next connected player takes over.
-    // This timer sits outside this.timers, so phase changes don't cancel it.
-    if (p.isHost && p.connections === 0) {
-      this.clock.setTimeout(() => {
-        if (p.connections > 0) return;
-        const next = [...this.players.values()].find((q) => q.connections > 0 && !q.isBot);
-        if (next) {
-          p.isHost = false;
-          next.isHost = true;
-          this.changed();
-        }
-      }, 15000);
-    }
     this.changed();
     // A locked screen or a wifi blip drops the connection too, so voting waits a while for them.
     this.clock.setTimeout(() => {
@@ -188,9 +187,13 @@ export class Game {
     }, TIMING.voteGraceMs);
   }
 
-  /** Voting waits for everyone connected, and anyone who dropped off a moment ago. */
+  /**
+   * Voting waits for everyone connected, and anyone who dropped off a moment ago. It waits for the
+   * host however long they're gone. Nobody takes over from them, so the game holds until they're
+   * back, or someone presses Enter on the laptop.
+   */
   isVoting(p) {
-    return p.connections > 0 || (p.leftAt != null && this.clock.now() - p.leftAt < TIMING.voteGraceMs);
+    return p.isHost || p.connections > 0 || (p.leftAt != null && this.clock.now() - p.leftAt < TIMING.voteGraceMs);
   }
 
   voters() {

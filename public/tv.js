@@ -134,6 +134,11 @@ function syncVideo(s) {
 
 const block = (cls, colour, inner, style = '', attrs = '') => key({ tag: 'div', cls, colour, style, attrs }, inner);
 const header = (s, text, note = '', cls = '') => `<header class="hd ${cls}"><div class="lcd"><h1>${text}</h1>${note ? `<p>${note}</p>` : ''}</div>${s.year ? odo(s.year, 4) : ''}</header>`;
+/** What to say when only the host can move the game on and their phone is asleep or gone. */
+function hostAway(s) {
+  const host = s.players.find((p) => p.isHost);
+  return host && !host.connected ? `Waiting for ${esc(host.name)}, the host. Enter on the laptop carries on` : '';
+}
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 const screens = {
@@ -148,7 +153,7 @@ const screens = {
           <div class="well scan"><img class="qr" src="/qr.svg" alt="QR code for ${esc(s.joinUrl)}"><div class="lcd"><h1>Scan to join</h1><p>${esc(s.joinUrl.replace(/^http:\/\//, '').replace(/\/$/, ''))}</p></div></div>
           <div class="roster">
             <div data-part="players">${s.players.length ? `<ul class="crew ${s.players.length > 9 ? 'many' : ''}">${s.players.map((p) => `<li class="${p.connected ? '' : 'away'}" data-player="${esc(p.id)}">${sticker(p)}<span>${esc(p.name)}${tag(p)}</span></li>`).join('')}</ul>` : '<p class="nobody">Nobody here yet</p>'}</div>
-            <div class="lcd" data-part="plan"><h2>${span}</h2><p>Top ${songsPerYear} each year, ${clipSeconds} second clips. The host starts from their phone.</p></div>
+            <div class="lcd" data-part="plan"><h2>${span}</h2><p>Top ${songsPerYear} each year, ${clipSeconds} second clips. ${hostAway(s) || 'The host starts from their phone'}</p></div>
           </div>
         </div>`;
     },
@@ -204,7 +209,7 @@ const screens = {
       const status = (p) => (p.voted ? 'Done' : !p.connected ? 'Away' : p.picked ? `${p.picked} of 3` : 'Thinking');
       return `
         <div class="vote">
-          <div data-part="head">${header(s, 'Lock in your picks', `${done} of ${here.length} done`)}</div>
+          <div data-part="head">${header(s, 'Lock in your picks', hostAway(s) || `${done} of ${here.length} done`)}</div>
           <div class="well wall ${s.voteSongs.length > 5 ? 'many' : ''}">${s.voteSongs.map((x, i) => block('', keyColour(i), `${picture(x)}<span class="tl"><b>${x.number}</b><span>${esc(x.title)}<small>${esc(x.artist)}</small></span></span>`)).join('')}</div>
           <ul class="crew ${here.length > 6 ? 'many' : ''}" data-part="crew">${here.map((p) => `<li class="${p.voted ? 'ok' : ''} ${p.connected ? '' : 'away'}">${sticker(p)}<span>${esc(p.name)}<small>${status(p)}</small></span></li>`).join('')}</ul>
         </div>`;
@@ -304,8 +309,8 @@ function chartScreen(s, cur) {
         })
         .join('') || '<li class="line">Nobody picked anything</li>'}</ul></div>`
     : '';
-  const note = cur.type === 'chart' ? 'Scored out of 100' : `The host ${s.yearNumber < s.yearCount ? 'starts the next year' : 'shows the final scores'} from their phone`;
-  return `<div class="chart">${header(s, "The year's biggest songs", note)}<div class="split"><div class="well rows" style="--songs:${n}">${rows}</div>${points}</div></div>`;
+  const note = cur.type === 'chart' ? 'Scored out of 100' : hostAway(s) || `The host ${s.yearNumber < s.yearCount ? 'starts the next year' : 'shows the final scores'} from their phone`;
+  return `<div class="chart"><div data-part="head">${header(s, "The year's biggest songs", note)}</div><div class="split"><div class="well rows" style="--songs:${n}">${rows}</div>${points}</div></div>`;
 }
 
 function render(s) {

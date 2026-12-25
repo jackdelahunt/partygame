@@ -18,7 +18,6 @@ let clipSeconds = 30;
 let playing = false;
 
 const fmt = (sec) => (sec == null ? '' : `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, '0')}`);
-const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
 const WHY = {
   'weak peak': 'The graph only rises a little here, so this pick is a best guess.',
@@ -26,7 +25,7 @@ const WHY = {
   'no graph': 'YouTube shows no graph for this video, so this starts at the default 0:45.',
 };
 
-const needsCheck = (s) => s.videoId && s.manual == null && (!s.auto || s.auto.flag || s.skips > 0);
+const needsCheck = (s) => s.videoId && s.manual == null && (!s.auto || s.auto.flag);
 const checked = (s) => s.manual != null;
 const shown = () => songs.filter((s) => (filter === 'check' ? needsCheck(s) : filter === 'done' ? checked(s) : true));
 
@@ -36,7 +35,6 @@ function tags(s) {
   else if (checked(s)) out.push('<span class="tag done">checked</span>');
   else if (!s.auto) out.push('<span class="tag warn">not fetched</span>');
   else if (s.auto.flag) out.push(`<span class="tag warn">${esc(s.auto.flag)}</span>`);
-  if (s.skips) out.push(`<span class="tag warn">skipped ${s.skips}×</span>`);
   return out.join('');
 }
 
@@ -140,7 +138,6 @@ function why(s) {
   const parts = [];
   if (!s.auto) parts.push('Its graph has not been fetched yet, so this starts at the default 0:45.');
   else parts.push(WHY[s.auto.flag] ?? 'Picked from the most replayed part of the video.');
-  if (s.skips) parts.push(`The host skipped ahead in it in ${plural(s.skips, 'game')}.`);
   return parts.join(' ');
 }
 

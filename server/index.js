@@ -70,7 +70,6 @@ starts.apply(years);
 const game = new Game({
   years,
   onChange: pushState,
-  onSkip: (song) => starts.recordSkip(song).catch((e) => console.error('Could not save a skip:', e.message)),
   log: (message) => console.warn(message),
   onReaction: (r) => {
     for (const c of clients) if (c.kind === 'tv') send(c.res, 'reaction', r);

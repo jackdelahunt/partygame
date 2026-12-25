@@ -56,12 +56,10 @@ export class Game {
    * @param {Map<number, object[]>} opts.years  year -> songs (from songs.js)
    * @param {() => void} opts.onChange          called whenever the views change
    * @param {(r: object) => void} opts.onReaction called for each reaction, for the TV animation
-   * @param {(song: object) => void} opts.onSkip called the first time the host skips ahead in a song
    */
-  constructor({ years, onChange = () => {}, onReaction = () => {}, onSkip = () => {}, log = () => {}, clock = realClock, random = Math.random }) {
+  constructor({ years, onChange = () => {}, onReaction = () => {}, log = () => {}, clock = realClock, random = Math.random }) {
     this.years = years;
     this.log = log;
-    this.onSkip = onSkip;
     this.onChange = onChange;
     this.onReaction = onReaction;
     this.clock = clock;
@@ -328,7 +326,6 @@ export class Game {
   seek() {
     if (this.phase !== 'song' || this.song.status !== 'playing') return;
     this.song.seek = { n: this.song.seek.n + 1, by: TIMING.seekSeconds };
-    if (this.song.seek.n === 1) this.onSkip(this.currentSong());
     this.changed();
   }
 

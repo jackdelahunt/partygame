@@ -129,7 +129,7 @@ body[data-phase='reveal'][data-video='on'] #video { display: block; z-index: 0; 
 .row small { margin-left: 1.2rem; font-size: 1.8rem; font-weight: 500; }
 .row .fav { flex: none; padding: .4rem 1rem; border-radius: 1rem; background: var(--ink); color: #fff; font-size: 1.6rem; font-weight: 700; }
 .row .sc { flex: none; font: 400 2.2rem/1 var(--mono); }
-.row.one { --d: 1.4rem; --r: 2rem; --ch: .35; flex: 0 0 15rem; max-height: none; }
+.row.one { --d: 1.4rem; --r: 2rem; --ch: .35; flex: none; height: 15rem; max-height: none; }
 .row.one .cap::after { height: 2.6rem; }
 .row.one b { font-size: 6rem; }
 .row.one .glass { flex: none; width: 17rem; height: 10rem; }

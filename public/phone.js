@@ -26,8 +26,21 @@ function toast(message) {
   toastTimer = setTimeout(() => el.classList.remove('show'), 2500);
 }
 
-function act(action, body = {}) {
-  return post(`/api/player/${action}`, { ...me, ...body }).catch((e) => toast(e.message));
+/** Sends an action to the server. Resolves to whether it got there. Wifi drops get a second try. */
+async function act(action, body = {}) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      await post(`/api/player/${action}`, { ...me, ...body });
+      return true;
+    } catch (e) {
+      const offline = e instanceof TypeError; // what fetch throws when nothing answered
+      if (offline && attempt < 3 && action !== 'react') await new Promise((r) => setTimeout(r, 700));
+      else {
+        toast(offline ? 'No connection. Check your wifi' : e.message);
+        return false;
+      }
+    }
+  }
 }
 
 // ---- selfies --------------------------------------------------------------------------------
@@ -300,6 +313,7 @@ const screens = {
       fresh.forEach((name, i) => {
         const el = app.querySelector(`[data-part="${name}"]`);
         const good = el.classList.contains('good');
+        el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); // on short phones it can be off the screen
         anim(el.querySelector('.cap'), [{ transform: 'rotateX(-95deg)' }, { transform: 'none' }], { duration: 560, delay: i * 180, fill: 'backwards' });
         if (good) anim(el, [{ filter: 'brightness(1.9)' }, { filter: 'none' }], { duration: 800, delay: i * 180, easing: 'ease-out' });
         setTimeout(() => {
@@ -358,6 +372,8 @@ function render(s) {
   }
   state = s;
   pending = null;
+  if (s.phase === 'vote') Object.assign(s.myPicks, sending);
+  else sending = {};
   if (s.phase !== 'vote') pickYear = null; // so replaying a year starts again from the first pick
   const screen = screens[s.phase];
   app.style.setProperty('--mine', s.me.colour);
@@ -366,7 +382,7 @@ function render(s) {
   if (!changed) {
     scrollTo(0, 0);
     // The keys rise out of the well one after another.
-    app.querySelectorAll('.well .key .cap').forEach((c, i) => anim(c, [{ transform: 'translateY(2.6rem)', filter: 'brightness(.35)' }, { transform: 'none', filter: 'none' }], { duration: 460, delay: 40 + i * 38, fill: 'backwards' }));
+    app.querySelectorAll('.well .key .cap').forEach((c, i) => anim(c, [{ transform: 'translateY(2.6rem)', opacity: 0.3 }, { transform: 'none', opacity: 1 }], { duration: 460, delay: 40 + i * 38, fill: 'backwards' }));
   }
   screen.after?.(s, changed);
 }
@@ -381,6 +397,7 @@ let pickStep = 0;
 let pickYear = null;
 let popped = null;
 let locking = false;
+let sending = {}; // picks on their way to the server, kept over any update that left before they arrived
 
 function firstMissing(picks) {
   const i = PICK_STEPS.findIndex((p) => !picks[p.kind]);
@@ -393,6 +410,7 @@ function pickStepFor(s) {
     pickStep = firstMissing(s.myPicks);
     locking = false;
   }
+  if (pickStep === PICK_STEPS.length) pickStep = firstMissing(s.myPicks); // a pick that never got through
   return pickStep;
 }
 
@@ -424,11 +442,18 @@ function pressSong(id) {
   squint();
   render(state); // drops the song into its slot at the top
   anim(app.querySelector(`.slots button:nth-child(${step + 1})`), [{ transform: 'scale(1.5) translateY(1.4rem)' }, { transform: 'none' }], { duration: 500 });
-  act('vote', { kind, songId: id });
+  sending[kind] = id;
+  act('vote', { kind, songId: id }).then((sent) => {
+    if (sending[kind] !== id) return;
+    delete sending[kind];
+    if (sent || state.phase !== 'vote') return;
+    state.myPicks[kind] = null;
+    pickStep = step;
+    render(state);
+  });
   setTimeout(() => {
     locking = false;
     if (state.phase !== 'vote') return;
-    state.myPicks[kind] = id; // in case an update left the server before this pick arrived
     pickStep = firstMissing(state.myPicks);
     render(state);
   }, REDUCED ? 250 : 650);
@@ -528,20 +553,34 @@ app.addEventListener('contextmenu', (e) => e.target.closest('.hold') && e.preven
 
 // ---- connect --------------------------------------------------------------------------------
 
+const replaced = new Set(); // connections to close once a newer one is up
+
 function connect() {
-  events?.close();
-  events = new EventSource(`/events?player=${encodeURIComponent(me.id)}&token=${encodeURIComponent(me.token)}`);
-  events.addEventListener('state', (e) => render(JSON.parse(e.data)));
-  events.addEventListener('invalid', () => {
+  if (events) replaced.add(events);
+  const source = new EventSource(`/events?player=${encodeURIComponent(me.id)}&token=${encodeURIComponent(me.token)}`);
+  events = source;
+  // The old connection stays until the new one is up, so the server never thinks we left.
+  source.addEventListener('open', () => {
+    for (const old of replaced) if (old !== source) old.close();
+    replaced.clear();
+  });
+  source.addEventListener('state', (e) => source === events && render(JSON.parse(e.data)));
+  source.addEventListener('invalid', () => {
+    source.close();
+    if (source !== events) return;
     // The server restarted or forgot us: join again.
-    events.close();
     localStorage.removeItem(STORE);
+    events = null;
     me = null;
     state = null;
     app.drawn = null;
     renderJoin();
   });
 }
+
+// A locked phone loses its connection, sometimes without noticing. Get a fresh one on unlocking.
+document.addEventListener('visibilitychange', () => !document.hidden && me && connect());
+setInterval(() => me && events?.readyState === EventSource.CLOSED && connect(), 3000);
 
 if (me) connect();
 else renderJoin();

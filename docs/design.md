@@ -55,6 +55,9 @@ The first press on a song pops its key up and the second locks it in. Three slot
 the picks made so far, and pressing one goes back to it. Once all three are in, the phone shows them as a summary, and tapping one changes it. Players can change picks
 until everyone is done. The host can close voting early. No timer.
 
+A phone that drops off, because it locked or lost the wifi, shows as away on the TV. Voting waits 30
+seconds for it to come back before carrying on without that player.
+
 The room favourite is the song with the most favourite votes, and it needs at least two. When
 everyone picks something different there's no room favourite. A tie gives two or more favourites.
 

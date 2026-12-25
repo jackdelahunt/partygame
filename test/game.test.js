@@ -324,6 +324,26 @@ test('a player who leaves does not hold up the vote', () => {
   pickAll(game, players[0], a);
   pickAll(game, players[1], a);
   game.disconnect(players[2].id);
+  clock.advance(TIMING.voteGraceMs);
+  assert.equal(game.phase, 'reveal');
+});
+
+test('voting waits for a player whose phone drops off for a moment', () => {
+  const { game, clock, players } = setup();
+  game.hostAction(players[0], 'start');
+  playThroughYear(game, clock);
+  const [a] = game.round.songs;
+  pickAll(game, players[0], a);
+  game.disconnect(players[2].id);
+  pickAll(game, players[1], a);
+  assert.equal(game.phase, 'vote', 'the last pick does not end it while they are away');
+  const cat = game.tvView().players[2];
+  assert.deepEqual([cat.voting, cat.connected], [true, false], 'the TV still lists them, as away');
+  clock.advance(TIMING.voteGraceMs - 1000);
+  game.connect(players[2].id);
+  clock.advance(5000);
+  assert.equal(game.phase, 'vote', 'back in time');
+  pickAll(game, players[2], a);
   assert.equal(game.phase, 'reveal');
 });
 

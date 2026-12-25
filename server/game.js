@@ -36,6 +36,7 @@ export const TIMING = {
   videoStartTimeoutMs: 15000, // give up on a video that hasn't started playing by then
   clipStartSeconds: 45, // where a clip starts when its song has no start time (see server/starts.js)
   seekSeconds: 15, // how far the skip-ahead button jumps
+  voteGraceMs: 30000, // how long voting waits for a phone that dropped off
   reactionGapMs: 250, // a player can send at most one reaction this often
 };
 
@@ -164,6 +165,7 @@ export class Game {
     const p = this.players.get(id);
     if (!p) return;
     p.connections = Math.max(0, p.connections - 1);
+    p.leftAt = this.clock.now();
     // If the host's phone drops for good, the next connected player takes over.
     // This timer sits outside this.timers, so phase changes don't cancel it.
     if (p.isHost && p.connections === 0) {
@@ -178,11 +180,21 @@ export class Game {
       }, 15000);
     }
     this.changed();
-    if (this.phase === 'vote') this.revealIfAllVoted();
+    // A locked screen or a wifi blip drops the connection too, so voting waits a while for them.
+    this.clock.setTimeout(() => {
+      if (this.phase !== 'vote' || p.connections > 0) return;
+      this.changed();
+      this.revealIfAllVoted();
+    }, TIMING.voteGraceMs);
   }
 
-  connectedPlayers() {
-    return [...this.players.values()].filter((p) => p.connections > 0);
+  /** Voting waits for everyone connected, and anyone who dropped off a moment ago. */
+  isVoting(p) {
+    return p.connections > 0 || (p.leftAt != null && this.clock.now() - p.leftAt < TIMING.voteGraceMs);
+  }
+
+  voters() {
+    return [...this.players.values()].filter((p) => this.isVoting(p));
   }
 
   // ---- host actions ---------------------------------------------------------------------------
@@ -399,7 +411,7 @@ export class Game {
   }
 
   revealIfAllVoted() {
-    const voters = this.connectedPlayers();
+    const voters = this.voters();
     if (voters.length && voters.every((p) => this.pickCount(p.id) === PICKS.length)) this.reveal();
   }
 
@@ -532,7 +544,7 @@ export class Game {
   publicPlayer(p) {
     const picked = this.phase === 'vote' ? this.pickCount(p.id) : undefined;
     const voted = this.phase === 'vote' ? picked === PICKS.length : undefined;
-    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, photo: p.photo ? `/photo/${p.id}?v=${p.photoVersion}` : null, isHost: p.isHost, isBot: p.isBot, connected: p.connections > 0, picked, voted };
+    return { id: p.id, name: p.name, colour: p.colour, avatar: p.avatar, photo: p.photo ? `/photo/${p.id}?v=${p.photoVersion}` : null, isHost: p.isHost, isBot: p.isBot, connected: p.connections > 0, picked, voted, voting: this.phase === 'vote' ? this.isVoting(p) : undefined };
   }
 
   songView(s, { withTitle = true } = {}) {
@@ -701,8 +713,8 @@ export class Game {
       const mine = this.round.reactionsBy.get(id) ?? {};
       view.voteOptions = this.voteSongs().map((s) => ({ ...s, myReactions: mine[s.id] ?? {} }));
       view.myPicks = this.round.picks.get(id) ?? { favourite: null, room: null, number1: null };
-      view.votedCount = this.connectedPlayers().filter((q) => this.pickCount(q.id) === PICKS.length).length;
-      view.voterCount = this.connectedPlayers().length;
+      view.votedCount = this.voters().filter((q) => this.pickCount(q.id) === PICKS.length).length;
+      view.voterCount = this.voters().length;
     }
     if (this.phase === 'reveal') view.myReveal = this.myRevealView(id);
     return view;

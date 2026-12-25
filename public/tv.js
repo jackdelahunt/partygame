@@ -199,14 +199,14 @@ const screens = {
   vote: {
     key: (s) => `vote:${s.year}`,
     html(s) {
-      const here = s.players.filter((p) => p.connected);
+      const here = s.players.filter((p) => p.voting);
       const done = here.filter((p) => p.voted).length;
-      const status = (p) => (p.voted ? 'Done' : p.picked ? `${p.picked} of 3` : 'Thinking');
+      const status = (p) => (p.voted ? 'Done' : !p.connected ? 'Away' : p.picked ? `${p.picked} of 3` : 'Thinking');
       return `
         <div class="vote">
           <div data-part="head">${header(s, 'Lock in your picks', `${done} of ${here.length} done`)}</div>
           <div class="well wall ${s.voteSongs.length > 5 ? 'many' : ''}">${s.voteSongs.map((x, i) => block('', keyColour(i), `${picture(x)}<span class="tl"><b>${x.number}</b><span>${esc(x.title)}<small>${esc(x.artist)}</small></span></span>`)).join('')}</div>
-          <ul class="crew ${here.length > 6 ? 'many' : ''}" data-part="crew">${here.map((p) => `<li class="${p.voted ? 'ok' : ''}">${sticker(p)}<span>${esc(p.name)}<small>${status(p)}</small></span></li>`).join('')}</ul>
+          <ul class="crew ${here.length > 6 ? 'many' : ''}" data-part="crew">${here.map((p) => `<li class="${p.voted ? 'ok' : ''} ${p.connected ? '' : 'away'}">${sticker(p)}<span>${esc(p.name)}<small>${status(p)}</small></span></li>`).join('')}</ul>
         </div>`;
     },
   },

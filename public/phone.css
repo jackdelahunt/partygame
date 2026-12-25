@@ -1,10 +1,11 @@
 /* The phone, as one plastic toy. The parts themselves are in toy.css. 1rem is 10px. */
-html { font-size: 62.5%; }
+/* Pulling down shouldn't reload the page mid-game, and quick taps shouldn't zoom it. */
+html { font-size: 62.5%; overscroll-behavior-y: contain; touch-action: manipulation; }
 #app {
   --mine: #e8604c;
   max-width: 48rem; min-height: 100vh; min-height: 100dvh; margin: 0 auto;
-  padding: max(1.2rem, env(safe-area-inset-top)) 1.1rem max(1.3rem, env(safe-area-inset-bottom));
-  display: flex; flex-direction: column; gap: 1.1rem; overflow-x: clip;
+  padding: max(1.2rem, env(safe-area-inset-top)) max(1.1rem, env(safe-area-inset-right)) max(1.3rem, env(safe-area-inset-bottom)) max(1.1rem, env(safe-area-inset-left));
+  display: flex; flex-direction: column; gap: 1.1rem; overflow-x: hidden; overflow-x: clip;
 }
 #app > .well { flex: 1 0 auto; }
 #app [data-part]:empty { display: none; }
@@ -27,7 +28,7 @@ html { font-size: 62.5%; }
 .shell .mug { zoom: 1.5; margin-bottom: 1.4rem; }
 .sticker.huge { --s: min(19rem, 24vh); transform: rotate(-5deg); }
 .tape { position: relative; margin-top: -1.4rem; transform: rotate(1.5deg); }
-.tape input, .tape > span { display: grid; place-items: center; width: 29rem; height: 5.2rem; padding: 0 1rem; border: 0; border-radius: .3rem; text-align: center; text-transform: uppercase; font: 400 2rem/1 var(--mono); color: #fff; background: linear-gradient(#383030, #171210 20%, #171210 80%, #383030); box-shadow: 0 .3rem .5rem rgb(0 0 0 / .45); }
+.tape input, .tape > span { display: grid; place-items: center; width: 29rem; max-width: calc(100vw - 4rem); height: 5.2rem; overflow: hidden; padding: 0 .4rem; border: 0; border-radius: .3rem; text-align: center; text-transform: uppercase; font: 400 1.7rem/1 var(--mono); color: #fff; background: linear-gradient(#383030, #171210 20%, #171210 80%, #383030); box-shadow: 0 .3rem .5rem rgb(0 0 0 / .45); }
 .tape input.vh, .tape > span.vh { width: 1px; height: 1px; padding: 0; }
 .tape input::placeholder { text-align: center; color: #fff; opacity: .6; }
 .tape input:focus { outline: .3rem solid #ffd21c; }
@@ -45,7 +46,7 @@ html { font-size: 62.5%; }
 .lobby > .well, .lobby > .lcd { flex: none !important; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
 .pair .lcd > span { font-size: 1.3rem; }
-.pair select { width: 100%; min-height: 3.2rem; padding: 0; border: 0; background: none; font-size: 1.8rem; font-weight: 900; color: inherit; }
+.pair select { -webkit-appearance: none; appearance: none; width: 100%; height: 4rem; padding: 0 1.8rem 0 0; border: 0; border-radius: 0; background: linear-gradient(45deg, transparent 50%, currentColor 50%) right .7rem center / .7rem .7rem no-repeat, linear-gradient(-45deg, transparent 50%, currentColor 50%) right 0 center / .7rem .7rem no-repeat; font-size: 1.8rem; font-weight: 900; color: inherit; }
 .pair .lcd:focus-within { outline: .3rem solid #ffd21c; }
 .plan { padding: .2rem .6rem; color: #fff; font-size: 1.4rem; text-align: center; }
 
@@ -53,7 +54,6 @@ html { font-size: 62.5%; }
 .year .odo { margin: 1.6rem 0 .4rem; font-size: 7.2rem; }
 .year .here { font-size: 1.9rem; }
 .final .odo { margin-top: 1.8rem; font-size: 5.4rem; }
-.final .tape > span { font-size: 1.7rem; }
 .award { min-height: 7.6rem; }
 .award .cap { padding: 1.2rem 1.6rem; }
 .final > .well { flex: none !important; }
@@ -62,9 +62,9 @@ html { font-size: 62.5%; }
 .pads .rw { display: flex; flex: 1 1 0; gap: .8rem; transition: flex-grow .38s var(--spring); }
 .rx { flex: 1 1 0; min-height: 11rem; touch-action: none; }
 .rx .cap { flex-direction: column; justify-content: center; gap: .6rem; }
-.rx em { font-style: normal; font-size: 6.8rem; line-height: 1.1; transform: scale(calc(1 + var(--ch) * .3)); filter: drop-shadow(0 .2rem .1rem rgb(0 0 0 / .25)); }
+.rx em { font-style: normal; font-size: 6.8rem; line-height: 1.1; transform: scale(calc(1 + var(--ch) * .3)); }
 .rx b { position: relative; top: calc(var(--ch) * 1.2rem); font: 400 1.7rem/1 var(--mono); }
-.rx.down { z-index: 3; filter: drop-shadow(0 0 calc(var(--ch) * 2.6rem) var(--k)); }
+.rx.down { z-index: 3; box-shadow: 0 0 calc(var(--ch) * 3rem) var(--k); }
 .rx.full .cap { animation: rattle .09s infinite alternate; }
 @keyframes rattle { from { translate: -.15rem 0; } to { translate: .15rem .1rem; } }
 .shot { position: fixed; z-index: 9; font-size: 6.6rem; line-height: 1; pointer-events: none; }
@@ -92,7 +92,7 @@ html { font-size: 62.5%; }
 .opt .glass { flex: none; align-self: stretch; width: 11.4rem; min-height: 5.8rem; }
 .opt .n { min-width: 2.4rem; font: 400 2.5rem/1 var(--mono); text-align: center; }
 .tx { flex: 1; min-width: 0; display: grid; gap: .2rem; }
-.tx strong { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; font-size: 1.8rem; font-weight: 900; line-height: 1.1; overflow-wrap: anywhere; }
+.tx strong { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; font-size: 1.8rem; font-weight: 900; line-height: 1.1; overflow-wrap: anywhere; }
 .tx em, .tx span { font-style: normal; font-size: 1.4rem; line-height: 1.25; }
 .tx small { font-size: 1.3rem; }
 .opt .press { display: none; font-weight: 700; }
@@ -104,7 +104,7 @@ html { font-size: 62.5%; }
 .ten .opt .glass { flex: 1 1 0; width: auto; min-height: 4rem; }
 .ten .opt .n { position: absolute; z-index: 3; left: 1rem; top: 1rem; padding: .5rem .6rem; border-radius: .7rem; background: var(--ink); color: #fff; font-size: 1.5rem; }
 .ten .tx { flex: none; padding: 0 .3rem .2rem; }
-.ten .tx strong { font-size: 1.4rem; -webkit-line-clamp: 2; }
+.ten .tx strong { font-size: 1.4rem; -webkit-line-clamp: 4; }
 .ten .tx em { font-size: 1.25rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* results */
@@ -128,4 +128,29 @@ html { font-size: 62.5%; }
   .slots button { width: 4.4rem; }
   .opt .glass, .res .glass { width: 9rem; }
 }
-@media (max-height: 740px) { .join .mug, .lobby .mug { display: none; } .rx em { font-size: 5.4rem; } }
+@media (max-width: 340px) {
+  .top3 { grid-template-columns: 7rem 1fr 9.6rem; }
+  .top3 .mug { zoom: .8; }
+  .disp { gap: .7rem; padding: .7rem; }
+  .disp:not(.ask, .count) { grid-template-columns: 8.4rem minmax(0, 1fr); }
+  .lcd h1, .lcd h2 { font-size: 1.6rem; -webkit-line-clamp: 4; }
+  .slots { gap: .4rem; }
+  .slots button { width: 3.6rem; }
+  .opt .cap, .res .cap { gap: .8rem; padding: .7rem; }
+  .opt .glass, .res .glass { width: 7.2rem; }
+  .opt .n { min-width: 1.8rem; font-size: 1.9rem; }
+  .tx strong { font-size: 1.6rem; }
+  .ten .opt .press { font-size: 1.15rem; }
+  .tape input, .tape > span { font-size: 1.45rem; }
+  .pl { font-size: 1.8rem; }
+}
+@media (max-height: 740px) { .join .mug, .lobby .mug { display: none; } .rx em { font-size: 5.4rem; } .rx { min-height: 9rem; } }
+
+/* a phone held sideways: the reaction keys sit beside everything else, so nothing needs scrolling */
+@media (orientation: landscape) and (max-height: 500px) {
+  #app { max-width: none; }
+  #app.song { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-content: space-between; }
+  .song .pads { grid-column: 2; grid-row: 1 / span 5; align-self: stretch; }
+  .rx { min-height: 9rem; }
+}
+@media (max-height: 600px) { .rx em { font-size: 4.2rem; } .rx .cap { gap: .3rem; } .tip { display: none; } }

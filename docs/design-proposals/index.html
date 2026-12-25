@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Party game redesigns</title>
+<meta name="claude:search" content="Five design proposals for a music party game played on phones and a TV. Browse the five, compare phone previews and risks, then open one to tap through a working mockup. Full-width colour bands with large phone pictures. Also called UI mockups, design gallery or redesign options.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* { box-sizing: border-box; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: #111; font: 17px/1.5 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; overflow-x: clip; }
+h1, h2, p { margin: 0; }
+header, footer { padding: clamp(32px, 6vw, 80px) max(20px, 6vw); }
+h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.05; letter-spacing: -.03em; }
+header p, footer p { max-width: 64ch; margin-top: 14px; }
+article { background: var(--b); color: var(--i); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px clamp(24px, 6vw, 90px); align-items: center; padding: clamp(36px, 5vw, 72px) max(20px, 6vw); overflow: hidden; }
+article:nth-of-type(even) .t { order: 2; }
+h2 { font-family: var(--f); font-weight: 900; font-size: clamp(48px, 7vw, 100px); line-height: .95; letter-spacing: -.03em; margin-bottom: 18px; overflow-wrap: anywhere; }
+.t p { max-width: 54ch; margin-bottom: 14px; }
+.t .lead { font-size: 20px; line-height: 1.4; font-weight: 600; }
+.open { display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; margin-top: 8px; background: var(--i); color: var(--b); font-weight: 700; font-size: 18px; text-decoration: none; border-radius: 8px; }
+.open:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--i, #111); outline-offset: 4px; }
+.p { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(10px, 2vw, 28px); text-decoration: none; }
+.p img { display: block; width: 100%; height: auto; border: clamp(4px, .6vw, 8px) solid #111; border-radius: clamp(20px, 3vw, 40px); box-shadow: 0 0 0 1px #555; }
+.p img:last-child { transform: translateY(5%); }
+.p img:first-child { transform: translateY(-3%); }
+footer h2 { font-family: inherit; font-size: clamp(30px, 4vw, 44px); margin: 0; }
+@media (max-width: 760px) { article { grid-template-columns: minmax(0, 1fr); } article:nth-of-type(even) .t { order: 0; } .p img { transform: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Five ways the party game could look</h1>
+  <p>Each one has a phone you can tap through, from joining to your results, and the matching TV screens. Open them on your phone if you can. That's where the feel matters most.</p>
+  <p>All five show selfies next to emoji players, a picture and play number for every song, and the host's controls. The song pictures are drawings standing in for the video stills.</p>
+</header>
+<main>
+<article style="--b:#1420c8;--i:#fff;--f:ui-monospace,'SF Mono',Menlo,'Roboto Mono',Consolas,monospace">
+  <div class="t"><h2>Zapper</h2>
+  <p class="lead">Your phone is a chunky TV remote with a teletext page on it. The song number is the channel, so song 3 is key 3.</p>
+  <p>The bold part is that every screen has the same shape, with a small screen on top and big rubber keys below. The risk is that younger players may not get the teletext joke, and the keys show pictures without titles.</p>
+  <a class="open" href="1-zapper.html">Open Zapper</a></div>
+  <a class="p" href="1-zapper.html" tabindex="-1"><img src="img/1a.png" width="390" height="844" alt="Zapper voting: a song tuned in on the small screen above numbered picture keys"><img src="img/1b.png" width="390" height="844" alt="Zapper while a song plays: five coloured reaction keys"></a>
+</article>
+<article style="--b:#0d4b57;--i:#fff;--f:Futura,'Century Gothic','Avenir Next','Trebuchet MS',sans-serif">
+  <div class="t"><h2>Crate digger</h2>
+  <p class="lead">Songs are records. Your reactions are stickers that stay on the spinning vinyl, and you vote by pulling a sleeve out of a crate.</p>
+  <p>The song's picture is the biggest thing on the voting screen, so this one helps most when you don't know the songs. The risk is speed. You see one sleeve at a time, and ten songs means a lot of flicking.</p>
+  <a class="open" href="2-crate.html">Open Crate digger</a></div>
+  <a class="p" href="2-crate.html" tabindex="-1"><img src="img/2a.png" width="390" height="844" alt="Crate digger voting: a stack of record sleeves in a wooden crate"><img src="img/2b.png" width="390" height="844" alt="Crate digger while a song plays: a turntable covered in reaction stickers"></a>
+</article>
+<article style="--b:#ffc2d6;--i:#1a1420;--f:Superclarendon,Rockwell,'Rockwell Nova','Roboto Slab','Bookman Old Style',Georgia,serif">
+  <div class="t"><h2>Gig night</h2>
+  <p class="lead">Everything is printed paper. Tear a ticket to join, stamp the poster to react, rip off a stub to vote, scratch a card for your results.</p>
+  <p>This is the light one, and every screen gives your hands something different to do. That's also the risk, because it's four things to learn, and scratching may run behind the TV.</p>
+  <a class="open" href="3-gig-night.html">Open Gig night</a></div>
+  <a class="p" href="3-gig-night.html" tabindex="-1"><img src="img/3a.png" width="390" height="844" alt="Gig night while a song plays: a yellow poster covered in ink stamps"><img src="img/3b.png" width="390" height="844" alt="Gig night results: scratch cards with silver foil"></a>
+</article>
+<article style="--b:#ffd21f;--i:#2b1030;--f:ui-rounded,'SF Pro Rounded','Arial Rounded MT Bold',Nunito,system-ui,sans-serif">
+  <div class="t"><h2>Munch</h2>
+  <p class="lead">You get a pet monster in your colour with your selfie on its belly. Throw it snacks to react, feed it a song to vote, pop the bubbles it burps up.</p>
+  <p>It's the only one with a character, so it can be funny on its own. It's also the silliest, and the monster has to stay funny for twenty rounds.</p>
+  <a class="open" href="4-munch.html">Open Munch</a></div>
+  <a class="p" href="4-munch.html" tabindex="-1"><img src="img/4a.png" width="390" height="844" alt="Munch while a song plays: a red monster above five round snacks"><img src="img/4b.png" width="390" height="844" alt="Munch voting: the monster waiting over a plate of numbered songs"></a>
+</article>
+<article style="--b:#ff4b2e;--i:#111;--f:'Avenir Next Condensed','HelveticaNeue-CondensedBlack','Roboto Condensed','Arial Narrow',sans-serif-condensed,Impact,sans-serif">
+  <div class="t"><h2>Slabs</h2>
+  <p class="lead">Flat blocks of colour fill the whole phone and swell when you press them. Hold a reaction to charge it up, and it lands bigger on the TV.</p>
+  <p>There are no cards, gaps or props, and you can hit the reactions without looking. The risk is that it has no theme, so it only works if the colour and timing are spot on.</p>
+  <a class="open" href="5-slabs.html">Open Slabs</a></div>
+  <a class="p" href="5-slabs.html" tabindex="-1"><img src="img/5a.png" width="390" height="844" alt="Slabs while a song plays: five full-width colour blocks"><img src="img/5b.png" width="390" height="844" alt="Slabs voting: full-width picture strips with one opened"></a>
+</article>
+</main>
+<footer>
+  <h2>I would build Slabs, with two things from the others</h2>
+  <p>Slabs is the fastest to use while a song is playing, ten songs fit on one screen on most phones, and it changes the least code. Holding to charge a reaction gives people something to do for the whole 15 seconds.</p>
+  <p>I'd take the scratch cards from Gig night for the results, and the TV line-up poster from the same design for the chart. Both work in flat colour.</p>
+  <p>If you want the one your friends will talk about afterwards, pick Munch. It's more drawing and more work, and I'm less sure it holds up over a long game. Zapper and Crate digger suit the music theme better than Slabs does, but both make voting slower.</p>
+</footer>
+</body>
+</html>

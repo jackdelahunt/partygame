@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Zapper proposal</title>
+<meta name="claude:search" content="A teletext-style TV remote on a phone. Press rubber keys to react, tune through numbered songs and vote, then press Reveal for the results. Grey plastic, black screen and bright primary colours.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="1-zapper.css">
+</head>
+<body>
+<nav class="top" aria-label="Proposals"><a href="index.html">All five designs</a><a href="2-crate.html" aria-label="Next, Crate digger">Next</a></nav>
+<main class="wrap">
+  <section class="hand" aria-label="Phone mockup">
+    <div class="phone" id="phone"></div>
+    <div class="mock" id="mock"></div>
+  </section>
+  <div class="right">
+    <section class="about">
+      <h1>Zapper</h1>
+      <p class="idea">Your phone turns into a rubber-key remote. The top is a small teletext screen that never moves, and the keys below it change job on each screen. Songs are channels, so song 3 is key 3, and pressing it tunes the picture in before you commit with OK.</p>
+    </section>
+    <section id="tvs" aria-label="TV mockups"></section>
+    <section class="more"><h2>What is bold</h2><p>Every screen has the same two halves, so people learn it once. Results use the Reveal key, which teletext quiz pages really had. Selfies become blocky teletext portraits.</p><h2>What could go wrong</h2><p>It leans on nostalgia. Someone born in 2005 may never have seen teletext. On the ten song version the keys show pictures and numbers only, and you read the titles on the little screen above.</p><h2>What it changes</h2><p>Most of the phone markup. Every screen needs splitting into a screen half and a key half. The TV keeps its structure and gets a new stylesheet plus the pixel lettering.</p></section>
+  </div>
+</main>
+<p id="say" role="status"></p>
+<script src="shared.js"></script>
+<script src="1-zapper.js"></script>
+</body>
+</html>

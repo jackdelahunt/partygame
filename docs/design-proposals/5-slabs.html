@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Slabs proposal</title>
+<meta name="claude:search" content="A bold colour block design for a phone party game. Hold big slabs to charge reactions, open picture strips to vote and watch points stack up as blocks. Flat tomato, blue, yellow, pink and green.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="shared.css">
+<link rel="stylesheet" href="5-slabs.css">
+</head>
+<body>
+<nav class="top" aria-label="Proposals"><a href="index.html">All five designs</a><a href="4-munch.html" aria-label="Previous, Munch">Previous</a></nav>
+<main class="wrap">
+  <section class="hand" aria-label="Phone mockup">
+    <div class="phone" id="phone"></div>
+    <div class="mock" id="mock"></div>
+  </section>
+  <div class="right">
+    <section class="about">
+      <h1>Slabs</h1>
+      <p class="idea">The whole phone is cut into flat slabs that reach every edge. Press one and it swells while the others get squashed. Hold a reaction down to charge it up, and it lands bigger on the TV.</p>
+    </section>
+    <section id="tvs" aria-label="TV mockups"></section>
+    <section class="more"><h2>What is bold</h2><p>The controls are huge, so you can react without looking down. Votes are full-width picture strips, and ten fit on one screen on most phones. Your points come out as slabs whose height is the score.</p><h2>What could go wrong</h2><p>It has no theme to hide behind, so it depends on colour, type and timing being right. Holding to charge is a new rule that needs the server to accept a size with each reaction.</p><h2>What it changes</h2><p>The least of the five. The current lists and grids mostly keep their markup and get new styles, plus a short script for growing and charging. The TV needs new styles and a bar layout for votes.</p></section>
+  </div>
+</main>
+<p id="say" role="status"></p>
+<script src="shared.js"></script>
+<script src="5-slabs.js"></script>
+</body>
+</html>
